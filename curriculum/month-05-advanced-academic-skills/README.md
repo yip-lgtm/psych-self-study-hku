@@ -1,86 +1,21 @@
-# Month 5 — Advanced + Academic Skills
+# Month 5 — Advanced Academic Skills + Capstone Design
 
-**Theme:** Become a real research consumer, then producer.
+**Theme:** Turn knowledge into research skill and a concrete proposal.
 
----
+**Deep-QA usage this month:**  
+Revisit any of the 8 deep-qa files that are relevant to your chosen Capstone topic. Use the mental models and disagreements to sharpen your research question and literature framing.
 
-## Week 17 — Zotero + Reference Management
-
-### Goals
-- Zotero with APA 7th style, web translator installed
-- 50+ references in your library by end of week
-
-### Tasks
-- [ ] Install Zotero + browser connector
-- [ ] Import all subfield papers you've read so far
-- [ ] Set up folder structure in Zotero: by subfield + by month
-- [ ] Configure Better BibTeX (optional but recommended for R Markdown)
-
-### Deliverable
-- Zotero library screenshot in `papers/zotero-setup.md`
+See protocol in [`curriculum/deep-qa-workflow.md`](../deep-qa-workflow.md).
 
 ---
 
-## Week 18 — 3-Pass Reading Method
+## Key Tasks
 
-### Goals
-- Internalize the most efficient paper-reading workflow
+- [ ] Zotero + APA 7th fully set up
+- [ ] 3-pass reading method practiced on ≥ 5 papers
+- [ ] CITI Responsible Conduct of Research (Social & Behavioral) completed
+- [ ] Capstone proposal (1–2 pages) written
+- [ ] Re-open 1–2 deep-qa files most relevant to your topic and extract framing language for the proposal
 
-### Tasks
-- [ ] Read `papers/reading-method-3pass.md` carefully
-- [ ] Apply 3-pass to 3 new papers this week
-- [ ] Log all 3 in `papers/classic-readings.md`
-
-### Deliverable
-- 3 new paper logs in `papers/classic-readings.md`
-
----
-
-## Week 19 — Research Ethics (CITI)
-
-### Goals
-- Complete CITI RCR + Human Subjects modules
-- Get certificate
-
-### Tasks
-- [ ] Register on CITI as Independent Learner
-- [ ] Complete "Responsible Conduct of Research" (Social/Behavioral track)
-- [ ] Complete "Human Subjects Research" (if applicable to capstone)
-- [ ] Save PDF certificate to `ethics/citi-certificate.pdf` (DO NOT commit — add to .gitignore)
-
-### Deliverable
-- Certificate saved locally + completion date in `resources/ethics.md`
-
----
-
-## Week 20 — Capstone Design Finalization
-
-### Goals
-- Capstone proposal ready for IRB / ethics self-review
-
-### Tasks
-- [ ] Write capstone proposal (1–2 pages) using template in `capstone/proposal-template.md`
-- [ ] Design survey / measurement plan
-- [ ] Identify recruitment strategy (Prolific, social media, your network)
-- [ ] Pre-register hypotheses on OSF (optional but impressive)
-
-### Deliverable
-- **Milestone 5: Capstone proposal finalized (saved in `capstone/proposal-final.md`)**
-
-### End-of-Month Self-Check
-
-- [ ] Can I read a paper in 30 minutes and extract the key points?
-- [ ] Is my Zotero library organized?
-- [ ] Do I have CITI ethics training complete?
-- [ ] Is my capstone method + measurement plan finalized?
-- [ ] Do I have OSF preregistration (optional)?
-
----
-
-## Capstone Pre-Flight Checklist (before Month 6)
-- [ ] Topic committed
-- [ ] Research question + hypotheses written
-- [ ] Survey instrument drafted (or secondary data plan finalized)
-- [ ] Recruitment strategy decided
-- [ ] Ethics self-review complete
-- [ ] Analysis plan (which stats) decided
+### Deep-QA Integration
+- [ ] At least one mental model or disagreement from deep-qa is explicitly used in the Capstone proposal
