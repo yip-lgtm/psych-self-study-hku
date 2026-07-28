@@ -4,6 +4,12 @@
 
 **Why this month matters:** Everything else builds on Month 1. If you nail research methods + stats here, you have a permanent edge over other conversion applicants.
 
+**Deep-QA files for this month:**  
+- [`deep-qa/PSYC7301-research-methods-deep-qa.md`](../../deep-qa/PSYC7301-research-methods-deep-qa.md)  
+- [`deep-qa/PSYC7302-quantitative-methods-deep-qa.md`](../../deep-qa/PSYC7302-quantitative-methods-deep-qa.md)  
+
+See full protocol in [`curriculum/deep-qa-workflow.md`](../deep-qa-workflow.md).
+
 ---
 
 ## Week 1 — Introduction to Psychology
@@ -35,9 +41,11 @@
 - [ ] OpenStax Ch 2 fully (research methods)
 - [ ] Read 1 paper: Strack, Martin, & Schwarz (1988) — "Priming and Communication"
 - [ ] Anki: 20 cards on research methods terms
+- [ ] **Deep-QA Checkpoint:** Open `PSYC7301` deep-qa file. Blind-attempt the 10 questions, then study the 5 mental models + 3 disagreements, then re-attempt.
 
 ### Deliverable
 - Identify the IV, DV, confound, and sample in 3 psychology papers (log in `papers/classic-readings.md`)
+- Written answers to PSYC7301 deep-qa questions (store in Obsidian)
 
 ---
 
@@ -70,9 +78,11 @@
 - [ ] Design 5–10 item survey (Google Forms) on a topic of interest
 - [ ] Pilot with 5 friends / colleagues
 - [ ] Revise based on feedback
+- [ ] **Deep-QA Checkpoint:** Open `PSYC7302` deep-qa file. Follow the same 4-step protocol (blind → study models → re-attempt → capture insights).
 
 ### Deliverable
 - **Milestone 1: Google Form survey live + 5-pilot responses collected**
+- Written answers to PSYC7302 deep-qa questions
 
 ### End-of-Month Self-Check (fill in `progress/monthly-milestones.md`)
 
@@ -80,6 +90,7 @@
 - [ ] Can I explain the difference between correlation and causation with an example?
 - [ ] Can I run a t-test in JASP and interpret the output?
 - [ ] Have I read ≥ 1 primary research paper?
+- [ ] Have I completed deep-qa for PSYC7301 and PSYC7302?
 
 ---
 

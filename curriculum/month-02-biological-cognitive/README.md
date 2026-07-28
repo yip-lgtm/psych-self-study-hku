@@ -2,6 +2,12 @@
 
 **Theme:** Brain → Mind → Behavior pipeline.
 
+**Deep-QA files for this month:**  
+- [`deep-qa/PSYC7303-biological-psychology-deep-qa.md`](../../deep-qa/PSYC7303-biological-psychology-deep-qa.md)  
+- [`deep-qa/PSYC7304-cognitive-psychology-deep-qa.md`](../../deep-qa/PSYC7304-cognitive-psychology-deep-qa.md)  
+
+See full protocol in [`curriculum/deep-qa-workflow.md`](../deep-qa-workflow.md).
+
 ---
 
 ## Week 5 — Neuroanatomy Basics
@@ -30,9 +36,11 @@
 ### Tasks
 - [ ] Noba "Evolution & Genetics" + "The Brain and Nervous System" modules
 - [ ] Read 1 paper: Plomin et al. (2013) on behavioral genetics
+- [ ] **Deep-QA Checkpoint:** PSYC7303 — blind attempt → study models & disagreements → re-attempt → capture insights
 
 ### Deliverable
 - 1-page reflection: "What does 'heritability' actually mean? Why is it commonly misunderstood?"
+- Written answers to PSYC7303 deep-qa questions
 
 ---
 
@@ -63,9 +71,11 @@
 - [ ] Goldstein Ch 4–6
 - [ ] Read: Kahneman & Tversky (1979) "Prospect Theory"
 - [ ] Read: Baddeley (2000) "Short-term and working memory"
+- [ ] **Deep-QA Checkpoint:** PSYC7304 — full 4-step protocol
 
 ### Deliverable
 - **Milestone 2: Concept map + 3–5 classic papers logged**
+- Written answers to PSYC7304 deep-qa questions
 
 ### End-of-Month Self-Check
 
@@ -73,6 +83,7 @@
 - [ ] Can I distinguish perception, attention, and memory as cognitive processes?
 - [ ] Have I read 3+ primary papers and can I summarize their method + finding?
 - [ ] Can I explain System 1 vs System 2 thinking?
+- [ ] Have I completed deep-qa for PSYC7303 and PSYC7304?
 
 ---
 
