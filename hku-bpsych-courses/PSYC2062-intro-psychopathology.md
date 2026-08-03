@@ -1,131 +1,445 @@
 # PSYC2062 — Introduction to Psychopathology
 
-## Course Info (from HKU Catalog)
+/** HKU | BPsych | 6 credits | Advanced */
+**自學路徑**: BSc → MSocSc ClinPsy → Clinical Psychologist
 
-- **Code:** PSYC2062
-- **Title:** Introduction to psychopathology
-- **Credits:** 6
-- **HKU Catalog Description:** This course will provide a broad exposure to both theory and practice in clinical psychology. It is a foundation course in mental health, counselling and other psychological services. A wide array of types of mental disorders will be examined. Important themes will be emphasized such as the continuum in behaviour from mental health to mental illness, the diathesis-stress and nature-nurture models and epidemiology.
-- **Prerequisites:** PSYC1001
-- **Assessment:** 100% coursework
+---
 
-## Learning Objectives
+## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+## What are the 5 core mental models every expert shares?
 
-By the end of this course, you should be able to:
+### 1. 類別 vs 維度模型 (Categorical vs Dimensional Model)
+**專家如何思考**: DSM-5 使用類別診斷，但精神病理本質上是維度的。專家知道兩種模型各有價值，並能靈活切換。
+**典型學者**: Frances & Widiger (2012) — DSM-5 Alternatives; Kotov et al. (2017) — The Hierarchical Taxonomy of Psychopathology
+**驗證案例**: 人格病理研究顯示維度模型比類別模型更能解釋變異 (r² 增加 15-30%)
 
-1. Describe major categories of mental disorder
-2. Apply the diathesis-stress model
-3. Discuss nature-nurture in psychopathology
-4. Interpret epidemiological data
-5. Distinguish normal distress from disorder
-6. Discuss ethical issues in mental health
+### 2. 基因-環境交互模型 (Gene-Environment Interaction Model)
+**專家如何思考**: 精神病理不是「基因」或「環境」的問題，而是兩者的動態交互。基因差異影響環境敏感性，環境影響基因表達。
+**典型學者**: Caspi et al. (2003) — Influence of Life Stress on Depression; Belsky et al. (2009) — Vulnerability Genes
+**驗證案例**: 5-HTTLPR 基因與環境交互預測憂鬱症 (OR = 1.5-2.0; Karg et al., 2011)
 
-## Topic Outline
+### 3. 神經生物學-心理社會整合模型 (Biopsychosocial Integration)
+**專家如何思考**: 任何精神病理都是神經、生物、心理、社會因素的多層次交互結果。專家能識別各層次的貢獻。
+**典型學者**: Engel (1977) — Biopsychosocial Model; Craske (2012) — Anxiety Disorders
+**驗證案例**: 創傷後壓力障礙 (PTSD) 的維持涉及神經回路（杏仁核-前額葉）、內分泌（皮質醇）、認知（侵入性記憶）多系統
 
-### Topic 1: Historical Perspectives (3 hours)
-- Demonology to medical model
-- Asylums and deinstitutionalization
-- DSM evolution
-- Anti-psychiatry movement
+### 4. 維持因素分析 (Maintenance Factor Analysis)
+**專家如何思考**: 起源原因和維持原因可能不同。專家區分「為什麼開始」和「為什麼持續」，並針對維持因素設計干預。
+**典型學者**: Barlow (2000) — The Psychology of Mood; Mansell et al. (2012) — Core Maintenance Processes
+**驗證案例**: 恐慌症中，過度換氣和灾难化思維是維持因素，與初始觸發無關
 
-### Topic 2: Classification (4 hours)
-- DSM-5-TR
-- ICD-11
-- Categorical vs. dimensional
-- RDoC
-- Cultural formulation
+### 5. 跨診斷機制 (Transdiagnostic Mechanisms)
+**專家如何思考**: 不同診斷可能共享核心機制（如情緒調節缺陷、認知彈性不足）。專家不只看診斷標籤，更看機制層面。
+**典型學者**: Harvey et al. (2004) — Transdiagnostic Factors; Nolen-Hoeksema & Watkins (2011) — Heuristic for Transdiagnostic
+**驗證案例**: 情緒調節困難是憂鬱、焦慮、邊緣人格、飲食障礙的共同風險因素 (r = 0.30-0.50)
 
-### Topic 3: Etiological Frameworks (5 hours)
-- Biopsychosocial model
-- Diathesis-stress
-- Gene-environment interaction
-- Continuity from normal to abnormal
+---
 
-### Topic 4: Anxiety Disorders (4 hours)
-- GAD, panic, phobias
-- OCD and related
-- Trauma and stressor-related
-- Etiology and treatment overview
+## 問題 2：這個領域 3 最根本的分歧點是什麼？
+## What are the 3 fundamental disagreements in this field?
 
-### Topic 5: Depressive and Bipolar (4 hours)
-- Major depression
-- Persistent depressive
-- Bipolar I and II
-- Etiology (monoamine, HPA, cognitive)
+### 分歧 1: DSM 的科學地位
+- **支持派**: DSM 提供可靠的臨床溝通框架
+- **批評派**: DSM 是政治妥協產物，類別武斷
 
-### Topic 6: Schizophrenia Spectrum (4 hours)
-- Symptoms (positive, negative, disorganized)
-- Course and prognosis
-- Dopamine hypothesis
-- Early intervention
+### 分歧 2: 病因優先順序
+- **神經科學派**: 精神病理本質是腦功能障礙
+- **心理社會派**: 環境壓力和早期經驗是主因
 
-### Topic 7: Personality Disorders (3 hours)
-- Clusters A, B, C
-- Borderline, Antisocial, Narcissistic
-- DSM-5-TR vs. ICD-11 dimensional
+### 分歧 3: 治療的特異性
+- **特異性派**: 不同診斷需要不同治療
+- **跨診斷派**: 聚焦跨診斷機制更有效
 
-### Topic 8: Substance Use and Eating Disorders (3 hours)
-- Substance use disorder
-- Alcohol use disorder
-- Anorexia, bulimia, binge eating
-- Etiology and treatment
+---
 
-### Topic 9: Epidemiology (3 hours)
-- Prevalence and incidence
-- Global burden
-- Cross-cultural patterns
-- Risk and protective factors
+## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
+1. 比較 DSM-5 和 ICD-11 的精神病理分類邏輯差異。
+2. 解釋為什麼「憂鬱症」和「焦慮症」常常共病。
+3. 什麼是「層級精神病理學」(HiTOP) 模型？它如何改進 DSM？
+4. 描述精神分裂症的正性症狀和負性症狀的神經生物學基礎。
+5. 什麼是「邊緣人格障礙」的核心診斷標準？為什麼它有爭議？
+6. 解釋「解離」與創傷的關係。
+7. 比較「神經發育障礙」和「神經退化障礙」的病理機制。
+8. 什麼是「雙極光譜」概念？它與憂鬱症診斷的關係是什麼？
+9. 描述「飲食障礙」的跨文化變異及其原因。
+10. 設計一個整合生物-心理-社會視角的概念化，針對一個憂鬱症個案。
 
-### Topic 10: Ethics and Practice (3 hours)
-- Informed consent
-- Confidentiality
-- Duty to warn
-- Cultural competence
-- Stigma
+---
 
-## Required Resources
+# 核心心智模型深化（中英對照）
 
-### Textbooks
-- **OpenStax Psychology 2e** — Ch 15
-- **Noba "Psychopathology"** module
-- **Barlow et al., "Abnormal Psychology"** (alternative)
-- **DSM-5-TR** (library reference)
+## 1. 類別 vs 維度模型
 
-## Key Concepts Glossary
+### 1.1 Bilingual 概念對照
+| English | 中文 |
+|---------|------|
+| Categorical model | 類別模型 |
+| Dimensional model | 維度模型 |
+| DSM-5 | 精神疾病診斷與統計手冊 |
+| HiTOP | 層級精神病理學 |
+| Spectrum | 光譜 |
+| Latent variable | 潛在變項 |
 
-| Term | Definition |
-|---|---|
-| Psychopathology | Mental disorder pattern |
-| Prevalence | Proportion with disorder |
-| Diathesis-stress | Predisposition + stressor |
-| Comorbidity | Co-occurring disorders |
-| Positive symptoms | Additions to normal (hallucinations) |
-| Negative symptoms | Subtractions (flat affect) |
-| Continuum | View that normal and abnormal exist on a spectrum |
-| Stigma | Negative attitudes toward mental illness |
-| Recovery | Living a meaningful life despite disorder |
+### 1.2 理論與實證
+- **DSM-5 類別**: 有無診斷，類別邊界武斷
+- **HiTOP 維度**: 精神病理是連續光譜，診斷是臨床便利
+- **實證**: 維度測量在研究中有更好預測力
 
-## Self-Check Questions
+### 1.3 批判性觀察
+維度模型在研究中有優勢，但臨床操作性和法律用途仍是挑戰。
 
-1. Compare DSM-5-TR and ICD-11.
-2. Apply the diathesis-stress model to depression.
-3. Discuss the dopamine hypothesis of schizophrenia.
-4. What is the global burden of mental disorders?
-5. Discuss ethical issues in diagnosis.
+### 1.4 Deep test question
+比較「社交焦慮障礙」和「廣泛性焦慮障礙」的維度 vs 類別分類方式。
 
-## Capstone Connection
+### 1.5 圖解
+```mermaid
+flowchart LR
+    subgraph 類別模型
+        A[有/無] 
+        B[診斷A]
+        C[診斷B]
+    end
+    
+    subgraph 維度模型
+        D["焦慮 ←──────────────→ 抑制"]
+        E["社會回避 ────→"]
+        F["擔憂 ────→"]
+    end
+    
+    style B fill:#ffcccc
+    style C fill:#ffcccc
+    style D fill:#ccffcc
+```
 
-**Relevant** if your capstone touches on:
-- Mental health and well-being
-- Stress (PSS measure)
-- Distress screening in participants
+---
 
-**Tip:** Use the 5 P's framework for any case study or screening.
+## 2. 壓力-易感模型
 
-## Progress Tracker
+### 2.1 Bilingual 概念對照
+| English | 中文 |
+|---------|------|
+| Diathesis-stress model | 易感-壓力模型 |
+| Gene-environment interaction | 基因-環境交互 |
+| Differential susceptibility | 差異敏感性 |
+| Vulnerability | 易感性 |
+| Resilience | 復原力 |
+| Cumulative risk | 累積風險 |
 
-- [ ] Topics 1–4 completed
-- [ ] Topics 5–7 completed
-- [ ] Topics 8–10 completed
-- [ ] Case conceptualization practice
-- [ ] Self-check questions: ___/5
+### 2.2 理論與實證
+- **易感-壓力**: 遺傳易感 + 環境壓力 → 病理
+- **差異敏感性**: 某些基因使個體對環境更敏感（無論好壞）
+- **保護因子**: 修復易感效果
+
+### 2.3 批判性觀察
+G×E 研究結果不一致，許多「發現」無法複製。
+
+### 2.4 Deep test question
+設計一個研究檢驗「早期創傷」和「5-HTTLPR」對憂鬱症的交互作用。
+
+### 2.5 圖解
+```mermaid
+flowchart TD
+    subgraph 基因
+        A["AA/AG 型<br/>（短等位基因）"]
+        B["GG 型<br/>（長等位基因）"]
+    end
+    
+    subgraph 環境
+        C[高壓力]
+        D[低壓力]
+    end
+    
+    A -->|"×"| C --> E["高憂鬱風險"]
+    A -->|"×"| D --> F["低憂鬱風險"]
+    
+    B -->|"×"| C --> G["中等憂鬱風險"]
+    B -->|"×"| D --> H["中等憂鬱風險"]
+    
+    style E fill:#ffcccc
+    style H fill:#ccffcc
+```
+
+---
+
+## 3. 主要診斷類別
+
+### 3.1 Bilingual 概念對照
+| English | 中文 |
+|---------|------|
+| Mood disorders | 情緒障礙 |
+| Anxiety disorders | 焦慮障礙 |
+| Psychotic disorders | 精神病性障礙 |
+| Personality disorders | 人格障礙 |
+| Neurodevelopmental disorders | 神經發育障礙 |
+| Trauma-related disorders | 創傷相關障礙 |
+
+### 3.2 理論與實證
+- **情緒障礙**: 憂鬱發作、雙極I/II、持續性憂鬱障礙
+- **焦慮障礙**: 恐慌、社交焦慮、特定恐懼、廣泛性焦慮
+- **精神病性障礙**: 思覺失調、分裂情感性障礙
+- **人格障礙**: A群（奇特）、B群（戲劇）、C群（恐懼）
+
+### 3.3 批判性觀察
+共病普遍——單一診斷很少見。
+
+### 3.4 Deep test question
+比較「重鬱症」和「雙極憂鬱」的臨床特徵差異及其治療含義。
+
+### 3.5 圖解
+```mermaid
+flowchart TD
+    subgraph 主要障礙群
+        A[情緒障礙]
+        B[焦慮障礙]
+        C[精神病性障礙]
+        D[人格障礙]
+        E[創傷相關障礙]
+    end
+    
+    A -.->|"高共病"| B
+    A -.->|"常見"| D
+    B -.->|"常見"| D
+    E -.->|"可觸發"| A
+    E -.->|"可觸發"| C
+```
+
+---
+
+## 4. 跨診斷機制
+
+### 4.1 Bilingual 概念對照
+| English | 中文 |
+|---------|------|
+| Transdiagnostic | 跨診斷 |
+| Emotion dysregulation | 情緒調節障礙 |
+| Cognitive flexibility | 認知彈性 |
+| Rumination | 反芻思維 |
+| Avoidance | 迴避 |
+| Rumination | 反芻 |
+
+### 4.2 理論與實證
+- **情緒調節缺陷**: 跨情緒障礙的核心
+- **認知彈性不足**: 強迫、反芻、創傷後適應
+- **行為迴避**: 維持焦慮和恐懼
+
+### 4.3 批判性觀察
+跨診斷干預（如 DBT、CBCT）顯示良好效果，但需更多 RCT 支援。
+
+### 4.4 Deep test question
+如何從跨診斷視角概念化一個同時有憂鬱、焦慮、邊緣人格特質的個案？
+
+### 4.5 圖解
+```mermaid
+flowchart LR
+    subgraph 跨診斷機制
+        A[情緒調節障礙]
+        B[認知彈性不足]
+        C[行為迴避]
+        D[人際困難]
+    end
+    
+    A -->|"憂鬱"| E1[重鬱症]
+    A -->|"焦慮"| E2[恐慌症]
+    A -->|"衝動"| E3[邊緣人格]
+    
+    B -->|"強迫"| F1[強迫症]
+    B -->|"創傷"| F2[PTSD]
+    
+    style A fill:#ffcccc
+```
+
+---
+
+## 5. 治療原理
+
+### 5.1 Bilingual 概念對照
+| English | 中文 |
+|---------|------|
+| Evidence-based treatment | 循證治療 |
+| Cognitive behavioral therapy | 認知行為治療 |
+| Psychodynamic therapy | 心理動力治療 |
+| Pharmacotherapy | 藥物治療 |
+| Integrative treatment | 整合治療 |
+| Case formulation | 個案概念化 |
+
+### 5.2 理論與實證
+- **CBT**: 認知重評、行為實驗、暴露
+- **藥物**: SSRIs、SNRIs、ATYPICAL antipsychotics
+- **整合**: 根據個案特性選擇
+
+### 5.3 批判性觀察
+藥物+心理治療的組合通常優於單一治療。
+
+### 5.4 Deep test question
+為什麼認知行為治療對廣泛性焦慮障礙有效？描述其作用機制。
+
+### 5.5 圖解
+```mermaid
+flowchart TD
+    A[GAD 治療目標] --> B[減少擔憂]
+    A --> C[改善情緒調節]
+    A --> D[減少迴避]
+    
+    B --> E["CBT 技術"]
+    C --> E
+    D --> E
+    
+    E --> F["認知重構<br/>對不確定性的容忍"]
+    E --> G["行為實驗<br/>面對不確定性"]
+    E --> H["放鬆訓練<br/>生理覺醒"]
+    
+    F --> I[減少焦慮症狀]
+    G --> I
+    H --> I
+```
+
+---
+
+## 深度自測問題詳解（中英對照）
+
+### Q1: 個案概念化練習
+**題目**: 一個 25 歲男性有反覆憂鬱發作史，近兩年出現社交焦慮，否認有物質濫用。你的整合概念化是什麼？
+**Solution/解答**:
+```
+整合概念化框架:
+
+生物因素:
+- 家族史：母親有憂鬱症
+- 可能的血清素功能異常
+- 睡眠障礙
+
+心理因素:
+- 早期負向經歷形成「我不夠好」的核心信念
+- 社交場合的灾难化思維
+- 反芻思維模式維持憂鬱
+
+社會因素:
+- 工作中的人際壓力
+- 缺乏親密關係
+- 文化期望（男性不應該「軟弱」）
+
+維持因素:
+- 迴避社交場合 → 避免失敗但也避免成功經驗
+- 反芻 → 情緒耗竭 → 更多負向思考
+- 睡眠剝奪 → 情緒調節惡化
+
+跨診斷核心:
+情緒調節障礙 + 認知彈性不足
+
+治療目標優先順序:
+1. 穩定情緒（睡眠、每日活動結構）
+2. 挑戰災難化思維
+3. 系統性社交暴露
+```
+
+---
+
+## 5 個 Mermaid 圖解
+
+### 圖 1: 精神病理維度光譜
+```mermaid
+flowchart LR
+    subgraph 維度假設
+        A["正常"] 
+        B["亞臨床"]
+        C["輕度"]
+        D["中度"]
+        E["重度"]
+    end
+    
+    A -.->|"連續"| B
+    B -.->|"連續"| C
+    C -.->|"連續"| D
+    D -.->|"連續"| E
+```
+
+### 圖 2: G×E 交互模型
+```mermaid
+flowchart TD
+    subgraph 基因
+        A["高風險基因型"]
+        B["低風險基因型"]
+    end
+    
+    subgraph 環境
+        C["高壓力"]
+        D["低壓力"]
+    end
+    
+    A -->|"×"| C --> E["高發病風險"]
+    A -->|"×"| D --> F["低發病風險"]
+    B -->|"×"| C --> G["中等風險"]
+    B -->|"×"| D --> H["最低風險"]
+    
+    style E fill:#ff0000
+    style F fill:#ffcccc
+    style G fill:#ffffcc
+    style H fill:#ccffcc
+```
+
+### 圖 3: 治療反應光譜
+```mermaid
+flowchart LR
+    A["完全緩解"] 
+    B["部分緩解"]
+    C["部分有效"]
+    D["無效"]
+    
+    A -.-> B -.-> C -.-> D
+    
+    style A fill:#ccffcc
+    style D fill:#ffcccc
+```
+
+### 圖 4: 共病模式圖
+```mermaid
+flowchart LR
+    subgraph 高共病組合
+        A["憂鬱 + 焦慮"]
+        B["焦慮 + 物質"]
+        C["憂鬱 + 人格"]
+        D["PTSD + 憂鬱"]
+    end
+    
+    A -.- B -.- C -.- D
+```
+
+### 圖 5: 治療作用機制圖
+```mermaid
+flowchart TD
+    A[治療輸入] --> B{改變機制}
+    B --> C["認知改變"]
+    B --> D["行為改變"]
+    B --> E["情緒體驗改變"]
+    
+    C --> F[症狀減輕]
+    D --> F
+    E --> F
+    
+    F --> G["功能改善"]
+    G --> H["生活品質提升"]
+```
+
+---
+
+## 總結
+
+PSYC2062 為你的臨床訓練奠定病理學基礎。核心心智模型：
+
+1. **類別-維度整合** — 診斷是便利，不是真理
+2. **G×E 交互** — 不是基因或環境，是兩者
+3. **多層次整合** — 生物-心理-社會永遠同時作用
+4. **維持因素分析** — 起源和維持可能不同
+5. **跨診斷視角** — 機制比分類更有治療價值
+
+**終極問題**: 當你面對一個複雜個案時，你如何決定哪個「診斷」最重要？
+
+---
+
+## 附錄：HKU 官方描述
+
+**PSYC2062 – Introduction to psychopathology**
+- 6 credits, BPsych 高級
+- 精神病理學導論
+- DSM-5-TR 障礙分類
+- 先修: PSYC1001
