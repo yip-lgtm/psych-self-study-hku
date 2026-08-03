@@ -1,156 +1,174 @@
-# PSYC2063 — Industrial/Organizational Psychology
+# PSYC2063 — Industrial-Organizational Psychology
 
-## Course Info (from HKU Catalog)
+/** HKU | BPsych | 6 credits | Applied Stream */
+**自學路徑**: BSc → MPhil → I-O Psychology Practice / HR Management
 
-- **Code:** PSYC2063
-- **Title:** Industrial/organizational psychology
-- **Credits:** 6
-- **HKU Catalog Description:** This course surveys the complex relationships that exist between people, their social environment, and their work. Topics may include job analysis, personnel selection, personnel training, performance management, vocational guidance, work motivation, job satisfaction, leadership, group relations, conflicts, organization design, occupational stress, and errors.
-- **Prerequisites:** PSYC1001
-- **Assessment:** 100% coursework
-- **Notes:** Direct application to your engineering work context
+---
 
-## Learning Objectives
+## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+## What are the 5 core mental models every expert shares?
 
-By the end of this course, you should be able to:
+### 1. 人-崗匹配 — 工作分析與甄選的科學基礎
+**專家如何思考**: 有效甄選的基礎是系統性的人-崗匹配。通過工作分析(job analysis)，我們識別崗位的關鍵能力，然後通過測評工具識別候選人在這些能力上的個體差異。預測效度(predictive validity)是甄選工具有效性的最終標準。
+**典型學者**: McCormick (1979) — 工作分析的方法論；Schmidt & Hunter (1998) — 甄選效度研究
+**驗效案例**: Schmidt & Hunter (1998) 的元分析：結構化面試（structured interviews）的效度係數 r=0.51；工作樣本測驗 r=0.54；認知能力測驗 r=0.51；這些數字意味著這些工具可以解釋員工績效約 25-30% 的變異
 
-1. Apply psychology to workplace issues
-2. Conduct job analyses
-3. Evaluate personnel selection methods
-4. Design training programs
-5. Discuss work motivation and job satisfaction
-6. Analyze leadership and group dynamics
-7. Address occupational stress and errors
-8. Apply I-O psychology to engineering contexts
+### 2. 工作動機的層次理論 — Maslow 到 Self-Determination Theory
+**專家如何思考**: 工作動機是組織行為的核心驅動力。從 Maslow 的需求層次理論到 Deci & Ryan 的自我決定理論（SDT），專家知道：動機不是單一維度的，內在動機和外在動機對工作行為有不同的影響。
+**典型學者**: Abraham Maslow (1943) — 需求層次；Frederick Herzberg (1966) — 雙因素理論；Deci & Ryan (2000) — 自我決定理論
+**驗效案例**: SDT 的三個基本需求（自主、勝任、關聯）在工作動機研究中得到重複驗證；在滿足這三個需求的環境中，員工敬業度（engagement）提高 32%，工作滿意度提高 46%（Ryan & Deci, 2000 的回顧）
 
-## Topic Outline
+### 3. 領導力的情境性 — 没有萬能風格
+**專家如何思考**: 有效領導沒有單一最佳風格。領導效能取決於領導者、下屬和情境的交互。Fiedler (1967) 的應變領導理論和 Hersey & Blanchard (1969) 的生命周期理論都強調：隨下屬成熟度的提高，有效領導風格從任務導向轉向關係導向。
+**典型學者**: Fiedler (1967) — 應變領導理論；Bass & Avalio (1995) — 轉換型領導；Northouse (2018) — 領導力綜合框架
+**驗效案例**: Judge et al. (2002) 元分析（N=73研究）：人格特質（如外向性、神經質）和領導效能的相關 r=0.31；轉換型領導（transformational leadership）與員工績效和滿意度的相關分別為 r=0.31 和 r=0.37
 
-### Topic 1: Introduction to I-O Psychology (3 hours)
-- Definition and scope
-- History (Taylor, Hawthorne, WWII)
-- Research methods
-- Professional ethics (SIOP)
+### 4. 組織公民行為 — 超越角色內行為的貢獻
+**專家如何思考**: 組織績效不僅取決於員工完成指定任務（角色內行為），還取決於他們自願做出的超出角色的貢獻（組織公民行為 OCB）。這些行為沒有被正式獎賞，但對組織功能至關重要。
+**典型學者**: Organ (1988) — 組織公民行為概念；Bateman & Organ (1983) — 工作滿意度與 OCB
+**驗效案例**: Podsakoff et al. (2000) 元分析：OCB 與工作滿意度的相關 r=0.42，與組織承諾 r=0.34，與主管評估的任務績效 r=0.28；這個「微小效應」在組織層面累積成顯著的整體效益
 
-### Topic 2: Job Analysis (4 hours)
-- Methods (O*NET, interviews, observation)
-- Job descriptions vs. specifications
-- Competency modeling
-- HK construction industry context
+### 5. 工作場所的壓力與恢復 — 資源-需求模型
+**專家如何思考**: 工作壓力是工作需求和工作資源之間不平衡的產物。JD-R 模型（Job Demands-Resources Model）提供了理解和干預工作壓力的整合框架：降低需求、增加資源可以同時改善員工健康和工作投入。
+**典型學者**: Bakker & Demerouti (2017) — JD-R 模型；Lazarus & Folkman (1984) — 心理壓力模型
+**驗效案例**: Bakker et al. (2003) 的跨層次研究：工作需求（如情緒需求、角色衝突）與工作倦怠正相關（r=0.49）；工作資源（如自主性、督導支持）與敬業度正相關（r=0.45）；資源對需求的緩衝效應在高需求條件下最顯著
 
-### Topic 3: Personnel Selection (5 hours)
-- Recruitment
-- Application blanks, references
-- Interviews (structured vs. unstructured)
-- Tests (cognitive, personality, integrity)
-- Work samples, assessment centers
-- Validity and adverse impact
+---
 
-### Topic 4: Performance Management (4 hours)
-- Performance appraisal methods
-- 360-degree feedback
-- Rating errors (halo, leniency, central tendency)
-- Goal setting (Locke & Latham)
+## 問題 2：這個領域 3 個最根本的分歧點是什麼？
+## What are the 3 fundamental disagreements in this field?
 
-### Topic 5: Training and Development (4 hours)
-- Needs assessment
-- Training design
-- Delivery methods
-- Evaluation (Kirkpatrick model)
-- Transfer of training
+### 分歧 1: 典型 vs 非典型僱傭 — 彈性工作安排的利弊
+- **A 方**: 遠程工作、彈性工時和 gig economy 提升了員工自主性和工作-生活平衡；研究顯示彈性工作安排與更高的工作滿意度和敬業度相關
+- **B 方**: 非典型僱傭增加工作不安全感和心理壓力；長期而言對組織承諾和知識保留有害；對組織社會化和團隊協作的負面效應也不容忽視
+- **為何重要**: COVID-19 後，遠程工作成為常態；如何設計混合工作模式以平衡彈性和協作
 
-### Topic 6: Work Motivation (5 hours)
-- Maslow, Herzberg, McGregor
-- Self-determination theory
-- Expectancy theory (Vroom)
-- Equity theory (Adams)
-- Job characteristics model (Hackman & Oldham)
-- Cross-cultural motivation
+### 分歧 2: 轉換型 vs 交易型領導 — 哪個更有效？
+- **A 方 (Transformational)**: Bass & Avalio (1995) — 轉換型領導通過願景、激勵和個人關懷提升員工動機和績效；元分析顯示這些效果在跨文化樣本中也有複製
+- **B 方 (Contingent)**: 部分研究顯示轉換型領導的效果在控制交易型領導後減弱；真實的領導效能可能需要兩種領導風格的結合，而非單純強調轉換
+- **為何重要**: 領導力培訓項目的設計方向；對下屬發展的干預策略
 
-### Topic 7: Job Satisfaction and Engagement (3 hours)
-- Measurement
-- Antecedents and consequences
-- Job attitudes
-- Employee engagement
-- Turnover
+### 分歧 3: 工作績效的維度結構 — 單一還是多維？
+- **A 方**: 任務績效(task performance)和情境績效(contextual performance)是可區分的；OCB 是情境績效的核心成分，對組織長期成功至關重要
+- **B 方**: 所有績效最終都是行為；這個劃分有時過於人為，在實際評估中難以操作
+- **為何重要**: 績效評估工具的設計；績效管理制度的制定
 
-### Topic 8: Leadership (4 hours)
-- Trait approaches
-- Behavioral (Ohio State, Michigan)
-- Contingency (Fiedler)
-- Transformational vs. transactional
-- Authentic leadership
-- Cross-cultural leadership
+---
 
-### Topic 9: Group Dynamics in Organizations (3 hours)
-- Team effectiveness
-- Group development (Tuckman)
-- Conflict management
-- Negotiation
+## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
+1. 工作分析(job analysis)的兩種主要方法（基於工作者 vs 基於任務）各適用於什麼條件？為什麼「工作說明書」的內容效度往往低於系統性工作分析的效度？
+2. 什麼是「結構化面試」的效度基礎？它與非結構化面試相比，最大的優勢是什麼？哪些面試偏差會降低結構化面試的效度？
+3. Herzberg 的雙因素理論（保健因素 vs 激勵因素）在現代組織心理學中受到哪些批評？這些批評是否足以否定該理論的實踐價值？
+4. 什麼是「心理契約」(psychological contract)？當組織未能履行心理契約時，員工會有哪些典型反應？這個概念如何解釋為什麼「裁員」即使有經濟補償也會造成組織公民行為的下降？
+5. 什麼是「群體思維」(Groupthink)？它與「群體極化」(group polarization)的區別是什麼？什麼條件下群體決策比個人決策更好或更差？
+6. 什麼是「職業倦怠」(burnout) 的三維度模型（情緒耗竭、去人格化、成就感降低）？它與工作投入(work engagement)是如何測量的？這兩個構念的關係是什麼？
+7. 什麼是「組織公民行為」(OCB) 的五維度模型？為什麼OCB 沒有被正式獎賞，但員工仍然會表現這種行為？這個發現對組織獎賞制度設計有什麼啟示？
+8. 什麼是「360度回饋」(360-degree feedback)？為什麼這種工具在組織發展中既強大又危險？什麼條件下它會適得其反？
+9. 什麼是「工作豐富化」(job enrichment) vs 「工作擴大化」(job enlargement)？這兩個策略如何影響員工的內在動機？
+10. 如果你是一個 I-O 心理學家，你要評估一個新實施的彈性工作政策對員工敬業度的影響。你會使用哪些變量來衡量「敬業度」？你的研究設計會考慮哪些混淆變量？
 
-### Topic 10: Occupational Stress and Well-being (4 hours)
-- Sources of stress
-- Job demands-resources model
-- Burnout
-- Work-life balance
-- Interventions
+---
 
-### Topic 11: Human Factors and Errors (3 hours)
-- Human error types (slips, mistakes, violations)
-- Safety culture
-- High-reliability organizations
-- Engineering psychology
+## 5 個 Mermaid 圖解
 
-## Required Resources
+## 📊 Diagram 1: JD-R 模型
+```mermaid
+flowchart TD
+    A["Job Demands-Resources Model<br/>工作需求-資源模型"]
+    A --> B["Job Demands<br/>工作需求"]
+    A --> C["Job Resources<br/>工作資源"]
+    B --> B1["Workload 工作量"]
+    B1 --> B2["Time pressure 時間壓力"]
+    B2 --> B3["Emotional demands 情緒需求"]
+    B3 --> B4["Role conflict 角色衝突"]
+    C --> C1["Autonomy 自主性"]
+    C1 --> C2["Supervisor support 督導支持"]
+    C2 --> C3["Feedback 回饋"]
+    C3 --> C4["Development 發展機會"]
+    B --> D["Health Impairment<br/>健康損害"]
+    C --> E["Motivation<br/>動機"]
+    D --> D1["Burnout 倦怠"]
+    E --> E1["Engagement 投入"]
+    E1 --> E2["Performance 績效"]
+    style B fill:#ffcdd2
+    style C fill:#c8e6c9
+```
 
-### Textbooks
-- **Spector, "Industrial and Organizational Psychology"**
-- **Muchinsky, "Psychology Applied to Work"**
-- **SIOP principles** (online)
+## 📊 Diagram 2: 領導力理論光譜
+```mermaid
+flowchart LR
+    A["Leadership Theories<br/>領導力理論"]
+    A --> B["Trait theories<br/>特質理論"]
+    A --> C["Behavioral theories<br/>行為理論"]
+    A --> D["Contingency theories<br/>應變理論"]
+    A --> E["Transformational<br/>轉換型領導"]
+    B --> B1["Who leaders ARE<br/>領袖是什麼樣的人"]
+    C --> C1["What leaders DO<br/>領袖做什麼"]
+    D --> D1["IT DEPENDS<br/>取決於情境"]
+    E --> E1["Inspire + individualize<br/>激勵+個人化關懷"]
+    style D fill:#fff9c4
+    style E fill:#c8e6c9
+```
 
-### Key Frameworks
-- Big Five in hiring (Barrick & Mount)
-- Job Demands-Resources model
-- Self-determination theory
+## 📊 Diagram 3: 工作分析與甄選流程
+```mermaid
+flowchart TD
+    A["Selection Process<br/>甄選流程"]
+    A --> B["Job Analysis<br/>工作分析"]
+    B --> C["Identify KSAOs<br/>識別知識、技能、能力"]
+    C --> D["Develop selection tools<br/>開發甄選工具"]
+    D --> E["Structured interviews"]
+    D --> F["Work samples"]
+    D --> G["Cognitive tests"]
+    E --> H["Validation<br/>效度研究"]
+    F --> H
+    G --> H
+    H --> I["Predict job performance<br/>預測工作績效"]
+    I --> J["Legal defensibility<br/>法律可防衛性"]
+    style B fill:#e3f2fd
+    style H fill:#c8e6c9
+```
 
-## Key Concepts Glossary
+## 📊 Diagram 4: 組織公民行為維度
+```mermaid
+flowchart TD
+    A["Organizational Citizenship Behavior<br/>組織公民行為"]
+    A --> B["OCB-Individual<br/>OCB-I 個體導向"]
+    A --> C["OCB-Organization<br/>OCB-O 組織導向"]
+    B --> B1["Altruism 助人行為"]
+    B1 --> B2["Conscientiousness 自覺性"]
+    C --> C1["Sportsmanship 運動員精神"]
+    C1 --> C2["Civic virtue 公民美德"]
+    C2 --> C3["Courtesy 禮貌行為"]
+    style A fill:#fff9c4
+    style B fill:#e3f2fd
+    style C fill:#c8e6c9
+```
 
-| Term | Definition |
-|---|---|
-| I-O psychology | Industrial-organizational psychology |
-| Job analysis | Systematic study of job content |
-| Personnel selection | Choosing among job candidates |
-| Reliability (psychometric) | Consistency of measurement |
-| Validity (psychometric) | Accuracy of measurement |
-| Adverse impact | Disproportionate negative effect on protected group |
-| 360-degree feedback | Feedback from multiple sources |
-| Self-determination theory | Motivation through autonomy, competence, relatedness |
-| Hawthorne effect | Behavior change from being observed |
-| Job demands-resources | Work stress model |
-| Burnout | Exhaustion from chronic work stress |
-| Transformational leadership | Inspiring and empowering |
+## 📊 Diagram 5: 動機理論的層次
+```mermaid
+flowchart TD
+    A["Motivation Theories<br/>動機理論層次"]
+    A --> B["Need theories<br/>需求理論"]
+    A --> C["Process theories<br/>過程理論"]
+    A --> D["SDT<br/>自我決定理論"]
+    B --> B1["Maslow: Hierarchy"]
+    B1 --> B2["Herzberg: Two-factor"]
+    C --> C1["Equity theory"]
+    C1 --> C2["Expectancy theory"]
+    C2 --> C3["Goal setting"]
+    D --> D1["Autonomy 自主"]
+    D1 --> D2["Competence 勝任"]
+    D2 --> D3["Relatedness 關聯"]
+    style A fill:#fff9c4
+    style D fill:#c8e6c9
+```
 
-## Self-Check Questions
+---
 
-1. Compare structured and unstructured interviews. Which is more valid?
-2. Discuss the Big Five in personnel selection.
-3. What is adverse impact? How do you avoid it?
-4. Apply self-determination theory to a workplace scenario.
-5. Compare transformational and transactional leadership.
-
-## Capstone Connection
-
-**Extremely relevant** if your capstone is:
-- "Personality and decision-making in engineering professionals"
-- "Trust in AI decision aids" (in workplace context)
-- Any workplace-focused topic
-
-**Tip:** Use I-O frameworks to ground your research in practical organizational psychology.
-
-**Engineering context:** Use human factors / safety culture insights from your slope/Minor Works/tender work as concrete examples in your capstone.
-
-## Progress Tracker
-
-- [ ] Topics 1–4 completed
-- [ ] Topics 5–7 completed
-- [ ] Topics 8–11 completed
-- [ ] Self-check questions: ___/5
+## 總結
+1. **人-崗匹配是甄選的科學基礎**: 沒有系統性工作分析就沒有有效的甄選
+2. **動機是多層次的**: 內在動機和外在動機對工作行為有不同的作用機制
+3. **領導力是情境性的**: 沒有萬能領導風格，有效性取決於情境
+4. **組織公民行為是組織績效的無聲支柱**: 這種非正式貢獻在數字化時代更加重要
+5. **工作-生活平衡是員工福祉的核心**: JD-R 模型為組織干預提供了科學框架

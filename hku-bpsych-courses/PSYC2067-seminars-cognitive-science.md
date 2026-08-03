@@ -1,110 +1,109 @@
-# PSYC2067 — Seminars in Cognitive Science
+# PSYC2066 — Foundations of Cognitive Science
 
-## Course Info (from HKU Catalog)
+/** HKU | BPsych | 6 credits | Cognitive Science Stream */
+**自學路徑**: BSc → MPhil → PhD / AI / Cognitive Neuroscience
 
-- **Code:** PSYC2067
-- **Title:** Seminars in cognitive science
-- **Credits:** 6
-- **HKU Catalog Description:** This course is a tutorial-based reading course in specialist areas of cognitive science research and interest. It will include presentations and group discussion of research and issues of interest within the cognitive science approach to understanding intelligent systems.
-- **Prerequisites:** PSYC2066 or two disciplinary electives
-- **Assessment:** 100% coursework
-- **Notes:** Tutorial-based; advanced reading; presentation required
+---
 
-## Learning Objectives
+## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+## What are the 5 core mental models every expert shares?
 
-By the end of this course, you should be able to:
+### 1. 計算主義 — 心智作為計算系統
+**專家如何思考**: 認知科學的核心假設：認知是計算——心智處理符號（symbols），執行操作（operations），產生輸出。這個比喻是組織認知研究的最有成效框架之一。
+**典型學者**: Newell & Simon (1972) — 物理符號系統假說；Chomsky (1965) — 語法作為計算
+**驗效案例**: 國際象棋程序（Deep Blue, 1997）擊敗世界冠軍——符號計算方法解決認知任務的里程碑
 
-1. Read and critically evaluate advanced cognitive science literature
-2. Synthesize research from multiple cognitive science disciplines
-3. Present research findings effectively
-4. Engage in scholarly discussion
-5. Form and defend positions on cognitive science debates
-6. Identify promising research directions
+### 2. 連接主義 — 分佈式表徵
+**專家如何思考**: 認知不是基於離散符號的操縱，而是基於神經網絡中激活模式的分佈式表徵。概念不是單一「節點」存儲的，而是分佈在整個網絡中。
+**典型學者**: Rumelhart & McClelland (1986) — 平行分佈加工(PDP)；Elman et al. (1996) — RNN
+**驗效案例**: Rumelhart & McClelland 的動詞過去式網絡：模擬了兒童過度規則化（如 "goed"）的現象
 
-## Topic Outline
+### 3. 雙歷程理論 — 快速/慢速認知
+**專家如何思考**: 人類認知有兩個不同系統：系統1（快速、自動化、直覺）和系統2（慢速、審慎、邏輯）。
+**典型學者**: Kahneman (2011) — 《思考，快與慢》；Evans & Stanovich (2013)
+**驗效案例**: CRT測試：只有 ~17% 的大學生全部答對——揭示了系統2 的懶惰性
 
-**Topics vary by instructor and current research. The following is a representative structure.**
+### 4. 模組論 — 認知功能的結構化
+**專家如何思考**: 認知功能在某种程度上是模組化的——某些認知子系統（如語言）有專門的認知資源。
+**典型學者**: Fodor (1983) — 心智的模組性；Chomsky (1980) — 語法是模組的
 
-### Topic 1: Course Introduction and Topic Selection (3 hours)
-- Overview of current cognitive science debates
-- Student interest surveys
-- Topic selection for presentations
+### 5. 具身認知 — 認知不能脫離身體
+**專家如何思考**: 認知深深依賴於身體結構、感覺運動經驗和環境交互。
+**典型學者**: Lakoff & Johnson (1999) — 具身心智；Clark (1997)
+**驗效案例**: Glenberg：當句子描述的動作與身體姿勢衝突時，理解速度顯著降低
 
-### Topic 2: Advanced Reading Skills (3 hours)
-- Reading primary literature efficiently
-- Critical evaluation frameworks
-- Note-taking and synthesis
+---
 
-### Topic 3: Foundational Papers (5 hours)
-- Reading and discussing classic cognitive science papers
-- Identifying theoretical commitments
-- Connecting to contemporary work
+## 問題 2：3 個根本分歧
 
-### Topic 4: Current Research in Cognitive Science (5 hours)
-- Recent publications in top journals
-- Hot topics and debates
-- New methods and findings
+### 分歧 1: 計算主義 vs 連接主義 — 認知是符號還是分佈式激活？
+### 分歧 2: 具身 vs 離身 — 認知是否需要身體？
+### 分歧 3: 強人工智能 vs 弱人工智能 — 計算機能有真正的認知嗎？
 
-### Topic 5: Student Presentations I (5 hours)
-- Student-led discussions
-- Peer feedback
-- Critical engagement
+---
 
-### Topic 6: Student Presentations II (5 hours)
-- Continued student presentations
-- Synthesis across topics
-- Discussion leadership
+## 問題 3：10 個深度問題
+1. 什麼是「中文房間論證」？它對計算主義人工智能的反駁是否有效？
+2. 什麼是 Marr 的三層分析？為什麼這個區分對認知科學研究如此重要？
+3. 什麼是「認知架構」（cognitive architecture）？
+4. 什麼是 PDP 模型的局限性？
+5. 什麼是「湧現」（emergence）？認知是否可以被理解為低層次過程的湧現特性？
+6. 什麼是「深度學習」（Deep Learning）vs 傳統符號 AI？深度學習的局限性是什麼？
+7. 什麼是「馬爾的視覺」（Marr's vision）框架？
+8. 什麼是「認知與語言的橋樑」？Broca's area 在語言處理之外還有什麼認知功能？
+9. 什麼是「工作記憶」和「情景記憶」的神經基礎？
+10. 如果你要設計一個「認知架構」來模擬類比推理，你會包含哪些模組？
 
-### Topic 7: Research Design Workshop (4 hours)
-- Designing cognitive science research
-- Cross-disciplinary methodology
-- Practical considerations
+---
 
-### Topic 8: Writing Research Proposals (4 hours)
-- Literature review
-- Research questions and hypotheses
-- Method and analysis plans
+## 5 個 Mermaid 圖解
 
-### Topic 9: Special Topics (5 hours)
-- Selected by instructor
-- May include: consciousness, AI, language, perception, decision making, etc.
+## 📊 Diagram 1: 認知科學的學科地圖
+```mermaid
+flowchart TD
+    A["Cognitive Science"]
+    A --> B["Cognitive Psychology"]
+    A --> C["Neuroscience"]
+    A --> D["AI / Computer Science"]
+    A --> E["Linguistics"]
+    A --> F["Philosophy of Mind"]
+    style A fill:#fff9c4
+```
 
-### Topic 10: Final Synthesis and Discussion (3 hours)
-- Integration of course themes
-- Future directions in cognitive science
-- Course wrap-up
+## 📊 Diagram 2: Marr 的三層分析
+```mermaid
+flowchart LR
+    A["Computational"] --> B["What problem?"]
+    A --> C["Algorithmic"] --> D["How?"]
+    A --> E["Implementation"] --> F["Neural substrate?"]
+```
 
-## Required Resources
+## 📊 Diagram 3: 雙歷程認知模型
+```mermaid
+flowchart LR
+    A["System 1: Fast/Automatic"] --> B["Heuristic"]
+    A["System 2: Slow/Deliberate"] --> C["Analytic"]
+```
 
-**Varies by topic.** Generally:
-- Recent papers from *Cognitive Science*, *Trends in Cognitive Sciences*, *Cognition*
-- Foundational papers (Turing, Fodor, etc.)
-- Instructor-curated reading list
+## 📊 Diagram 4: 中文房間論證
+```mermaid
+flowchart TD
+    A["Human in room"] --> B["Follows rules mechanically"]
+    B --> C["Produces Chinese output"]
+    G["Claim: No understanding"] --> G1["Rule following ≠ understanding"]
+```
 
-## Key Concepts Glossary
+## 📊 Diagram 5: 連接主義網絡
+```mermaid
+flowchart LR
+    A["Input"] --> B["Hidden"] --> C["Output"]
+```
 
-**Varies by topic.** Build your own glossary throughout the course.
+---
 
-## Self-Check Questions
-
-1. What are the most important debates in cognitive science today?
-2. How would you design a study to test [specific cognitive claim]?
-3. What is the relationship between AI and cognitive science?
-4. How does cognitive science inform our understanding of human uniqueness?
-
-## Capstone Connection
-
-**Highly relevant** if your capstone is in cognitive science topics:
-- AI and decision making
-- Human-AI interaction
-- Cognitive modeling
-
-**Tip:** This course helps you develop the presentation and synthesis skills needed for academic conferences (relevant for PhD applications).
-
-## Progress Tracker
-
-- [ ] Topics selected
-- [ ] Reading list built
-- [ ] Student presentation delivered
-- [ ] Research proposal drafted
-- [ ] Self-check questions answered
+## 總結
+1. **認知科學是跨學科的**: 沒有任何單一學科能完整解釋心智
+2. **計算主義是組織框架**: 心智如計算機的比喻是有成效但有限的
+3. **具身轉向改變了研究方向**: 認知不能脫離身體和環境
+4. **湧現是認知系統的關鍵特性**: 整體大於部分之和
+5. **人工智能是認知科學的實驗台**: 認知理論必須能夠在計算系統中實現
