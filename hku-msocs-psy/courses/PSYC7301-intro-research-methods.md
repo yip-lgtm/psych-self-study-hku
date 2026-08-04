@@ -1,194 +1,313 @@
 # PSYC7301 — Introduction to Research Methods in Psychology
 
-## Course Info
+/** HKU | MSocSc(Psy) Compulsory | Year 1 | 6 credits | Instructor: Henry Ng & Wendy Lau */
 
-- **Code:** PSYC7301
-- **Title:** Introduction to research methods in psychology
-- **MSocSc(Psy) Compulsory:** Yes (one of 8)
-- **BPsych Equiv:** PSYC1004 + PSYC2060 (foundational + intermediate)
-- **Self-Study Month:** 1–5 (spine — built across all months)
-- **Estimated Study Hours:** 60–80 hours (one of two research spine courses)
+/** HKU Official Description**: This course adopts a practical approach to teaching the analytical aspects of research techniques in psychology. It is designed to provide students with the basic background in research design and data analysis. The logic of statistical inference and scientific explanation, the merits and limitations of quantitative approaches to the study of psychological phenomena, and research ethics will be discussed.
 
-## Learning Objectives
+---
 
-By the end of this course, you should be able to:
+## 問題 1：5 個核心心智模型
 
-1. Distinguish scientific from pseudo-scientific approaches to behavior
-2. Formulate testable research questions and hypotheses
-3. Identify appropriate research designs for different questions
-4. Operationalize psychological constructs
-5. Apply basic sampling methods and assess sampling bias
-6. Recognize threats to internal and external validity
-7. Read and critically evaluate published research
-8. Apply basic ethical principles to research design
-9. Communicate research findings in standard scientific format
-10. Identify and assess measurement reliability and validity
+### 1. 科學探究 vs 偽科學 (Scientific Inquiry vs Pseudoscience)
+**專家如何思考**: 專家不只看研究結論，而檢驗背後的探究邏輯。專家問：「這個理論可被證偽嗎？支持證據有多強？」
 
-## Topic Outline
+**典型學者**: Popper (1959) — Conjectures and Refutations; Kuhn (1962) — The Structure of Scientific Revolutions
 
-### Topic 1: What is Science? (3 hours)
-- Scientific method vs. pseudoscience
-- Falsifiability (Popper)
-- Paradigms and paradigm shifts (Kuhn)
-- The replication crisis in psychology (2010s–present)
-- Open Science movement
+**驗證案例**: 可複製性危機揭示心理學領域約 36-47% 經典研究無法複製 (Open Science Collaboration, 2015)
 
-### Topic 2: The Research Process (3 hours)
-- Generating research questions (observation, theory, prior research)
-- Literature search strategies (Google Scholar, PsycINFO, PsyArXiv)
-- Hypothesis formulation (directional vs. non-directional)
-- Variables: IV, DV, moderator, mediator, control
+---
 
-### Topic 3: Measurement and Operationalization (5 hours)
-- Conceptual vs. operational definitions
-- Levels of measurement (nominal, ordinal, interval, ratio)
-- Reliability (test-retest, internal consistency, inter-rater)
-- Validity (content, criterion, construct, face)
-- Self-report, behavioral, physiological measures
-- Response biases (acquiescence, social desirability, demand characteristics)
+### 2. 效度思維與研究誠信 (Validity Thinking & Research Integrity)
+**專家如何思考**: 效度不是事後補救，而是研究設計的內在部分。專家在設計階段就預見可能的替代解釋和效度威脅。
 
-### Topic 4: Research Designs I — Experimental (8 hours)
-- True experiments: IV manipulation, random assignment, control
-- Between-subjects vs. within-subjects designs
-- Pre-experimental designs (one-shot, pretest-posttest)
-- Quasi-experiments (nonequivalent control group, interrupted time series)
-- Field experiments vs. lab experiments
+**典型學者**: Campbell & Stanley (1963); Shadish et al. (2002); Simmons et al. (2011) — False-Positive Psychology
 
-### Topic 5: Research Designs II — Correlational and Observational (5 hours)
-- Correlational research (positive, negative, zero)
-- Correlation ≠ causation
-- Longitudinal vs. cross-sectional
-- Observational methods (naturalistic, structured, participant)
-- Archival research
+**驗證案例**: Simmons et al. (2011) 識別了可通過-flexible 分析策略提高假陽性率的六個研究實踐
 
-### Topic 6: Research Designs III — Qualitative and Mixed Methods (4 hours)
-- Qualitative: interviews, focus groups, ethnography
-- Mixed methods designs
-- When to use qualitative (exploration, meaning, lived experience)
-- Thematic analysis basics
+---
 
-### Topic 7: Sampling (4 hours)
-- Probability sampling (random, stratified, cluster, systematic)
-- Non-probability sampling (convenience, snowball, purposive)
-- Sample size considerations (power analysis intro)
-- Generalizability and external validity
+### 3. 測量操作化與建構效度 (Operationalization & Construct Validity)
+**專家如何思考**: 測量一個變項不等於測量一個理論建構。專家持續反思：「這個操作化真的捕捉到我想測量的嗎？」
 
-### Topic 8: Research Ethics (5 hours)
-- Historical abuses (Milgram, Stanford Prison, Tuskegee)
-- IRB / ethics review process
-- Informed consent
-- Right to withdraw
-- Confidentiality and anonymity
-- Vulnerable populations
-- CITI Program training (required for research)
+**典型學者**: Cronbach & Meehl (1955) — Construct Validity; Messick (1995) — Validity of Psychological Assessment
 
-### Topic 9: Validity and Confounds (5 hours)
-- Internal validity threats (history, maturation, testing, instrumentation)
-- External validity threats (population, ecological, temporal)
-- Construct validity (Cronbach's α, factor analysis intro)
-- Statistical conclusion validity
+**驗證案例**: 建構效度是心理測量學核心，但專家承認其本質上的循環性
 
-### Topic 10: Reading and Writing Research (8 hours)
-- 3-pass reading method
-- IMRaD structure (Introduction, Method, Results, Discussion)
-- APA 7th edition format
-- Citation management (Zotero)
-- Critical evaluation of research
+---
 
-### Topic 11: Descriptive Statistics (5 hours)
-- Measures of central tendency (mean, median, mode)
-- Measures of variability (SD, range, IQR)
-- Distributions (normal, skewed, bimodal)
-- Z-scores and standardization
+### 4. 統計推論的批判性使用 (Critical Use of Statistical Inference)
+**專家如何思考**: p < 0.05 是資訊起點，不是結論。專家報告效應量、CI，並理解研究問題的理論意涵。
 
-### Topic 12: Introduction to Inferential Statistics (5 hours)
-- Sampling distributions
-- Standard error
-- Confidence intervals
-- Logic of hypothesis testing
-- Type I vs. Type II errors
-- p-values, α level, effect size
+**典型學者**: Cohen (1994) — Earth Is Round; Wasserstein & Lazar (2016) — ASA Statement on p-values
 
-## Required Resources
+**驗證案例**: ASA (2016) 正式聲明警告 p 值誤用，建議報告 CI 和效應量
 
-### Textbooks
-- **OpenStax Psychology 2e** — Chapters 2 (Research Methods)
-- **"Learning Statistics with JASP"** — Navarro & Foxcroft — Chapters 1–6
-- **APA Publication Manual** 7th edition — for citation and writing
+---
 
-### Videos
-- **Coursera Yale Intro to Psychology** — Week 2 (Research Methods)
-- **Khan Academy Statistics** — Probability and distributions
-- **Crash Course Psychology** (YouTube) — Episodes 3, 4 (Research Methods)
+### 5. 研究誠信與開放科學 (Research Integrity & Open Science)
+**專家如何思考**: 預先注册、開放數據、開放材料是提升研究誠信的實踐標準，而非可選項。專家視之為科學誠信的基石。
 
-### Key Papers (Foundational)
-- Strack, Martin, & Schwarz (1988) — "Priming and Communication"
-- Open Science Collaboration (2015) — "Estimating the reproducibility of psychological science"
-- Simmons, Nelson, & Simonsohn (2011) — "False-positive psychology"
+**典型學者**: Nosek et al. (2018) — Preregistration Revolution; Open Science Collaboration (2015)
 
-### Tools
-- JASP (free)
-- R or Python (for later)
-- Zotero (reference manager)
-- Google Scholar (search)
-- PsyArXiv (preprints)
+**驗證案例**: 心理學可複製率約 47% (OSC, 2015)，導致研究實踐改革的國際共識
 
-## Key Concepts Glossary
+---
 
-| Term | Definition |
-|---|---|
-| Construct validity | The degree to which a test measures the theoretical construct it claims to |
-| Internal validity | The degree to which a study can demonstrate a causal relationship |
-| External validity | The degree to which findings generalize to other settings/people/times |
-| Operationalization | Defining a theoretical construct in measurable terms |
-| Random assignment | Allocating participants to conditions by chance, ensuring equivalence |
-| Confound | An extraneous variable that systematically varies with the IV |
-| Demand characteristics | Cues that signal the study's purpose to participants |
-| Floor/ceiling effects | When scores cluster at the bottom/top of a scale, limiting variance |
-| Hawthorne effect | Behavior changes when people know they're being observed |
-| Placebo effect | Improvement from belief in treatment, not the treatment itself |
-| Single-blind | Participant doesn't know condition; double-blind: neither does researcher |
-| Pilot study | Small-scale preliminary study to test methods |
+## 問題 2：3 個根本分歧
 
-## Self-Check Questions
+### A. 實驗控制 vs 生態真實性
+**立場 A (高控制)**: 實驗室研究提供內部效度，隔離變項，揭示因果機制。
+**立場 B (生態效度)**: 田野/生态研究捕捉真實世界的複雜性，外部效度更高，但難以隔離變項。
 
-1. Explain the difference between a true experiment and a quasi-experiment. Give a psychology example of each.
-2. Why is correlation not causation? Construct a correlational example that might be misinterpreted as causal.
-3. A researcher wants to study whether sleep affects memory. What's the IV, DV, and at least 2 potential confounds?
-4. Define internal validity and name 3 threats. For each, suggest a control.
-5. What's the difference between reliability and validity? Can a measure be valid but not reliable? Vice versa?
-6. Explain informed consent. What are the 5 required elements?
-7. What's the replication crisis? What 3 reforms have psychology adopted to address it?
-8. A study has α = 0.05, p = 0.04, n = 30. Is the effect significant? What about effect size?
-9. Describe 3 sampling methods. When would you use each?
-10. Explain the 3-pass reading method. Why is it more efficient than linear reading?
+---
 
-## Connection to Capstone
+### B. 量化 vs 質性研究
+**立場 A (量化)**: 心理學是自然科學，定量方法提供客觀、可推論的數據。
+**立場 B (質性)**: 人類經驗有意義深度，質性方法捕捉量化方法忽略的現象。
 
-This course is the **foundation of your entire research capability**. Apply it directly:
-- **Formulating your research question** (Topic 2)
-- **Choosing your design** (Topic 4–6) — for a survey-based capstone, this is correlational
-- **Operationalizing your variables** (Topic 3) — selecting validated scales
-- **Sampling your N** (Topic 7) — power analysis to justify sample size
-- **Ethics review** (Topic 8) — your CITI certificate + informed consent
+> 實用主義立場：哪種方法回答研究問題就用哪種。
 
-**Recommended capstone reading:** "How to Read a Paper" by Keshav (2007) for the 3-pass method.
+---
 
-## Sample Discussion Questions
+### C. NHST vs 效應量+CI
+**立場 A (NHST)**: p < 0.05 仍是統計顯著性的國際標準。
+**立場 B (現代統計)**: 效應量、CI、貝氏方法比 p 值更有意義。
 
-- A study claims to show that "personality causes career success." What 3 questions would you ask to evaluate this claim?
-- Why do psychology journals now require pre-registration? How does this improve research quality?
-- A friend says they "don't trust psychology research because every study contradicts the last one." How would you respond?
-- Compare and contrast: between-subjects vs. within-subjects design. What are the trade-offs?
-- The Hawthorne effect is named after a study where workers' productivity increased when they knew they were observed. How would you design a study to detect this effect today?
+---
 
-## Progress Tracker
+## 問題 3：10 個深度問題
 
-- [ ] Topics 1–3 completed
-- [ ] Topics 4–6 completed
-- [ ] Topics 7–9 completed
-- [ ] Topics 10–12 completed
-- [ ] 3 foundational papers read with 3-pass method
-- [ ] Self-check questions: ___/10
-- [ ] Discussion questions answered in writing
-- [ ] Linked to capstone design
+1. 一個研究聲稱「人格特質導致職業成功」。評估這個聲稱的效度威脅。
+2. 為什麼複印效應（replication）在心理學如此重要？什麼條件下複印最有可能失敗？
+3. 設計一個研究「睡眠是否影響記憶」，並列出你考慮的效度威脅。
+4. 比較真實驗設計與准實驗設計的優劣，給出心理學例子。
+5. 描述 3 種選擇偏差的來源以及控制策略。
+6. 一個研究報告 p = 0.04, d = 0.15。這個結果的臨床意涵是什麼？
+7. 解釋為什麼「測量一個建構」不等於「測量一個真實事物」。
+8. 什麼是「研究誠信」的最低標準？說明原因。
+9. 描述 APA 倫理原則的六項核心。
+10. 一個研究發現「治療組和控制組有顯著差異」。你的第一個批判性問題是什麼？
+
+---
+
+# 核心心智模型深化（中英對照）
+
+## 1. 科學探究的邏輯
+
+### 1.1 科學方法步驟
+觀察 → 提出理論 → 演繹假說 → 設計實驗 → 收集數據 → 分析結果 → 修正理論。
+理論要不斷被新的經驗數據檢驗和修正。
+
+### 1.2 可證偽性 (Falsifiability)
+Popper: 可證偽的理論才配稱為科學。
+偽科學的標記：無法被任何數據推翻、解釋過於彈性、解釋無邊界。
+
+### 1.3 範式與科學革命
+Kuhn: 科學通過「範式轉移」進步，而非線性積累。
+心理學：新行為主義 → 認知革命 → 現代理論的湧現。
+
+### 1.4 批判性思維
+識別研究者假設；評估論證邏輯；識別選擇性報告；懷疑確定性結論。
+
+### 1.5 3-pass 論文閱讀法
+第一遍：抓論點和結構；第二遍：評估方法；第三遍：批判性評估。
+
+---
+
+## 2. 效度與研究設計
+
+### 2.1 內部效度威脅
+歷史、成熟、測驗效應、工具變化、統計迴歸、選擇偏差、流失、diffusion。
+每個威脅的具體控制策略。
+
+### 2.2 外部效度
+群體效度（樣本代表推論）、生態效度（環境推論）、時間效度（時間推論）。
+設計時的推論範圍意識。
+
+### 2.3 建構效度
+操作化定義 → 測量工具 → 觀察分數 → 建構效度驗證。
+循環性：需要獨立測量驗證，但那些測量本身也需要效度。
+
+### 2.4 統計結論效度
+統計假設：正態性、獨立性、變異數同質性。
+違反假設時的替代分析。
+
+### 2.5 研究誠信
+預先注册、開放數據、開放材料。
+可疑研究實踐 (QRPs): p-hacking, HARKing, 選擇性報告。
+
+---
+
+## 3. 變項與測量
+
+### 3.1 變項類型
+自變項（操縦）、因變項（測量結果）、控制變項（固定/匹配）、干擾/調節變項。
+連續 vs 類別變項。
+
+### 3.2 操作化定義
+概念定義：理論層次。
+操作定義：測量層次。
+兩者的對應關係。
+
+### 3.3 測量層次
+名目 (nominal): 分類標籤。
+次序 (ordinal): 順序關係。
+等距 (interval): 相等單位，無絕對零點。
+比率 (ratio): 有絕對零點。
+
+### 3.4 需求特徵 (Demand Characteristics)
+參與者猜測研究假說並改變行為。
+Single-blind, double-blind 設計減少需求特徵。
+
+### 3.5 反應偏差
+Social desirability, Acquiescence, Extreme responding。
+控制：強迫選擇量表、謊名、認知簡介。
+
+---
+
+## 4. 抽樣與推論
+
+### 4.1 隨機化策略
+Simple random: 每個成員有相同機率入選。
+Stratified random: 先分層再隨機。
+Cluster random: 隨機選組，組內全選。
+Systematic: 簡單隨機選起始點後每隔 N 個抽一個。
+
+### 4.2 非概率抽樣
+便利抽樣: 志願者、自願者。
+配額抽樣: 按特徵配額。
+理論抽樣: 質性研究根據理論需求選擇。
+
+### 4.3 樣本量估算
+G*Power 計算: 給定 power (1-β), α, 效應量。
+Smallest effect size of interest (SESOI): 臨床有意義的最小效應。
+Beta 軟件: G*Power, R, simulation。
+
+### 4.4 隨機分配
+簡單隨機: 電腦隨機表。
+區組隨機: 組內隨機。
+分層隨機: 先分層再隨機。
+
+### 4.5 一般化與外部效度
+Generalizability Theory: 結果推論到目標群體的程度。
+抽樣框架與目標群體的對應。
+
+---
+
+## 5. 描述統計與視覺化
+
+### 5.1 數據視覺化
+類別數據: 柱狀圖、扇形圖。
+連續數據: 直方圖、箱線圖、散點圖。
+避免 chartjunk; 最大化 data-ink ratio。
+
+### 5.2 描述性統計
+集中趨勢: 均值、中位數、眾數。
+變異數: 標準差、四分位距、變異數。
+分佈形狀: 偏度、峰度。
+
+### 5.3 常態分佈
+Z 分數: 標準化。
+常態 Q-Q 圖: 視覺化分佈。
+中央極限定理: 樣本均值趨近常態分佈。
+
+### 5.4 推論統計起點
+抽樣分佈: 重複抽樣的理論分佈。
+標準誤: 樣本均值的抽樣分佈標準差。
+信心區間: 區間估計覆蓋真實參數的概率。
+
+### 5.5 研究誠信與重現
+預先注册: OSF, ClinicalTrials.gov。
+數據共享: 匿名化數據集。
+
+---
+
+## 深度自測問題詳解
+
+**Q1: 為什麼 p = 0.04 但 d = 0.15 的結果仍需謹慎解讀？**
+p = 0.04 顯著但接近邊界——樣本量小時 p 值波動大。
+d = 0.15 是小效應——臨床意義有限，即使「統計顯著」也可能實際無意義。
+兩者共同考慮：統計顯著 + 效應量臨床有意義 → 才是真正的發現。
+
+**Q2: 實驗室 vs 田野研究的取捨**
+實驗室：最大內部效度，隔離變項，揭示因果；但外部效度受限。
+田野研究：高外部效度，生態真實性；但因果推論受限。
+取捨標準：研究問題決定方法，而非意識形態。
+
+---
+
+## 5 個 Mermaid 圖解
+
+### 圖 1: 效度威脅地圖
+```mermaid
+flowchart TD
+    A[內部效度威脅] --> B[歷史 maturation 測驗 迴歸 選擇 流失]
+    A --> C[外部效度威脅] 
+    C --> D[群體 生態 時間]
+    A --> E[統計結論效度威脅]
+    E --> F[低 power  Multiple tests 效應量估計]
+    A --> G[建構效度威脅]
+    G --> H[操作化偏差 測量誤差]
+```
+
+### 圖 2: 抽樣方法光譜
+```mermaid
+flowchart LR
+    A[Probability sampling] --> B[Simple random]
+    A --> C[Stratified]
+    A --> D[Cluster]
+    E[Non-probability] --> F[Convenience]
+    E --> G[Purposive]
+    E --> H[Snowball]
+    A -.->|代表性强| A
+    E -.->|成本低| E
+```
+
+### 圖 3: 信心區間視覺化
+```mermaid
+flowchart TD
+    A[樣本均値] --> B["95% CI"]
+    B --> C["覆蓋真實參數的概率"]
+    C --> D["信心: 窄 = 精確估計"]
+    D --> E["廣 = 不精確估計"]
+```
+
+### 圖 4: 研究誠信連續體
+```mermaid
+flowchart LR
+    A[無預注冊] --> B[預注冊]
+    B --> C[預注冊+開放材料]
+    C --> D[完全開放科學]
+    A -.->|低誠信| A1
+    D -.->|最高誠信| D1
+```
+
+### 圖 5: 3-pass 論文閱讀流程
+```mermaid
+flowchart TD
+    A[第一遍: 抓結構] --> B[第二遍: 評方法]
+    B --> C[第三遍: 批判評估]
+    C --> D[研究結論]
+    D --> E[與我已知比]
+    E --> F[哪些問題未回答？]
+```
+
+---
+
+## 總結
+
+PSYC7301 讓你建立科學探究的核心直覺。核心心智模型：
+
+1. **可證偽性** — 科學 vs 偽科學的分界線
+2. **效度思維** — 研究誠信不是事後補救，是設計內在
+3. **測量操作化** — 操作化不等於建構測量了
+4. **統計批判使用** — p 值是起點，效應量+CI 是終點
+5. **研究誠信** — 預注冊+開放數據
+
+**終極問題**: 什麼是「足夠好」的科學證據？這個門檻由誰決定？
+
+**HKU 官方核心參考**:
+- Navarro & Foxcroft (2019). *Learning Statistics with Jamovi*
+- Caldwell (2013). *Statistics Unplugged*
+- APA (2020). Publication Manual (7th ed.)
+- Open Science Collaboration (2015). Science
