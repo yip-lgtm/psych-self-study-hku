@@ -1,140 +1,255 @@
 # PSYC7002 — Assessment of Personality and Psychopathology
 
-## Course Info
+/** HKU | MSocSc ClinPsy | 6 credits | Core Course | Instructor: Clinical Faculty */
 
-- **Code:** PSYC7002
-- **Title:** Assessment of personality and psychopathology
-- **Program:** MSocSc in Clinical Psychology
-- **Year:** 1
-- **HKU Description:** Theory and practice of personality and psychopathology assessment in clinical settings. Covers objective and projective personality tests, structured and unstructured interviews, behavioral observation, and integrative report writing.
-- **Prerequisites:** PSYC7024
-- **Assessment:** 100% coursework (typically test administration/scoring, interpretation reports, integrated reports)
-- **Notes:** Combines test-based and interview-based assessment
+---
 
-## Learning Objectives
+## 問題 1：5 個核心心智模型
 
-By the end of this course, you should be able to:
+### 1. Clinical Assessment Process — 臨床評估過程
+**學者**: Goldfried & D'Zurilla, Nelson-Gray, Shapiro
 
-1. Administer, score, and interpret major objective personality tests
-2. Discuss projective personality tests and their use
-3. Conduct structured and unstructured clinical interviews
-4. Integrate multiple sources of data for diagnosis
-5. Write comprehensive integrated reports
-6. Apply assessment in diverse populations
+**研究**: Functional analysis approach: (1) defining the problem behaviorally; (2) identifying antecedents and consequences; (3) quantifying baseline rates; (4) developing functional hypotheses; (5) treatment matching. Treatment planning: case formulation → treatment selection → monitoring.
 
-## Topic Outline
+**評估工具**:
+- Structured diagnostic interviews: SCID-5-CV, MINI, ADIS-IV
+- Self-report: PAI, MMPI-2-RF, PID-5
+- Rating scales: Y-BOCS, HAM-D, YMRS, PANSS
+- Performance-based: Rorschach, TAT, neuropsychological batteries
 
-### Topic 1: Foundations of Assessment (4 hours)
-- Psychometric principles
-- Reliability and validity
-- Cultural considerations
-- Ethical use of tests
+---
 
-### Topic 2: Clinical Interviewing (10 hours)
-- Unstructured interview
-- Semi-structured interviews (SCID, MINI)
-- Mental status exam
-- Cultural formulation interview (DSM-5)
+### 2. Personality Assessment — 人格評估
+**學者**: Paul Costa & Robert McCrae (NEO-PI-R), Millon (Millon Clinical Multiaxial Inventory)
 
-### Topic 3: Objective Personality Tests I — MMPI-2/MMPI-2-RF (10 hours)
-- History and development
-- Administration and scoring
-- Interpretation (clinical, validity, content scales)
-- MMPI-2-RF (restructured form)
+**研究**: Multimethod assessment: self-report, informant report, behavioral observation, performance-based tests. Convergent validity: different measures of the same construct should correlate. Discriminant validity: different constructs should not correlate too highly.
 
-### Topic 4: Objective Personality Tests II — 16PF, NEO-PI-R (8 hours)
-- Five-factor model assessment
-- NEO-PI-R administration and interpretation
-- 16PF alternative
-- Comparative use
+**核心數字**:
+- MMPI-2-RF: 338 items, 3 validity scales, 42 substantive scales
+- NEO-PI-R: 240 items, 5 domains, 30 facets
+- PAI: 344 items, 22 scales
+- Self-peer correlation: r=0.30-0.50 for personality
 
-### Topic 5: Other Self-Report Measures (5 hours)
-- BDI-II, BAI
-- Symptom Checklist-90
-- Measures for specific conditions
-- Cross-cultural validation
+---
 
-### Topic 6: Projective Tests (5 hours)
-- Rorschach (CS)
-- TAT
-- Draw-a-Person
-- Use and controversy
+### 3. Diagnostic Decision Making — 診斷決策
+**學者**: Werner & Stabenau, First et al. (SCID)
 
-### Topic 7: Behavioral Assessment (4 hours)
-- Direct observation
-- Self-monitoring
-- Functional behavioral analysis
-- Behavioral ratings
+**研究**: Differential diagnosis: rule out medical causes, substance-induced, other psychiatric. Comorbidity: >50% of patients meet criteria for ≥2 disorders. Dimensional vs. categorical assessment: PHQ-9, GAD-7, PCL-5 provide severity dimensions alongside categorical diagnosis.
 
-### Topic 8: Integrative Assessment (8 hours)
-- Combining test, interview, behavioral data
-- Cross-informant integration
-- Differential diagnosis
+**核心原則**:
+- Differential diagnosis: rule out organic causes first
+- Longitudinal course: age of onset, episodic vs. chronic
+- Cross-sectional symptoms: pattern matching to DSM criteria
+- Functional impairment: work, social, self-care
 
-### Topic 9: Report Writing (10 hours)
-- Integrated psychological reports
-- Structured vs. narrative
-- Feedback to clients
-- Communication with referrers
+---
 
-### Topic 10: Cultural and Ethical Issues (4 hours)
-- Test bias
-- Cultural validity
-- DSM-5 cultural formulation
-- HK Chinese context
+### 4. Mental Status Examination — 精神狀態檢查
+**學者**: Standard psychiatric formulation
 
-## Required Resources
+**研究**: MSE components: appearance, behavior, speech, mood, affect, thought form/process, thought content, perception, cognition, insight, judgment, danger. MSE provides snapshot of current functioning. Changes in MSE over time track treatment response.
 
-### Tests (where training copies are available)
-- MMPI-2 / MMPI-2-RF
-- NEO-PI-R
-- 16PF
-- Beck Depression Inventory-II
+**MSE標準**:
+- Mood: patient's subjective emotional state (depressed, anxious, euthymic, elevated, irritable)
+- Affect: objective expression of emotion (full range, restricted, blunted, flat)
+- Thought process: linear, tangential, circumstantial, flight of ideas, loosening of association
+- Thought content: delusions, overvalued ideas, obsessions, phobias, suicidal/homicidal ideation
 
-### Texts
-- **Graham, "MMPI-2: Assessing Personality and Psychopathology"**
-- **Costa & McCrae, "NEO-PI-R Professional Manual"**
-- **Hersen & Turner, "Diagnostic Interviewing"**
-- **First et al., "SCID-5-CV"**
+---
 
-### Key Papers
-- Butcher & Dahlstrom (selected chapters)
-- Tellegen & Ben-Porath (MMPI-2-RF)
+### 5. Case Conceptualization — 個案概念化
+**學者**: Persons (cognitive model), Eells (integrative), McWilliams (psychodynamic)
 
-## Key Concepts Glossary
+**研究**: Case conceptualization: integrating assessment data into a coherent narrative that guides treatment. Cognitive-behavioral: automatic thoughts → intermediate beliefs → core beliefs → compensatory strategies. Psychodynamic: defense mechanisms, transference patterns, object relations.
 
-| Term | Definition |
-|---|---|
-| Psychometrics | Measurement in psychology |
-| Reliability | Consistency of measurement |
-| Validity | Accuracy of measurement |
-| Standardization | Uniform administration procedures |
-| Norms | Reference data for comparison |
-| Objective test | Standardized scoring |
-| Projective test | Ambiguous stimuli for projection |
-| MMPI | Minnesota Multiphasic Personality Inventory |
-| NEO-PI-R | Revised NEO Personality Inventory |
-| DSM-5 | Diagnostic and Statistical Manual, 5th ed. |
-| SCID | Structured Clinical Interview for DSM |
-| Cultural formulation | Framework for cultural context |
+**整合框架**:
+- Presenting problem → contributing factors → maintaining factors → treatment targets
+- Cross-sectional symptoms + developmental history + current stressors
+- Functional impairment: occupational, social, self-care
+- Strengths and resources: coping strategies, social support
 
-## Self-Check Questions
+---
 
-1. Compare objective and projective personality tests.
-2. Describe the MMPI-2-RF structure and interpretation process.
-3. How do you integrate multiple sources of data in an assessment?
-4. Discuss cultural considerations in psychological assessment.
-5. Write a sample integrated report section.
+## 問題 2：3 個根本分歧
 
-## Capstone Connection
+### A. Rorschach vs. MMPI — Projective vs. Empirical
+**立場 A (MMPI)**: Empirical criterion-keyed tests are superior. MMPI-2-RF is rigorously validated with decades of research. Self-report is most reliable for internal states.
 
-Assessment skills are essential for the PSU In-House Practicum and dissertation research.
+**立場 B (Rorschach)**: Projective tests access preconscious and unconscious material unavailable to self-report. Rorschach CS (Rorschach Performance Assessment System) has improved validity.
 
-## Progress Tracker
+> Meyer et al. (2011): both tests have validity when used appropriately with proper norms.
 
-- [ ] MMPI-2-RF administration and interpretation practiced
-- [ ] NEO-PI-R administration and interpretation practiced
-- [ ] SCID practice
-- [ ] Integrated report written
-- [ ] Cultural formulation completed
-- [ ] Self-check questions: ___/5
+---
+
+### B. Self-Report vs. Informant Report
+**立場 A (自陳)**: Self-report is the gold standard for subjective experience. Informants have limited access to internal states.
+
+**立場 B (他人陳述)**: Self-report is subject to bias, impression management. Informants provide external validation. Multimethod assessment triangulates truth.
+
+---
+
+### C. Categorical vs. Dimensional Assessment
+**立場 A (類別)**: DSM-5 categories drive treatment matching and insurance reimbursement.
+
+**立場 B (維度)**: Dimensional measures (PID-5, HiTOP) provide more precise severity measurement and track change over time.
+
+---
+
+## 問題 3：10 個深度問題
+
+1. **How does the SCID-5-CV improve diagnostic reliability compared to unstructured clinical interviews?**
+2. **What are the most valid MMPI-2-RF scales for assessing psychopathology severity in Hong Kong Chinese populations?**
+3. **How do you distinguish between somatic symptom disorder and medically unexplained symptoms with clear medical etiology?**
+4. **What role does cultural formulation play in assessing personality and psychopathology in Hong Kong Chinese patients?**
+5. **How does the integration of neuropsychological testing inform case conceptualization for psychiatric patients?**
+6. **What are the best practices for assessing malingering and response bias in forensic settings?**
+7. **How does the PID-5 (Personality Inventory for DSM-5) improve upon the DSM-IV personality disorder categorical system?**
+8. **What is the relationship between intellectual disability, neurodevelopmental disorders, and personality assessment?**
+9. **How doessuicide risk assessment differ across populations, and what are the culturally-specific risk factors in Hong Kong?**
+10. **What are the ethical considerations in personality and psychopathology assessment — confidentiality, informed consent, test security?**
+
+---
+
+# 核心心智模型深化（中英對照）
+
+## 1. Assessment Methods — 1.1 Structured Diagnostic Interviews
+
+SCID-5-CV: semi-structured interview, DSM-5 compatible, 60-90 minutes. MINI: briefer (15-30 minutes), covers core diagnoses. ADIS-IV: anxiety and mood disorders focus. CIDI: fully structured, lay interviewers, epidemiological research. Inter-rater reliability: SCID κ=0.70-0.90; unstructured clinical diagnosis κ=0.30-0.40.
+
+### 1.2 Self-Report Inventories
+
+MMPI-2-RF (Tellegen & Ben-Porath): (1) validity scales (VRIN, TRIN, Fp, F, Fs, FBS-r, RBS, L, K, S); (2) higher-order (RCd, RC1-RC4, RC6, RC7, RC8, RC9, demoralization, somatic concern); (3) specific problems; (4) interest. Restructured clinical scales: better validity than original scales.
+
+### 1.3 人格障礙評估
+
+PID-5 (Krueger et al.): 25 facets → 5 domains (Negative Affectivity, Detachment, Antagonism, Disinhibition, Psychoticism). Brief form: PID-5-BF (25 items). HiTOP: hierarchical taxonomy of psychopathology based on bifactor model. Self- and informant-report versions.
+
+### 1.4 表演性人格評估
+
+Rorschach Inkblot Test: 10 cards, administration, coding (CS 5.0), interpretation. SCZI (Stroke Colorizer's Z-revision). TAT: Thematic Apperception Test, 31 cards, narrative analysis. Limitations: validity questioned for some applications; requires trained administrator.
+
+### 1.5 神經心理測試
+
+Cognitive assessment: (1) intelligence: WAIS-IV; (2) memory: WMS-IV; (3) executive: WCST, Trail Making, Stroop; (4) attention: CPT-3, IVA; (5) effort: TOMM, WMT. Integrated with psychiatric diagnosis: cognitive deficits in schizophrenia, depression, PTSD, ADHD.
+
+---
+
+## 2. Psychometrics — 2.1 Reliability and Validity
+
+Reliability types: (1) test-retest (temporal stability); (2) internal consistency (α, ω); (3) inter-rater reliability. Validity types: (1) content; (2) criterion (concurrent, predictive); (3) construct. Cut-off scores: ROC analysis → optimal sensitivity/specificity trade-off.
+
+### 2.2 測量不變性
+
+Measurement invariance: test functions equivalently across groups. Configural: same factor structure. Metric: equal loadings. Scalar: equal intercepts. Strict: equal residual variances. Measurement invariance is prerequisite for valid cross-group comparisons.
+
+### 2.3 跨文化適配
+
+Cross-cultural adaptation: (1) translation/back-translation; (2) cognitive interviewing; (3) pilot testing; (4) examination of factorial structure; (5) establishment of norms. HK adaptations: MMPI-2-HK, NEO-PI-R Chinese versions.
+
+### 2.4 電腦化解釋
+
+Computerized interpretation: automated narrative reports (Elder et al.). Limitations: decontextualized, may lack nuance. Best practice: computer as supplement to expert interpretation. Test security: electronic test data must be protected.
+
+### 2.5 評估中的倫理
+
+Ethics: (1) informed consent; (2) confidentiality; (3) test security; (4) competence; (5) avoiding harm; (6) reporting limits. APA Ethics Code (2017): Standard 9 (Assessment). HKPCL guidelines for testing in Hong Kong.
+
+---
+
+## 3. Special Populations — 3.1 兒童和青少年
+
+Developmental considerations: (1) age-appropriate norms; (2) informant discrepancies (parent vs. teacher vs. self); (3) CBCL (Child Behavior Checklist); (4) Conners; (5) SDQ. DSM-5 criteria often require informant corroboration. Assessment of ADHD, ASD, ODD, CD.
+
+### 3.2 老年人
+
+Assessment in older adults: (1) cognitive decline (MCI vs. dementia); (2) sensory impairments; (3) medication effects; (4) depression vs. dementia; (5) cultural factors. Norms must be age-appropriate. MoCA vs. MMSE for screening. Assessment of late-life depression.
+
+### 3.3 香港華人
+
+Cultural considerations: (1) face concerns in self-report; (2) somatization; (3) emotional suppression; (4) intergenerational differences; (5) bilingual assessment. Chinese-adapted instruments: (1) PHQ-9 Chinese; (2) GAD-7 Chinese; (3) Eysenck Personality Questionnaire Chinese.
+
+### 3.4 物質使用障礙
+
+SUD assessment: (1) AUDIT (alcohol); (2) DAST (drugs); (3) timeline follow-back; (4) toxicology screening; (5) structured interview (SCID SUD module). Comorbidity assessment: dual diagnosis. Assessment of readiness to change.
+
+### 3.5 創傷後評估
+
+Trauma assessment: (1) PCL-5 (PTSD Checklist); (2) CAPS-5 (Clinician Administered PTSD Scale); (3) IES-R; (4) TSI-2 (Trauma Symptom Inventory); (5) trauma history timeline. Dissociation: DES-II (Dissociative Experiences Scale).
+
+---
+
+## 4. Case Formulation — 4.1 Cognitive-Behavioral Formulation
+
+Three levels: (1) presenting problem + precipitants; (2) automatic thoughts → emotions/behaviors; (3) intermediate beliefs → core beliefs. Formulation → treatment plan. Example: depression: thought "I'm a failure" → emotion sad → behavior withdrawal → reinforces "I can't do anything."
+
+### 4.2 發展性 formulation
+
+Developmental history: (1) attachment history; (2) early adversity; (3) developmental milestones; (4) family functioning; (5) trauma history. Current patterns → early experiences. Transgenerational transmission of attachment patterns.
+
+### 4.3 Psychodynamic Formulation
+
+Defense mechanisms: (1) level of organization (neurotic, borderline, psychotic); (2) transference patterns; (3) object relations (internal working models); (4) self-esteem regulation. McWilliams psychoanalytic case formulation: diagnosis, central conflict, defense, object relations, identity, self-esteem, aggression.
+
+### 4.4 整合性 formulation
+
+Integrative formulation: (1) predisposing factors (genetic, temperamental, developmental); (2) precipitating factors (stressors, losses); (3) perpetuating factors (maintaining conditions); (4) protective factors (strengths, resources). Narrative coherence: does the formulation tell a compelling clinical story?
+
+### 4.5 跨文化 formulation
+
+Cultural formulation: (1) cultural identity; (2) cultural concepts of distress; (3) psychosocial stressors and cultural features of vulnerability; (4) cultural features of resilience; (5) cultural barriers to care. Integrating cultural formulation into standard case formulation.
+
+---
+
+## 5. Treatment Planning — 5.1 目標設定
+
+SMART goals: (1) Specific; (2) Measurable; (3) Achievable; (4) Relevant; (5) Time-bound. Long-term vs. short-term goals. Hierarchy: safety → symptom reduction → functional improvement → growth. Goal attainment scaling: operationalize treatment goals.
+
+### 5.2 治療匹配
+
+Treatment matching: (1) diagnosis → evidence-based treatment; (2) case formulation → specific techniques; (3) patient preference; (4) cultural factors; (5) comorbidity. Empirically supported treatments: CBT for anxiety/depression; PE/CPT for PTSD; DBT for BPD.
+
+### 5.3 進程監測
+
+Progress monitoring: (1) session-by-session outcome measures; (2) PHQ-9, GAD-7, ORS/SRS; (3) graphical feedback; (4) response vs. non-response detection. Feedback-informed treatment: using outcome data to adjust treatment.
+
+### 5.4 終點和隨訪
+
+Termination planning: (1) consolidating gains; (2) relapse prevention; (3) booster sessions; (4) self-monitoring continuation; (5) follow-up schedule. Relapse prevention: identifying triggers, coping plan, support system.
+
+### 5.5 文書和保密
+
+Clinical documentation: (1) intake assessment; (2) treatment plan; (3) progress notes; (4) termination summary. Informed consent: ongoing process, capacity assessment. Confidentiality: limits (danger, abuse, court order). HKPDO (Personal Data Ordinance) compliance.
+
+---
+
+## 深度自測問題詳解
+
+**Q1: SCID-5-CV如何改善診斷可靠性？**
+SCID-5-CV provides systematic questioning of each DSM-5 criterion. Interviewers are trained to probe for examples, assess duration and clinical significance. This reduces: (1) omission of relevant symptoms; (2) over-inclusion of non-pathological distress; (3) informant bias. Inter-rater reliability: κ=0.70-0.90 vs. κ=0.30-0.40 for unstructured interviews.
+
+**Q2: 在香港文化語境中，什麼是最有效的自殺風險評估工具？**
+香港特定風險因素：學業壓力、家庭期望、照顧者疲勞、併發精神病、物質使用。評估工具：HK-SAD (香港版)，中文SADQ-K (Suicide Attempt Self-Injury Count)。危機應對：即時安全計劃、跟蹤隨訪、家庭 psychoeducation。香港危機熱線：852-23820000。
+
+**Q3: PID-5如何改進人格障礙的分類？**
+PID-5 measures 5 domains and 25 facets: Negative Affectivity (emotional lability, withdrawal, hostility), Detachment (withdrawal, intimacy avoidance, anhedonia), Antagonism (deceitfulness, grandiosity, attention seeking), Disinhibition (irresponsibility, impulsivity, distractibility), Psychoticism (unusual beliefs, eccentricity, perceptual dysregulation). It provides dimensional scores and is better for tracking change.
+
+---
+
+## 總結
+
+PSYC7002 **Assessment of Personality and Psychopathology** 系統介紹了人格和心理病理學的臨床評估方法：
+
+1. **評估工具** — 結構化訪談、自陳量表、表演性測試
+2. **精神測量學** — 信度、效度、跨文化適配
+3. **個案概念化** — 認知行為、發展性、心理動力學
+4. **特殊人群** — 兒童/青少年、老年人、香港華人
+5. **治療計劃** — 目標設定、治療匹配、進程監測
+
+**關鍵參考文獻**:
+- APA. *DSM-5-TR* (2022)
+- Groth-Marnat. *Handbook of Psychological Assessment* (6th ed.)
+- Meyer et al. *Rorschach Assessment of Psychopathology* (2011)
+- Krueger et al. *PID-5* (2012)
+- First et al. *SCID-5-CV* (2015)
+- HK PsyD/Ethical guidelines
