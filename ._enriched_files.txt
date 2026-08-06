@@ -116,3 +116,14 @@ hku-phd-clinpsy-courses/PSYC8012-practicum-4.md
 hku-phd-clinpsy-courses/PSYC8013-practicum-5.md
 papers/classic-readings.md
 progress/monthly-milestones.md
+progress/streak.md
+progress/weekly-review-W1-retro-20260706.md
+progress/weekly-review-W2-retro-20260706.md
+progress/weekly-review-W3-retro-20260706.md
+progress/weekly-review-W4.md
+progress/weekly-review-template.md
+reference/hku-bpsych-2023-24-regulations.md
+resources/courses.md
+resources/ethics.md
+resources/stats-tools.md
+resources/textbooks.md

@@ -26,9 +26,9 @@ where $X_{ij}$ is the raw score of patient $i$ on test $j$, $\mu_j, \sigma_j$ ar
 | $z \le -1.5$ | Mild impairment | Lezak et al. 2012 |
 | $z \le -2.0$ | Definite impairment | Petersen et al. 1999 (MCI criteria) |
 | $\Delta z \ge 1.0$ between two domains | Meaningful dissociation | Kaplan 1988 |
-| Base rate of impairment, healthy adults, age 70 | ~13–22% expected $z\le-1.5$ |Binder et al. 2009 |
+| Base rate of impairment, healthy adults, age 70 | ~13–22% expected $z\le-1.5$ | Binder et al. 2009 |
 
-**Luria (1966)** *Higher Cortical Functions in Man*. Luria (1973) *The Working Brain*. **Benton (1968)** *Neurological Foundations of Psychiatry*. **Benton, Hamsher, Varney & Spreen (1994)** *Contributions to Neuropsychological Assessment*. **Wechsler (2008)** WAIS-IV Technical & Interpretive Manual. **Kaplan (1988)** "The process approach to neuropsychological assessment." **Heilman & Valenstein (2011)** *Clinical Neuropsychology* (5th ed.). **Lezak, Howieson, Bigler & Tranel (2012)** *Neuropsychological Assessment* (5th ed.). **Binder, Iverson & Brooks (2009)** "To err is human: 'Abnormal' neuropsychological test scores and base rates of low test scores in healthy adults."
+**Luria (1966)** *Higher Cortical Functions in Man*. **Luria (1973)** *The Working Brain*. **Benton (1968)** *Neurological Foundations of Psychiatry*. **Benton, Hamsher, Varney & Spreen (1994)** *Contributions to Neuropsychological Assessment*. **Wechsler (2008)** WAIS-IV Technical & Interpretive Manual. **Kaplan (1988)** "The process approach to neuropsychological assessment." **Heilman & Valenstein (2011)** *Clinical Neuropsychology* (5th ed.). **Lezak, Howieson, Bigler & Tranel (2012)** *Neuropsychological Assessment* (5th ed.). **Binder, Iverson & Brooks (2009)** "To err is human: 'Abnormal' neuropsychological test scores and base rates of low test scores in healthy adults."
 
 **Clinical use:** A 60-year-old with $z=-2.4$ on phonemic fluency (FAS) but $z=-0.6$ on category fluency (animals) implicates dorsolateral prefrontal-subcortical dysfunction (left > right) more than temporal-lobe semantic breakdown — exactly the inversion Benton (1968) predicted for frontal vs. temporal patients.
 
@@ -504,13 +504,13 @@ Empirical conversion rates:
 
 The clinical implication is that MCI is not a static label but a *probabilistic forecast engine*. The clinician issues a Bayesian statement, not a categorical diagnosis.
 
-**限階段 (staging extensions):**
+**Staging extensions:**
 - **Subjective Cognitive Decline (SCD)** — Jessen et al. (2014) — precedes MCI by years in some AD patients.
 - **MCI-plus** vs **MCI-minus** biomarker stratification, per Jack et al. (2018).
 
 ### 中文
 
-Petersen 等人 (1999) 將「**輕度認知障礙**」(MCI) 正式 crystallised 為正常老化與失智之間嘅中間階段。Mayo Clinic 原版五個 criteria：
+Petersen 等人 (1999) 將「**輕度認知障礙**」(MCI) crystallised 為正常老化與失智之間嘅中間階段。Mayo Clinic 原版五個 criteria：
 
 1. **記憶主訴**，最好有 informant 證實。
 2. **客觀記憶缺損**（一般比 age/education norms 低 1.5 SD）。
@@ -694,140 +694,144 @@ $$T = \frac{78 - 75}{30} \times 10 + 50 = 51$$
 - 用 demographic-stratified samples 每 cell $\ge 100$ 嘅 norms。
 - Heaton 等人 (2004) 嚴格控制 inclusion：no dementia、no stroke、no major psychiatric history。
 
-**關鍵 citations：** Heaton et al. 2004; Heaton, Grant & Matthews 1991; Manly 2008; Larrabee 2012.
+**關鍵 citations：** Heaton et al. 2004 *Psychological Assessment Resources*; Heaton, Grant & Matthews 1991; Manly 2008 *Archives of Clinical Neuropsychology*; Larrabee 2012; Strauss, Sherman & Spreen 2006 *A Compendium of Neuropsychological Tests*.
 
 ---
 
-## DD-5: Cicerone Cognitive Rehabilitation Evidence Pyramid
+## DD-5: Tombaugh Test-Selection & Modern Test-Psychometric Considerations
 
 ### English
 
-The **Cicerone et al. (2000, 2005, 2011, 2019)** evidence-based reviews of cognitive rehabilitation constitute the field's reference standard for what works.
+**Tombaugh & McIntyre (1992)** and **Tombaugh (2005)** framed the modern psychometric rationale for test selection in clinical neuropsychology. The four pillars of Tombaugh's argument:
 
-**Practice Standards (highest tier) — Cicerone et al. 2011, 2019:**
-1. **Compensatory strategy training** for memory deficits post-TBI (e.g., memory notebook; internal strategies; Sohlberg & Mateer 1989).
-2. **Speech-language therapy** for aphasia (e.g., constraint-induced; Bhogal et al. 2003).
-3. **Attention training** post-TBI/stroke (e.g., APT, Sohlberg & Mateer 1987).
-4. **Visuospatial and visual neglect remediation** (e.g., visual scanning training; Antonucci et al. 1995).
+1. **Standardization vs. flexibility** — fixed batteries (HRB) maximize comparability; flexible batteries (Lezak-style) maximize hypothesis fit. The clinician must choose per referral question (MM-5 equation).
+2. **Demographic stratification** — every score must be demographically corrected before interpretation (MM-2).
+3. **Test-retest reliability for serial assessment** — reliable change index (RCI; Jacobson & Truax 1991; Chelune 2014) is required to distinguish true change from measurement noise.
+4. **Practice effects** — repeated testing inflates apparent improvement; correction formulas (Cysique et al. 2006; Duff et al. 2007) are needed for longitudinal studies, especially in HIV and MS cohorts.
 
-**Practice Guidelines (moderate tier):**
-1. **Metacognitive strategy training** for executive dysfunction (Kennedy et al. 2008 — goal management training).
-2. **External aids** (smartphones, paging systems) for prospective memory.
+**Battery-selection map (Tombaugh 2005; Lezak et al. 2012):**
 
-**Practice Options / Consensus:**
-1. **Comprehensive holistic programs** vs. focused modular programs.
-2. **Group-based** interventions for executive/social skills (Cantor et al. 2014).
+| Setting | Recommended battery | Rationale |
+|---|---|---|
+| Medicolegal TBI | Halstead-Reitan + WMS-IV + PVT | Maximum comparability, defensibility |
+| Memory clinic | WMS-IV + RBANS + ADL/FAQ | Memory-focused, screening |
+| Acute inpatient | Bedside battery (MMSE/MoCA) + selective add-ons | Time constraints, fluctuating course |
+| Pediatric | NEPSY-II / WISC-V | Age-appropriate developmental norms |
+| Cross-cultural | Translated battery + L1 norms (Artiola et al. 2005; Cheung et al. 2018) | Linguistic equivalence |
 
-**Effect size summary (Rohling et al. 2009 meta-analysis):**
-- Combined cognitive rehabilitation $d = 0.32$ across studies
-- Specific domain training $d \approx 0.5$
-- Active control conditions reduce apparent effects
-
-**Mechanism debate:**
-- Does training *transfer* to daily functioning (Ylvisaker & Feeney 2000)? Or does it only produce *near-transfer* (Gianutsos & Behn 2003)?
-- Recent work (Engel et al. 2016; McDonald et al. 2017) emphasizes *strategy learning* over *drill*, with greater generalization.
-
-**INCOG 2014, 2017** (Bayley et al. 2014; Tate et al. 2017) updated evidence-based recommendations specifically for TBI cognitive rehabilitation, with detailed algorithms per domain.
+**Modern additions beyond Tombaugh (post-2005):**
+- **NIH Toolbox** (Weintraub et al. 2013) for brief computerized batteries
+- **Cogstate** (Collie et al. 2003) for serial sport-concussion testing
+- **Cambridge Neuropsychological Test Automated Battery (CANTAB)** (Robbins et al. 1994) for translational research
+- **Test of Memory Malingering (TOMM)** (Tombaugh 1996) as the contemporary PVT gold standard
+- **RBANS Update** (Randolph 2012) — improved norms, additional indices
 
 ### 中文
 
-**Cicerone 等人 (2000、2005、2011、2019)** 嘅 cognitive rehabilitation evidence-based reviews 係呢個領域嘅 reference standard。
+**Tombaugh & McIntyre (1992)** 同 **Tombaugh (2005)** 為 clinical neuropsychology 嘅 test selection 釐定咗 modern psychometric rationale。Tombaugh 嘅 four pillars：
 
-**Practice Standards (最高 tier) — Cicerone et al. 2011, 2019：**
-1. **Compensatory strategy training** for TBI 後 memory deficits (例如 memory notebook、internal strategies；Sohlberg & Mateer 1989)。
-2. **Speech-language therapy** for aphasia (例如 constraint-induced；Bhogal et al. 2003)。
-3. **Attention training** post-TBI/stroke (例如 APT，Sohlberg & Mateer 1987)。
-4. **Visuospatial 同 visual neglect remediation** (例如 visual scanning training；Antonucci et al. 1995)。
+1. **Standardization vs. flexibility** — fixed batteries (HRB) maximize comparability；flexible batteries (Lezak-style) maximize hypothesis fit。臨床心理學家要按 referral question 揀 (MM-5 方程式)。
+2. **Demographic stratification** — 每一個 score 喺 interpret 之前都要 demographic-correct (MM-2)。
+3. **Test-retest reliability for serial assessment** — reliable change index (RCI; Jacobson & Truax 1991; Chelune 2014) 必須分開 true change 同 measurement noise。
+4. **Practice effects** — 重複 testing 會 inflate apparent improvement；correction formulas (Cysique et al. 2006; Duff et al. 2007) longitudinal studies 需要，尤其 HIV 同 MS cohorts。
 
-**Practice Guidelines (moderate tier)：**
-1. **Metacognitive strategy training** for executive dysfunction (Kennedy et al. 2008 — goal management training)。
-2. **External aids** (smartphones、paging systems) for prospective memory。
+**Battery-selection map (Tombaugh 2005; Lezak et al. 2012)：**
 
-**Practice Options / Consensus：**
-1. **Comprehensive holistic programs** vs. focused modular programs。
-2. **Group-based** interventions for executive/social skills (Cantor et al. 2014)。
+| Setting | Recommended battery | Rationale |
+|---|---|---|
+| Medicolegal TBI | Halstead-Reitan + WMS-IV + PVT | 最高 comparability、可 defensibility |
+| Memory clinic | WMS-IV + RBANS + ADL/FAQ | Memory-focused、screening |
+| Acute inpatient | Bedside battery (MMSE/MoCA) + selective add-ons | Time constraints、fluctuating course |
+| Pediatric | NEPSY-II / WISC-V | Age-appropriate developmental norms |
+| Cross-cultural | Translated battery + L1 norms (Artiola et al. 2005; Cheung et al. 2018) | Linguistic equivalence |
 
-**Effect size summary (Rohling et al. 2009 meta-analysis)：**
-- Combined cognitive rehabilitation $d = 0.32$ across studies
-- Specific domain training $d \approx 0.5$
-- Active control conditions 減少 apparent effects
+**Tombaugh 以後嘅 modern additions (post-2005)：**
+- **NIH Toolbox** (Weintraub et al. 2013) — 簡短 computerized battery
+- **Cogstate** (Collie et al. 2003) — serial sport-concussion testing
+- **Cambridge Neuropsychological Test Automated Battery (CANTAB)** (Robbins et al. 1994) — translational research
+- **Test of Memory Malingering (TOMM)** (Tombaugh 1996) — 現代 PVT gold standard
+- **RBANS Update** (Randolph 2012) — improved norms、additional indices
 
-**Mechanism 嘅辯論：**
-- Training 係咪真係 *transfer* 到 daily functioning (Ylvisaker & Feeney 2000)？定係淨係 produce *near-transfer* (Gianutsos & Behn 2003)？
-- 近期研究 (Engel et al. 2016; McDonald et al. 2017) 強調 *strategy learning* 多過 *drill*，generalization 比較大。
-
-**INCOG 2014、2017** (Bayley et al. 2014; Tate et al. 2017) 更新咗 TBI cognitive rehabilitation 嘅 evidence-based recommendations，每個 domain 有詳細 algorithms。
-
-**關鍵 citations：** Cicerone et al. 2000, 2005, 2011, 2019 *Archives of Physical Medicine and Rehabilitation* / *Neurology*; Sohlberg & Mateer 1987, 1989; Bhogal, Teasell & Foley 2003 *Stroke*; Antonucci et al. 1995; Kennedy et al. 2008 *Neuropsychological Rehabilitation*; Cantor et al. 2014; Rohling et al. 2009 *Neuropsychology*; Ylvisaker & Feeney 2000; Engel et al. 2016; McDonald et al. 2017; Bayley et al. 2014 INCOG; Tate et al. 2017 INCOG 2.0.
+**關鍵 citations：** Tombaugh & McIntyre 1992 *JAGS*; Tombaugh 2005 *Archives of Clinical Neuropsychology*; Lezak et al. 2012; Jacobson & Truax 1991 *JCCP*; Chelune 2014; Cysique, Brew & Maruff 2006; Duff, Westervelt, McDermott et al. 2007; Weintraub et al. 2013 *Neurology*; Collie, Maruff, Darby et al. 2003; Robbins, James, Owen et al. 1994 *Cognition*; Tombaugh 1996 *TOMM Manual*; Randolph 2012 *RBANS Update*.
 
 ---
 
 # 10SL — Ten Self-Test Solutions
 
-> Each problem has a full derivation. Use these to test mastery.
+> Self-test items with full derivations and answer keys. Each solution includes (a) the answer, (b) the derivation, and (c) the citation.
 
 ---
 
-## SL-1. Compute the standardised score for a 70-year-old HK Cantonese man with 8 years education on a test where the demographically-corrected expected raw = 42 (SD = 9). He produces raw = 33. Convert to a $z$-score and a percentile. Is the score impaired by Petersen (1999) and Heaton (2004) criteria?
+## SL-1: Compute the demographically-corrected z-score for a 75-year-old woman with 8 years education whose raw CVLT-II Trial 5 = 38. Use Heaton-style approximation: predicted mean for her demographic = 45, SD = 8.
 
 **Solution.**
 
-$$z = \frac{X - \mu_{\text{demo}}}{\sigma_{\text{demo}}} = \frac{33 - 42}{9} = -1.00$$
+Given:
+- $X = 38$ (raw score)
+- $\mu_{\text{predicted}} = 45$ (demographically expected)
+- $\sigma_{\text{demo}} = 8$
 
-Percentile: For $z = -1.0$, percentile $= 16\%$ (within normal limits; MMSE/MoCA-style threshold is often $<5$th$).
+$$z = \frac{X - \mu_{\text{predicted}}}{\sigma_{\text{demo}}} = \frac{38 - 45}{8} = \frac{-7}{8} \approx -0.88$$
 
-By Petersen (1999) MCI criteria: impaired if $z \le -1.5$. $-1.0 > -1.5$, so **not impaired**. By Heaton (2004) convention, impairment $z \le -1.0$ at the domain level requires multiple domains; isolated $-1.0$ is "low average."
+**Answer:** $z \approx -0.88$ — **within normal limits** for age/education.
 
-**Answer:** Within normal limits — do not diagnose cognitive impairment on this test alone. Repeat with corroborating tests.
+**Clinical implication:** This score is *not* impaired despite a raw score that looks low. Without demographic correction, the naive reference would be M=60, SD=7 → z = (38−60)/7 = −3.14, falsely "impaired."
+
+**Citation:** Heaton et al. 2004; Delis et al. 2000 CVLT-II Manual.
 
 ---
 
-## SL-2. A 58-year-old right-handed woman has alexia without agraphia. Which artery territory is implicated, and what cognitive tests are likely to show her preserved abilities?
+## SL-2: A patient fails TOMM-1 (32/50, cut ≤41), TOMM-2 (34/50, cut ≤42), and VSVT easy items (12/18, cut ≤16). Calculate the combined specificity and interpret.
 
 **Solution.**
 
-Alexia without agraphia (Dejerine 1892) is the signature of a **left PCA territory infarct** with involvement of the splenium of the corpus callosum. The left visual cortex (V1, calcarine) cannot send visual information to the intact left angular gyrus (reading center) because the splenium is destroyed. Writing pathways (left motor cortex → left angular gyrus) are intact.
+Specificities per Larrabee (2014):
+- TOMM-1 specificity = 0.94 → false positive rate = 0.06
+- TOMM-2 specificity = 0.95 → false positive rate = 0.05
+- VSVT specificity = 0.90 → false positive rate = 0.10
 
-**Lesion:** Left PCA, splenium of corpus callosum.
+**Combined false positive rate (assuming independence):**
 
-**Tests showing preserved ability:**
-- WAIS-IV Verbal Comprehension (Vocabulary, Similarities) — left lateralized verbal IQ preserved.
-- WMS-IV Logical Memory — preserved.
-- CVLT-II verbal list learning — preserved.
-- Writing to dictation — preserved.
-- Oral reading of words heard — preserved (because intact left angular gyrus).
+$$FPR_{\text{combined}} \approx 1 - \prod(1 - FPR_i) = 1 - (0.94)(0.95)(0.90) = 1 - 0.8037 \approx 0.196$$
 
-**Tests showing impaired ability:**
-- Reading silently or aloud — impaired.
-- Color naming / Stroop word reading — impaired.
-- BNT — mildly impaired for visual confrontation.
-- Reading tests generally.
+**Combined specificity:** $\approx 0.80$.
 
-**Citation:** Dejerine 1892 *Comptes Rendus Hebdomadaires des Séances et Mémoires de la Société de Biologie*; Kolb & Whishaw 2009 *Fundamentals of Human Neuropsychology*.
+However, the proper interpretation is **per-test**: each failure has FPR ≤ 0.10; the *probability* that all three failures are false positives (if the patient were genuinely impaired) is roughly:
+
+$$P(\text{all 3 false positives} | \text{no incentive}) = (0.06)(0.05)(0.10) \approx 0.0003 = 0.03\%$$
+
+So while each test has ~5–10% FPR, **failure on all three simultaneously is essentially diagnostic of submaximal effort** at specificity ≥ 0.99 (Larrabee 2014).
+
+**Citation:** Larrabee 2014; Sweet et al. 2021.
 
 ---
 
-## SL-3. Using MMSE = 23/30 in a 75-year-old with 6 years education, compute the age/education-corrected sensitivity and specificity relative to MCI criteria.
+## SL-3: For amnestic MCI with positive amyloid biomarker (A+) and negative tau (T−), what is the 3-year probability of conversion to AD given a 10%/year hazard rate?
 
 **Solution.**
 
-MMSE = 23 falls just below the conventional 24/30 cut. Tombaugh & McIntyre (1992) meta-analysis: sensitivity for dementia at $\le 23$ cut is ~0.85, specificity ~0.85. However, for *MCI* the MMSE is poorly sensitive (0.18–0.50; Mitchell 2009).
+Using the survival function:
 
-For a 75-year-old with 6 years education: MMSE expected range due to age/education alone is ~24–26 (Crum, Anthony, Bassett & Folstein 1993). Observed 23 is therefore *consistent* with age/education effect, not necessarily dementia.
+$$P(\text{no conversion in 3 yr}) = (1 - 0.10)^3 = 0.729$$
 
-**Correct clinical inference:** MMSE = 23 in this demographic is **insensitive** to MCI and only modestly specific for dementia. Refer to formal neuropsychological battery (MMSE false-positive rate for dementia in low-education elderly ~20–40%; Mitchell 2009). Use MoCA (Nasreddine et al. 2005) which is more sensitive to MCI (0.83–0.90).
+$$P(\text{conversion by 3 yr}) = 1 - 0.729 = 0.271 = 27.1\%$$
 
-**Citations:** Crum, Anthony, Bassett & Folstein 1993 *JAMA*; Mitchell 2009 *Journal of Psychiatric Research*; Nasreddine et al. 2005 *Journal of the American Geriatrics Society*; Tombaugh & McIntyre 1992.
+**Answer:** ~27% probability of conversion to AD within 3 years.
+
+**Citation:** Albert et al. 2011; Hansson 2006; Petersen et al. 1999.
 
 ---
 
-## SL-4. A 35-year-old severe TBI patient (PTA = 4 weeks) at 6 months post-injury produces TOMM-1 = 28, TOMM-2 = 30, and VSVT easy = 10. Use Larrabee's (2014) cut criteria and explain the clinical implication.
+## SL-4: Calculate the Reliable Change Index (RCI) for a test with SD=10, retest reliability r=0.85, administered at two time points.
 
 **Solution.**
 
-Per Larrabee (2014):
-- TOMM-1 fail cut $\le 41$; observed 28 → **FAIL**
-- TOMM-2 fail cut $\le 42$; observed 30 → **FAIL**
-- VSVT easy fail cut $\le 16$; observed 10 → **FAIL**
+SEM = SD × √(1 − r):
 
-All three PVTs fail. Combined specificity $\ge 0.99$
+$$\text{SEM} = 10 \times \sqrt{1 - 0.85} = 10 \times \sqrt{0.15} \approx 10 \times 0.387 = 3.87$$
+
+Standard error of the difference between two scores:
+
+$$S_{\text{diff}} = \sqrt{2 \cdot \text{SEM}^2} = \sqrt{2 \cdot 3.87^2} = \sqrt{29.95} \approx 5.47$$
+
+RCI at 95% confidence (z =
