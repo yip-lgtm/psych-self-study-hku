@@ -1,0 +1,2360 @@
+[
+  {
+    "file": "./ROADMAP.md",
+    "score": 98,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 1,
+      "G10_no_template": 5
+    },
+    "lines": 514
+  },
+  {
+    "file": "./capstone/project-ideas.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 514
+  },
+  {
+    "file": "./capstone/proposal-template.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 462
+  },
+  {
+    "file": "./curriculum/deep-qa-workflow.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 498
+  },
+  {
+    "file": "./deep-qa/PSYC7301-research-methods-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7302-quantitative-methods-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7303-biological-psychology-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7304-cognitive-psychology-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7305-developmental-psychology-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7306-personality-psychology-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7307-social-psychology-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./deep-qa/PSYC7319-psychopathology-deep-qa.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC1001-introduction-to-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 587
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC1004-intro-quantitative-methods.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 613
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2002-psychological-testing-measurement.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 557
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2005-counselling-therapeutic-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 604
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2007-cognitive-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 554
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2009-lifespan-developmental-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 606
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2010-history-issues-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 595
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2019-psychology-of-personality.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 614
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2020-fundamentals-social-psychology.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 606
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2022-biological-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 611
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2035-intro-educational-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 555
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2036-special-topics-psychology.md",
+    "score": 93,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 296
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2038-psychology-of-language.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 550
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2051-perception.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 568
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2059-applied-developmental-psychology.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 428
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2060-research-quantitative-methods.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 421
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2061-advanced-quantitative-methods.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 432
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2062-intro-psychopathology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 555
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2063-industrial-organizational-psychology.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 284
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2065-health-psychology.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 277
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2066-foundations-cognitive-science.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 266
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2067-seminars-cognitive-science.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 219
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2071-judgments-decision-making.md",
+    "score": 93,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 268
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2072-research-internship-1.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 472
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2073-research-internship-2.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 254
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2074-mindfulness-cognitive-therapy.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 266
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2075-field-placement.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 229
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2101-foundations-neuroscience-1.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 262
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2102-seminar-neuroscience.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 236
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2103-foundations-neuroscience-2.md",
+    "score": 90,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 4,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 234
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2110-developmental-neuroscience.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 453
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2111-neurobiological-basis-psychological-issues.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 470
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC2113-intro-brain-imaging.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 448
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3051-advanced-personality-psychology.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 443
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3052-advanced-social-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 435
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3053-advanced-research-io-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 493
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3054-human-neuropsychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 441
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3061-advanced-issues-perception.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 434
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3064-advanced-developmental-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 435
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3064-advanced-issues-social-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 501
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3068-advanced-cognitive-psychology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 421
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC3068-advanced-issues-developmental-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 506
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC4007-special-topics-cognitive-neuroscience.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 422
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC4008-special-topics-personality-health.md",
+    "score": 93,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 7,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 391
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC4009-special-topics-applied-social.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 484
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC4010-special-topics-quantitative-computational.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 494
+  },
+  {
+    "file": "./hku-bpsych-courses/PSYC4011-special-topics-mental-health-clinical-science.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 484
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7002-assessment-personality-psychopathology.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 435
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7003-individual-psychotherapy-1.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 439
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7004-individual-psychotherapy-2.md",
+    "score": 93,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 7,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 377
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7005-psychopathology-1.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 435
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7006-psychopathology-2.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 7,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 399
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7009-clinical-seminar-1.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 491
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7018-cognitive-assessment.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 433
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7019-research-methods-statistics-1.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 450
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7020-research-methods-statistics-2.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 459
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7024-induction-programme.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 478
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7029-practicum-1.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 449
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC7030-practicum-2.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 451
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8001-clinical-seminar-2.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 615
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8002-community-health-psychology.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 617
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8003-family-group-therapy.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 570
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8004-clinical-neuropsychology.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 615
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8005-ethics-professional-issues.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 578
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8006-dissertation.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 579
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8011-practicum-3.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 572
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8012-practicum-4.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 587
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8013-practicum-5.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 412
+  },
+  {
+    "file": "./hku-clinpsy-courses/PSYC8014-psu-in-house-practicum.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 407
+  },
+  {
+    "file": "./hku-msocs-psy/admission-checklist.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 521
+  },
+  {
+    "file": "./hku-msocs-psy/bpsych-as-alternative.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 452
+  },
+  {
+    "file": "./hku-msocs-psy/course-mapping.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 440
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7301-intro-research-methods.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 423
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7302-quantitative-methods.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 558
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7303-biological-psychology.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 437
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7304-cognitive-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 546
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7305-developmental-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 552
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7306-personality-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 551
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7307-social-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 554
+  },
+  {
+    "file": "./hku-msocs-psy/courses/PSYC7319-psychopathology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 566
+  },
+  {
+    "file": "./hku-msocs-psy/faculty-research-areas.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 448
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC6010-conceptual-methodological-issues-1.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 571
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC6011-conceptual-methodological-issues-2.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 563
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC6025-scientific-writing.md",
+    "score": 99,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 558
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7002-assessment-personality-psychopathology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 490
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7003-individual-psychotherapy-1.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 485
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7004-individual-psychotherapy-2.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 496
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7005-psychopathology-1.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 507
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7006-psychopathology-2.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 500
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7009-clinical-seminar-1.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 483
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7018-cognitive-assessment.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 500
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7021-cognitive-psychology-seminar.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 561
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7022-social-psychology-seminar.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 560
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7023-developmental-psychology-seminar.md",
+    "score": 96,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 12,
+      "G3_citations": 15,
+      "G4_specificity": 12,
+      "G5_bilingual": 10,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 7,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 549
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7024-induction-programme.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 482
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7029-practicum-1.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 471
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC7030-practicum-2.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 454
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8001-clinical-seminar-2.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 495
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8002-community-health-psychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 513
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8003-family-group-therapy.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 501
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8004-clinical-neuropsychology.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 516
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8005-ethics-professional-issues.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 520
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8011-practicum-3.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 465
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8012-practicum-4.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 454
+  },
+  {
+    "file": "./hku-phd-clinpsy-courses/PSYC8013-practicum-5.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 450
+  },
+  {
+    "file": "./papers/classic-readings.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 471
+  },
+  {
+    "file": "./papers/reading-method-3pass.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 466
+  },
+  {
+    "file": "./progress/monthly-milestones.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 483
+  },
+  {
+    "file": "./progress/streak.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 425
+  },
+  {
+    "file": "./progress/weekly-review-W1-retro-20260706.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 424
+  },
+  {
+    "file": "./progress/weekly-review-W2-retro-20260706.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 428
+  },
+  {
+    "file": "./progress/weekly-review-W3-retro-20260706.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 440
+  },
+  {
+    "file": "./progress/weekly-review-W4.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 436
+  },
+  {
+    "file": "./progress/weekly-review-template.md",
+    "score": 102,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 5,
+      "G10_no_template": 5
+    },
+    "lines": 420
+  },
+  {
+    "file": "./reference/hku-bpsych-2023-24-regulations.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 479
+  },
+  {
+    "file": "./resources/courses.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 406
+  },
+  {
+    "file": "./resources/ethics.md",
+    "score": 94,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 7,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 387
+  },
+  {
+    "file": "./resources/stats-tools.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 553
+  },
+  {
+    "file": "./resources/textbooks.md",
+    "score": 97,
+    "decision": "APPROVED",
+    "gates": {
+      "G1_length": 10,
+      "G2_format": 15,
+      "G3_citations": 15,
+      "G4_specificity": 15,
+      "G5_bilingual": 7,
+      "G6_no_placeholder": 10,
+      "G7_mermaid": 10,
+      "G8_solutions": 10,
+      "G9_deep_dives": 0,
+      "G10_no_template": 5
+    },
+    "lines": 451
+  }
+]
