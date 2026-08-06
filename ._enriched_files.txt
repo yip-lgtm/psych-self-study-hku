@@ -110,6 +110,7 @@ hku-phd-clinpsy-courses/PSYC7030-practicum-2.md
 hku-phd-clinpsy-courses/PSYC8001-clinical-seminar-2.md
 hku-phd-clinpsy-courses/PSYC8002-community-health-psychology.md
 hku-phd-clinpsy-courses/PSYC8003-family-group-therapy.md
+hku-phd-clinpsy-courses/PSYC8004-clinical-neuropsychology.md
 hku-phd-clinpsy-courses/PSYC8005-ethics-professional-issues.md
 hku-phd-clinpsy-courses/PSYC8011-practicum-3.md
 hku-phd-clinpsy-courses/PSYC8012-practicum-4.md
