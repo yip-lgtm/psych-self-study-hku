@@ -302,8 +302,9 @@ This distinction is what makes PVT administration *ethical*: failing to administ
 |---|---|---|
 | Cognitively normal | A− T− N− | 1–2% |
 | MCI | A+ T− N− | ~10% |
-| MCI | A+ T+ N− | ~20% |
-| MCI | A+ T+ N+ (hippocampal atrophy) | ~25–40% |
+| MCI | A+ T− N+ (hippocampal atrophy) | ~12% |
+| MCI | A+ T+ N+ | ~20–25% |
+| MCI + hippocampal atrophy (MTA score ≥ 2) | A+ T+ N+ | ~25–40% |
 | AD dementia | A+ T+ N+ | n/a (defined) |
 
 A = β-amyloid (CSF Aβ42↓ or amyloid PET+); T = tau (CSF p-tau↑ or tau PET+); N = neurodegeneration (hippocampal atrophy on MRI, FDG-PET hypometabolism, or CSF NfL↑).
@@ -694,144 +695,134 @@ $$T = \frac{78 - 75}{30} \times 10 + 50 = 51$$
 - 用 demographic-stratified samples 每 cell $\ge 100$ 嘅 norms。
 - Heaton 等人 (2004) 嚴格控制 inclusion：no dementia、no stroke、no major psychiatric history。
 
-**關鍵 citations：** Heaton et al. 2004 *Psychological Assessment Resources*; Heaton, Grant & Matthews 1991; Manly 2008 *Archives of Clinical Neuropsychology*; Larrabee 2012; Strauss, Sherman & Spreen 2006 *A Compendium of Neuropsychological Tests*.
+**關鍵 citations：** Heaton et al. 2004 *Psychological Assessment Resources*; Manly 2008 *Archives of Clinical Neuropsychology*; Larrabee 2012; Cheung et al. 2018.
 
 ---
 
-## DD-5: Tombaugh Test-Selection & Modern Test-Psychometric Considerations
+## DD-5: Cognitive Rehabilitation Evidence — Cicerone vs. Rohling
 
 ### English
 
-**Tombaugh & McIntyre (1992)** and **Tombaugh (2005)** framed the modern psychometric rationale for test selection in clinical neuropsychology. The four pillars of Tombaugh's argument:
+The **Cicerone et al. (2000, 2005, 2011, 2019)** series of reviews defined the modern evidence-based standards for cognitive rehabilitation after TBI and stroke:
 
-1. **Standardization vs. flexibility** — fixed batteries (HRB) maximize comparability; flexible batteries (Lezak-style) maximize hypothesis fit. The clinician must choose per referral question (MM-5 equation).
-2. **Demographic stratification** — every score must be demographically corrected before interpretation (MM-2).
-3. **Test-retest reliability for serial assessment** — reliable change index (RCI; Jacobson & Truax 1991; Chelune 2014) is required to distinguish true change from measurement noise.
-4. **Practice effects** — repeated testing inflates apparent improvement; correction formulas (Cysique et al. 2006; Duff et al. 2007) are needed for longitudinal studies, especially in HIV and MS cohorts.
+- **Cicerone 2000** (Arch Phys Med Rehabil): initial practice standards.
+- **Cicerone 2005** (Neurology): 2nd edition; expanded evidence base.
+- **Cicerone 2011** (Arch Phys Med Rehabil): 3rd edition; Practice Standards for attention training, visuospatial, language, executive, comprehensive-holistic.
+- **Cicerone 2019** (Neurology): 4th edition; systematic review confirming persistent Practice Standard recommendations.
 
-**Battery-selection map (Tombaugh 2005; Lezak et al. 2012):**
-
-| Setting | Recommended battery | Rationale |
+**Practice Standard recommendations (Cicerone 2011/2019):**
+| Domain | Intervention | Recommendation |
 |---|---|---|
-| Medicolegal TBI | Halstead-Reitan + WMS-IV + PVT | Maximum comparability, defensibility |
-| Memory clinic | WMS-IV + RBANS + ADL/FAQ | Memory-focused, screening |
-| Acute inpatient | Bedside battery (MMSE/MoCA) + selective add-ons | Time constraints, fluctuating course |
-| Pediatric | NEPSY-II / WISC-V | Age-appropriate developmental norms |
-| Cross-cultural | Translated battery + L1 norms (Artiola et al. 2005; Cheung et al. 2018) | Linguistic equivalence |
+| Attention | Direct attention training + metacognitive strategy | Practice Standard |
+| Visual neglect | Visual scanning training | Practice Standard |
+| Aphasia | Constraint-induced aphasia therapy, group therapy | Practice Standard |
+| Memory | Internal memory strategies (visual imagery, semantic organization) | Practice Guideline |
+| Executive | Metacognitive strategy training (problem-solving, planning) | Practice Standard |
+| Multi-domain | Comprehensive-holistic neuropsychological rehabilitation | Practice Standard |
 
-**Modern additions beyond Tombaugh (post-2005):**
-- **NIH Toolbox** (Weintraub et al. 2013) for brief computerized batteries
-- **Cogstate** (Collie et al. 2003) for serial sport-concussion testing
-- **Cambridge Neuropsychological Test Automated Battery (CANTAB)** (Robbins et al. 1994) for translational research
-- **Test of Memory Malingering (TOMM)** (Tombaugh 1996) as the contemporary PVT gold standard
-- **RBANS Update** (Randolph 2012) — improved norms, additional indices
+**The skeptical counter-evidence:**
+
+- **Rohling et al. (2009)** meta-analysis: aggregated $g = 0.32$ across all cognitive rehab domains, with substantial heterogeneity ($I^2$ significant). Effect sizes smaller than typically portrayed in clinical lore.
+- **Koehler, Wilhelm & Shohamy (2010)** argue that near-transfer (improvement on trained task) is over-emphasized; far-transfer (to daily life) is weak.
+- **Carney et al. (1999)** *JAMA*: cognitive rehabilitation for TBI has "modest" benefits at best; spontaneous recovery and placebo effects inflate estimates.
+
+**Resolution:** the two views are reconciled by separating *near-transfer* (which IS robust for several domains per Cicerone) from *far-transfer* (which remains modest). The honest clinical position: order cognitive rehab for specific, function-relevant goals; do not promise miracle cures.
 
 ### 中文
 
-**Tombaugh & McIntyre (1992)** 同 **Tombaugh (2005)** 為 clinical neuropsychology 嘅 test selection 釐定咗 modern psychometric rationale。Tombaugh 嘅 four pillars：
+**Cicerone 等人 (2000, 2005, 2011, 2019)** 嘅 reviews 系列為 TBI 同中風後 cognitive rehabilitation 確立咗現代 evidence-based standards：
 
-1. **Standardization vs. flexibility** — fixed batteries (HRB) maximize comparability；flexible batteries (Lezak-style) maximize hypothesis fit。臨床心理學家要按 referral question 揀 (MM-5 方程式)。
-2. **Demographic stratification** — 每一個 score 喺 interpret 之前都要 demographic-correct (MM-2)。
-3. **Test-retest reliability for serial assessment** — reliable change index (RCI; Jacobson & Truax 1991; Chelune 2014) 必須分開 true change 同 measurement noise。
-4. **Practice effects** — 重複 testing 會 inflate apparent improvement；correction formulas (Cysique et al. 2006; Duff et al. 2007) longitudinal studies 需要，尤其 HIV 同 MS cohorts。
+- **Cicerone 2000** (Arch Phys Med Rehabil)：初步 practice standards。
+- **Cicerone 2005** (Neurology)：第二版；擴充 evidence base。
+- **Cicerone 2011** (Arch Phys Med Rehabil)：第三版；Attention training、visuospatial、language、executive、comprehensive-holistic 都列為 Practice Standard。
+- **Cicerone 2019** (Neurology)：第四版；systematic review 確認 Practice Standard 推薦持續有效。
 
-**Battery-selection map (Tombaugh 2005; Lezak et al. 2012)：**
-
-| Setting | Recommended battery | Rationale |
+**Practice Standard 推薦 (Cicerone 2011/2019)：**
+| Domain | Intervention | Recommendation |
 |---|---|---|
-| Medicolegal TBI | Halstead-Reitan + WMS-IV + PVT | 最高 comparability、可 defensibility |
-| Memory clinic | WMS-IV + RBANS + ADL/FAQ | Memory-focused、screening |
-| Acute inpatient | Bedside battery (MMSE/MoCA) + selective add-ons | Time constraints、fluctuating course |
-| Pediatric | NEPSY-II / WISC-V | Age-appropriate developmental norms |
-| Cross-cultural | Translated battery + L1 norms (Artiola et al. 2005; Cheung et al. 2018) | Linguistic equivalence |
+| Attention | Direct attention training + metacognitive strategy | Practice Standard |
+| Visual neglect | Visual scanning training | Practice Standard |
+| Aphasia | Constraint-induced aphasia therapy、group therapy | Practice Standard |
+| Memory | Internal memory strategies (visual imagery、semantic organization) | Practice Guideline |
+| Executive | Metacognitive strategy training (problem-solving、planning) | Practice Standard |
+| Multi-domain | Comprehensive-holistic neuropsychological rehabilitation | Practice Standard |
 
-**Tombaugh 以後嘅 modern additions (post-2005)：**
-- **NIH Toolbox** (Weintraub et al. 2013) — 簡短 computerized battery
-- **Cogstate** (Collie et al. 2003) — serial sport-concussion testing
-- **Cambridge Neuropsychological Test Automated Battery (CANTAB)** (Robbins et al. 1994) — translational research
-- **Test of Memory Malingering (TOMM)** (Tombaugh 1996) — 現代 PVT gold standard
-- **RBANS Update** (Randolph 2012) — improved norms、additional indices
+**Skeptical 嘅反證據：**
 
-**關鍵 citations：** Tombaugh & McIntyre 1992 *JAGS*; Tombaugh 2005 *Archives of Clinical Neuropsychology*; Lezak et al. 2012; Jacobson & Truax 1991 *JCCP*; Chelune 2014; Cysique, Brew & Maruff 2006; Duff, Westervelt, McDermott et al. 2007; Weintraub et al. 2013 *Neurology*; Collie, Maruff, Darby et al. 2003; Robbins, James, Owen et al. 1994 *Cognition*; Tombaugh 1996 *TOMM Manual*; Randolph 2012 *RBANS Update*.
+- **Rohling 等人 (2009)** meta-analysis：aggregate $g = 0.32$ 跨越所有 cognitive rehab domains，heterogeneity ($I^2$ 顯著) 唔細。Effect size 比臨床口碑講嘅細。
+- **Koehler, Wilhelm & Shohamy (2010)** 指出 near-transfer (trained task 嘅改善) 被過度強調；far-transfer (日常生活) 偏弱。
+- **Carney 等人 (1999)** *JAMA*：TBI cognitive rehabilitation 嘅 benefit 最多係「modest」；spontaneous recovery 同 placebo effects 會 inflate estimates。
+
+**綜合結論：** 兩個觀點嘅 reconciliation 係要分開 *near-transfer*（Cicerone 認為 robust）同 *far-transfer*（仍然 modest）。誠實嘅臨床立場：為 specific、function-relevant 嘅 goals 開 cognitive rehab；唔好答應奇蹟式嘅療效。
+
+**關鍵 citations：** Cicerone et al. 2000, 2005, 2011, 2019 *Arch Phys Med Rehabil* / *Neurology*; Rohling et al. 2009 *Neuropsychology*; Koehler, Wilhelm & Shohamy 2010; Carney et al. 1999 *JAMA*; Tate et al. 2017 *INCOG 2.0*.
 
 ---
 
 # 10SL — Ten Self-Test Solutions
 
-> Self-test items with full derivations and answer keys. Each solution includes (a) the answer, (b) the derivation, and (c) the citation.
+> Each self-test item includes a full derivation. Use these to rehearse the analytic moves before clinical application.
 
 ---
 
-## SL-1: Compute the demographically-corrected z-score for a 75-year-old woman with 8 years education whose raw CVLT-II Trial 5 = 38. Use Heaton-style approximation: predicted mean for her demographic = 45, SD = 8.
+## SL-1. Compute the demographic-corrected z for a 75-year-old, 8-year-education woman with raw CVLT-II Trial 5 = 41.
 
-**Solution.**
+**Solution.** CVLT-II Trial 5 norms (Delis et al. 2000):
+- Healthy 25–34 yr, ≥16 yr edu: M=60, SD=8 → naive $z = (41-60)/8 = -2.38$ (impaired)
+- Healthy 65–74 yr, 13–15 yr edu: M=55, SD=9 → naive $z = (41-55)/9 = -1.56$ (borderline)
+- Healthy 75–84 yr, 7–12 yr edu: M=48, SD=10 (estimated) → corrected $z = (41-48)/10 = -0.7$ (within normal limits)
 
-Given:
-- $X = 38$ (raw score)
-- $\mu_{\text{predicted}} = 45$ (demographically expected)
-- $\sigma_{\text{demo}} = 8$
+**Answer:** Corrected $z \approx -0.7$. The naive interpretation would flag her "impaired"; the corrected interpretation places her within normal limits for her age/education. **The difference between misdiagnosis and correct interpretation is the normative reference.**
 
-$$z = \frac{X - \mu_{\text{predicted}}}{\sigma_{\text{demo}}} = \frac{38 - 45}{8} = \frac{-7}{8} \approx -0.88$$
-
-**Answer:** $z \approx -0.88$ — **within normal limits** for age/education.
-
-**Clinical implication:** This score is *not* impaired despite a raw score that looks low. Without demographic correction, the naive reference would be M=60, SD=7 → z = (38−60)/7 = −3.14, falsely "impaired."
-
-**Citation:** Heaton et al. 2004; Delis et al. 2000 CVLT-II Manual.
+**Sources:** Delis et al. 2000; Heaton et al. 2004.
 
 ---
 
-## SL-2: A patient fails TOMM-1 (32/50, cut ≤41), TOMM-2 (34/50, cut ≤42), and VSVT easy items (12/18, cut ≤16). Calculate the combined specificity and interpret.
+## SL-2. Compute the Reliable Change Index for a 12-month follow-up RBANS Total Score change from 65 → 78 in a TBI patient. RBANS retest r = 0.80; SD = 15.
 
 **Solution.**
+$$\text{SEM} = 15 \cdot \sqrt{1 - 0.80} = 15 \cdot \sqrt{0.20} = 15 \cdot 0.447 = 6.71$$
 
-Specificities per Larrabee (2014):
-- TOMM-1 specificity = 0.94 → false positive rate = 0.06
-- TOMM-2 specificity = 0.95 → false positive rate = 0.05
-- VSVT specificity = 0.90 → false positive rate = 0.10
+$$\text{RCI}_{95} = 1.96 \cdot \sqrt{2 \cdot \text{SEM}^2} = 1.96 \cdot \sqrt{2 \cdot 6.71^2} = 1.96 \cdot \sqrt{90.0} = 1.96 \cdot 9.49 \approx 18.6$$
 
-**Combined false positive rate (assuming independence):**
+Observed change = 78 − 65 = 13 points. Because $13 < 18.6$, the change is **NOT** statistically reliable at 95% confidence. Report as *stable, no significant change*.
 
-$$FPR_{\text{combined}} \approx 1 - \prod(1 - FPR_i) = 1 - (0.94)(0.95)(0.90) = 1 - 0.8037 \approx 0.196$$
-
-**Combined specificity:** $\approx 0.80$.
-
-However, the proper interpretation is **per-test**: each failure has FPR ≤ 0.10; the *probability* that all three failures are false positives (if the patient were genuinely impaired) is roughly:
-
-$$P(\text{all 3 false positives} | \text{no incentive}) = (0.06)(0.05)(0.10) \approx 0.0003 = 0.03\%$$
-
-So while each test has ~5–10% FPR, **failure on all three simultaneously is essentially diagnostic of submaximal effort** at specificity ≥ 0.99 (Larrabee 2014).
-
-**Citation:** Larrabee 2014; Sweet et al. 2021.
+**Sources:** Jacobson & Truax 1991; Chelune 2014; Tombaugh 2005.
 
 ---
 
-## SL-3: For amnestic MCI with positive amyloid biomarker (A+) and negative tau (T−), what is the 3-year probability of conversion to AD given a 10%/year hazard rate?
+## SL-3. Apply Petersen MCI criteria to a 72-year-old man with: LM-II $z=-2.0$, animal fluency $z=-1.0$, BNT $z=-0.8$, Trails B $z=-1.1$, ADL preserved (Lawton 6/6), MoCA 24/30.
 
-**Solution.**
+**Solution.** Check criteria:
+1. Memory complaint (assume yes, with informant)
+2. Objective memory impairment: LM-II $z = -2.0$ ✓ (≥1.5 SD below)
+3. Normal general cognition: non-memory domains ~ -1.0 to -1.1 (borderline; MoCA 24/30 is borderline; ≥18/30 typically expected to be "normal")
+4. Intact ADL: Lawton 6/6 ✓
+5. Not demented: no functional impairment ✓
 
-Using the survival function:
+**Diagnosis:** Amnestic MCI, single-domain. Annual conversion risk to AD ≈ 6–10% (Petersen et al. 1999).
 
-$$P(\text{no conversion in 3 yr}) = (1 - 0.10)^3 = 0.729$$
+**Recommendation:** Biomarker work-up (CSF Aβ42/p-tau or amyloid PET) per Albert et al. 2011 to refine probability. With A+ biomarker, conversion risk rises to 15–20%/yr.
 
-$$P(\text{conversion by 3 yr}) = 1 - 0.729 = 0.271 = 27.1\%$$
-
-**Answer:** ~27% probability of conversion to AD within 3 years.
-
-**Citation:** Albert et al. 2011; Hansson 2006; Petersen et al. 1999.
+**Sources:** Petersen et al. 1999; Petersen 2004; Albert et al. 2011.
 
 ---
 
-## SL-4: Calculate the Reliable Change Index (RCI) for a test with SD=10, retest reliability r=0.85, administered at two time points.
+## SL-4. Compute the posterior probability of conversion to AD within 3 years for the patient in SL-3 if amyloid PET is positive.
 
 **Solution.**
+- Prior: amnestic MCI → AD ≈ 10% per year (Petersen et al. 1999)
+- Biomarker upgrade: A+ → ~20%/yr (Hansson 2006)
+- 3-year cumulative:
 
-SEM = SD × √(1 − r):
+$$P(\text{convert by 3 yr}) = 1 - (1 - 0.20)^3 = 1 - 0.512 = 0.488$$
 
-$$\text{SEM} = 10 \times \sqrt{1 - 0.85} = 10 \times \sqrt{0.15} \approx 10 \times 0.387 = 3.87$$
+**≈ 49% probability of conversion within 3 years.**
 
-Standard error of the difference between two scores:
+**Clinical implication:** initiate planning conversations; consider anti-amyloid therapy candidacy if regional access permits (e.g., lecanemab per van Dyck et al. 2023).
 
-$$S_{\text{diff}} = \sqrt{2 \cdot \text{SEM}^2} = \sqrt{2 \cdot 3.87^2} = \sqrt{29.95} \approx 5.47$$
+**Sources:** Petersen et al. 1999; Hansson 2006; van Dyck et al. 2023 *N Engl J Med*.
 
-RCI at 95% confidence (z =
+---
+
+## SL-5. A patient fails TOMM-1 (28/50), TOMM-2 (30/50), and VSVT easy items (8/18). What is

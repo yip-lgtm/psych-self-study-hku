@@ -115,6 +115,7 @@ hku-phd-clinpsy-courses/PSYC8011-practicum-3.md
 hku-phd-clinpsy-courses/PSYC8012-practicum-4.md
 hku-phd-clinpsy-courses/PSYC8013-practicum-5.md
 papers/classic-readings.md
+papers/reading-method-3pass.md
 progress/monthly-milestones.md
 progress/streak.md
 progress/weekly-review-W1-retro-20260706.md
