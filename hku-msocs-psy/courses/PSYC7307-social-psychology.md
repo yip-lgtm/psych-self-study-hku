@@ -1,554 +1,664 @@
-# PSYC7307 — Social Psychology
+# PSYC7307 Social Psychology 社會心理學
 
-## Course Info
+## 課程簡介 / Course Introduction
 
-- **Code:** PSYC7307
-- **Title:** Social psychology
-- **MSocSc(Psy) Compulsory:** Yes (one of 8)
-- **BPsych Equiv:** PSYC2020
-- **Self-Study Month:** 3
-- **Estimated Study Hours:** 35–45 hours
+- **課程編號 / Code:** PSYC7307
+- **課程名稱 / Title:** Social Psychology 社會心理學
+- **定位 / Status:** MSocSc(Psy) compulsory course, one of eight compulsory courses
+- **對應本科課程 / BPsych Equivalent:** PSYC2020
+- **自學月份 / Self-Study Month:** Month 3
+- **建議時數 / Estimated Study Hours:** 35–45 hours
+- **核心教材 / Core Resources:** Noba Project Social module; Baumeister and Bushman, *Social Psychology and Human Nature*; OpenStax Psychology 2e, Chapter 12; Aronson, Wilson, and Akert, *Social Psychology*
 
-## Learning Objectives
+社會心理學研究人的思想、情感與行為如何受到真實、想像或隱含的他人影響。
+它解釋為甚麼我們會誤判他人的動機、被群體壓力改變答案、服從權威、在旁觀者眾多時反而遲疑，
+以及刻板印象如何影響機會與表現。本課程重視實驗證據，也重視倫理、文化與複製危機帶來的修正。
 
-By the end of this course, you should be able to:
+Social psychology studies how thoughts, feelings, and behaviour are influenced by the actual,
+imagined, or implied presence of others. It examines attribution, persuasion, conformity,
+obedience, groups, aggression, helping, prejudice, attraction, identity, and culture.
+Classic experiments are treated as evidence to evaluate, not as unquestionable legends.
 
-1. Explain how people perceive, think about, and relate to others
-2. Describe major social influence processes (conformity, obedience, persuasion)
-3. Discuss group dynamics and decision making
-4. Apply social psychology to real-world issues (prejudice, aggression, prosocial behavior)
-5. Evaluate research methods in social psychology
-6. Connect social psychology to other subfields
-7. Critically evaluate classic studies for ethical and methodological issues
-8. Discuss cultural influences on social behavior
+### 學習目標 / Learning Objectives
 
-## Topic Outline
+1. 解釋人如何知覺他人、形成印象並歸因行為原因。
+2. 描述態度、認知失調與說服的主要理論和證據。
+3. 區分從眾、順從與服從，並分析其情境條件。
+4. 評估群體極化、群體思維、社會助長、社會懈怠與旁觀者效應。
+5. 把社會心理學應用於偏見、攻擊、親社會行為與親密關係。
+6. 批判經典研究的倫理、方法、外部效度與複製證據。
+7. 說明社會認同如何塑造群際關係與歧視。
+8. 分析文化與樣本代表性如何限制結論的普遍性。
 
-### Topic 1: Introduction to Social Psychology (2 hours)
-- Definition and scope
-- Person vs. situation (strong situation argument)
-- History (Triplett 1898; Sherif, Asch, Lewin)
-- Research methods (experiments, field studies, surveys)
+Students should leave able to design a fair test of a social claim, identify alternative explanations,
+and apply findings to classrooms, workplaces, online platforms, health, and public policy.
 
-### Topic 2: Social Cognition I — Person Perception (4 hours)
-- Attribution theory (internal vs. external; Kelley, Jones & Davis)
-- Fundamental attribution error
-- Correspondence bias
-- Actor-observer asymmetry
-- Self-serving bias
-- Impression formation (central vs. peripheral traits)
+### 課程地圖 / Course Map: Twelve Topics
 
-### Topic 3: Social Cognition II — Attitudes and Persuasion (4 hours)
-- Tripartite model (cognitive, affective, behavioral)
-- Attitude measurement (self-report, implicit)
-- Cognitive dissonance (Festinger)
-- Self-perception theory (Bem)
-- Elaboration Likelihood Model (Petty & Cacioppo)
-- Heuristic-Systematic Model (Chaiken)
-- Yale approach (Hovland)
+1. 社會心理學導論：定義、歷史、情境力量與研究方法。
+2. 社會認知一：歸因、基本歸因錯誤、行動者觀察者不對稱與印象形成。
+3. 社會認知二：態度、認知失調、自我知覺與精緻加工可能性模型。
+4. 從眾與順從：Sherif、Asch、Cialdini 的影響原則與抗拒方法。
+5. 權威服從：Milgram、Stanford 監獄研究、倫理與現代複製。
+6. 群體動力：極化、群體思維、助長、懈怠、去個體化與旁觀者效應。
+7. 攻擊：生物因素、挫折、社會學習、一般攻擊模型與媒體證據。
+8. 親社會行為：同理利他、社會交換、規範與旁觀者介入。
+9. 偏見與刻板印象：內隱偏見、刻板印象威脅、接觸假說與減少偏見。
+10. 吸引與親密關係：接近性、相似性、外貌、依附與 Sternberg 三角理論。
+11. 社會認同與群際關係：最小群體、內群偏愛、歧視與改善策略。
+12. 文化社會心理學：個人主義、集體主義、WEIRD 樣本與文化神經科學。
 
-### Topic 4: Conformity and Compliance (4 hours)
-- Sherif (1936) — autokinetic effect, group norms
-- Asch (1951) — line judgment, conformity pressure
-- Factors affecting conformity (group size, unanimity, status, culture)
-- Compliance techniques (foot-in-the-door, door-in-the-face, lowball, scarcity)
-- Compliance practitioners (Cialdini's principles)
-
-### Topic 5: Obedience to Authority (3 hours)
-- Milgram (1963) — shock study
-- Factors increasing obedience (proximity, legitimacy, uniforms)
-- Modern replications and ethical critiques
-- Stanford Prison Experiment (Zimbardo) — methodological and ethical issues
-- Resistance to authority
-
-### Topic 6: Group Dynamics (4 hours)
-- Group polarization
-- Groupthink (Janis)
-- Social facilitation and inhibition
-- Social loafing
-- Deindividuation
-- Bystander effect (Darley & Latané)
-- Group decision-making (hidden profile problem)
-
-### Topic 7: Aggression (3 hours)
-- Definitions (hostile vs. instrumental)
-- Biological factors (testosterone, serotonin)
-- Social learning theory (Bandura's Bobo doll)
-- Frustration-aggression hypothesis
-- General Aggression Model
-- Media violence effects (research evidence)
-- Situational triggers
-
-### Topic 8: Prosocial Behavior (3 hours)
-- Altruism vs. egoism
-- Bystander intervention
-- Empathy-altruism hypothesis (Batson)
-- Social exchange theory
-- Norms (social responsibility, reciprocity)
-- Cultural differences
-
-### Topic 9: Prejudice and Stereotyping (4 hours)
-- Definitions and distinctions
-- Origins (social learning, social identity)
-- Stereotype threat (Steele & Aronson)
-- Implicit bias (IAT)
-- Modern vs. old-fashioned racism
-- Reducing prejudice (contact hypothesis, jigsaw classroom)
-
-### Topic 10: Attraction and Close Relationships (4 hours)
-- Factors: proximity, similarity, physical attractiveness
-- Attractiveness stereotypes (halo effect)
-- Attachment styles in adult relationships
-- Social exchange theory
-- Sternberg's triangular theory (intimacy, passion, commitment)
-- Relationship maintenance
-
-### Topic 11: Social Identity and Intergroup Relations (3 hours)
-- Social Identity Theory (Tajfel & Turner)
-- In-groups and out-groups
-- Minimal group paradigm
-- Discrimination
-- Strategies for improving intergroup relations
-
-### Topic 12: Cultural Social Psychology (2 hours)
-- Individualism vs. collectivism (Hofstede, Triandis)
-- East-West differences in attribution, self-concept
-- WEIRD samples (Henrich et al., 2010) — limitation
-- Cultural neuroscience
-- Global applications
-
-## Required Resources
-
-### Textbooks
-- **Noba Project "Social"** module
-- **"The Story of Social Psychology"** by Baumeister & Bushman (free PDF, engaging)
-- **OpenStax Psychology 2e** — Chapter 12 (Social Psychology)
-- **"Social Psychology"** by Aronson, Wilson, & Akert (more comprehensive)
-
-### Videos
-- **Coursera "Social Psychology"** (Wesleyan)
-- **Crash Course Psychology** — Episodes 23–25
-- **"The Milgram Experiment"** — available on YouTube (original footage)
-
-### Key Papers (Foundational — 3-Pass Method Required)
-- Asch (1951) — Effects of group pressure
-- Milgram (1963) — Behavioral study of obedience
-- Darley & Latané (1968) — Bystander intervention
-- Festinger (1957) — Cognitive dissonance
-- Tajfel & Turner (1979) — Social identity theory
-- Henrich, Heine, & Norenzayan (2010) — The weirdest people in the world
-
-## Key Concepts Glossary
-
-| Term | Definition |
-|---|---|
-| Fundamental attribution error | Tendency to overemphasize dispositional factors for others' behavior |
-| Cognitive dissonance | Discomfort from holding two inconsistent cognitions; motivates attitude change |
-| Conformity | Adjusting behavior or attitudes to align with group norms |
-| Obedience | Compliance with direct orders from authority |
-| Compliance | Agreeing to a request from another person |
-| Groupthink | Desire for harmony leads to poor decisions |
-| Bystander effect | Presence of others reduces helping behavior |
-| Social facilitation | Improved performance on simple/well-learned tasks in presence of others |
-| Social loafing | Reduced effort in group tasks |
-| Deindividuation | Loss of self-awareness and individual identity in groups |
-| Stereotype threat | Anxiety about confirming a negative stereotype about one's group |
-| In-group bias | Favoring members of one's own group |
-| Halo effect | Overall impression of a person influences specific judgments |
-| Self-fulfilling prophecy | Beliefs about others lead to behaviors that confirm those beliefs |
-
-## Self-Check Questions
-
-1. Explain the fundamental attribution error. Construct an example.
-2. Describe cognitive dissonance. Give 3 real-world examples.
-3. Outline the Asch conformity study. What factors increased conformity?
-4. What did Milgram's obedience study show? What are the ethical concerns?
-5. Compare and contrast: conformity, compliance, and obedience.
-6. What is groupthink? Give a historical example (Janis used several).
-7. Explain the bystander effect. What is the decision tree (Darley & Latané)?
-8. Discuss Bandura's Bobo doll experiments. What are the implications for media violence?
-9. Define stereotype threat. How would you design a study to test it?
-10. How do cultural differences (individualism vs. collectivism) shape attribution patterns?
-
-## Connection to Capstone
-
-Social psychology is **relevant** to your capstone if you choose:
-
-- **JDM subfield:** social influences on decision making (e.g., trading in groups, anchoring to others' choices)
-- **Health Psych:** social support and health behavior; bystander effects in health crises
-- **Educational Psych:** peer influence on learning; self-fulfilling prophecies in classrooms
-- **AI trust:** trust in automation (social factor); conformity to AI recommendations
-
-**Strong fit topics:**
-- "Trust and acceptance of AI decision aids" (uses social influence + authority effects)
-- "Personality and decision-making in engineers" (can add social influence as moderator)
-
-**Tip:** Consider including "need for cognition" or "social desirability" as control variables.
-
-## Sample Discussion Questions
-
-- Zimbardo's Stanford Prison Experiment was halted after 6 days due to extreme harm. Discuss the ethical and methodological issues.
-- Cognitive dissonance theory has been applied to consumer behavior, post-decision regret, and cult recruitment. Discuss.
-- The replication crisis has hit social psychology hard (many classic effects have failed to replicate). Why might this field be especially vulnerable?
-- Stereotype threat research is controversial (some say it doesn't replicate). What are the implications for educational policy?
-- Hofstede's cultural dimensions are widely used in business. What are the limitations of this approach?
-
-## Progress Tracker
-
-- [ ] Topics 1–3 completed
-- [ ] Topics 4–6 completed
-- [ ] Topics 7–9 completed
-- [ ] Topics 10–12 completed
-- [ ] 3–5 classic papers read with 3-pass method (Asch, Milgram, Darley-Latané required)
-- [ ] Self-check questions: ___/10
-- [ ] Discussion questions answered in writing
-- [ ] Connected to capstone (likely social factor or moderator)
-
----
-
-
-
-## 📊 Diagrams
-
-### Diagram 1: Course Concept Map
 ```mermaid
 mindmap
-  root((Course))
-    Core
-      Concepts
-    Methods
-      Analytical
-      Numerical
-    Applications
-      Design
-      Analysis
-    Standards
-      SI units
-    Modern
-      ML
-      Open Science
+  root Social Psychology
+    Cognition
+      Attribution
+      Attitudes
+      Persuasion
+    Influence
+      Conformity
+      Compliance
+      Obedience
+    Groups
+      Polarization
+      Groupthink
+      Bystanders
+    Relations
+      Prejudice
+      Attraction
+      Identity
+    Culture
+      Norms
+      Self Concepts
+      Samples
 ```
 
-### Diagram 2: Method Selection
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
+
+| 中文概念 | English Term | 定義 / Definition |
+|---|---|---|
+| 基本歸因錯誤 | Fundamental Attribution Error | 解釋他人行為時過度重視性格、低估情境 |
+| 對應偏差 | Correspondence Bias | 從行為推論相對應性格傾向的偏差 |
+| 行動者觀察者不對稱 | Actor-Observer Asymmetry | 解釋自己與他人行為時歸因角度不同 |
+| 自利偏差 | Self-Serving Bias | 成功歸因於自己、失敗歸因於外在因素的傾向 |
+| 認知失調 | Cognitive Dissonance | 不一致認知造成的不適與改變動機 |
+| 精緻加工可能性模型 | Elaboration Likelihood Model | 說服經中央路徑或周邊路徑發生的模型 |
+| 從眾 | Conformity | 調整行為或信念以符合群體規範 |
+| 順從 | Compliance | 回應他人直接請求而改變行為 |
+| 服從 | Obedience | 遵從權威人物命令的行為 |
+| 群體思維 | Groupthink | 追求一致壓抑異議，導致不良群體決策 |
+| 群體極化 | Group Polarization | 討論後群體立場比原平均更極端 |
+| 旁觀者效應 | Bystander Effect | 他人在場時個人介入幫助的可能性下降 |
+| 責任分散 | Diffusion of Responsibility | 每個人覺得他人會負責，因而減少行動 |
+| 社會助長 | Social Facilitation | 他人在場提高簡單或熟練任務表現 |
+| 社會懈怠 | Social Loafing | 群體任務中個人努力減少 |
+| 去個體化 | Deindividuation | 自我意識與個人責任感在群體中降低 |
+| 刻板印象 | Stereotype | 對某群體成員的概括信念 |
+| 偏見 | Prejudice | 對某群體的負面或敵意態度 |
+| 歧視 | Discrimination | 因群體身份而給予不平等待遇的行為 |
+| 刻板印象威脅 | Stereotype Threat | 擔心證實負面群體刻板印象而影響表現 |
+| 內群偏愛 | In-Group Bias | 偏好自己所屬群體成員的傾向 |
+| 光環效應 | Halo Effect | 整體印象影響對具體特質的判斷 |
+| 自我實現預言 | Self-Fulfilling Prophecy | 期望引發行為，最終使期望成真 |
+| 社會認同 | Social Identity | 自我概念中來自群體成員身份的部分 |
+
+## 5個核心心智模型 / Five Core Mental Models
+
+### 核心心智模型 1：情境會改寫行為的意義 / Situations Rewrite Behaviour
+
+同一個沉默，在考試中是守規矩，在會議中可能是不同意，在喪禮中是尊重。
+社會心理學的第一課是先看規範、角色、誘因與可見性，再推論性格。
+強情境壓縮個體差異，弱情境容許偏好表現；忽略情境會產生基本歸因錯誤。
+
+The meaning of silence depends on whether the setting is an examination, a meeting, or a funeral.
+Norms, roles, incentives, and visibility shape behaviour before personality is invoked.
+Strong situations constrain differences; weak situations reveal preferences.
+
+- 考試提示：分析案例時先列情境力量，再列個人因素。
+- 應用提示：改變預設選項、提示與責任分配，常比說教更有效。
+- 常見誤解：情境重要不等於個人沒有責任，責任要看知識、選擇與權力。
+
+### 核心心智模型 2：人是動機性的意義製造者 / Motivated Meaning Makers
+
+人不是被動接收資訊的機器。我們用捷思法快速判斷，用既有信念篩選證據，
+也在自尊、歸屬與確定感受到威脅時合理化行為。準確性動機與自我保護動機經常競爭。
+
+People use heuristics, prior beliefs, identity goals, and self-protection when interpreting events.
+Accuracy is one motive among belonging, control, esteem, and certainty.
+Bias is therefore predictable rather than merely careless.
+
+- 可得性捷思：容易想起的例子被誤認為更常見。
+- 代表性捷思：忽略基礎率，只看表面相似。
+- 確認偏差：尋找支持原信念的資訊，嚴格審查反對證據。
+
+### 核心心智模型 3：規範有描述性與命令性兩面 / Two Kinds of Norms
+
+描述性規範告訴人「大家通常怎樣做」，命令性規範告訴人「大家認為應該怎樣做」。
+兩者一致時影響最強；不一致時，宣傳可能產生反效果。例如強調很多人亂拋垃圾，
+可能令亂拋看起來正常，即使訊息本意是譴責。
+
+Descriptive norms describe what people do; injunctive norms describe what people approve.
+Interventions work best when both point in the same direction.
+Messages that publicize bad behaviour can accidentally normalize it.
+
+- 酒店毛巾重用訊息若指出多數住客重用，屬於描述性規範。
+- 公共場所的清晰責任與可見榜樣能同時改變兩種規範。
+- 線上平台的讚好數、排名與推薦是可見的規範訊號。
+
+### 核心心智模型 4：身份決定誰算我們 / Identity Defines Us
+
+人會把自己分類為學生、香港人、工程師、球迷或某政黨支持者。
+當某身份變得顯著，群體規範與群際比較便更能影響態度。Tajfel & Turner (1979)
+的社會認同理論指出，人追求積極的群體獨特性，這可產生內群偏愛，即使群體只是隨機分派。
+
+When an identity becomes salient, group norms and comparisons gain force.
+Social identity theory explains in-group favouritism and the search for positive distinctiveness.
+Identity can motivate generosity and solidarity as well as exclusion.
+
+- 同一人在家庭、公司與網絡社群中可能啟動不同身份與規範。
+- 共同上位身份可減少衝突，但若要求少數群體放棄原身份，可能造成反彈。
+- 領導者常透過定義「我們是誰」來動員或排斥。
+
+### 核心心智模型 5：影響力沿路徑運作 / Influence Travels by Routes
+
+說服、從眾與服從都不是魔法。影響力經由資訊、規範、權威、關係、情緒與承諾等路徑運作。
+辨認路徑，才能設計防禦：要求證據、延遲決定、尋找異議、查核權威與退出機制。
+
+Influence works through information, norms, authority, relationships, emotion, and commitment.
+Naming the route makes resistance practical: demand evidence, delay decisions,
+seek dissent, verify authority, and preserve an exit option.
+
+- 資訊性影響來自相信他人知道更多，常見於含糊情境。
+- 規範性影響來自希望被接納或避免懲罰，即使私下不同意。
+- 公開順從與私人接納不同，量度方法會改變結論。
+
 ```mermaid
 flowchart TD
-    A[Problem] --> B{Complexity}
-    B -->|Low| C[Analytical]
-    B -->|Medium| D[Semi-analytical]
-    B -->|High| E[Numerical FEA]
-    C --> F[Verify: Newton 1687]
-    D --> F
-    E --> F
+  A Social Situation --> B Norms and Roles
+  A --> C Identity Salience
+  A --> D Information Cues
+  B --> E Interpretation
+  C --> E
+  D --> E
+  E --> F Emotion and Motivation
+  F --> G Behaviour
+  G --> H Others React
+  H --> A
 ```
 
-### Diagram 3: Process Flow
+## 社會認知與態度 / Social Cognition and Attitudes
+
+### 歸因 / Attribution
+
+Kelley (1967) 的共變模型指出，人會考慮一致性、獨特性與共識來判斷原因。
+Jones & Davis (1965) 的對應推論理論強調自由選擇、非共同效應與社會期許。
+Ross (1977) 命名基本歸因錯誤：觀察者高估性格，低估情境限制。
+
+- 例子：同事遲到被看成懶散，卻忽略交通中斷與照顧責任。
+- 行動者較知道自己的情境限制，觀察者較注意行動者本身。
+- 文化差異存在：較集體主義的背景可能更注意關係與情境，但個人差異仍然很大。
+- 改善方法：主動生成兩個情境解釋，尋找基礎率，延遲性格標籤。
+
+### 印象形成 / Impression Formation
+
+Asch (1946) 顯示中心特質如熱情或冷漠會改變整體印象，其他特質的意義也會被重新詮釋。
+光環效應使外貌、口音或名校背景影響能力判斷。首因效應令早期資訊權重較高，
+但後續強證據與問責要求可以修正印象。
+
+### 態度與行為 / Attitudes and Behaviour
+
+態度包含認知、情感與行為傾向三個成分，但三者未必一致。
+態度預測行為的程度取決於測量具體程度、時間接近、主觀規範與知覺行為控制。
+Ajzen (1991) 的計劃行為理論把態度、主觀規範與知覺行為控制連到意圖，再連到行為。
+
+### 認知失調與自我知覺 / Dissonance and Self-Perception
+
+Festinger (1957) 認為，不一致的認知造成不適，人會改變態度、增加合理化或減少重要性。
+經典誘因研究顯示，微小報酬不足以解釋枯燥任務時，人更可能說服自己任務有趣。
+Bem (1972) 的自我知覺理論提出另一解釋：人像觀察者一樣，從自己行為推論態度。
+
+- 失調較可能在自由選擇、後果可預見、自我形象受威脅時出現。
+- 沉沒成本、邪教承諾、購物後合理化與公共承諾都可用失調理解。
+- 考試要比較失調與自我知覺：前者強調不適動機，後者強調冷靜推論。
+
+### 說服 / Persuasion
+
+Petty & Cacioppo (1986) 的精緻加工可能性模型區分中央路徑與周邊路徑。
+動機與能力高時，人審查論點質素，改變較持久；動機或能力低時，
+來源吸引力、專家標籤、情緒與重複等線索更重要。Chaiken (1980) 的啟發系統模型提出相似雙歷程觀點。
+
+```mermaid
+sequenceDiagram
+  participant M as Message
+  participant A as Audience
+  participant T as Thinking
+  participant C as Attitude Change
+  M->>A: arguments and cues
+  A->>T: motivation and ability
+  T->>T: scrutiny or heuristic use
+  T->>C: durable or temporary change
+  C->>A: later behaviour feedback
+```
+
+## 形式化模型與方程 / Formal Models and Equations
+
+計劃行為理論可用意圖方程概括。權重會因行為與文化而異，方程是組織變項的工具，
+不是說每個人的心理真的做線性加法。
+
+$$Intention = w_1 Attitude + w_2 SubjectiveNorm + w_3 PerceivedControl + \varepsilon$$
+
+失調強度可用不一致認知相對重要性的啟發式表示。分母加入一致認知，
+說明增加支持理由可降低不適；這是形式化直覺，不是精確生理量度。
+
+$$Dissonance = \frac{Importance_{inconsistent}}{Importance_{consistent} + Importance_{inconsistent}}$$
+
+Latané (1981) 的社會衝擊理論把影響寫成來源強度、即時性與數量的函數。
+來源人數增加的邊際影響遞減，旁觀者人數增加則分散個人責任。
+
+$$Impact = f(Strength \times Immediacy \times Number)$$
+
+效應量用於比較實驗組與對照組。社會心理學許多效應不大但可累積，
+解釋時要同時看情境、成本、基礎率與複製結果。
+
+$$d = \frac{M_{treatment} - M_{control}}{SD_{pooled}}$$
+
+貝氏更新提醒我們，判斷他人動機時應結合先驗基礎率與新證據。
+忽略基礎率會令罕見解釋看起來過分可信。
+
+$$P(H \mid E) = \frac{P(E \mid H)P(H)}{P(E)}$$
+
+群體決策的隱藏檔案問題可用資訊覆蓋率表示：成員共同知道的資訊常被重複討論，
+獨有資訊若不被提出，群體便無法作出最佳選擇。
+
+$$Coverage = \frac{SharedInformationDiscussed + UniqueInformationDiscussed}{TotalRelevantInformation}$$
+
+## 從眾、順從與服從 / Conformity, Compliance, and Obedience
+
+Sherif (1936) 利用自運動效應研究含糊情境中的規範形成：個人判斷逐漸向群體平均靠攏。
+Asch (1951) 的線段判斷研究顯示，即使答案明顯，公開面對一致錯誤的多數人，
+部分參加者仍會跟隨錯誤答案。群體一致性被打破、答案可私下填寫或有盟友時，從眾下降。
+
+- 資訊性影響在答案含糊、他人看似專業時較強。
+- 規範性影響在公開回答、群體重要、害怕排斥時較強。
+- 文化、性別角色與歷史時期會影響效果大小，不能把單一百分比當永恆定律。
+
+Cialdini (1984) 總結互惠、承諾一致、社會證明、喜好、權威與稀缺等影響原則。
+登門檻技術先提出小請求，再提出大請求；拒絕後讓步技術先提出大請求被拒，再退到真正目標。
+防禦方法是辨認原則、延遲決定、查核獨立證據，並問自己若沒有壓力是否仍會答應。
+
+Milgram (1963) 的服從研究中，參加者被指示向學習者施加逐步增強的電擊，
+許多人即使聽到抗議仍繼續到高電壓。權威接近、機構聲望、受害者距離與責任轉移影響服從。
+現代詮釋強調參加者對科學目的的認同、逐步承諾與情境困局，而非簡單說人性邪惡。
+
+Zimbardo 的 Stanford 監獄研究常被用來說明角色力量，但其指示、樣本、需求特徵與倫理問題受到強烈批評。
+考試中應把它當作方法與倫理案例，而不是無可置疑地證明情境必然使人殘酷。
+
+```mermaid
+flowchart TD
+  A Influence Attempt --> B Source
+  B --> C Peer Group
+  B --> D Requester
+  B --> E Authority
+  C --> F Conformity
+  D --> G Compliance
+  E --> H Obedience
+  F --> I Public or Private Change
+  G --> I
+  H --> I
+```
+
+## 群體動力 / Group Dynamics
+
+群體極化指討論後立場更極端，機制包括說服性論點匯集與社會比較。
+群體思維由 Janis (1972) 提出，條件包括高度凝聚、隔離、指示型領導與壓力，
+症狀包括自我審查、一致錯覺與壓制異議。預防方法包括指定魔鬼代言人、
+領導最後發言、匿名初步投票與外部審查。
+
+社會助長研究顯示，他人在場提高簡單或熟練任務表現，卻可能損害複雜或新學習任務，
+因為喚醒增強主導反應。社會懈怠在個人貢獻不可辨識、任務意義低時較明顯；
+提高可辨識度、目標與回饋可減少懈怠。
+
+Darley & Latané (1968) 的旁觀者研究指出，他人在場會降低個人介入速度與機率。
+介入需要留意事件、詮釋為緊急、承擔責任、知道如何幫助並決定行動。
+任何一步失敗都可能造成不介入；明確指派某人求助能打破責任分散。
+
+```mermaid
+stateDiagram-v2
+  [*] --> Notice
+  Notice --> Interpret: event seen
+  Interpret --> Responsibility: emergency judged
+  Responsibility --> KnowHow: personal duty accepted
+  KnowHow --> Act: method available
+  Notice --> NoAction: distracted
+  Interpret --> NoAction: judged harmless
+  Responsibility --> NoAction: others expected
+  Act --> [*]
+  NoAction --> [*]
+```
+
+## 攻擊與親社會行為 / Aggression and Prosocial Behaviour
+
+攻擊可分為敵意性攻擊與工具性攻擊，前者以傷害本身為目的，後者把傷害當手段。
+挫折攻擊假說認為目標受阻增加攻擊準備，但挫折也可導致退縮、求助或問題解決。
+Bandura, Ross, and Ross (1961) 的波波玩偶研究顯示兒童會模仿成人攻擊行為，
+支持社會學習與榜樣效應，但實驗室玩偶行為不等同真實暴力犯罪。
+
+一般攻擊模型整合個人因素、情境輸入、內在狀態、評價與決策。
+睪固酮、血清素、酒精、疼痛、高溫、武器線索與挑釁都可能影響風險，
+但沒有單一因素能決定某次攻擊。媒體暴力研究顯示與攻擊思想及行為有小至中等關聯，
+因果大小與長期嚴重暴力之間的關係仍需謹慎表述。
+
+Batson (1991) 的同理利他假說認為，同理關懷可產生真正以他人福祉為目標的動機。
+社會交換觀點則強調幫助帶來的獎賞、成本與聲譽。兩者可同時成立：
+同一個幫助行為可能混合同理、規範、身份與互惠期待。
+
+- 社會責任規範：應幫助依賴我們的人。
+- 互惠規範：應回報曾幫助我們的人。
+- 公正世界信念有時令旁觀者責備受害者，以維護世界可控的感覺。
+- 設計求助環境時，清楚步驟與低成本行動比道德呼籲更可靠。
+
 ```mermaid
 graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check: standards]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
+  A Provocation --> B Appraisal
+  C Learned Scripts --> B
+  D Alcohol and Fatigue --> B
+  B --> E Anger and Arousal
+  E --> F Inhibition Check
+  F --> G Aggression
+  F --> H Withdrawal
+  F --> I Problem Solving
 ```
 
-### Diagram 4: Quality Loop
+## 偏見、刻板印象與群際關係 / Prejudice and Intergroup Relations
+
+刻板印象是信念，偏見是態度，歧視是行為，三者相關但不相同。
+社會分類節省認知資源，卻容易誇大群內相似與群間差異。
+Tajfel & Turner (1979) 的最小群體研究顯示，即使分組任意，人也會偏愛內群。
+
+Steele & Aronson (1995) 提出刻板印象威脅：當負面刻板印象與任務相關，
+擔心證實它會佔用工作記憶並提高焦慮，影響表現。後續研究對效果大小與條件有爭論，
+教育應用應避免在考試前強調群體差異，並提供歸屬感與成長型回饋。
+
+內隱聯結測驗可測量自動聯結，但個人分數穩定性與行為預測力有限。
+把 IAT 結果當作個人道德判決並不恰當；更重要的是檢查制度結果，
+例如招聘、紀律、貸款與醫療轉介是否存在系統性差異。
+
+Allport (1954) 的接觸假說認為，平等地位、共同目標、合作與制度支持下的接觸可減少偏見。
+拼圖教室讓不同背景學生互相依賴完成任務，是合作接觸的教育應用。
+單純把不同群體放在同一空間，若競爭與地位不平等，反而可能加劇衝突。
+
+```mermaid
+timeline
+  title Classic Social Psychology
+  1936 : Sherif norms
+  1951 : Asch conformity
+  1957 : Festinger dissonance
+  1963 : Milgram obedience
+  1968 : Darley and Latane bystanders
+  1979 : Tajfel and Turner identity
+  1995 : Steele and Aronson threat
+  2010 : Henrich and colleagues WEIRD critique
+```
+
+## 吸引與親密關係 / Attraction and Close Relationships
+
+接近性增加接觸與熟悉，相似性提供驗證與可預測性，外貌影響第一印象與光環判斷。
+單純曝光效應指重複接觸通常提高喜好，但若初次經驗負面，重複接觸也可能加深厭惡。
+成人依附模式影響親密、信任與衝突處理，但依附不是固定命運，關係經驗可修正期待。
+
+Sternberg (1986) 的愛情三角理論包括親密、激情與承諾。
+不同組合形成喜歡、迷戀、空洞的愛、浪漫的愛、伴侶式愛與完整之愛等形式。
+社會交換觀點提醒我們，滿意度不只取決於獎賞與成本，也取決於比較水平與替代選擇。
+
+- 關係維護包括回應性、感謝、修復嘗試與公平分工。
+- 歸因方式影響衝突：把伴侶負面行為看成穩定性格，比看成暫時情境更傷關係。
+- 網絡約會的選擇過多可能提高比較與不確定，演算法推薦也帶有商業目標。
+
+## 文化、方法與複製 / Culture, Methods, and Replication
+
+Henrich, Heine, and Norenzayan (2010) 指出，許多心理學樣本來自西方、受教育、工業化、
+富裕與民主社會，即 WEIRD 樣本。把這些結果直接稱為人類普遍規律並不恰當。
+個人主義與集體主義是群體層面的傾向，個人在不同情境也會切換自我呈現。
+
+- 實驗方法擅長因果推論，但實驗室情境可能缺乏真實後果。
+- 田野研究較自然，卻較難控制混淆變項。
+- 調查能測量態度與經驗，但受措辭、社會期許與回憶偏差影響。
+- 預先登記、開放資料、大樣本與多實驗室複製有助減少假陽性。
+- 倫理審查要評估欺騙、壓力、退出權、事後說明與弱勢參加者保護。
+
 ```mermaid
 graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Pass]
-    D --> F
-    E --> F
+  A Research Claim --> B Sample
+  A --> C Manipulation
+  A --> D Measurement
+  B --> E Generalizability
+  C --> F Causal Inference
+  D --> G Construct Validity
+  E --> H Responsible Conclusion
+  F --> H
+  G --> H
 ```
 
-### Diagram 5: Modern Tools
+## 3個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：情境力量還是個人責任？ / Situation or Responsibility?
+
+- 情境方最強論點：Asch 與 Milgram 研究顯示普通人在壓力與權威下會做出平日不會做的事，
+  角色、規範與責任分散能系統地改變行為。
+- 個人方最強論點：同一情境中仍有人拒絕，價值、勇氣、知識與身份承諾造成差異；
+  若完全歸因情境，便無法解釋抵抗者與道德責任。
+- 裁決 / Adjudication：情境改變行為機率與成本，不抹除所有選擇。
+  解釋時要同時分析壓力強度、可用選項、權力與個人承諾。
+
+### 根本分歧 2：態度改變行為，還是行為改變態度？ / Attitudes or Behaviour First?
+
+- 態度方最強論點：具體態度、規範與知覺控制能預測意圖與行為，
+  說服研究顯示論點質素可造成持久改變。
+- 行為方最強論點：認知失調與自我知覺顯示，人常先因誘因或承諾行動，
+  再調整態度以合理化行為；口頭態度也可能只是事後敘事。
+- 裁決 / Adjudication：方向是雙向的。態度在深思與身份相關時較能引導行為，
+  行為在公開承諾、自由選擇與低外部理由時較能重塑態度。
+
+### 根本分歧 3：經典效應普遍存在，還是被誇大？ / Classic Effects or Exaggeration?
+
+- 經典方最強論點：從眾、旁觀者效應、失調與社會認同等現象在多種設計中重現，
+  核心機制仍能解釋真實世界事件。
+- 懷疑方最強論點：部分經典研究樣本小、彈性分析多、倫理限制令直接複製困難，
+  某些效應在現代大樣本研究中縮小或消失。
+- 裁決 / Adjudication：保留有複製支持的機制，修正效果大小與邊界條件。
+  教科書應報告不確定性，而不是把每個經典故事寫成定律。
+
+## Deep Dive 深入探討
+
+### Deep Dive 1：Asch 研究真正證明甚麼 / What Asch Proved
+
+Asch (1951) 證明公開一致多數能令部分人說出明顯錯誤答案，
+但多數參加者在多數試次仍回答正確，私人信念也未必改變。
+有盟友、答案私下填寫或多數人不一致時，從眾大幅下降。
+因此結論是規範壓力強而有條件，不是人類盲目跟隨群體。
+
+- 區分公開順從與私人接納是考試關鍵。
+- 任務含糊時資訊性影響上升，任務明顯時規範性影響更突出。
+- 現代線上環境的讚好與排名把公開壓力放大，也提供匿名異議空間。
+
+### Deep Dive 2：Milgram 的現代詮釋 / Reinterpreting Milgram
+
+Milgram (1963) 的參加者並非毫無掙扎；許多人出汗、抗議、詢問責任，
+並相信實驗有科學價值。逐步升級令退出變得困難，因為停止意味承認先前行為可能錯誤。
+權威在場、受害者遙遠與責任轉移共同構成服從情境。
+
+- 倫理問題包括欺騙、嚴重壓力與事後長期影響，現代研究不能原樣重做。
+- 變體研究顯示改變距離、權威合法性與同伴反抗會改變服從率。
+- 應用於組織時，應建立異議渠道、停止規則與個人責任記錄。
+
+### Deep Dive 3：旁觀者效應不是冷漠標籤 / Bystanders Beyond Apathy
+
+Darley & Latané (1968) 的重點是情境歷程，不是宣稱城市人冷漠。
+含糊事件令人看他人反應判斷是否緊急，他人平靜又成為不緊急的證據，
+形成多元無知。明確求助、指出具體人物與提供行動步驟可提高介入。
+
+- 緊急訓練應練習辨認、呼叫、指派與執行四個步驟。
+- 線上旁觀者同樣受責任分散影響，平台可設計明確舉報與支援流程。
+- 危險程度高時，直接介入未必安全，報警與尋求專業協助也是行動。
+
+### Deep Dive 4：刻板印象威脅與教育政策 / Stereotype Threat in Education
+
+Steele & Aronson (1995) 的理論提醒教育者，測驗情境的身份線索可能影響表現。
+後續統合分析對效果大小有爭議，出版偏差與研究設計差異需要考慮。
+政策上較穩健的做法包括避免在考試前收集不必要的群體資料、
+使用公平題目、提供歸屬感訊息與以成長為本的回饋。
+
+- 不要把群體平均差異解釋為個人能力上限。
+- 介入效果應以預先登記研究與真實成績結果驗證。
+- 教師期望與自我實現預言也需要監察。
+
+### Deep Dive 5：演算法是社會影響環境 / Algorithms as Social Influence
+
+推薦系統決定人看見哪些規範、榜樣與群際形象，讚好數提供社會證明，
+通知與稀缺訊息製造即時壓力。演算法不是中立管道，它按平台目標排序內容。
+社會心理學可用於審核：誰被放大、誰被隱藏、異議是否可見、錯誤資訊如何擴散。
+
+- 設計應提供來源、時間順序選項與降低情緒操縱的摩擦。
+- 用戶教育要教查核權威、基礎率與情緒喚醒，而非只叫人少用手機。
+- 研究平台效應需要透明資料與獨立審核，避免只靠平台自報。
+
 ```mermaid
-graph TD
-    A[Tools] --> B[LaTeX/MathJax]
-    A --> C[Python: NumPy/SciPy]
-    A --> D[Git/GitHub]
-    A --> E[arXiv]
-    A --> F[Standards]
+flowchart LR
+  A Platform Goal --> B Ranking Algorithm
+  B --> C Visible Norms
+  C --> D User Emotion
+  D --> E Click and Share
+  E --> B
+  C --> F Identity Comparison
+  F --> D
 ```
 
+## 10條深度理解問題 / Ten Deep Understanding Questions
 
+1. 基本歸因錯誤為甚麼發生？如何用研究設計減少它？
+2. 認知失調與自我知覺理論如何解釋同一誘因研究？
+3. 精緻加工可能性模型如何預測說服改變的持久程度？
+4. 從眾、順從與服從有何分別？各舉一個生活例子。
+5. Milgram 研究的結果與倫理問題應如何同時評價？
+6. 群體思維與群體極化的機制有何不同？如何預防？
+7. 旁觀者介入的五個步驟是甚麼？責任分散在哪一步作用？
+8. Bandura 的波波玩偶研究對媒體暴力爭論能證明甚麼、不能證明甚麼？
+9. 接觸假說在甚麼條件下最能減少偏見？為甚麼單純接觸不足？
+10. WEIRD 樣本與複製危機如何改變我們閱讀社會心理學結論的方法？
 
-## Key References (袁騰飛式 Research-Based)
+## 詳解 / Solutions: 10條編號詳解
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+### 詳解 1
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+觀察者的注意力集中在行動者，情境限制較不顯眼；人也傾向把行為看成性格表達。
+減少方法包括要求列出情境原因、提供基礎率、讓判斷者對準確性負責、
+以及用行為樣本而非單一事件推論。文化與問責可改變程度，但不能完全消除偏差。
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 詳解 2
+
+失調理論認為，低誘因不足以解釋自己說謊或做枯燥任務，產生不適，
+人於是改變態度。高誘因提供充分外部理由，態度改變較少。
+自我知覺理論認為，人觀察自己在低誘因下仍做該行為，推論自己喜歡它。
+兩者預測相似，差別在於是否需要不適與自我威脅作為中介。
+
+### 詳解 3
+
+動機與能力高時，中央路徑處理論點質素，強論點造成較持久、抗反說服的改變。
+動機或能力低時，周邊線索如專家身份、吸引力與情緒較重要，改變較短暫。
+同一訊息對專家與新手可能走不同路徑，說服設計要先分析受眾。
+
+### 詳解 4
+
+從眾是跟隨群體規範，例如會議中大家都贊成便不提出異議。
+順從是回應請求，例如朋友請你幫忙搬屋。服從是遵從權威命令，
+例如員工按主管指示刪除紀錄。三者的壓力來源、公開程度與責任感受不同。
+
+### 詳解 5
+
+結果顯示權威、逐步承諾與責任轉移能令許多普通人繼續有害行為，
+但參加者有明顯掙扎，變體條件亦大幅改變服從率。
+倫理問題包括欺騙、壓力、退出困難與事後傷害。現代評價應承認洞見，
+同時拒絕以科學價值自動合理化傷害，並要求更安全的替代設計。
+
+### 詳解 6
+
+群體思維是追求一致壓抑異議，導致未充分評估選項；群體極化是討論後立場更極端，
+由新論點與社會比較推動。預防方法包括匿名投票、魔鬼代言人、領導最後發言、
+引入外部專家與明確記錄少數意見。兩者都可令群體比個人更差。
+
+### 詳解 7
+
+五步是留意、詮釋為緊急、承擔責任、知道如何幫助、決定行動。
+責任分散主要作用於第三步：旁觀者越多，每人越覺得別人會負責。
+多元無知則作用於第二步：大家看似平靜，令事件被判斷為不緊急。
+明確指派某人報警可同時改善責任與行動步驟。
+
+### 詳解 8
+
+Bandura, Ross, and Ross (1961) 證明兒童能觀察並模仿成人攻擊行為，
+支持社會學習、榜樣與強化的重要性。它不能單獨證明媒體造成長期嚴重暴力，
+因為實驗室玩偶、短期模仿與真實犯罪之間有情境、選擇效應與發展差異。
+媒體證據需要縱貫、田野與統合分析共同判斷。
+
+### 詳解 9
+
+Allport (1954) 指出，接觸需要平等地位、共同目標、合作與制度支持。
+若群體地位不平等或處於競爭，接觸可能確認刻板印象並增加威脅感。
+拼圖教室透過互相依賴與共同成果創造合作條件。接觸品質比接觸數量更重要。
+
+### 詳解 10
+
+Henrich, Heine, and Norenzayan (2010) 提醒樣本代表性有限，
+複製危機提醒小樣本與彈性分析可誇大效應。閱讀結論時應查樣本、預先登記、
+效果大小、信賴區間、複製結果與邊界條件。經典地位不是證據等級，
+新證據應更新教科書敘事。
+
+## 考試與應用提示 / Exam and Application Tips
+
+- 分析案例時依序寫情境、身份、規範、動機、行為與回饋。
+- 引用經典研究時同時寫方法、結果、限制與現代修正。
+- 區分態度、信念、意圖與行為，不要把問卷答案當實際行動。
+- 討論偏見時分開刻板印象、偏見與歧視，並檢查制度結果。
+- 設計介入時改變預設、責任分配與可見規範，並預先定義成功指標。
+- 倫理討論要具體指出欺騙、傷害、退出權與事後說明，不只寫不道德。
+
+```mermaid
+flowchart LR
+  A Case Facts --> B Situation Forces
+  B --> C Identity and Norms
+  C --> D Mechanism
+  D --> E Evidence
+  E --> F Alternative Explanation
+  F --> G Ethical Application
+```
+
+## 一頁總結 / One-Page Summary
+
+社會心理學的核心是情境、意義與身份。我們以捷思法與歸因理解他人，
+以態度與失調理解自己，在規範、權威與群體中調整行為。
+從眾、服從、旁觀者效應與群體思維顯示普通人如何被環境推動，
+社會認同與刻板印象顯示群體邊界如何影響機會。經典研究提供重要機制，
+但必須以倫理、文化代表性與複製證據修正。最好的應用不是操縱人，
+而是設計更清楚、公平與容許異議的環境。
+
+Social psychology explains behaviour through situations, meanings, norms, and identities.
+Attribution, dissonance, persuasion, conformity, obedience, group processes, prejudice,
+and attraction are linked by motivated interpretation and social feedback.
+Classic findings should be used with attention to ethics, culture, replication,
+and boundary conditions.
+
+## 延伸閱讀 / Further Reading
+
+- Allport, G. W. (1954). *The Nature of Prejudice*.
+- Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments.
+- Bandura, A., Ross, D., and Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. *Journal of Abnormal and Social Psychology*.
+- Cialdini, R. B. (1984). *Influence: The Psychology of Persuasion*.
+- Darley, J. M., and Latané, B. (1968). Bystander intervention in emergencies. *Journal of Personality and Social Psychology*.
+- Festinger, L. (1957). *A Theory of Cognitive Dissonance*.
+- Henrich, J., Heine, S. J., and Norenzayan, A. (2010). The weirdest people in the world? *Behavioral and Brain Sciences*.
+- Janis, I. L. (1972). *Victims of Groupthink*.
+- Milgram, S. (1963). Behavioral study of obedience. *Journal of Abnormal and Social Psychology*.
+- Petty, R. E., and Cacioppo, J. T. (1986). The elaboration likelihood model of persuasion. *Advances in Experimental Social Psychology*.
+- Sherif, M. (1936). *The Psychology of Social Norms*.
+- Steele, C. M., and Aronson, J. (1995). Stereotype threat and the intellectual test performance of African Americans. *Journal of Personality and Social Psychology*.
+- Tajfel, H., and Turner, J. C. (1979). An integrative theory of intergroup conflict.

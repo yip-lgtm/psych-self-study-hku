@@ -1,422 +1,773 @@
-# PSYC7302 — Research and Quantitative Methods in Psychology
-## Deep Understanding Q&A
+# PSYC7302 Research and Quantitative Methods 量化研究方法
 
----
+## 課程定位 / Course Orientation
 
-## 1. 5 Core Mental Models Every Expert Shares
+量化方法不是把數據塞進軟件再抄下顯著星號。
+它是一套把研究問題翻譯成模型、
+把模型假設說清楚、
+再把估計與不確定性誠實報告的語言。
+同一批數據可以支持不同模型，
+但不同模型回答的是不同問題。
 
-### 1. Statistics is a Language of Uncertainty, Not Certainty
-Experts never treat a p-value or confidence interval as a binary "true/false" stamp. Every statistical result is a quantified statement of uncertainty under a model. The question is always "How uncertain are we, and under what assumptions?"
+Quantitative method is not feeding data into software
+and copying significance stars.
+It is a language for translating a research question
+into a model, stating the model assumptions,
+and reporting estimates with honest uncertainty.
+The same data can fit several models,
+but different models answer different questions.
 
-### 2. The Model is the Hypothesis
-Choosing ANOVA, regression, multilevel modeling, or a Bayesian hierarchical model is itself a theoretical claim about the data-generating process. Experts treat model selection as substantive, not merely technical.
+本課程主線包括：
+描述統計與抽樣分佈、
+假設檢驗與信賴區間、
+效應量與檢定力、
+t 檢驗與變異數分析、
+相關與迴歸、
+交互作用與非線性關係、
+多重比較、重複測量與多層次結構。
+每一節都要問三件事：
+估計的是甚麼，假設是甚麼，不確定性有多大。
 
-### 3. Effect Size + Precision > Statistical Significance
-A tiny effect with p < .001 and a large effect with wide confidence intervals tell completely different stories. Experts prioritize the magnitude and the precision of the estimate over the arbitrary threshold of .05.
+原文後段與心理學量化方法無關的物理內容已剔除，
+改以心理學設計與統計推論為中心，
+保留原有十條深度問題並逐條詳解。
 
-### 4. Assumptions are Never Optional
-Independence, normality, homoscedasticity, linearity, no multicollinearity — these are not "nice-to-haves." When assumptions are violated, the numbers still print, but they answer a different question than the one the researcher thinks they are asking.
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 5. Power is a Design Decision, Not a Post-hoc Property
-Statistical power is determined before data collection by effect size, alpha, and sample size. Experts plan sample size to detect the smallest effect they care about; they do not collect data first and then hope power is adequate.
+| English | 中文 | 操作定義要點 |
+|---|---|---|
+| Population | 母群 | 推論目標的全部單位 |
+| Sample | 樣本 | 實際觀察到的一組單位 |
+| Sampling distribution | 抽樣分佈 | 統計量在重複抽樣下的分佈 |
+| Standard error | 標準誤 | 估計量抽樣波動的標準差 |
+| Null hypothesis | 零假設 | 通常表示沒有效應的模型 |
+| Alternative hypothesis | 對立假設 | 與零假設相對的效應模型 |
+| Type I error | 第一類錯誤 | 零假設真卻錯誤拒絕 |
+| Type II error | 第二類錯誤 | 真效應存在卻未能拒絕零假設 |
+| Statistical power | 統計檢定力 | 真效應存在時成功偵測的機率 |
+| Effect size | 效應量 | 效應的標準化或原始單位大小 |
+| Confidence interval | 信賴區間 | 與數據相容的參數值範圍 |
+| Regression coefficient | 迴歸係數 | 其他變項固定時預測變項的邊際關係 |
+| Multicollinearity | 多重共線性 | 預測變項彼此高度相關 |
+| Interaction | 交互作用 | 一個變項的效應取決於另一變項 |
+| Repeated measures | 重複測量 | 同一參加者在多個時間或條件被測 |
+| Multiple comparisons | 多重比較 | 同時檢驗多個假設令錯誤率上升 |
+| Homoscedasticity | 同質變異 | 殘差變異在各預測水平相近 |
+| Residual | 殘差 | 觀察值減模型預測值 |
+| Model assumption | 模型假設 | 推論成立所需的條件 |
+| Pre-registration | 預先註冊 | 分析前鎖定假設與主要模型 |
 
----
+使用術語時要落到數字：
+不要只說「控制了年齡」，
+要說年齡以甚麼形式進入模型、
+係數如何解讀、是否檢查非線性。
+不要只說「顯著」，
+要報估計、區間、效應量與樣本量。
 
-## 2. 3 Places Where Experts Fundamentally Disagree
+## 5個核心心智模型 / 5 Core Mental Models
 
-### Disagreement 1: Frequentist vs. Bayesian Foundations
+### 1. 統計是量化不確定性，不是製造確定性
 
-**Side A (Frequentist mainstream)**  
-Strongest argument: Frequentist procedures have well-understood long-run error rates. p-values and confidence intervals, when properly interpreted, provide a coherent decision framework that has supported cumulative science for a century. Switching the entire field to Bayesian methods would require re-training and re-interpreting decades of literature with little practical gain for most applied questions.
+Fisher (1925) 奠定現代顯著性檢驗實務，
+Neyman & Pearson (1933) 建立錯誤率決策框架。
+兩者都不把 p 值變成真理證書。
+p 值是在零模型與設計假設下，
+得到至少同樣極端數據的機率。
 
-**Side B (Bayesian advocates)**  
-Strongest argument: Frequentist inference answers a question scientists rarely care about ("How extreme is my data under a null I already know is false?"). Bayesian methods directly quantify uncertainty about parameters and hypotheses, incorporate prior knowledge transparently, and handle sequential sampling and complex models more naturally.
+專家讀結果時先看估計與區間，
+再看 p 值。
+區間很寬表示數據容許從有害到有益多種可能，
+即使點估計看似吸引，也不能下強結論。
+不確定性不是報告的附註，而是結論的一部分。
 
-### Disagreement 2: How Strictly Should We Enforce Pre-registration and Open Data?
+### 2. 模型本身就是假設
 
-**Side A (Hard-line reformers)**  
-Strongest argument: Without pre-registration, researchers can (and historically did) exploit researcher degrees of freedom until almost any dataset yields a significant result. Open data and code are the only practical ways to verify that analyses were conducted as claimed.
+選 t 檢驗、變異數分析、迴歸或多層次模型，
+等於宣稱數據如何生成、單位如何相關、
+效應以甚麼形式出現。
+把連續變項切成高低兩組，
+等於假設切點兩邊突然跳變；
+只放線性項，等於假設關係近似直線。
 
-**Side B (Flexible / exploratory defenders)**  
-Strongest argument: Rigid pre-registration freezes the analysis plan before the data can teach us anything unexpected. Many important discoveries in psychology came from exploratory analyses. The solution is transparent reporting of what was planned versus what was exploratory, not the abolition of exploration.
+因此模型選擇是實質理論工作。
+研究者要說明為何此模型對應研究問題，
+檢查殘差與影響點，
+並報告合理替代模型下結論是否穩定。
 
-### Disagreement 3: The Role of Null Hypothesis Significance Testing (NHST) in the 21st Century
+### 3. 效應大小與精確度比顯著更重要
 
-**Side A (Keep and improve NHST)**  
-Strongest argument: NHST is a shared language. When combined with effect sizes, confidence intervals, and power analysis, it remains a practical tool. The problems are misuse and misinterpretation, not the logic of error control itself.
+Cohen (1988) 推動效應量與檢定力分析，
+指出小、中、大只是粗略慣例，
+不能取代學科情境判斷。
+大樣本可令微不足道的效應顯著，
+小樣本也可令重要效應不顯著。
 
-**Side B (Replace or heavily demote NHST)**  
-Strongest argument: The binary reject/fail-to-reject decision encourages dichotomous thinking and publication bias. Estimation (point estimates + interval estimates) and model comparison better match the continuous nature of most psychological hypotheses.
+Cumming (2014) 提倡估計思維：
+報告點估計、信賴區間與原始單位意義。
+例如焦慮量表下降零點二分且區間很窄，
+可能是精確地證明效應太小；
+下降四分但區間由負一至九，
+則是可能重要但證據不足。
 
----
+### 4. 假設條件不是可選裝飾
 
-## 3. 10 Questions That Expose Deep Understanding vs. Memorization
+獨立性、正態殘差、同質變異、線性與正確函數形式，
+決定標準誤與 p 值是否可信。
+軟件在假設被違反時仍會輸出數字，
+但那些數字回答的已不是原問題。
 
-1. A study reports t(48) = 2.31, p = .025, Cohen’s d = 0.18. An expert looks at this and is only mildly interested. Why? What additional information would make this result more or less impressive?
+例如同一班學生彼此相關，
+卻把每人當獨立觀察，
+標準誤會被低估，顯著性被誇大。
+診斷不是事後儀式，
+而是決定模型是否配得上結論的步驟。
 
-2. You run a multiple regression and obtain a significant coefficient for X1. A reviewer asks whether multicollinearity is a problem. Explain (a) how multicollinearity can make a coefficient significant while the variable is almost useless for prediction, and (b) what diagnostics you would report.
+### 5. 檢定力是設計決策，不是事後屬性
 
-3. Explain the difference between a Type I error and a Type II error in the context of deciding whether a new training program reduces engineer burnout. Which error is more costly in this applied setting, and why does that affect your choice of alpha and sample size?
+檢定力由效應大小、alpha、樣本量與設計噪音決定，
+必須在收集數據前規劃。
+先定最小有意義效應，
+再計算需要多少參加者，
+才能在效應真實存在時有合理機會偵測。
 
-4. A researcher says: "My p-value is .06, so the effect is almost significant; with a larger sample it would have been significant." Diagnose the conceptual errors in this statement.
+事後用觀察效應計算「觀察檢定力」
+通常只是 p 值的變形，沒有新增資訊。
+研究完成後應看區間寬度，
+判斷數據排除了哪些效應、仍容許哪些效應。
 
-5. You have a repeated-measures design with three time points. Why is it incorrect to run three separate paired t-tests without correction? What are two better analytic approaches and what assumption does each make?
+## 核心方程 / Core Equations
 
-6. Construct a concrete example in which a statistically significant interaction in a 2×2 ANOVA is more important than the two main effects. Then explain how a researcher who only reports main effects would mislead readers.
+### 方程一：Cohen d 效應量
 
-7. What does a 95% confidence interval actually mean? Give the correct frequentist interpretation and the common incorrect interpretation that even many published papers still use.
+$$
+d = \frac{M_1-M_2}{s_p}
+$$
 
-8. You plan a study expecting a medium effect (d = 0.5). Power analysis says you need n = 64 per group for 80% power at α = .05. After collecting data you find d = 0.25. What are the statistical and scientific implications of this discrepancy?
+符號解釋：M1、M2 是兩組平均數，sp 是合併標準差。
+例子：平均差二分，合併標準差十分，
+d 等於零點二，屬小效應慣例範圍。
+若量表本身一分已有臨床意義，
+仍要結合原始單位判斷，不能只看慣例標籤。
 
-9. Explain why "the null hypothesis was not rejected" is not the same as "the null hypothesis is true." How should this distinction change the language you use in a Results section?
+### 方程二：獨立樣本 t 統計量
 
-10. A dataset shows a clear non-linear relationship between stress and performance (inverted U). You fit a linear regression and obtain a non-significant slope. What has gone wrong conceptually, and what modeling approach would better capture the theory?
+Gosset (1908) 以筆名 Student 發表 t 分佈工作。
 
----
+$$
+t = \frac{M_1-M_2}{s_p\sqrt{\frac{1}{n_1}+\frac{1}{n_2}}}
+$$
 
+符號解釋：n1、n2 是兩組人數，
+分母是平均差的標準誤。
+例子：平均差五，sp 為十，每組六十四人，
+根號項為根號三十二分之一，約零點一七六八，
+標準誤約一點七六八，
+t 約五除一點七六八，即二點八三。
+自由度約一百二十六，雙尾 p 約零點零零五。
 
+### 方程三：信賴區間
 
-## 📊 Diagrams
+$$
+CI = \hat{\theta} \pm t_{crit} \times SE(\hat{\theta})
+$$
 
-### Diagram 1: Course Concept Map
-```mermaid
-mindmap
-  root((Course))
-    Core
-      Concepts
-    Methods
-      Analytical
-      Numerical
-    Applications
-      Design
-      Analysis
-    Standards
-      SI units
-    Modern
-      ML
-      Open Science
-```
+符號解釋：theta 帽是參數估計，
+SE 是其標準誤，t crit 由信心水平與自由度決定。
+例子：估計效應四分，標準誤一點五，
+臨界值約一點九八，
+邊際誤差約二點九七，
+區間約一點零三至六點九七分。
+區間不含零與雙尾檢驗顯著大致對應，
+但區間提供更多大小資訊。
 
-### Diagram 2: Method Selection
+### 方程四：簡單迴歸
+
+$$
+Y_i = b_0 + b_1 X_i + e_i
+$$
+
+符號解釋：b0 是截距，b1 是斜率，e 是殘差。
+例子：壓力每升一分，表現平均降零點四分，
+b1 等於負零點四。
+若壓力由二十升至三十，
+預測表現變化是負零點四乘十，即負四分。
+這是模型內的平均關係，不是每個人必然下降四分。
+
+### 方程五：決定係數
+
+$$
+R^2 = 1 - \frac{SS_{residual}}{SS_{total}}
+$$
+
+符號解釋：SS residual 是殘差平方和，
+SS total 是總平方和。
+例子：總平方和一千，殘差平方和七百五十，
+R 平方等於一減零點七五，即零點二五。
+模型解釋約百分之二十五變異，
+不表示因果關係佔百分之二十五。
+
+### 方程六：變異數分析 F 比
+
+$$
+F = \frac{MS_{between}}{MS_{within}}
+$$
+
+符號解釋：MS between 是組間均方，
+MS within 是組內均方。
+例子：組間均方九十，組內均方三十，
+F 等於三。
+F 大表示組間差異相對組內噪音較大，
+但仍要看組平均、效應量與事後比較。
+
+### 方程七：eta 平方
+
+$$
+\eta^2 = \frac{SS_{between}}{SS_{total}}
+$$
+
+符號解釋：SS between 是組間平方和。
+例子：組間平方和一百二十，總平方和六百，
+eta 平方等於零點二。
+即樣本中約百分之二十變異與組別相連。
+小樣本時 eta 平方偏高，
+可同時報告較保守的 omega 平方。
+
+### 方程八：變異膨脹因子
+
+$$
+VIF_j = \frac{1}{1-R_j^2}
+$$
+
+符號解釋：Rj 平方是把預測變項 j
+用其他預測變項迴歸時的決定係數。
+例子：Rj 平方為零點八，
+VIF 等於一除零點二，即五。
+標準誤膨脹約根號五倍，即二點二四倍，
+係數估計會變得不穩定。
+
+### 方程九：族系錯誤率
+
+$$
+FWER = 1-(1-\alpha)^m
+$$
+
+符號解釋：m 是獨立檢驗數目。
+例子：做十次檢驗，每次 alpha 為零點零五，
+至少一次假陽性機率約一減零點九五的十次方，
+即約零點四零。
+所以多次 t 檢驗不能假裝每次都是唯一檢驗。
+
+### 方程十：二次關係
+
+$$
+Y_i = b_0 + b_1 X_i + b_2 X_i^2 + e_i
+$$
+
+符號解釋：b2 捕捉彎曲程度。
+例子：b1 為二，b2 為負零點一，
+頂點在負 b1 除二 b2，
+即負二除負零點二，等於十。
+這對應壓力中等時表現最高，
+太低或太高都下降的倒 U 形。
+
+## 圖解模型 / Visual Models
+
 ```mermaid
 flowchart TD
-    A[Problem] --> B{Complexity}
-    B -->|Low| C[Analytical]
-    B -->|Medium| D[Semi-analytical]
-    B -->|High| E[Numerical FEA]
-    C --> F[Verify: Newton 1687]
-    D --> F
-    E --> F
+    A[Research question] --> B[Define estimand]
+    B --> C[Choose model]
+    C --> D[Check assumptions]
+    D --> E[Estimate effect]
+    E --> F[Report interval]
+    F --> G[Interpret in context]
 ```
 
-### Diagram 3: Process Flow
+```mermaid
+sequenceDiagram
+    participant Q as Question
+    participant M as Model
+    participant D as Data
+    participant R as Report
+    Q->>M: Translate into parameters
+    D->>M: Estimate parameters
+    M->>R: Effect and uncertainty
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> Planning
+    Planning --> DataCollection
+    DataCollection --> Diagnostics
+    Diagnostics --> Modelling
+    Modelling --> SensitivityCheck
+    SensitivityCheck --> Reporting
+```
+
+```mermaid
+mindmap
+  root((Quantitative Methods))
+    Estimation
+      Effect size
+      Interval
+    Testing
+      Alpha
+      Power
+    Modelling
+      Regression
+      ANOVA
+    Diagnostics
+      Residuals
+      Influence
+```
+
+```mermaid
+pie title Analysis effort allocation
+    "Design" : 30
+    "Diagnostics" : 25
+    "Modelling" : 25
+    "Reporting" : 20
+```
+
+```mermaid
+timeline
+    title Statistical milestones
+    1908 : Student t distribution
+    1925 : Fisher methods
+    1933 : Error rate framework
+    1988 : Power analysis
+    2014 : Estimation thinking
+```
+
 ```mermaid
 graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check: standards]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
+    X[Predictor] --> Y[Outcome]
+    Z[Moderator] -.-> Y
+    C[Covariate] --> X
+    C --> Y
 ```
 
-### Diagram 4: Quality Loop
-```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Pass]
-    D --> F
-    E --> F
-```
-
-### Diagram 5: Modern Tools
-```mermaid
-graph TD
-    A[Tools] --> B[LaTeX/MathJax]
-    A --> C[Python: NumPy/SciPy]
-    A --> D[Git/GitHub]
-    A --> E[arXiv]
-    A --> F[Standards]
-```
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+每張圖都對應一個檢查動作：
+流程圖檢查次序，狀態圖檢查階段，
+心智圖檢查概念覆蓋，
+因果圖檢查變項角色是否被模型正確處理。
+
+## 3個根本分歧 / 3 Fundamental Disagreements
+
+### 分歧 1：頻率學派與貝氏推論
+
+**甲方最強論點：頻率學派主流。**
+頻率學派程序有清楚的長期錯誤率，
+在設計與模型正確時，
+p 值與信賴區間提供共同語言。
+大量既有文獻以此表達，
+全面轉換有培訓與可比性成本。
+
+**乙方最強論點：貝氏倡議者。**
+Wagenmakers (2007) 指出，
+研究者常想知道假設在數據後有多可信，
+而不是數據在零假設下有多極端。
+貝氏方法可納入先驗知識，
+直接給參數後驗分佈，
+亦較自然處理複雜階層模型與序貫設計。
+
+**裁決 / Adjudication：**
+兩者不是真理與錯誤之爭，
+而是問題與假設之爭。
+貝氏結論必須報告先驗敏感度，
+頻率結論必須報告設計與多重檢驗背景。
+無論哪派，效應估計與不確定性都不可省略。
+
+### 分歧 2：預先註冊與開放數據應多嚴格？
+
+**甲方最強論點：嚴格改革派。**
+Simmons et al. (2011) 顯示研究者自由度
+可大幅膨脹假陽性。
+若主要結果與模型可在看數據後更改，
+顯著性便失去校準意義。
+開放數據與程式碼令分析可被核查。
+
+**乙方最強論點：探索自由派。**
+數據常揭示未預料的模式，
+過早鎖死分析可能錯過重要發現。
+Tukey (1977) 的探索性數據分析傳統提醒，
+圖形探索與假設生成是科學的一部分，
+不應被確認性規範窒息。
+
+**裁決 / Adjudication：**
+最佳制度是分開標籤而非禁止探索。
+確認性主張預先註冊，
+探索發現誠實標明並以新數據確認。
+開放材料是兩者共同底線，
+因為沒有可核查性，標籤也無從驗證。
+
+### 分歧 3：零假設顯著性檢驗的去留
+
+**甲方最強論點：保留但改善。**
+檢驗提供錯誤控制與決策規則，
+配合效應量、區間與檢定力時仍有用。
+問題主要來自誤讀與二元化，
+不是錯誤控制邏輯本身。
+
+**乙方最強論點：降級或取代。**
+精確零效應在心理學通常不現實，
+只問是否拒絕零，忽略大小與理論意義。
+Cumming (2014) 主張以估計為中心，
+模型比較與貝氏證據亦更貼近連續證據。
+
+**裁決 / Adjudication：**
+把顯著性檢驗由主角降為配角。
+報告順序應是研究問題、效應估計、區間、
+實際意義、模型診斷，最後才是 p 值。
+若決策必須二元化，要預先說明錯誤成本，
+而不是迷信零點零五界線。
+
+## 10條深度理解問題 / 10 Deep Understanding Questions
+
+1. 研究報 t(48) 等於二點三一，p 等於零點零二五，d 等於零點一八，為何專家只感輕微興趣？
+2. 多元迴歸中某係數顯著，審稿人問多重共線性，應如何診斷與回應？
+3. 新訓練能否減低工程師倦怠，第一類與第二類錯誤哪個代價較高？
+4. 「p 等於零點零六，差一點顯著，樣本大些便會顯著」錯在哪裡？
+5. 三個時間點重複測量，為何不能做三次配對 t 檢驗而不校正？
+6. 二乘二變異數分析中，交互作用何時比主效應更重要？
+7. 百分之九十五信賴區間的正確與常見錯誤解讀是甚麼？
+8. 預期 d 為零點五並按此招募，結果 d 為零點二五，有何含義？
+9. 未能拒絕零假設為何不等於零假設為真，寫作應如何改？
+10. 壓力與表現呈倒 U 形，線性迴歸斜率不顯著，問題出在哪裡？
+
+## 5個 Deep Dive / Five Deep Dives
+
+### Deep Dive 1：抽樣分佈與標準誤
+
+統計推論的核心不是樣本本身，
+而是若重複抽樣，估計會波動多少。
+標準差描述個人分數的分散，
+標準誤描述平均數估計的波動。
+混淆兩者會把個人差異誤當估計精確度。
+
+平均數標準誤隨樣本量平方根下降。
+樣本由二十五增至一百，標準誤約減半；
+再增至四百，才再減半。
+這解釋為何追求極窄區間成本急升，
+也說明設計階段要先定所需精確度。
+
+中文要點：樣本大不自動代表樣本有代表性。
+一萬名自願網上參加者可以估計得很精確，
+但精確地估計錯誤母群。
+
+### Deep Dive 2：迴歸係數的條件解讀
+
+多元迴歸係數是「其他模型變項固定時」的關係，
+不是現實中把其他因素真的凍結。
+加入或移除共變項會改變係數，
+因為問題本身改變了。
+調整混淆變項、媒介變項與碰撞變項的後果完全不同，
+不能只看係數是否顯著決定保留。
+
+Aiken & West (1991) 強調交互作用解讀要看簡單斜率，
+並對連續預測變項作有意義的中心化。
+中心化不改變模型擬合，
+但令截距與主效應在參照點上可解讀。
+
+報告迴歸時要給非標準化係數與單位，
+標準化係數作補充，
+並交代共線性、殘差與影響點診斷。
+
+### Deep Dive 3：變異數分析是迴歸的特例
+
+變異數分析比較組平均，
+迴歸估計預測變項與結果的關係，
+兩者在線性模型框架下相通。
+組別可用虛擬變項編碼，
+交互作用是乘積項，
+主效應解讀取決於編碼與參照水平。
+
+理解這一點可避免把方法當菜單背誦。
+不平衡設計、連續共變項、重複測量，
+都可在同一線性或混合模型語言中處理。
+關鍵是寫清模型方程，
+而不是只寫軟件菜單名稱。
+
+事後比較要控制錯誤率，
+並優先報告預先計劃的對比。
+所有兩兩比較都做又只報顯著者，
+等於隱藏多重檢驗。
+
+### Deep Dive 4：重複測量與多層次結構
+
+同一參加者多次測量、學生嵌套在班級、
+病人嵌套在治療師之下，
+觀察之間不再獨立。
+忽略群聚會低估標準誤。
+Gelman & Hill (2007) 系統闡述多層次模型，
+讓截距與斜率可隨群組變化，
+並以部分匯聚平衡群組資訊。
+
+組內相關係數表示總變異中
+有多少來自群組層次。
+若班級差異大，有效樣本量遠小於學生人數，
+招募更多班級通常比在同班加人更有效。
+
+選擇重複測量變異數分析、混合模型或增長曲線，
+要看時間是否等距、缺失如何處理、
+以及研究問題問平均差還是個人軌跡。
+
+### Deep Dive 5：多重比較與錯誤發現率
+
+檢驗愈多，至少一次假陽性的機會愈高。
+Bonferroni 校正把 alpha 除以檢驗數，
+控制族系錯誤率，但可能過於保守。
+Benjamini & Hochberg (1995) 的程序
+控制錯誤發現率，
+即被宣稱發現中假發現的期望比例，
+適合大量探索檢驗。
+
+校正方法要與主張相配。
+若任何一個假陽性都會導致昂貴政策，
+應嚴格控制族系錯誤；
+若是篩選候選效應供後續確認，
+錯誤發現率較合理。
+最重要是預先定義檢驗族，
+不能事後把不顯著檢驗排除在族外。
+
+## 詳解 / Solutions
+
+### 1. 顯著但效應小的 t 檢驗
+
+t(48) 表示自由度四十八，
+在獨立兩組設計下總人數約五十。
+p 等於零點零二五只表示數據與零效應模型
+有一定不相容，不表示效應重要。
+d 等於零點一八屬小效應，
+兩組分佈大量重疊。
+
+逐步檢查：先看原始平均差與量尺意義，
+再看信賴區間是否包含有實際價值的效應，
+再看設計是否隨機、測量是否有效、
+是否有多重檢驗與選擇性報告。
+若區間由零點零一至零點三五，
+結論是效應可能存在但大小未定，
+而且即使取上限也未必值得介入成本。
+
+令結果更可信的資訊包括預先註冊、
+獨立複製、精確區間與理論預測的大小。
+令其更不可信的包括事後挑選結果、
+多個未校正檢驗與測量效度薄弱。
+
+### 2. 多重共線性診斷
+
+多重共線性令預測變項共享資訊，
+係數的獨特貢獻難以分離，
+標準誤膨脹，係數可大幅波動甚至變號。
+它主要傷害係數解讀與穩定性，
+對整體預測的傷害通常較小，
+所以「顯著但預測幾乎無增益」可以同時發生：
+變項可能借用了與其他變項共享的變異，
+或在特定樣本中偶然取得獨特顯著性。
+
+逐步診斷：看預測變項相關矩陣，
+計算每個變項的 VIF，
+檢查加入或移除變項時係數變化，
+再看交叉驗證預測增益。
+例子：某變項被其他變項解釋的 R 平方為零點八，
+VIF 等於五，標準誤約膨脹二點二四倍。
+
+回應審稿人時報告 VIF、容忍度、
+係數穩定性與理論上保留變項的理由。
+不要機械刪除相關變項，
+因為刪除可能引入遺漏變項偏差。
+
+### 3. 兩類錯誤與成本
+
+第一類錯誤是訓練其實無效，
+卻宣稱有效並全面推行，
+代價包括金錢、時間與員工信任。
+第二類錯誤是訓練其實有效，
+卻因證據不足而放棄，
+代價是倦怠持續、流失與健康損害。
+
+哪個較貴取決於情境。
+若訓練便宜、低風險且倦怠嚴重，
+第二類錯誤可能更貴，
+可接受較高 alpha 或更重視檢定力。
+若訓練昂貴且會取代有效措施，
+第一類錯誤更貴，應要求更強證據。
+
+逐步決策：先定最小值得效應，
+再評估兩類錯誤成本，
+然後選 alpha、檢定力與樣本量。
+零點零五與零點八是慣例，不是自然定律。
+
+### 4. 差一點顯著的謬誤
+
+p 等於零點零六與零點零四證據強度相近，
+把零點零五當懸崖是二元化錯誤。
+「樣本大些便顯著」亦不成立，
+因為新數據的效應估計可能變小或反向；
+即使效應不變，顯著也不等於重要。
+
+逐步改寫：報告效應估計與區間，
+例如 d 等於零點三，區間負零點零一至零點六一，
+結論是數據容許零至中等效應，證據未定。
+下一步是按最小有意義效應設計更高檢定力研究，
+而不是把現結果稱為趨勢並當作支持。
+
+還要注意可選停止收集會破壞 p 值校準。
+看到 p 接近界線便加人，
+必須用序貫設計方法預先規劃。
+
+### 5. 三個時間點的重複測量
+
+三次配對 t 檢驗若各用 alpha 零點零五，
+至少一次假陽性機率在獨立近似下
+約一減零點九五三次方，即零點一四三。
+而且三次檢驗忽略整體軌跡與相關結構，
+效率與解讀都較差。
+
+方法一是重複測量變異數分析，
+檢驗時間整體效應，再作校正後計劃對比；
+它假設球形性或需作校正，
+缺失數據處理亦較僵硬。
+方法二是線性混合模型，
+把參加者隨機截距或斜率納入，
+可處理不等距時間與部分缺失，
+但要正確指定隨機效應與殘差結構。
+
+逐步選擇：先畫個人軌跡圖，
+再定主要問題是整體變化、線性趨勢還是某時點對比，
+最後選模型並報告效應與區間。
+
+### 6. 交互作用比主效應重要
+
+例子：新教學法對初學者提升十分，
+對進階者降低八分；
+傳統法對兩組都約五十分。
+平均而言新法主效應接近零，
+能力主效應亦可能接近零，
+但交互作用巨大，
+政策含義是只應給初學者使用。
+
+逐步計算：初學者簡單效應為正十，
+進階者簡單效應為負八，
+交互作用對比是十減負八，即十八分。
+只報主效應會誤導讀者以為教學法無效，
+掩蓋受益與受害群組。
+
+報告二乘二設計要給四格平均、標準差與人數，
+畫交互作用圖，
+再報簡單效應與區間，
+不能只報變異數分析表。
+
+### 7. 信賴區間的正確解讀
+
+正確頻率解讀是程序性的：
+若用同一方法重複抽樣與建構區間很多次，
+約百分之九十五的區間會包含固定真參數。
+眼前這一個區間要麼包含真值，要麼不包含，
+在頻率框架下不能說真值有百分之九十五機率落在其中。
+
+常見錯誤是把區間當後驗機率，
+或說「效應有百分之九十五機會在此範圍」。
+貝氏可信區間才在先驗與模型下作機率陳述。
+
+實務解讀可說：
+區間內的參數值與數據及模型較相容，
+區間外的值較不相容。
+區間寬度直接顯示精確度，
+比只看是否包含零更有資訊。
+
+### 8. 預期效應與觀察效應不一致
+
+按 d 等於零點五、alpha 零點零五、檢定力零點八，
+獨立兩組約需每組六十四人。
+逐步驗算：z 總和約二點八，平方七點八四，
+二乘七點八四除零點二五約六十二點七，
+t 修正後約六十四。
+
+若真效應其實是零點二五，
+同樣檢定力所需人數約按效應平方反比上升：
+零點五除零點二五等於二，平方為四，
+即約每組二百五十六人。
+原研究對零點二五的檢定力會明顯不足，
+不顯著不能證明效應不存在。
+
+科學含義是理論或先前文獻高估效應，
+或操作化、母群與情境令效應縮小。
+應報告區間，更新後續研究樣本量，
+並把結果納入統合分析，而不是事後改稱探索成功。
+
+### 9. 未能拒絕不等於證明零效應
+
+未能拒絕可能因真效應為零，
+也可能因樣本太小、測量太噪或設計失敗。
+p 大於零點零五不是零假設為真的機率，
+更不是效應不存在的證書。
+
+寫作應避免「證明沒有效應」與「接受零假設」。
+改寫為「未偵測到統計上顯著的差異，
+效應估計為某值，區間由某值至某值」。
+若區間很窄並排除有意義效應，
+可說數據支持效應小於預定界限；
+若要正式宣稱等效，使用等效檢驗。
+
+逐步判斷：先看區間寬度，
+再看它是否排除最小有意義效應，
+最後決定結論是證據不足還是支持可忽略效應。
+
+### 10. 倒 U 形與線性模型錯配
+
+壓力太低時動力不足，
+中等壓力時表現最佳，
+壓力太高時焦慮損害表現，
+關係是倒 U 形。
+線性迴歸只估計平均直線斜率，
+上升段與下降段可互相抵消，
+斜率接近零且不顯著，
+但這不表示壓力與表現無關。
+
+逐步建模：先畫散佈圖與平滑曲線，
+再加入壓力平方項，
+檢驗二次係數與整體擬合改善，
+計算頂點位置並檢查它是否在觀察範圍內。
+例子：線性係數二、二次係數負零點一，
+頂點為十；若壓力範圍是零至二十，
+解讀合理；若頂點在範圍外，
+不能宣稱觀察到倒 U。
+
+亦可考慮分段模型或樣條，
+但要預先說明理論形狀，
+避免事後追逐噪音彎曲。
+
+## 一頁總結 / One-Page Summary
+
+量化方法的核心是估計加不確定性。
+先定義要估計的量，
+再選與設計相符的模型，
+檢查假設與診斷，
+報告效應大小、區間與實際意義，
+最後才討論顯著性。
+
+記住五個對照：
+標準差不等於標準誤，
+顯著不等於重要，
+不顯著不等於沒有效應，
+相關與迴歸係數不等於因果，
+模型擬合好不等於理論正確。
+
+設計階段決定上限：
+最小有意義效應、檢定力、樣本結構、
+主要結果與多重比較規則應預先定明。
+分析階段的技巧不能挽救
+測量無效、樣本偏差或模型與問題錯配。
+
+## 延伸閱讀 / Further Reading
+
+- Fisher (1925), Statistical Methods for Research Workers.
+- Neyman & Pearson (1933), On the problem of the most efficient tests of statistical hypotheses.
+- Cohen (1988), Statistical Power Analysis for the Behavioral Sciences.
+- Tukey (1977), Exploratory Data Analysis.
+- Aiken & West (1991), Multiple Regression: Testing and Interpreting Interactions.
+- Benjamini & Hochberg (1995), Controlling the false discovery rate.
+- Gelman & Hill (2007), Data Analysis Using Regression and Multilevel/Hierarchical Models.
+- Wagenmakers (2007), A practical solution to the pervasive problems of p values.
+- Simmons et al. (2011), False-positive psychology.
+- Cumming (2014), The New Statistics: Why and How.
