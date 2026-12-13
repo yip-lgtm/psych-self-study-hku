@@ -1,448 +1,509 @@
-# PSYC2113 — Introduction to Brain Imaging
+# PSYC2113 — Introduction to Brain Imaging 腦成像導論
 
-/** HKU | BPSych | 6 credits | Prereq: PSYC1001 & PSYC1004 | Instructor: Dr. SH Cheung */
+> HKU BPSych，6 學分，先修 PSYC1001 與 PSYC1004，授課 Dr. S. H. Cheung。本科訓練讀者判斷一幅腦圖到底證明了甚麼、沒有證明甚麼。
 
----
+## 課程導讀
 
-## 問題 1：5 個核心心智模型
+腦成像的誘惑在於圖片看似直接：哪裡亮起，哪裡就是思想所在。事實上每種技術量度的都是代理訊號，血氧、電位、磁場或水分子擴散，距離神經計算都有數步推論。本科的核心技能是追蹤這條推論鏈，指出每一步的假設與誤差，於是既能欣賞技術的力量，也不被彩色圖片催眠。
 
-### 1. The BOLD Signal — 血氧水平依賴信號
-**學者**: Seiji Ogawa (1990, Bell Labs), Kwong et al. (1992), Bandettini et al. (1992)
+第二條主線是權衡。功能磁振造影空間解像度佳而時間遲緩，腦電圖時間精確而空間模糊，擴散成像描繪白質方向卻不能證明解剖連接。沒有最佳技術，只有對問題最合適的技術；多模態結合的價值正在於讓不同誤差互相制衡。
 
-**研究**: Ogawa discovered that deoxygenated hemoglobin (dHb) acts as an endogenous contrast agent. When neurons fire (increasing metabolic demand), cerebral blood flow increases disproportionately (↑CBF > ↑CMRO2), leading to local accumulation of oxygenated hemoglobin → reduced BOLD contrast on T2*-weighted images.
+本教材的閱讀方法不是背誦名詞，而是追蹤三件事：第一，某個主張用甚麼機制解釋現象；第二，證據來自甚麼設計、效應有多大、能否複製；第三，結論的邊界在哪裡，甚麼情況下會失效。心理學與神經科學的許多爭議，表面上是理論之爭，實際上是測量層次之爭：基因、迴路、認知、行為與社會情境各自提供一部分真實圖像，任何單一層次都不足以壟斷解釋。讀者應把每個模型都當作可檢驗的地圖，而不是標籤；地圖有用，正因為它簡化，但簡化同時必然遺漏細節。
 
-**核心數字**:
-- BOLD signal change: ~1-5% at 3T, ~2-10% at 7T
-- Hemodynamic response function (HRF) peaks ~4-6 seconds post-stimulus
-- Delay to peak varies by brain region (visual: ~4s; motor: ~5s; PFC: ~6s)
-- Spatial resolution: ~2-3mm voxel at 3T; temporal resolution: ~1-2 seconds
-- The "vascular steal" effect: lesions can paradoxically INCREASE BOLD signal
+學習時建議先讀核心心智模型，建立骨架；再讀根本分歧，理解為何專家仍未達成共識；最後用深度問題自我測試，能否在不看詳解的情況下，說出機制、證據與反例。考試與研究設計同樣重視這種能力：給定一個新情境，能否預測結果、指出混淆變項，並提出可行的驗證方法。
 
-**機制**: Neuronal activity → astrocyte Ca²⁺ → vasodilation (NO, prostaglandins) → increased CBF → BOLD fMRI signal increase. Neurovascular coupling is imperfect — vascular pathology can confound interpretation.
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
----
-
-### 2. fMRI Experimental Design — fMRI實驗設計
-**學者**: Karl Friston (UCL), Rik Henson (MRC CBU), Linda Buck (Nobel 2004)
-
-**研究**: Block designs (simple, high power) vs. event-related designs (temporal resolution, trial-by-trial variability) vs. mixed designs. General Linear Model (GLM) is the workhorse analysis: Y = βX + ε, where Y = observed signal, β = effect size, X = design matrix, ε = error.
-
-**核心數字**:
-- Signal-to-noise ratio (SNR): ~100:1 for typical fMRI voxels
-- Typical scan session: 10-20 minutes before head movement becomes problematic
-- Multiple comparison problem: with ~50,000 voxels, p<0.05 by chance → ~2,500 false positives. Family-wise error (FWE) correction requires p<0.000001 or FDR q<0.05
-- Effect sizes in fMRI: Cohen's d = 0.3-1.0 for typical cognitive tasks
-- Minimum sample size for reliable individual differences: n≥20 (Poldrack & Mumford)
-
-**問題**: Reverse inference fallacy — "if region X is active, the participant is doing Y." Region X may be active in many different tasks.
-
----
-
-### 3. Structural MRI — 結構磁共振成像
-**學者**: Jernigan, Dale, Giedd
-
-**研究**: Voxel-based morphometry (VMB), cortical thickness measurements, surface-based morphometry (FreeSurfer). Longitudinal designs track developmental change: hippocampal atrophy in PTSD (1-2% per year), cortical thinning in schizophrenia (1% per year), enlarged ventricles in neurodegenerative disease.
-
-**核心數字**:
-- T1-weighted images: voxel size ~1mm³
-- Gray matter density differences in schizophrenia: Cohen's d = 0.5-0.8
-- DTI fractional anisotropy: normal aging decreases ~0.5% per year after age 30
-- Cortical surface area peaks ~age 11-12; cortical thickness peaks ~age 7-9
-
----
-
-### 4. EEG/MEG — 腦電圖與腦磁圖
-**學者**: Hans Berger (1930, first human EEG), David Cohen (MEG discovery 1968)
-
-**研究**: EEG directly measures postsynaptic potentials (dendritic currents) at millisecond resolution — far superior temporal resolution to fMRI. Event-related potentials (ERPs): P300, N400, mismatch negativity (MMN). MEG directly measures intracellular currents with superior spatial resolution (~2-3mm) to EEG.
-
-**核心數字**:
-- EEG temporal resolution: ~1ms
-- EEG spatial resolution: ~2-3cm (blurred by volume conduction)
-- MEG temporal resolution: ~1ms; spatial: ~2-3mm
-- ERP latency P300: ~300ms post-stimulus (correlates with attention allocation)
-- N400: ~400ms post-semantic violation (semantic processing)
-
-**互補性**: EEG/MEG → millisecond temporal dynamics; fMRI → second-scale hemodynamic response. Combined EEG-fMRI = best of both worlds (though technically challenging).
-
----
-
-### 5. Diffusion Imaging — 擴散磁共振成像
-**學者**: Derek Le Bihan (1985, concept), Peter Basser (1994, DTI model)
-
-**研究**: DTI measures water diffusion anisotropy — in white matter, water diffuses faster along axons (parallel) than perpendicular to them. Fractional anisotropy (FA) reflects axonal density, myelination, and coherence. Diffusion tensor model is oversimplified — newer models (NODDI, HARDI) model crossing fibers.
-
-**核心數字**:
-- FA normal range: 0.3-0.8 (higher = more directional)
-- FA decreases in: demyelination (-20-30%), Wallerian degeneration (-15-25%), axonal loss (-10-20%)
-- FA increases in: development (childhood to adulthood), some learning
-- Typical diffusion sequence: b=1000 s/mm², ~60 directions
-- Tractography: streamlines are mathematical constructs, NOT anatomical reality
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧
-
-### A. Cognitive Neuroscience vs. Clinical Translation — 認知神經科學 vs. 臨床轉化
-**立場 A (認知神經科學)**: fMRI provides fundamental insights into brain-cognition relationships. Localization of function is the primary goal. Reverse inference is a useful heuristic.
-
-**立場 B (懷疑論)**: fMRI is too noisy, too variable, too indirect (BOLD → neural activity is not 1:1). Most "findings" do not replicate (Eklund et al., 2016: ~50% of fMRI cluster-level inferences are wrong at p<0.05). Clinical translation is premature.
-
-> Eklund, Nichols & Knutsson (2016): "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates." PNAS.
-
-**調和**: Neuroimaging should be theory-driven, adequately powered (n≥30), preregistered, with ROI-based analyses rather than whole-brain.
-
----
-
-### B. Univariate vs. Multivariate Patterns — 單變量 vs. 多變量模式
-**立場 A (單變量)**: Average activity in specific brain regions explains cognitive processes. Mass univariate analysis (one voxel/region at a time) is sufficient.
-
-**立場 B (多變量/機器學習)**: Distributed patterns across many voxels contain more information than any single region. MVPA (multivariate pattern analysis), RSA (representational similarity analysis), and pattern classifiers (SVM, RSA) reveal information not available in univariate maps.
-
-> "The brain does not have pixels; it has patterns." — Kriegeskorte & Kievit (2013)
-
----
-
-### C. Localization vs. Network View — 功能定位 vs. 網絡視角
-**立場 A (模塊化)**: Specific brain regions subserve specific functions. Lesion studies + fMRI converge on modular organization (Fusiform Face Area, Broca's area, etc.)
-
-**立場 B (連接組學)**: Cognitive functions emerge from dynamic interactions between distributed networks. The connectome (White et al., 1986) — patterns of structural and functional connectivity — determines function, not localization.
-
-> "Everything is everywhere in the brain." — Karl Friston's parcellation challenge
-
----
-
-## 問題 3：10 個深度問題
-
-1. **If the hemodynamic response function varies across brain regions and individuals, how does this affect the reliability of fMRI findings?**
-2. **Why does the BOLD signal have a 1-2 second delay from neural activity, and what does this limit us from studying?**
-3. **What explains the high false positive rates in fMRI cluster inference reported by Eklund et al. (2016), and how have methods improved?**
-4. **How do we reconcile the excellent temporal resolution of EEG with the poor spatial resolution, and what are the solutions?**
-5. **If DTI tractography produces "mathematical streamlines" rather than anatomical reality, what are the implications for clinical applications?**
-6. **How does the concept of "reverse inference" create logical problems for interpreting fMRI activation patterns?**
-7. **What is the relationship between functional activation (fMRI) and structural connectivity (DTI) in predicting behavior?**
-8. **How does test-retest reliability of fMRI (ICC = 0.3-0.6) affect its use as a biomarker?**
-9. **What are the specific absorption rate (SAR) safety concerns for high-field MRI (7T, 11.7T)?**
-10. **How does the open science movement (OSF, preregistration) address the replication crisis in neuroimaging?**
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. fMRI Physics and Signal — 1.1 磁共振成像物理學
-
-MRI physics: hydrogen nuclei (protons) align with main magnetic field (B0). Radiofrequency (RF) pulse tips protons into transverse plane. When RF is turned off, protons relax back to equilibrium, emitting signal detected by receiver coils. T1 relaxation (spin-lattice): protons give energy to surrounding lattice. T2 relaxation (spin-spin): protons interact with each other, dephasing. T2* includes inhomogeneity effects (including BOLD signal).
-
-### 1.2 BOLD Contrast Mechanism
-
-BOLD = Blood Oxygen Level Dependent contrast. Oxyhemoglobin is diamagnetic (like tissue); deoxyhemoglobin is paramagnetic (distorts magnetic field). Increased neuronal activity → increased oxygen consumption → compensatory ↑CBF (2-3x metabolic demand) → washout of dHb → increased T2* signal. The coupling between neural activity and hemodynamic response is mediated by astrocytes via nitric oxide and prostaglandins.
-
-### 1.3 前額葉皮層fMRI的特殊挑戰
-
-PFC challenges: (1) larger HRF latency variation (~5-7 seconds); (2) higher susceptibility artifacts (air-tissue interfaces in sinuses); (3) more variable inter-subject anatomy; (4) stronger aging effects. Solution: longer trials, region-of-interest analyses, higher spatial resolution at 7T.
-
-### 1.4 Statistical Analysis: GLM
-
-General Linear Model: Y = Xβ + ε. The design matrix X models expected hemodynamic response for each condition. β parameters are estimated using ordinary least squares. Statistical maps (β maps) are thresholded using random field theory or permutation tests. Key confound: head motion (even 0.5mm can create artifacts). ICA (Independent Component Analysis) can separate signal from artifact.
-
-### 1.5 Multiple Comparisons Correction
-
-With ~50,000 voxels, chance alone produces thousands of voxels at p<0.05. Solutions: (1) Bonferroni: too conservative for neuroimaging; (2) Random Field Theory: accounts for spatial smoothness; (3) FDR (Benjamini-Hochberg): controls proportion of false positives among rejections; (4) AlphaSim (Monte Carlo simulation); (5) Threshold-free cluster enhancement (TFCE): more sensitive to spatially distributed effects.
-
----
-
-## 2. EEG — 2.1 Event-Related Potentials (ERPs)
-
-ERPs: averaging EEG time-locked to stimulus onset reveals components reflecting specific cognitive processes. Key components: N100 (sensory processing), P200 (attention), N200 (conflict monitoring), P300 (attention/working memory update), N400 (semantic integration), P600 (syntactic processing). Each component has specific generators (brain regions) and peaks (timing), providing millisecond-resolution markers of cognitive processes.
-
-### 2.2 Frequency Bands and Oscillations
-
-EEG oscillations: Delta (1-4 Hz): deep sleep; Theta (4-8 Hz): memory consolidation, meditation; Alpha (8-13 Hz): idling, relaxation, sensory inhibition; Beta (13-30 Hz): active thinking, motor planning; Gamma (30-100 Hz): feature binding, consciousness. Phase-amplitude coupling (PAC): low-frequency phase modulates high-frequency amplitude, linking theta phase to gamma amplitude during memory encoding.
-
-### 2.3 EEG的空間分辨率問題
-
-Volume conduction: currents spread through the skull and scalp, blurring spatial signal. Inverse problem: from scalp EEG potentials, we must estimate brain sources — this is mathematically underdetermined (many possible source configurations produce identical scalp potentials). Solutions: dipole modeling, beamforming (LCMV), minimum norm estimation, Bayesian methods.
-
-### 2.4 認知負荷的神經標誌
-
-EEG markers of cognitive load: (1) frontal midline theta (4-8 Hz) increases with working memory load; (2) alpha suppression (8-13 Hz) reflects disengaged attention; (3) gamma synchronization (30-100 Hz) reflects feature binding. P300 amplitude decreases with increasing working memory load (resource allocation model).
-
-### 2.5 臨床EEG
-
-Clinical EEG applications: (1) epilepsy: seizure detection, focus localization; (2) sleep disorders: sleep staging; (3) coma: brain death confirmation; (4) ADHD: increased theta/beta ratio (theta/beta ratio = 4.4 ± 1.4 in ADHD vs. 2.1 ± 0.5 in controls); (5) TBI: reduced alpha variability predicts poor outcome.
-
----
-
-## 3. Diffusion Imaging — 3.1 DTI模型的局限性
-
-DTI (Diffusion Tensor Imaging) assumes Gaussian diffusion, but in white matter, water follows complex non-Gaussian paths (crossing fibers, bending fibers). The tensor model produces only one principal direction per voxel — inadequate for voxels containing crossing fibers (up to 60-90% of white matter voxels). Q-ball imaging, HARDI (High Angular Resolution Diffusion Imaging), and NODDI (Neurite Orientation Dispersion and Density Imaging) address this limitation.
-
-### 3.2 白質追蹤與追蹤術的局限性
-
-Tractography: mathematical integration of principal diffusion directions to reconstruct white matter pathways. Limitations: (1) streamlines are NOT anatomical fibers — they are mathematical constructs; (2) current algorithms produce ~30-50% false positive and false negative connections; (3) spatial resolution (2mm³ voxels) cannot resolve individual axons; (4) deterministic tractography underestimates connectivity; probabilistic tractography provides confidence intervals but is not probability of anatomical connection.
-
-### 3.3 白質發育與老化
-
-White matter development: myelination proceeds from central to peripheral, posterior to anterior, sensory to motor to association areas. DTI shows: FA increases from childhood to adulthood; RD (radial diffusivity) decreases (reflecting myelination); AD (axial diffusivity) remains relatively stable. Aging: FA decreases ~0.5% per year after age 30; myelin breaks down (increased RD); Wallerian degeneration in prefrontal tracts.
-
-### 3.4 臨床擴散成像
-
-Clinical applications: (1) stroke: reduced ADC (apparent diffusion coefficient) within minutes of ischemia; (2) multiple sclerosis: T2 hyperintensities + reduced FA in lesions; (3) traumatic brain injury: DAI (diffuse axonal injury) → reduced FA in corpus callosum and corona radiata; (4) psychiatric: reduced FA in frontal white matter in schizophrenia; (5) surgical planning: tractography of motor pathways.
-
-### 3.5 結構連接組學
-
-Structural connectomics: whole-brain white matter tractography → connectivity matrix → graph theory analysis. Key metrics: degree (number of connections), betweenness centrality (importance for network communication), clustering coefficient (local efficiency), modularity (community structure). Small-world networks: high clustering + short path length (efficient information processing). Hub regions: high degree + high betweenness (critical for integration).
-
----
-
-## 4. Network Neuroscience — 4.1 靜息態功能連接
-
-Resting-state fMRI: blood oxygen fluctuations at rest (no task) show coherent patterns — "intrinsic connectivity networks" (ICNs). Default Mode Network (DMN): medial PFC, PCC, angular gyrus — active during mind-wandering, social cognition, episodic memory. Task-positive networks: fronto-parietal control network — active during externally directed tasks. Negative correlation between DMN and task networks suggests competitive interaction.
-
-### 4.2 圖論分析
-
-Graph theory in network neuroscience: brain network = graph (nodes = brain regions, edges = structural/functional connections). Small-world organization: high clustering + short path length → efficient information processing with minimal wiring cost. Hub nodes (high degree, high betweenness centrality): PCC, mPFC, precuneus, angular gyrus, pulvinar — form the "structural core" (Hagmann et al., 2008).
-
-### 4.3 功能連接的動態性
-
-Static functional connectivity (average over scan session) misses important dynamics. Dynamic functional connectivity: sliding window analysis reveals reconfiguration of networks over seconds. States: some subjects show more "variable" states; greater dynamic variability is associated with creativity and flexible behavior; reduced variability is associated with ADHD, schizophrenia, aging.
-
-### 4.4 任務-誘發與任務-陰性激活
-
-Task-evoked activations: increases in BOLD signal during task performance (regions recruited for task). Task-negative activations: decreases below baseline during task performance (regions suppressed during external focus). Default mode interference hypothesis: difficulty suppressing DMN predicts worse task performance. Practice leads to reduced DMN suppression and increased efficiency.
-
-### 4.5 發育中的連接組
-
-Developmental connectomics: from childhood to adulthood, functional networks show "segregation → integration" shift. Young children: highly modular, localized networks; adults: distributed integration, long-range connections. Pruning: elimination of weak/surplus connections; myelination: speed up of remaining connections. This is consistent with the "developmental mismatch" model of adolescent cognition.
-
----
-
-## 5. Advanced Methods and Open Science — 5.1 多模態成像
-
-Multimodal integration: (1) EEG-fMRI: EEG provides millisecond temporal resolution, fMRI provides centimeter spatial resolution; combination allows tracking of neural dynamics with high spatial precision; (2) MEG-fMRI: MEG's superior spatial resolution complements fMRI's whole-brain coverage; (3) PET-MRI: simultaneous measurement of molecular (dopamine synthesis, receptor binding) and structural/functional information; (4) NIRS-fMRI: portable near-infrared spectroscopy combined with fMRI.
-
-### 5.2 超高場磁共振 (7T, 11.7T)
-
-High-field MRI advantages: (1) higher SNR (7T ~2.5x 3T); (2) greater BOLD sensitivity; (3) better spectroscopic resolution; (4) submillimeter resolution possible. Challenges: (1) SAR (Specific Absorption Rate) increases quadratically with field strength; (2) B0 inhomogeneity worsens; (3) RF coil design more complex; (4) safety concerns for implants.
-
-### 5.3 神經影像的開放科學
-
-Open science in neuroimaging: (1) OSF (Open Science Framework): pre-registration of hypotheses, data sharing; (2) Brain Imaging Data Structure (BIDS): standardized format for neuroimaging data; (3) NeuroVault: repository for unthresholded statistical maps; (4) COINSTAC: decentralized analysis for multi-site studies; (5) ABCD data release: adolescent brain cognitive development dataset (n>10,000). Benefits: increased transparency, reproducibility, secondary analysis.
-
-### 5.4 神經影像的偽影與質量控制
-
-Common artifacts: (1) head motion (can mimic or obscure true activation); (2) physiological noise (cardiac, respiratory); (3) gradient artifacts in EEG-fMRI; (4) susceptibility artifacts near air-tissue interfaces; (5) signal dropout in orbitofrontal and temporal poles. Quality control: manual inspection, automated QA pipelines (MRIQC), framewise displacement for fMRI, channel rejection for EEG.
-
-### 5.5 解碼神經科學
-
-Brain decoding: using machine learning to predict mental states from brain activity. Multivariate pattern analysis (MVPA): (1) searchlight analysis (classify at each voxel neighborhood); (2) whole-brain patterns; (3) ROI-based. Representational similarity analysis (RSA): compare brain patterns to model similarity matrices. Deep learning on fMRI: convolutional neural networks can decode mental states from fMRI with ~70-80% accuracy for many contrasts, but overfitting is a major concern with small samples.
-
----
-
-## 深度自測問題詳解
-
-**Q1: BOLD信號延遲1-2秒對研究有什麼影響？**
-This limits fMRI to studying processes on timescales >2-3 seconds. Rapid cognitive events (<1s) like conscious perception, decision-making stages, and language processing can only be studied with EEG/MEG or event-related optical signals (NIRS). For fMRI, designs must account for HRF variability — visual cortex HRF peaks at ~4-5s, PFC at ~6-7s.
-
-**Q2: 為什麼Eklund等人發現50%的fMRI結果是假陽性？**
-The original SPM/FSL/AFNI cluster-wise inference algorithms used incorrect assumptions about smoothness (infinite smoothness required for RFT). More specifically: non-stationary smoothness in real fMRI data → actual number of independent resolution elements is higher → cluster p-values are underestimated. Solutions: non-parametric methods (permutation tests), proper smoothness estimation, TFCE.
-
-**Q3: 為什麼EEG的空間分辨率差？**
-Volume conduction — the head is a volume conductor. Currents from brain sources spread through the skull and scalp according to Poisson/Laplace equations, blurring spatial patterns. The inverse problem (from scalp potentials to brain sources) has no unique solution — infinite configurations of sources produce identical scalp potentials. This is why MEG (measuring magnetic fields, which pass through tissue unattenuated) has better spatial resolution.
-
-**Q4: 什麼是"reverse inference"謬誤？**
-"Region X was active → participant was doing Y." This is logically invalid because region X is not exclusively involved in Y — it may be involved in many processes. Example: "Broca's area was active → the participant was processing grammar." But Broca's area is also involved in music perception, tool use, and action recognition. Reverse inference can be made more valid by considering the probability of Y given X, using Bayes' theorem with prior knowledge.
-
----
-
-## 5 個 Mermaid 圖解
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E8F4FD', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#0288D1'}}}%%
-graph TB
-    subgraph "BOLD Signal Generation BOLD信號產生"
-        A["Neuronal Activity<br/>神經元放電"] --> B["↑Metabolic Demand<br/>代謝需求增加"]
-        B --> C["Astrocyte Ca²⁺<br/>Astrocyte<br/>NO + PGs<br/>血管舒張"]
-        C --> D["↑CBF > ↑CMRO₂<br/>腦血流量增加<br/>超過氧耗"]
-        D --> E["↑OxyHb / ↓DeoxyHb<br/>氧合血紅蛋白↑<br/>脫氧血紅蛋白↓"]
-        E --> F["↑T2* Signal<br/>BOLD信號增加"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#F3E5F5', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#7B1FA2'}}}%%
-graph LR
-    subgraph "EEG Frequency Bands EEG頻段"
-        A["Delta 1-4Hz<br/>深度睡眠<br/>🔴"] --> G["Slow Waves"]
-        B["Theta 4-8Hz<br/>記憶/冥想<br/>🟡"] --> G
-        C["Alpha 8-13Hz<br/>閒置/放鬆<br/>🟢"] --> G
-        D["Beta 13-30Hz<br/>主動思考<br/>🔵"] --> G
-        E["Gamma 30-100Hz<br/>特徵綁定<br/>⚪"] --> G
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E8F5E9', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#388E3C'}}}%%
-graph TB
-    subgraph "Intrinsic Connectivity Networks 內在連接網絡"
-        A["Default Mode Network<br/>DMN 默認模式網絡<br/>mPFC, PCC, Angular Gyrus<br/>Mind-wandering, Self"] --> D["Opposition<br/>抑制"]
-        B["Fronto-Parietal Network<br/>FPN 額頂網絡<br/>DLPFC, IPL<br/>Executive Control"] --> D
-        C["Salience Network<br/>SN 顯著性網絡<br/>AI, ACC, SMA<br/>Salience Detection"] --> B
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#FFF3E0', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#FF8F00'}}}%%
-graph TB
-    subgraph "DTI Limitations & Solutions DTI局限與解決方案"
-        A["DTI Model<br/>Gaussian Diffusion<br/>❌ One fiber direction"] --> B["Crossing Fibers<br/>交叉纖維問題<br/>60-90% of WM voxels"]
-        B --> C["HARDI / Q-ball<br/>Multiple Directions<br/>✅ Better modeling"]
-        B --> D["NODDI<br/>Neurite Orientation<br/>Dispersion<br/>✅axon density + orientation"]
-        A --> E["FA: simplified metric"]
-        E --> F["Clinical: useful<br/>Research: insufficient"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#FBE9E7', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#D84315'}}}%%
-graph TB
-    subgraph "fMRI Analysis Pipeline fMRI分析流程"
-        A["Raw fMRI Data<br/>原始fMRI數據"] --> B["Motion Correction<br/>頭動校正<br/>Realign to mean"]
-        B --> C["Slice Timing<br/>Slice Acquisition<br/>時間校正"]
-        C --> D["Spatial Normalization<br/>標準化到MNI模板"]
-        D --> E["Smoothing<br/>平滑 (FWHM~6-8mm)"]
-        E --> F["GLM Analysis<br/>一般線性模型<br/>Y = Xβ + ε"]
-        F --> G["Multiple Comparison<br/>Correction<br/>FWE/FDR/TFCE"]
-        G --> H["Statistical Maps<br/>統計圖"]
-    end
-```
-
----
-
-## 總結
-
-PSYC2113 **Introduction to Brain Imaging** 系統介紹了神經影像學的主要方法及其在心理學研究中的應用：
-
-1. **fMRI/BOLD** — 最廣泛使用但有時間分辨率限制
-2. **EEG/MEG** — 毫秒級時間分辨率但空間分辨率差
-3. **DTI** — 白質結構追蹤但追蹤術有局限性
-4. **網絡神經科學** — 從定位論到連接組學的範式轉變
-5. **開放科學** — 可重複性危機與質量控制的解決方案
-
-**關鍵參考文獻**:
-- Huettel, Song & McCarthy. *Functional Magnetic Resonance Imaging* (3rd ed.)
-- Luck. *An Introduction to the Event-Related Potential Technique* (2nd ed.)
-- Johansen-Berg & Behrens. *Diffusion MRI* (2nd ed.)
-- Eklund, Nichols & Knutsson (2016). Cluster failure. *PNAS*
-- Hagmann et al. (2008). Mapping the structural core. *PLoS Biology*
-- Poldrack & Mumford (1999). Independence in ROI analysis
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 中文概念 | English | 一句話定義 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 血氧水平依賴訊號 | blood-oxygen-level-dependent signal | 由含氧與脫氧血紅蛋白比例決定的磁振對比 |
+| 血流動力反應函數 | haemodynamic response function | 刺激後血氧訊號隨時間變化的形狀 |
+| 神經血管耦合 | neurovascular coupling | 神經活動引發局部血流增加的過程 |
+| 一般線性模型 | general linear model | 以設計矩陣解釋訊號變異的統計框架 |
+| 多重比較校正 | multiple comparisons correction | 控制大量檢驗下假陽性的程序 |
+| 反向推論 | reverse inference | 由腦區活化反推心理過程的邏輯跳躍 |
+| 事件相關電位 | event-related potential | 與刺激時間鎖定的平均腦電反應 |
+| 體積傳導 | volume conduction | 電流經頭皮擴散造成空間模糊 |
+| 分數各向異性 | fractional anisotropy | 水分子擴散方向性強弱的指標 |
+| 纖維追蹤 | tractography | 由擴散方向數學重建白質路徑的方法 |
+| 靜息態功能連接 | resting-state functional connectivity | 休息時腦區訊號的相關結構 |
+| 預設模式網絡 | default mode network | 內省與走神時較活躍的網絡 |
+| 多變量模式分析 | multivariate pattern analysis | 以分散模式解碼心理狀態的方法 |
+| 預先註冊 | preregistration | 收集數據前公開假設與分析計劃 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 五個核心心智模型
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+以下五個模型構成全科骨架。每個模型都按同一邏輯展開：核心主張、運作機制、關鍵證據、應用含義與常見誤解。這種平行結構方便比較，也提醒讀者：模型的價值不在於名稱動聽，而在於它能否作出有風險的預測。
 
+### 1. 血氧訊號：神經活動的血管代理
 
+**代表學者與年份**：Seiji Ogawa 等（1990）；Kenneth Kwong 等（1992）；Peter Bandettini 等（1992）
 
-## 中文總結 (Bilingual Summary)
+**核心主張**：功能磁振造影量度的不是放電，而是血流過度補償造成的脫氧血紅蛋白稀釋；訊號遲緩且受血管狀態影響。
 
-呢個 course 涵蓋咗以下核心概念：
+**運作機制**：
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+- 脫氧血紅蛋白具順磁性，干擾局部磁場；含氧血紅蛋白近似組織。
+- 神經活動經星形膠質細胞鈣訊號、一氧化氮與前列腺素引發血管舒張。
+- 腦血流增幅大於氧消耗增幅，脫氧血紅蛋白被沖走，訊號上升。
+- 血流動力反應在刺激後約四至六秒達峰，腦區與個體差異明顯。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+**關鍵證據與數字**：
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+- 三特斯拉下訊號改變約百分之一至五，七特斯拉約百分之二至十。
+- 空間解像度約二至三毫米，時間解像度約一至兩秒。
+- 視覺區達峰約四秒，運動區約五秒，前額葉約六秒。
+- 血管病變可造成竊血效應，使訊號反常升高。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+**應用含義**：解讀活化圖必須同時考慮血管健康、藥物與年齡，臨床人群的耦合差異可偽裝成神經差異。
 
-### Career Pathways
+**常見誤解**：亮起不等於該區在思考。訊號是血管代理，抑制性活動同樣耗能並可產生訊號。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+**小結**：先問訊號的生理來源，再問心理含義。
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+### 2. 實驗設計與一般線性模型
 
+**代表學者與年份**：Karl Friston 等（1994）；Rik Henson（2007）；Russell Poldrack 等（2017）
 
+**核心主張**：設計決定可回答的問題：區組設計檢測力高，事件相關設計能分離試次，統計模型則把預期反應與噪聲分開。
 
-## Extended Notes (袁騰飛式)
+**運作機制**：
 
-### Historical Context
+- 一般線性模型以設計矩陣預測訊號，係數代表條件效應，殘差代表未解釋變異。
+- 區組設計累積訊號，適合定位；事件相關設計隨機化試次，適合認知歷程分離。
+- 頭動、生理噪聲與掃描漂移是主要混淆，須在預處理與模型中處理。
+- 五萬個體素逐一檢驗必然產生大量假陽性，須作全腦校正。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+**關鍵證據與數字**：
 
-### Modern Applications
+- 未校正門檻下約二千五百個體素可因機會達顯著。
+- 典型認知任務效應量約零點三至一點零。
+- 個體差異研究需要較大樣本，早期小樣本研究效應普遍高估。
+- Eklund、Nichols 與 Knutsson（2016）顯示部分叢集推論假陽性率嚴重膨脹。
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**應用含義**：讀論文先看設計、樣本、校正方法與效應量，最後才看活化圖；順序顛倒正是被圖片誤導的開始。
 
-### Experimental Methods
+**常見誤解**：顯著的彩色斑塊不等於效應大。門檻選擇能大幅改變圖的外觀，必須報告未閾值化效應圖。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**小結**：統計紀律是腦成像的半壁江山。
 
-### Computational Tools
+### 3. 結構磁振造影與形態測量
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+**代表學者與年份**：Terry Jernigan 等（2001）；Jay Giedd 等（1999）；Anders Dale 等（1999）
 
-### Self-Study Path
+**核心主張**：結構影像量度灰質體積、皮層厚度與表面積的發展與疾病軌跡，但體積差異的細胞含義並不單一。
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**運作機制**：
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+- 縱向弛豫加權影像以約一毫米體素描繪解剖，分割為灰質、白質與腦脊液。
+- 體素形態測量比較局部灰質密度，表面形態測量分開厚度與面積，兩者遺傳與發展軌跡不同。
+- 縱向設計追蹤同一人變化，消除橫斷面世代混淆。
+- 皮層表面積約十一至十二歲達峰，厚度約七至九歲達峰。
+
+**關鍵證據與數字**：
+
+- 精神分裂症灰質差異效應量約零點五至零點八。
+- 創傷後壓力海馬萎縮約每年百分之一至二，惟因果方向有爭議。
+- 擴散分數各向異性在三十歲後約每年下降百分之零點五。
+
+**應用含義**：結構差異適合作群體研究與軌跡監測，單人診斷價值有限，因為正常變異範圍寬闊。
+
+**常見誤解**：腦區較大不等於功能較強。修剪使體積下降同時效率上升，發展就是反例。
+
+**小結**：形態是歷史的沉積，不是功能的直接讀數。
+
+### 4. 腦電圖與腦磁圖：毫秒級時間解像度
+
+**代表學者與年份**：Hans Berger（1929）；David Cohen（1968）；Steven Luck（2014）
+
+**核心主張**：腦電與腦磁直接量度突觸後電流的時間進程，能分辨認知歷程的先後，卻難以精確定位來源。
+
+**運作機制**：
+
+- 頭皮電位主要來自錐體細胞樹突的同步突觸後電位，經體積傳導擴散模糊。
+- 事件相關電位以刺激鎖定平均提取成分，反映注意、語義與衝突監測等歷程。
+- 腦磁量度細胞內電流產生的磁場，受組織扭曲較少，空間解像度較佳。
+- 頻段振盪包括睡眠慢波、記憶相關節律、閒置節律與特徵綁定快波。
+
+**關鍵證據與數字**：
+
+- 時間解像度約一毫秒，腦電空間解像度約二至三厘米，腦磁約二至三毫米。
+- 注意相關成分約三百毫秒，語義違例成分約四百毫秒。
+- 注意力不足過動症的慢快波比值報告較高，惟診斷價值有限。
+
+**應用含義**：研究歷程時序用腦電，研究定位用磁振，兩者結合才能同時回答何時與何處。
+
+**常見誤解**：腦電波形不是思想的直接錄音。成分標籤是功能假設，同一波形可由多種來源組合產生。
+
+**小結**：時間精度與空間精度是互補而非競爭。
+
+### 5. 擴散成像與白質連接
+
+**代表學者與年份**：Denis Le Bihan（1985）；Peter Basser 等（1994）；Heidi Johansen-Berg 與 Timothy Behrens（2013）
+
+**核心主張**：擴散成像由水分子方向推斷白質走向，能描繪大尺度路徑，但流線是數學建構而非解剖纖維本身。
+
+**運作機制**：
+
+- 白質中水沿軸突方向擴散快於垂直方向，各向異性反映密度、髓鞘與一致性。
+- 張量模型假設每體素單一主方向，交叉纖維處必然失效。
+- 高角解像度與神經突方向模型可分辨多方向與密度。
+- 纖維追蹤沿主方向積分生成流線，誤差隨距離累積。
+
+**關鍵證據與數字**：
+
+- 分數各向異性正常約零點三至零點八。
+- 脫髓鞘使其下降約兩至三成，軸突流失下降約一至兩成。
+- 多數白質體素含交叉纖維，單張量模型先天不足。
+- 追蹤的假陽性與假陰性連接可達三至五成。
+
+**應用含義**：手術規劃可用追蹤避開重要通路，但必須結合電刺激驗證，不能把流線當解剖真理。
+
+**常見誤解**：分數各向異性下降不等於髓鞘損傷。交叉、密度與方向一致性改變都能造成同樣下降。
+
+**小結**：擴散指標是多因一果，解讀必須保留替代解釋。
+
+## 量化表達：把主張寫成可檢驗的形式
+
+公式在心理學中的作用不是裝飾，而是迫使研究者交代變項關係、誤差來源與假設。以下表達均直接對應本科核心問題，讀者應能逐一說明每個符號的操作定義，以及公式成立所需的條件。
+
+$$Y = X\beta + \varepsilon$$
+
+一般線性模型中 $Y$ 是觀測訊號，$X$ 是設計矩陣，$\beta$ 是條件效應，$\varepsilon$ 是殘差。所有活化圖都是對 $\beta$ 的檢驗，設計寫錯，結論全錯。
+
+$$\text{FA} = \sqrt{\frac{3}{2}} \frac{\sqrt{(\lambda_1-\bar{\lambda})^2+(\lambda_2-\bar{\lambda})^2+(\lambda_3-\bar{\lambda})^2}}{\sqrt{\lambda_1^2+\lambda_2^2+\lambda_3^2}}$$
+
+分數各向異性由擴散張量三個特徵值 $\lambda$ 計算，介乎零與一。它壓縮多種微結構資訊為單一數字，方便比較也必然遺漏資訊。
+
+$$P(\text{過程}\mid\text{活化}) = \frac{P(\text{活化}\mid\text{過程})P(\text{過程})}{P(\text{活化})}$$
+
+反向推論的貝葉斯形式：腦區在某過程時活化的概率高，不代表活化時多半是該過程；分母包含該區參與的所有過程。
+
+$$t = \frac{\hat{\beta}}{\text{SE}(\hat{\beta})}$$
+
+統計圖的每個體素值是效應估計除以其標準誤。樣本大時微小效應也可顯著，因此必須同時報告效應量。
+
+$$\text{SNR} \propto B_0 \cdot V_{\text{voxel}} \cdot \sqrt{N}$$
+
+訊噪比隨磁場強度、體素體積與採樣數上升。提高解像度縮小體素，必然以訊噪比或掃描時間為代價。
+
+## 三個根本分歧
+
+根本分歧不是課堂辯論遊戲，而是證據尚未能裁決、且不同答案會導向不同研究與介入策略的問題。以下每一分歧都先給各方最強論點，再作裁決；裁決不是宣布勝負，而是說明目前證據把天平推向何處，以及甚麼新證據足以改變判斷。
+
+### 分歧 1：認知神經科學的洞見還是臨床轉化的過早承諾
+
+**立場甲的最強論點**：肯定論的最強論點是成像已定位語言、視覺與獎勵系統，指導手術、刺激靶點與理論修正；沒有成像，認知模型缺少神經約束。
+
+**立場乙的最強論點**：懷疑論的最強論點是訊號間接、樣本小、分析自由度大，Eklund 等（2016）顯示叢集假陽性膨脹，個體診斷準確率遠未達臨床標準。
+
+**雙方共享的前提**：
+
+- 群體層次發現多於個體診斷價值
+- 方法紀律近年大幅改善
+- 臨床轉化需要前瞻驗證
+
+**裁決**：裁決是分工：成像作為理論工具已成熟，作為個體生物標記多數仍未成熟。預先註冊、大樣本與區間估計是轉化門檻。
+
+**甚麼證據會改變裁決**：多中心前瞻試驗證明影像標記改變治療決策並改善結果，轉化論將得分。
+
+### 分歧 2：單變量定位還是多變量模式
+
+**立場甲的最強論點**：單變量論的最強論點是可解釋性：某區平均活化上升能連接損傷與刺激證據，建立因果鏈。
+
+**立場乙的最強論點**：多變量論的最強論點是資訊分散在模式中，平均值相同的兩種狀態可被解碼器分辨，表徵相似性分析能直接檢驗認知模型。Kriegeskorte 與 Kievit（2013）強調大腦沒有像素，只有模式。
+
+**雙方共享的前提**：
+
+- 兩者回答不同問題
+- 解碼成功不等於理解機制
+- 過擬合是多變量方法的核心風險
+
+**裁決**：裁決是互補：單變量問何處參與，多變量問表徵內容。交叉驗證與獨立測試集是多變量結論的入場券。
+
+**甚麼證據會改變裁決**：解碼模式若能預測行為與臨床結果並跨中心複製，其地位將超越定位圖。
+
+### 分歧 3：模組定位還是網絡連接組
+
+**立場甲的最強論點**：模組論的最強論點是選擇性缺損與選擇性反應：面孔區、語言區的損傷造成相對專門的功能損失。
+
+**立場乙的最強論點**：網絡論的最強論點是同一功能由分散網絡動態組合，連接模式比單區活化更能預測個體差異，靜息網絡結構跨任務穩定。
+
+**雙方共享的前提**：
+
+- 專門化程度是連續的
+- 網絡由相對專門的節點組成
+- 發展使網絡逐步整合
+
+**裁決**：裁決是節點加網絡：節點有偏好，功能在互動中湧現。Friston 的挑戰提醒我們，定位圖只是網絡的一個切面。
+
+**甚麼證據會改變裁決**：擾動單一節點與擾動連接的對比實驗，能分辨兩者的因果權重。
+
+## 十條深度理解問題
+
+先獨立作答，再對照後文詳解。好的答案必須包含機制、證據與邊界條件，單靠定義複述不足以得分。
+
+1. 血流動力反應因腦區與個體而異，如何影響功能磁振結論的可靠性？
+2. 血氧訊號延遲一至兩秒，限制了哪些問題的研究？
+3. Eklund 等發現的高假陽性源於甚麼假設錯誤，方法如何改進？
+4. 腦電時間精確而空間模糊，根源與解決方案是甚麼？
+5. 纖維追蹤流線不是解剖現實，對臨床應用有何含義？
+6. 反向推論的邏輯問題如何以貝葉斯方式緩解？
+7. 功能活化與結構連接如何共同預測行為？
+8. 重測信度中等如何限制影像作為生物標記？
+9. 高場磁振的安全與訊號權衡是甚麼？
+10. 開放科學如何回應神經成像的複製危機？
+
+## Deep Dive 1: 預處理與偽影：結論在統計前已決定一半
+
+頭動半毫米即可製造邊緣偽影，生理噪聲與掃描漂移系統性污染訊號。兒童與病人動得更多，若不處理，組間差異可能只是動差異。幀間位移、嚴格審查與運動參數回歸是基本紀律。
+
+訊號丟失集中於眶額與顳極等空氣組織界面，恰是情緒研究關心的區域。報告丟失範圍與使用適當採集序列，比事後統計補救更重要。
+
+**要點拆解**：
+
+- 頭動與診斷相關時最危險
+- 生理噪聲可模仿網絡連接
+- 訊號丟失有系統性空間分佈
+- 質量控制報告是結果的一部分
+
+**研究設計提示**：預先註冊運動排除門檻，並作含與不含高運動者的敏感性分析。
+
+**與其他模型的連結**：連接模型二設計與統計紀律。
+
+## Deep Dive 2: 靜息態網絡與預設模式
+
+休息時血氧波動呈現一致網絡，預設模式網絡在走神、回憶與社會認知時活躍，任務時受抑制。抑制失敗與表現下降有關，提示內外注意的競爭。
+
+靜息連接的吸引力是無需任務即可比較臨床群體，風險是頭動、呼吸與覺醒狀態的混淆。動態連接分析顯示網絡隨秒重構，靜態平均遺漏重要變異。
+
+**要點拆解**：
+
+- 預設網絡不是閒置而是內向加工
+- 任務抑制程度預測表現
+- 生理混淆是靜息研究的頭號敵人
+- 動態分析揭示狀態重構
+
+**研究設計提示**：同步記錄呼吸心跳並量度覺醒，檢驗網絡差異是否在生理校正後保留。
+
+**與其他模型的連結**：連接網絡論分歧與模型一訊號來源。
+
+## Deep Dive 3: 解碼、表徵相似性與過擬合
+
+多變量解碼以模式預測刺激或狀態，搜尋光分析逐區檢驗資訊含量。表徵相似性分析比較腦模式相似結構與模型預測，直接檢驗認知理論。
+
+小樣本高維度必然過擬合，交叉驗證必須把特徵選擇放在訓練折內。解碼準確率七至八成聽來驚人，但若洩漏資訊或基線未控，數字毫無意義。
+
+**要點拆解**：
+
+- 資訊在模式不在平均
+- 相似性結構檢驗理論
+- 交叉驗證紀律決定可信度
+- 解碼不等於因果理解
+
+**研究設計提示**：以獨立中心數據作測試集，報告校準曲線而非只報準確率。
+
+**與其他模型的連結**：連接單變量與多變量分歧。
+
+## Deep Dive 4: 多模態融合與高場成像
+
+腦電與磁振同步結合毫秒與毫米，技術挑戰是梯度與心跳偽影；正電子與磁振結合分子與結構；近紅外便攜適合兒童與自然情境。各模態誤差不同，融合的價值在交叉約束。
+
+七特斯拉訊噪比約為三特斯拉的兩倍半，可達亞毫米解像度，但比吸收率隨場強平方上升，均勻性變差，植入物安全更嚴格。高場適合層狀與柱狀結構問題，不是所有問題的升級。
+
+**要點拆解**：
+
+- 融合價值在誤差互補
+- 同步採集偽影須專門處理
+- 高場增益伴安全與均勻性代價
+- 問題決定場強而非相反
+
+**研究設計提示**：同一任務跨模態預測：以腦電時序約束磁振模型，檢驗增益。
+
+**與其他模型的連結**：連接模型一、四、五的權衡主題。
+
+## Deep Dive 5: 發展與臨床成像的特殊挑戰
+
+兒童掃描面對運動、鎮靜與任務理解問題，血氧基線隨發展改變，成人模板配準兒童大腦會系統性扭曲。年齡適配模板與模擬掃描訓練是發展成像的基本功。
+
+大型開放數據集如青少年腦認知發展研究納入逾萬人，使小效應與個體差異研究成為可能，也帶來多中心校準與數據治理的新課題。
+
+**要點拆解**：
+
+- 運動與鎮靜是發展成像核心混淆
+- 成人模板不適用兒童
+- 大樣本開放數據改變研究規模
+- 多中心校準決定可比性
+
+**研究設計提示**：以年齡適配模板與運動匹配子樣本作敏感性分析。
+
+**與其他模型的連結**：連接結構發展與開放科學主題。
+
+## 圖解總覽
+
+以下六幅圖分別用流程、時序、狀態、分類、比例與心智圖呈現同一科的不同側面。圖是思考工具：箭頭代表假設的因果或時間關係，必須回到正文檢查證據，不能把圖本身當證據。
+
+### 血氧訊號生成流程
+
+```mermaid
+flowchart TD
+ A[神經活動] --> B[星形膠質細胞訊號]
+ B --> C[血管舒張 血流上升]
+ C --> D[脫氧血紅蛋白被沖走]
+ D --> E[磁振訊號上升]
+```
+
+### 掃描分析時序
+
+```mermaid
+sequenceDiagram
+ participant R as 研究者
+ participant S as 掃描儀
+ participant A as 分析
+ R->>S: 呈現任務
+ S->>A: 原始影像
+ A->>A: 預處理與模型擬合
+ A->>R: 校正後統計圖
+```
+
+### 分析決策狀態
+
+```mermaid
+stateDiagram-v2
+ [*] --> 假設
+ 假設 --> 預先註冊: 鎖定計劃
+ 預先註冊 --> 採集
+ 採集 --> 質量控制
+ 質量控制 --> 分析: 通過
+ 質量控制 --> 採集: 偽影過多
+ 分析 --> 報告
+```
+
+### 成像技術分類
+
+```mermaid
+classDiagram
+ class 腦成像技術
+ 腦成像技術 : 功能磁振 空間佳時間慢
+ 腦成像技術 : 腦電 時間精確空間模糊
+ 腦成像技術 : 腦磁 時間空間居中
+ 腦成像技術 : 擴散 白質方向
+ 腦成像技術 : 結構 形態軌跡
+```
+
+### 解像度權衡示意
+
+```mermaid
+pie title 研究資源分配示意
+ "空間解像度" : 30
+ "時間解像度" : 30
+ "樣本量" : 40
+```
+
+### 本科心智圖
+
+```mermaid
+mindmap
+ root((腦成像))
+  訊號來源
+   血氧代理
+   電流直接
+  統計紀律
+   多重比較
+   預先註冊
+  連接
+   結構追蹤
+   功能網絡
+  解讀
+   反向推論
+   效應量
+```
+
+## 詳解 / Solutions
+
+以下逐題完整解答深度理解問題。評分要點在於：先給結論，再給機制與證據，最後指出限制或替代解釋。
+
+### 1. 血流動力反應因腦區與個體而異，如何影響功能磁振結論的可靠性？
+
+反應形狀差異使固定模型低估某些腦區與個體的效應，甚至把血管差異誤作神經差異。年齡、藥物與血管疾病都改變耦合。
+
+緩解方法包括以基底函數彈性擬合、估計個體反應、校準血流測量，並在臨床比較中控制血管風險。結論應報告對模型選擇的敏感性。
+
+### 2. 血氧訊號延遲一至兩秒，限制了哪些問題的研究？
+
+延遲與緩慢反應使磁振無法分辨一秒內的歷程先後，例如知覺形成、語言切分與決策階段。事件相關設計可估計相對時序，但絕對時間精度仍受血管動力限制。
+
+這類問題應以腦電或腦磁為主，磁振提供定位。把磁振峰值時間當認知時間是範疇錯誤。
+
+### 3. Eklund 等發現的高假陽性源於甚麼假設錯誤，方法如何改進？
+
+叢集推論假設空間平滑性均勻且高斯，真实數據平滑性不均，獨立解析元素被低估，叢集門檻過寬，假陽性膨脹至遠超名義水平。
+
+改進包括非參數置換檢驗、正確平滑估計、無閾值叢集增強與預先註冊分析。軟件修正後假陽性接近名義水平，但小樣本問題仍在。
+
+### 4. 腦電時間精確而空間模糊，根源與解決方案是甚麼？
+
+頭顱是體積導體，電流擴散模糊空間模式；由頭皮反推來源是欠定逆問題，無限多來源組合可產生同一頭皮分佈。
+
+解決包括高密度電極、個體頭模型、波束形成與貝葉斯先驗，以及與磁振定位結合。磁場受組織扭曲較少，故腦磁定位較佳。
+
+### 5. 纖維追蹤流線不是解剖現實，對臨床應用有何含義？
+
+流線誤差隨距離累積，交叉與急彎處系統性錯誤，假連接與漏連接並存。手術若只靠追蹤避開通路，可能誤判安全邊界。
+
+臨床使用必須結合解剖知識、術中電刺激與功能監測，追蹤只作輔助地圖。研究上應報告追蹤參數與不確定性。
+
+### 6. 反向推論的邏輯問題如何以貝葉斯方式緩解？
+
+活化推過程的概率取決於該區參與過程的多少與各過程基礎率。布羅卡區參與語法、音樂與動作，單憑活化斷言語法加工是邏輯跳躍。
+
+貝葉斯緩解需要先驗數據庫與選擇性證據：該區對目標過程的反應須強於其他過程，且行為操弄與活化同步變化。
+
+### 7. 功能活化與結構連接如何共同預測行為？
+
+結構連接限定功能互動的可能路徑，功能活化顯示當下使用；兩者結合比單一模態更能預測行為與恢復。結構保留而功能失調提示可塑性介入空間，結構中斷則預後較差。
+
+預測模型須跨中心驗證並控制年齡與運動，否則高準確率多為過擬合。
+
+### 8. 重測信度中等如何限制影像作為生物標記？
+
+組內相關約零點三至零點六表示同一人重測波動大，個體分類與治療監測的訊噪比不足，表觀改變可能只是測量誤差。
+
+提升信度靠更長掃描、任務優化與聚合指標。生物標記宣稱必須附重測信度與最小可檢測改變。
+
+### 9. 高場磁振的安全與訊號權衡是甚麼？
+
+高場提升訊噪比與對比，支援亞毫米與層狀研究；代價是比吸收率上升、磁場不均、偽影加重與植入物限制，成本亦高。
+
+選擇場強應由問題的空間尺度決定。常規認知問題三特斯拉足夠，高場保留給微結構問題。
+
+### 10. 開放科學如何回應神經成像的複製危機？
+
+預先註冊鎖定假設與分析，開放數據與代碼使複核成為可能，標準數據格式降低共享成本，未閾值圖共享支援統合分析。
+
+開放科學不自動保證真理，但把分析自由度暴露於檢視，使錯誤可被發現與修正，這是複製危機的制度性回應。
+
+## 一頁總結 / One-Page Summary
+
+- 血氧訊號是血管代理，遲緩且受耦合影響
+- 設計與校正決定結論，圖片只是最後一步
+- 結構體積不等於功能強弱
+- 腦電贏時間，磁振贏空間，擴散描方向
+- 流線是數學建構，臨床須驗證
+- 反向推論須貝葉斯紀律
+- 模式與網絡補充定位，過擬合是共同敵人
+- 預先註冊與開放數據是可信度基礎
+
+讀懂腦成像的標誌，是看到彩圖時先問四句：訊號來源是甚麼、設計對比是甚麼、校正與效應量如何、替代解釋排除沒有。能堅持這四問，便不會被圖片牽著走。
+
+## 延伸閱讀 / Further Reading
+
+- Huettel、Song 與 McCarthy，《Functional Magnetic Resonance Imaging》第三版
+- Luck（2014），《An Introduction to the Event-Related Potential Technique》第二版
+- Johansen-Berg 與 Behrens，《Diffusion MRI》第二版
+- Eklund、Nichols 與 Knutsson（2016），PNAS，叢集推論假陽性
+- Hagmann 等（2008），PLoS Biology，結構核心
+- Poldrack 等（2017），Nature Reviews Neuroscience，成像推論紀律
+
+閱讀建議：先讀教科書章節建立詞彙，再讀原始論文的方法與結果部分，最後才讀討論。遇到驚人結論時，先檢查樣本、測量信度與效應量，再決定是否相信標題。把每篇文獻壓縮成一句問題、一句方法、一句結果、一句限制，長期累積便形成自己的證據地圖。
+

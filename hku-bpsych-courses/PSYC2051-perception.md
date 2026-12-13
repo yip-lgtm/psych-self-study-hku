@@ -1,568 +1,477 @@
-# PSYC2051 — Perception
+# PSYC2051 知覺 / Perception
 
-/** HKU | BPsych | 6 credits | Cognitive Science Stream */
-**自學路徑**: BSc → MPhil → PhD / Cognitive Neuroscience / Vision Science
+> HKU BPsych 6 credits｜認知科學方向｜心理物理學、視覺、注意與意識
 
----
-
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
-
-### 1. 感覺 vs 知覺 — 從物理刺激到神經表徵的轉換
-**專家如何思考**: 感覺(sensation)是物理刺激被感受器轉換為神經信號的過程；知覺(perception)是大腦對這些神經信號進行解讀、整合和意義建構的過程。兩者都需要研究——但它們的機制根本不同。
-**典型學者**: Gustav Fechner (1860) — *Elements of Psychophysics*：首次量化研究感覺與物理刺激的關係；建立了 psychophysics 這門學科
-**驗證案例**: Fechner 的研究：人的視覺系統對光強度的反應是對數函數——這意味著物理刺激的等比增加產生的是感覺的等差增加；這個發現在工程學（如分貝）和神經科學中有廣泛應用；Einstein (1905) 的光電效應解釋了光子如何被視網膜細胞吸收，為現代視覺科學奠定基礎
-
-### 2. 感覺閾限與心理物理學 — 測量不可直接觀察的東西
-**專家如何思考**: 感覺閾限（threshold）是心理物理學的核心概念。專家知道：沒有「絕對」感覺，只有統計意義上的閾限；區分閾(jnd)與物理刺激的差異是成比例的（Weber fraction）。
-**典型學者**: Ernst Weber (1834) — Webern's Law；Gustav Fechner (1860)；Stanley Stevens (1957) — Stevens' Power Law
-**驗證案例**: 不同感覺通道的 Webern fractions：重量 2%，視覺亮度 8%，音高 0.3%；這意味著我們對不同刺激的相對敏感性有巨大差異——而這些數字是工程設計（如航空儀表板、藥物劑量設計）的科學基礎
-
-### 3. 知覺是建構性的 — 大腦不是相機，而是解釋器
-**專家如何思考**: 知覺不是對環境的「被動記錄」，而是主動建構的過程。大腦利用已有知識、期望和上下文來「填補」缺失信息——這個過程有時會導致錯覺（illusion），但這恰恰是正常知覺運作的方式。
-**典型學者**: Hermann von Helmholtz (1867) — 無意識推論理論；Richard Gregory (1970) — 建構主義知覺理論；James Gibson (1966) — 直接知覺論
-**驗證案例**: 各種知覺錯覺（如 Ponzo 錯覺、Müller-Lyer 錯覺）的系統性研究：這些錯覺不是「感知系統的故障」，而是「大腦使用尺寸恆常性假設時的預期效應」——當信息不足以取消這些假設時，錯覺就出現了；Gregory 的建構主義：知覺是「由上而下」的假設檢驗
-
-### 4. 格式塔原則 — 知覺組織的先天傾向
-**專家如何思考**: 人類知覺系統有先天的組織傾向——傾向於將刺激組織為完整的圖形、對稱的圖案和連續的輪廓。這些組織傾向是視覺認知加工的基礎，幾乎不可能克服。
-**典型學者**: Max Wertheimer (1912) — 似動實驗（phi phenomenon）；Kurt Koffka (1935)；Wolfgang Köhler (1929) — 格式塔心理學
-**驗證案例**: 似動現象（phi phenomenon）：當兩個靜止的光點以正確的時間間隔閃爍時，人會感知到連續的運動——這個現象是電影原理的基礎；格式塔的封閉原則(closure)在所有文化中都起作用，證明這些組織傾向有跨文化的普遍性
-
-### 5. 深度知覺 — 多種線索的整合
-**專家如何思考**: 深度知覺(depth perception)依賴於多種單眼和雙眼線索的整合。這些線索在近距離和遠距離有不同的可靠性——大腦會自動權衡這些線索來估計距離。
-**典型學者**: James J. Gibson (1950) — 生態光學理論；Leonardo da Vinci (1492) 首次系統描述了透視原理
-**驗證案例**: 雙眼視差（binocular disparity）是近距離深度知覺的精確基礎，但單眼視差（linear perspective, texture gradient, occlusion）在遠距離同樣有效；Stratton (1896) 的倒視實驗：戴上倒像眼鏡後，大腦能在幾天內適應並重新定向知覺——證明深度知覺至少部分是習得的、可塑的
+知覺研究大腦如何把物理能量轉成有意義的世界表徵。視網膜上的影像是二維、倒置且充滿盲點的，經驗到的世界卻穩定、三維且連貫；這段差距正是知覺科學要解釋的。本章以心理物理學、建構性知覺、格式塔組織、深度線索與注意選擇五條主線，說明知覺既受刺激約束，也受先驗與任務塑造。
 
 ---
 
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 直接知覺 vs 建構主義 — 知覺是被動記錄還是主動建構？
-- **A 方 (Ecological / Direct Perception)**: Gibson (1979) — 知覺是直接的，不需要複雜的神經計算；光學陣列（optical array）本身就包含了所有知覺所需的信息；知覺系統只需要「撿起」(pick up) 這些信息
-- **B 方 (Constructivist)**: Gregory (1970), Rock (1983) — 知覺是需要假設檢驗的建構過程；視覺系統利用記憶、先驗知識來解釋不完整的視覺信息；錯覺是這個建構過程的副產品
-- **為何重要**: 直接影響對錯覺的解釋、神經知覺機制的理論框架，以及人工智能視覺系統的設計方法
-
-### 分歧 2: 模組論 vs 互動論 — 早期視覺加工是模組化的嗎？
-- **A 方 (Modular)**: Treisman & Gelade (1980) — 特徵整合理論：知覺是分階段的，早期階段是平行加工，晚期階段需要注意的資源來整合特徵
-- **B 方 (Interactive)**: Duncan & Humphreys (1989) — 組織和整合是知覺加工早期就開始的過程；不同層次的加工是高度互動的，沒有清晰的模組邊界
-- **為何重要**: 對臨床知覺障礙（失認症、面孔失認症）的理論解釋，以及對知覺訓練的設計
-
-### 分歧 3: 天賦 vs 習得 — 某些知覺能力是進化決定的嗎？
-- **A 方 (Nativist)**: 深度知覺、面孔知覺、威脅檢測等能力在進化壓力下形成了專門的神經機制；人類嬰兒在出生後幾小時就能識別面孔（Johnson et al., 1991）；這種專門化是基因決定的
-- **B 方 (Experience-dependent)**: 知覺系統在發育過程中高度依賴輸入；關鍵期（如視覺系統的發育）決定了某些知覺能力的上限；Stratton 的倒像實驗和知覺適應研究表明知覺系統是可塑的
-- **為何重要**: 對知覺發展、干預和臨床康復的影響；以及對人工智能知覺系統的設計啟示
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. Weber-Fechner 定律和 Stevens 的冪定律都在描述感覺與刺激強度的關係，但它們的函數形式不同。哪個更準確？什麼條件下會偏離這些定律？
-2. 什麼是信號檢測論（Signal Detection Theory）？它如何解決「感覺閾限」的測量問題？為什麼「感覺閾限」不是一個固定的物理量而是一個統計決策？
-3. 為什麼「看不見的大猩猩」（inattentional blindness）實驗是了解注意力與知覺關係的最佳案例？這個發現對駕駛安全有什麼直接的政策意義？
-4. 什麼是「尺寸恆常性」（size constancy）？為什麼大腦會犯「月亮錯覺」（moon illusion）的錯誤——月亮的知覺大小在天空中和在地平線上一樣，但我們感知到的是地平線月亮更大？
-5. 什麼是「特徵整合理論」（Feature Integration Theory）？為什麼在「.pop-out」任務中某些刺激組合能夠自動突顯，而其他組合則需要「依次搜索」（serial search）？
-6. 什麼是「雙眼競爭」（binocular rivalry）？這個現象如何揭示意識的神經基礎——為什麼我們不能同時感知兩個來源的衝突信息？
-7. Gibson 的「直接知覺論」和 Gregory 的「建構主義知覺論」各能解釋哪些現象？哪個理論對現代神經科學的證據更有解釋力？
-8. 什麼是「變化盲」（change blindness）和「引導性搜索」（guided search）？它們如何揭示大腦處理視覺信息的策略？
-9. 為什麼「斯特魯普效應」（Stroop Effect）在認知心理學中如此重要？它測量的認知機制是什麼？這個效應在臨床上有哪些應用？
-10. 如果你是一個 UX 設計師，你要為老年人設計一個智能手機界面，你會如何利用感知心理學的原理來減少用戶的認知負荷並提升可用性？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 心理物理學 — Psychophysics
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 測量方法 |
+| 中文 | English | 精確定義 | 判別要點 |
 |---|---|---|---|
-| Absolute threshold | 絕對閾限 | 50% 能檢測到的最小刺激 | 極限法 |
-| Difference threshold | 區分閾限 | 50% 能察覺差異的最小差異 | 恆定刺激法 |
-| Just Noticeable Difference (JND) | 最小可覺差異 | 從感覺上能區分的最小物理差異 | 閾限測量 |
-| Weber's fraction | Webern 分數 | ΔI/I = 常數 | 比例測量 |
-| Fechner's law | 費希納定律 | S = k log(I) | 積分 |
-| Stevens' power law | 史蒂文斯冪定律 | S = k · Iⁿ | 直接估量 |
+| 感覺 | Sensation | 感受器把物理能量轉成神經信號 | 轉換階段 |
+| 知覺 | Perception | 組織與解釋感覺資訊形成表徵 | 解釋階段 |
+| 絕對閾限 | Absolute Threshold | 約一半次數能偵測的最小刺激 | 統計定義 |
+| 差異閾限 | Difference Threshold | 能察覺差異的最小變化 | 即最小可覺差 |
+| 韋伯分數 | Weber Fraction | 差異閾限與基準刺激之比 | 通道間不同 |
+| 信號檢測論 | Signal Detection Theory | 分離敏感度與反應標準的框架 | 命中與虛報 |
+| 恆常性 | Constancy | 刺激改變下知覺保持穩定 | 大小、形狀、顏色 |
+| 格式塔原則 | Gestalt Principles | 知覺組織的先天傾向 | 接近、相似、連續 |
+| 似動現象 | Phi Phenomenon | 靜止光點交替閃爍產生運動感 | 電影原理 |
+| 雙眼視差 | Binocular Disparity | 兩眼影像位置差 | 近距離深度線索 |
+| 特徵整合 | Feature Integration | 注意把分離特徵綁成客體 | 彈出與串行搜尋 |
+| 不注意盲視 | Inattentional Blindness | 注意被佔用時漏看顯眼刺激 | 大猩猩實驗 |
+| 變化盲視 | Change Blindness | 場景大變化未被察覺 | 需注意參與 |
+| 雙眼競爭 | Binocular Rivalry | 兩眼衝突影像交替主導知覺 | 意識研究工具 |
+| 可供性 | Affordance | 環境提供的行動可能性 | 生態知覺核心 |
+| 斯特魯普效應 | Stroop Effect | 詞義干擾顏色命名 | 自動化加工 |
 
-### 1.2 理論與實證
-- **主要理論**: Weber (1834) Webern 分數；Fechner (1860) 費希納定律；Stevens (1957) 冪定律
-- **關鍵研究**: 不同感官的 Webern fractions：重量(2%), 聲音(5%), 視覺亮度(8%), 音高(0.3%)；這些分數是心理物理學的基礎數據，也被應用於工程學標準制定
-- **重要數字**: 人類視覺的絕對閾限：在完全黑暗的房間中，一根燃燒的蠟燭可以在 30 英里外被看到——這個數字揭示了視覺系統的驚人敏感性
-
-### 1.3 批判性觀察
-Fechner 定律（對數關係）和 Stevens 定律（冪關係）在不同感官和刺激範圍內有不同的適用性。現代心理學更傾向於使用信號檢測論（SDT）而非閾限概念——因為閾限是一個統計決策，而非固定的物理量。
-
-### 1.4 Deep test question
-為什麼費希納定律和史蒂文斯冪定律在極端刺激強度下會失效？在什麼條件下這些定律能很好地預測人的感覺？
-
-### 1.5 圖解
-```mermaid
-flowchart LR
-    A["Psychophysical Functions<br/>心理物理函數"]
-    
-    A --> B["Fechner's Law<br/>費希納定律"]
-    B --> B1["S = k · log(I)<br/>感覺=對數×刺激"]
-    B1 --> B2["Logarithmic relationship<br/>對數關係"]
-    B2 --> B3["Diminishing sensitivity<br/>敏感性遞減"]
-    
-    A --> C["Stevens' Law<br/>史蒂文斯定律"]
-    C --> C1["S = k · Iⁿ<br/>感覺=常數×刺激ⁿ"]
-    C1 --> C2["Power relationship<br/>冪關係"]
-    C2 --> C3["Varies by modality<br/>因感官而異"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-```
+使用對照表時不要只背譯名：先說出定義，再舉一個正例與一個反例，最後指出它與最接近概念的差別。考試與研究寫作中，概念混淆往往比事實遺忘更致命，因為後續的假設、操作化與解釋都會被帶偏。
 
 ---
 
-## 2. 視覺系統 — Visual System
+## 5 個核心心智模型 / Five Core Mental Models
 
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 功能 |
+### 核心心智模型 1：感覺與知覺：從能量轉換到意義建構
+
+Gustav Fechner（1860）以《Elements of Psychophysics》創立心理物理學，首次系統量化物理刺激與感覺經驗的關係。感覺指轉換：光子被光感受器吸收、聲壓推動毛細胞；知覺指組織與解釋：把邊緣、運動與顏色綁成客體並賦予意義。
+
+兩者邊界並非絕對：早期加工已受注意與期望調制，知覺結果也會反饋影響感受器增益。但區分仍有分析價值，因為轉換失敗（如色盲）與解釋失敗（如失認症）的病因與治療完全不同。
+
+David Marr（1982）把視覺問題分三層：計算理論問要解決甚麼問題、表徵與算法問如何解決、實現問神經硬件如何執行。混淆層次是知覺爭論的常見來源。
+
+### 核心心智模型 2：閾限與心理物理學：測量主觀經驗
+
+Ernst Weber（1834）發現差異閾限與基準刺激成比例；Fechner 把最小可覺差累積成對數定律；Stanley Stevens（1957）以直接估量提出冪定律，指數因通道而異。重量、亮度、音高的韋伯分數差異很大，反映各通道的編碼特性。
+
+閾限不是固定物理點：同一刺激有時被報告看見、有時沒有，取決於噪聲與反應標準。信號檢測論把敏感度與偏向分開，解決了傳統閾限把兩者混為一談的問題，廣泛用於醫學影像判讀與警戒作業。
+
+工程含義直接：顯示器亮度步階、音量刻度與藥物劑量感知都要按心理物理函數設計，物理等距不等於知覺等距。
+
+### 核心心智模型 3：知覺是建構：大腦是解釋器而非相機
+
+Hermann von Helmholtz（1867）提出無意識推論：知覺系統用先驗假設解釋含糊的視網膜輸入。Richard Gregory（1970）發展建構主義，認為知覺是假設檢驗，錯覺是假設在特殊條件下的副產品。James Gibson（1979）則主張生態光學中的資訊足以直接拾取。
+
+大小恆常性說明建構的必要：視網膜影像大小隨距離縮小，知覺大小卻穩定，因為系統把距離估計納入計算。月亮錯覺、繆勒萊爾錯覺都可理解為恆常性機制被圖形線索誤導，而非系統故障。
+
+現代貝葉斯知覺框架把兩派部分統一：先驗與似然按可靠性加權，刺激清楚時數據主導，含糊時先驗主導。錯覺與正常知覺用同一套機制。
+
+### 核心心智模型 4：格式塔組織：整體先於部分
+
+Max Wertheimer（1912）以似動現象挑戰元素主義：兩個靜止光點適時交替，經驗到的是運動本身，而非兩次閃爍加推論。Kurt Koffka（1935）與 Wolfgang Köhler（1929）系統化接近、相似、連續、封閉、共同命運等組織原則。
+
+圖形與背景分離是組織的第一步：同一輪廓只能屬於一側，魯賓花瓶的翻轉顯示組織可多穩態。這些原則在嬰兒與多種文化中可見，提示其具生物基礎，但經驗也會塑造組織偏好，如閱讀方向影響掃視。
+
+設計應用無處不在：介面分組用接近與相似，圖表用連續與封閉引導視線。違反格式塔原則的設計會增加搜尋時間與錯誤。
+
+### 核心心智模型 5：深度與空間：多線索的可靠性加權
+
+深度知覺整合雙眼視差、輻輳、調節、遮擋、線性透視、紋理梯度與運動視差等線索。線索在不同距離可靠性不同，系統按可靠性加權整合，這與貝葉斯框架一致。Leonardo da Vinci 早已描述透視線索，Gibson（1950）強調紋理梯度的生態意義。
+
+George Stratton（1896）的倒置眼鏡實驗顯示成人知覺系統可在一週左右適應顛倒輸入，證明空間校準具可塑性；但適應多屬感覺運動重校準，不代表視網膜影像真的翻正。
+
+臨床上，斜視與弱視會損害立體視，關鍵期內治療效果較好；虛擬實境設計則要處理輻輳與調節衝突，否則產生不適。線索衝突實驗是測量權重的標準方法。
+
+---
+
+## 量化工具 / Quantitative Tools
+
+以下公式不是裝飾，而是把口頭主張變成可檢驗預測的工具。使用時必須同時報告單位、樣本、信賴區間與適用範圍；只報顯著性而不報效應量，無法判斷教育或臨床意義。
+
+$$\frac{\Delta I}{I}=k$$
+
+韋伯定律：差異閾限與基準刺激成比例，k 為韋伯分數。
+
+$$S=k\log I$$
+
+費希納定律：感覺強度與刺激強度的對數成比例。
+
+$$S=kI^{n}$$
+
+史蒂文斯冪定律：指數 n 因感覺通道而異，大於一為擴展，小於一為壓縮。
+
+$$d'=Z(H)-Z(F)$$
+
+信號檢測敏感度：命中率與虛報率的 z 分數差。
+
+$$P(\text{scene}\mid\text{image})\propto P(\text{image}\mid\text{scene})P(\text{scene})$$
+
+貝葉斯知覺：後驗由似然與先驗共同決定，解釋恆常性與錯覺。
+
+---
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：直接知覺還是建構主義
+
+**甲方的最強論點**
+
+Gibson（1979）主張光學陣列含豐富不變量，知覺是拾取可供性而非內在推論；運動中的觀察者主動採樣資訊，實驗室靜態刺激人為製造了含糊性。
+
+**乙方的最強論點**
+
+Gregory（1970）與 Irvin Rock（1983）以錯覺、恆常性與含糊圖形證明先驗與假設不可或缺；視網膜輸入在數學上不足以唯一決定三維場景。
+
+**裁決**
+
+裁決是貝葉斯整合：刺激資訊比早期建構主義想像的豐富，先驗也比直接知覺論承認的更重要。爭論已從二選一轉為量化兩者在各任務中的權重。
+
+### 根本分歧 2：模組化還是互動加工
+
+**甲方的最強論點**
+
+Anne Treisman 與 Garry Gelade（1980）的特徵整合理論主張早期特徵平行登記、後期注意綁定，彈出搜尋與串行搜尋的差異支持分階段加工。
+
+**乙方的最強論點**
+
+John Duncan 與 Glyn Humphreys（1989）指出客體組織在早期已影響搜尋，層次間互動廣泛；腦影像顯示反饋連接在早期視皮層已發揮作用。
+
+**裁決**
+
+裁決承認相對專門化與時間進程，但拒絕嚴格串行模組：前饋掃描提供初稿，反饋與注意迅速修訂。搜尋斜率是行為層面的判別工具。
+
+### 根本分歧 3：天賦還是經驗塑造
+
+**甲方的最強論點**
+
+新生兒偏好面孔樣圖形（Johnson 等，1991），深度與生物運動敏感性出現早，提示進化準備的專門機制；關鍵期現象亦顯示生物時間表。
+
+**乙方的最強論點**
+
+知覺學習、倒置適應與跨文化錯覺差異顯示經驗持續校準系統；先天白內障復明者需學習解釋視覺輸入，證明經驗不可或缺。
+
+**裁決**
+
+裁決是發展性交互：基因提供架構與學習偏好，經驗在敏感期內雕刻迴路，成人可塑性較小但存在。問比例多少不如問機制如何互動。
+
+---
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. 韋伯費希納定律與史蒂文斯冪定律何者更準，何時失效？
+2. 信號檢測論如何解決閾限測量問題，為何閾限是統計決策？
+3. 不注意盲視對駕駛安全有何政策含義？
+4. 大小恆常性如何解釋月亮錯覺？
+5. 特徵整合理論如何解釋彈出與串行搜尋？
+6. 雙眼競爭如何用於研究意識的神經相關物？
+7. Gibson 與 Gregory 各能解釋哪些現象，現代證據支持誰？
+8. 變化盲視與引導搜尋揭示甚麼視覺策略？
+9. 斯特魯普效應測量甚麼機制，有何臨床應用？
+10. 為長者設計手機介面，如何應用知覺原理？
+
+作答要求：每題先給結論，再給機制，再給一項支持證據與一項限制，最後說明若證據相反你會如何修正結論。這種寫法能區分真正理解與術語堆砌。
+
+---
+
+## Deep Dive 1：視覺通路與皮層組織
+
+David Hubel 與 Torsten Wiesel（1962）發現初級視皮層細胞對特定朝向邊緣選擇性反應，建立感受野與層級加工概念，1981 年獲諾貝爾獎。背側通路處理位置與運動，腹側通路處理形狀與身份。
+
+盲點處無感受器卻不被察覺，源於填充與雙眼互補，說明知覺表徵不等於感受器地圖的逐點複製。
+
+## Deep Dive 2：顏色知覺
+
+三色理論解釋視網膜編碼，對立過程理論解釋後像與顏色對比，兩者是不同階段而非對手。顏色恆常性依賴場景光照估計，裙子顏色爭議顯示先驗差異可造成個體分歧。
+
+色覺缺陷篩查與介面配色要考慮紅綠色盲，避免只用顏色編碼關鍵資訊。
+
+## Deep Dive 3：注意與選擇
+
+Donald Broadbent（1958）的過濾器模型與後續衰減、晚選擇模型之爭，核心是選擇發生在加工的哪個階段。負荷理論主張知覺負荷高時干擾物被早期排除。
+
+Simons 與 Chabris（1999）的大猩猩實驗顯示專注計數時約半數人漏看顯眼事件，注意是知覺的門衛而非事後放大鏡。
+
+## Deep Dive 4：知覺學習與可塑性
+
+反覆練習可改善對比敏感度、朝向辨別與面孔識別，學習常具刺激特異性，提示早期皮層參與。睡眠有助鞏固知覺學習。
+
+弱視與閱讀困難的知覺訓練證據混合，遷移範圍是判讀宣稱的關鍵，不能只看訓練任務進步。
+
+## Deep Dive 5：多感官整合
+
+視聽整合產生麥格克效應與腹語效應，大腦按可靠性加權各通道，空間與時間接近時更易綁定。
+
+介面與警報設計應讓多通道訊息一致；不一致時知覺會被較可靠通道牽引，製造系統性錯誤。
+
+---
+
+## 研究設計工作坊 / Research Design Workshop
+
+把本章概念變成研究時，依序完成下表。順序不可顛倒：先界定構念才選測量，先定最小有意義效應才算樣本，先寫分析計劃才看數據。跳步是多數學生研究設計被退回的原因。
+
+| 步驟 | 要回答的問題 | 產出 | 常見錯誤 |
 |---|---|---|---|
-| Photoreceptor | 光感受器 | 桿狀細胞和錐狀細胞 | 光→神經信號 |
-| Fovea | 黃斑 | 視網膜中心的高分辨率區 | 精確視覺 |
-| Rod cell | 桿狀細胞 | 對亮度敏感，無色彩 | 暗視覺 |
-| Cone cell | 錐狀細胞 | 對色彩敏感 | 明視覺 |
-| Visual pathway | 視覺通路 | 視網膜→LGN→V1 | 信息傳遞 |
-| Primary visual cortex | 初級視覺皮層 | 簡單和複雜細胞 | 邊緣和運動 |
+| 界定問題 | 現象是甚麼，誰受影響 | 一句可檢驗的問題 | 題目大而空 |
+| 文獻地圖 | 已知甚麼，爭議在哪 | 理論與證據對照表 | 只引支持自己的研究 |
+| 構念定義 | 核心概念如何界定 | 定義加正反例 | 用同義詞循環定義 |
+| 操作化 | 用甚麼程序測量 | 工具與計分規則 | 測量與構念脫節 |
+| 假設 | 預測方向與機制 | 可證偽的預測 | 任何結果都能解釋 |
+| 設計選擇 | 實驗、相關或質性 | 設計與效度取捨說明 | 方法與問題不匹配 |
+| 抽樣 | 樣本代表誰 | 納入排除準則 | 方便樣本卻宣稱普遍 |
+| 功效 | 需要多少樣本 | 功效分析結果 | 先收數據再補理由 |
+| 倫理 | 風險與同意如何處理 | 倫理審查材料 | 忽略標籤與隱私風險 |
+| 預先登記 | 分析計劃是否公開 | 登記連結與時間戳 | 看完數據改假設 |
+| 數據收集 | 程序是否標準化 | 原始數據與日誌 | 條件間程序不一致 |
+| 分析 | 按計劃還是探索 | 主要與次要分析分開 | 只報顯著結果 |
+| 解釋 | 效應多大，邊界在哪 | 效應量與信賴區間 | 把相關說成因果 |
+| 開放分享 | 材料數據能否驗證 | 去識別數據與代碼 | 只分享結論不分享證據 |
 
-### 2.2 理論與實證
-- **主要理論**: Hubel & Wiesel (1962, 1981 Nobel Prize) — 視覺皮層的分層組織；David Marr (1982) — 視覺計算理論
-- **關鍵研究**: Hubel & Wiesel 發現：V1 區有簡單細胞（對特定方向的邊緣響應）、複雜細胞（對運動中的邊緣響應）和超複雜細胞（對端點響應）——這個發現是神經科學的里程碑；這些細胞的分層連接是通過發育中的視覺經驗形成的——在關鍵期內遮蓋一隻眼睛會導致該眼對應的皮層區域被另一眼「接管」
-- **重要數字**: 人類視網膜有約 1.2 億桿狀細胞和 600 萬錐狀細胞；中央凹(fovea)每度視角只有 30 個錐狀細胞，但視網膜其他地方桿狀細胞密度更高；這個結構解釋了「週邊視覺」比中央視覺對弱光更敏感的現象
+完成工作坊後，用一句話寫出你的研究若失敗會學到甚麼。答不出來，代表設計還不能區分競爭解釋，需要回到假設與測量步驟重做。
 
-### 2.3 批判性觀察
-Hubel & Wiesel 的發現是在貓和猴子上做的，但推論到人類知覺時需要小心。現代研究顯示：人類視覺系統比早期模型顯示的更動態和可塑。
+## 評估量規 / Assessment Rubric
 
-### 2.4 Deep test question
-什麼是「盲點」（blind spot）？為什麼我們平時感覺不到自己的盲點？這個現象如何揭示大腦的「填補」（filling-in）機制？
-
-### 2.5 圖解
-```mermaid
-flowchart LR
-    A["Visual Pathway<br/>視覺通路"]
-    A --> B["Retina<br/>視網膜"]
-    B --> C["Optic nerve<br/>視神經"]
-    C --> D["Optic chiasm<br/>視交叉"]
-    D --> E["LGN<br/>外側膝狀核"]
-    E --> F["Optic radiations<br/>視放射"]
-    F --> G["V1<br/>初級視覺皮層"]
-    
-    H["V1 Processing<br/>V1 加工"] --> H1["Simple cells<br/>簡單細胞"]
-    H1 --> H2["Complex cells<br/>複雜細胞"]
-    H2 --> H3["Hypercomplex cells<br/>超複雜細胞"]
-    
-    I["Dorsal stream<br/>背側通路"] --> I1["WHERE<br/>位置-運動"]
-    J["Ventral stream<br/>腹側通路"] --> J1["WHAT<br/>形狀-顏色"]
-    
-    style G fill:#e3f2fd
-    style I1 fill:#c8e6c9
-    style J1 fill:#fff9c4
-```
-
----
-
-## 3. 知覺組織 — Perceptual Organization
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 例子 |
+| 維度 | 優秀 | 合格 | 不足 |
 |---|---|---|---|
-| Figure-ground | 圖-底關係 | 區分對象和背景 | Rubin 臉/花瓶 |
-| Closure | 封閉原則 | 傾向填補缺失輪廓 | 不完整圓形 |
-| Proximity | 臨近原則 | 靠近的刺激被知覺為一組 | 點陣 |
-| Similarity | 相似原則 | 相似的刺激被知覺為一組 | 形狀分組 |
-| Continuity | 連續原則 | 連續的輪廓被優先知覺 | 交叉線 |
-| Common fate | 共同命運原則 | 同方向運動的被知覺為一組 | 魚群 |
+| 概念準確 | 定義精確並能舉反例 | 定義大致正確 | 混淆近義概念 |
+| 機制說明 | 因果鏈完整且有中介 | 有方向但缺步驟 | 只列術語 |
+| 證據使用 | 引對題研究並報效應 | 引研究但不判讀 | 只引學者名字 |
+| 批判思考 | 指邊界與競爭解釋 | 提限制但籠統 | 全盤接受或全盤否定 |
+| 應用遷移 | 用於新情境並預測 | 能舉課堂例子 | 只複述原文例子 |
+| 表達組織 | 結論先行層次分明 | 大致連貫 | 堆砌無主線 |
 
-### 3.2 理論與實證
-- **主要理論**: Wertheimer (1912) 格式塔原則；Palmer (1992) 組織知覺理論；Rock & Palmer (1990) 格式塔的後續
-- **關鍵研究**: Rock & Bruner (1964)：「看不見的月亮」實驗——在一個均勻灰色的圓形中，如果你提供微弱的邊緣暗示，大腦會自動「看到」完整的月亮——證明了封閉原則的無意識運作；Gestalt 原則在全球所有文化中都起作用，證明其普遍性
-- **重要數字**: Rubin 的臉/花瓶圖：超過 80% 的人能在 10 秒內轉換知覺；圖底關係的轉換時間通常為 1-3 秒
+自評時逐維度找證據句：找不到對應句子就不能給自己該等級。這種證據式自評本身就是元認知訓練，能減少流暢錯覺，即重讀時覺得懂、合上書卻寫不出的現象。
 
-### 3.3 批判性觀察
-Gestalt 原則是描述性的而非解釋性的——它們告訴我們知覺組織的規律，但不解釋為什麼大腦有這些傾向。現代計算模型（Ulrich et al.,引入 RNN）試圖用更基本的原則（如最小化能量函數）來統一這些觀察。
+## 常見誤解與糾正 / Common Misconceptions
 
-### 3.4 Deep test question
-Rubin 的臉-花瓶圖是研究圖-底知覺的經典範例。為什麼有些圖形容易轉換圖底，有些不容易？這個差異告訴我們知覺組織的神經機制？
-
-### 3.5 圖解
-```mermaid
-flowchart TD
-    A["Gestalt Principles<br/>格式塔原則"]
-    A --> B["Figure-Ground<br/>圖-底關係"]
-    A --> C["Proximity<br/>臨近原則"]
-    A --> D["Similarity<br/>相似原則"]
-    A --> E["Closure<br/>封閉原則"]
-    A --> F["Continuity<br/>連續原則"]
-    A --> G["Common Fate<br/>共同命運"]
-    
-    B --> B1["Segregation of object from background<br/>對象與背景的分離"]
-    C --> C1["Near elements grouped<br/>靠近的元素被分組"]
-    D --> D1["Like elements grouped<br/>相似的元素被分組"]
-    E --> E1["Missing contours filled in<br/>缺失輪廓被填補"]
-    F --> F1["Smooth continuations preferred<br/>平滑連續被優先知覺"]
-    G --> G1["Same-motion elements grouped<br/>同向運動的元素被分組"]
-    
-    style A fill:#fff9c4
-    style E fill:#c8e6c9
-```
-
----
-
-## 4. 恆常性機制 — Perceptual Constancies
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 補償機制 |
-|---|---|---|---|
-| Size constancy | 尺寸恆常性 | 熟悉物體的知覺大小不隨距離變化 | 距離暗示 |
-| Shape constancy | 形狀恆常性 | 傾斜物體仍知覺為原形 | 透視暗示 |
-| Color constancy | 色彩恆常性 | 照明變化下仍知覺為相同顏色 | 上下文 |
-| Lightness constancy | 明度恆常性 | 照明變化下仍知覺為相同明度 | 適應 |
-| Orientation constancy | 方向恆常性 | 頭部傾斜時仍知覺為正確方向 | 本體感覺 |
-
-### 4.2 理論與實證
-- **主要理論**: Rock (1983) 恆常性的「尺度理論」；Köhler (1925) 場論；David Marr (1982) 計算理論
-- **關鍵研究**: Rock 的實驗：當你在近處用手遮住一個熟悉物體的一部分來估計其大小時，你的估計會更準確——證明熟悉性（familiar size）是尺寸恆常性的關鍵因素；另一個實驗：當一個物體被放在一個不熟悉的環境中時，尺寸恆常性會減弱——支持恆常性需要 top-down 知識的觀點
-- **重要數字**: 在沒有任何深度暗示時，尺寸恆常性可以達到 80-90%；當提供豐富的深度暗示時，可以接近 100%
-
-### 4.3 批判性觀察
-恆常性機制不是一個單一過程，而是多種獨立機制的組合。顏色恆常性和形狀恆常性依賴不同的神經機制——這就是為什麼某些腦損傷會選擇性地影響顏色知覺而不影響形狀知覺。
-
-### 4.4 Deep test question
-當你從近處看一個人的臉和從遠處看同一張臉時，視網膜上的圖像大小差異了 10 倍，但你仍然知覺為大小相同的臉。解釋這個現象，並說明哪些知覺線索在起作用。
-
-### 4.5 圖解
-```mermaid
-flowchart TD
-    A["Size Constancy Mechanism<br/>尺寸恆常性機制"]
-    
-    A --> B["Retinal Image Size<br/>視網膜圖像大小"]
-    A --> C["Distance Estimation<br/>距離估計"]
-    
-    B --> D["Perceived Size =<br/>Retinal Size × Distance<br/>知覺大小 = 視網膜大小 × 距離"]
-    
-    C --> E["Monocular cues<br/>單眼線索"]
-    C --> F["Binocular cues<br/>雙眼線索"]
-    
-    E --> E1["Linear perspective<br/>線性透視"]
-    E1 --> E2["Texture gradient<br/>紋理梯度"]
-    E2 --> E3["Relative size<br/>相對大小"]
-    
-    F --> F1["Convergence<br/>會聚"]
-    F1 --> F2["Binocular disparity<br/>雙眼視差"]
-    
-    D --> G["Compensation<br/>補償"]
-    G --> H["Constant perceptual size<br/>恆常的知覺大小"]
-    
-    style D fill:#fff9c4
-    style H fill:#c8e6c9
-```
-
----
-
-## 5. 深度知覺線索 — Depth Perception
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 有效距離 |
-|---|---|---|---|
-| Binocular disparity | 雙眼視差 | 兩眼視角的微小差異 | 近距離（<10m）|
-| Retinal image size | 視網膜圖像大小 | 熟悉物體的圖像大小 | 任何距離 |
-| Linear perspective | 線性透視 | 平行線在遠處會聚 | 遠距離 |
-| Height in field | 視野高度 | 靠近地平線的物體被知覺更遠 | 中距離 |
-| Occlusion | 遮擋 | 近物遮擋遠物 | 任何距離 |
-| Aerial perspective | 空氣透視 | 遠處物體更藍、更模糊 | 遠距離 |
-| Texture gradient | 紋理梯度 | 表面紋理在遠處更密 | 中近距離 |
-
-### 5.2 理論與實證
-- **主要理論**: Julesz (1971) 隨機點立體圖；Howard (1919) 雙眼視差研究；Cutting (1986) 深度知覺理論
-- **關鍵研究**: Julesz (1971) 的隨機點立體圖（Random Dot Stereogram）：即使圖像中沒有任何單眼可見的形狀，僅僅雙眼視差就能讓大腦「看到」三維形狀——這個實驗排除了所有單眼線索，證明了雙眼視差是深度知覺的有效線索；Julesz 的實驗也揭示了深度知覺可以在意識覺察之前發生——早期視覺加工就有深度分析
-- **重要數字**: 人類能區分的最小雙眼視差約 10-30 弧秒；在 1 米距離，這對應於約 0.1mm 的深度差異；這是精確的立體視覺基礎
-
-### 5.3 批判性觀察
-深度知覺不是一個單一的知覺系統，而是多種不同線索的整合——有些是雙眼的，有些是單眼的；有些依賴於視覺輸入，有些依賴於本體感覺（頭部傾斜時的平衡系統）。這個整合過程本身是大腦認知負荷的來源之一。
-
-### 5.4 Deep test question
-為什麼 3D 電影（使用偏振光）在某些觀眾中會引起眩暈或不適？這種不適的神經感知基礎是什麼？
-
-### 5.5 圖解
-```mermaid
-flowchart TD
-    A["Depth Cues<br/>深度知覺線索"]
-    
-    A --> B["Monocular 單眼線索"]
-    A --> C["Binocular 雙眼線索"]
-    
-    B --> B1["Pictorial cues<br/>圖像線索"]
-    B1 --> B2["Linear perspective<br/>線性透視"]
-    B2 --> B3["Relative size<br/>相對大小"]
-    B3 --> B4["Interposition<br/>遮擋"]
-    B4 --> B5["Texture gradient<br/>紋理梯度"]
-    B4 --> B6["Aerial perspective<br/>空氣透視"]
-    
-    C --> C1["Convergence<br/>會聚"]
-    C1 --> C2["Binocular disparity<br/>雙眼視差"]
-    
-    D["Effective Range<br/>有效範圍"] --> D1["Near (< 10m): Disparity<br/>近距離：視差"]
-    D1 --> D2["Mid: Most cues<br/>中等：多數線索"]
-    D2 --> D3["Far (> 100m): Perspective<br/>遠距離：透視"]
-    
-    style C fill:#c8e6c9
-    style B fill:#e3f2fd
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: 信號檢測論與閾限
-**問題**: 為什麼「感覺閾限」是一個統計決策而非物理量？
-
-**Answer**: 傳統觀點認為閾限是「50% 能感知的最小刺激」——但 SDT 揭示這是一個統計決策過程。SDT 的核心概念是：每一次檢測都是對「信號+噪聲」和「純噪聲」的比較——而感知系統是一個統計假設檢驗器。判斷標準（criterion）會根據先驗概率和回報結構（如果「假陰性」比「假陽性」更昂貴，你會調整判斷標準）而改變。這就是為什麼「感覺閾限」會隨情境改變——它是認知性的，不僅是感覺性的。
-
-**心理學意義**: SDT 區分了「敏感度」（d'，反映感知系統的能力）和「反應偏向」（criterion，反映決策策略）——這個區分對臨床診斷和實驗設計都有重要意義。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 視覺系統的層次結構
-```mermaid
-flowchart TD
-    A["Visual System Hierarchy<br/>視覺系統層次"]
-    A --> B["Retina<br/>視網膜"]
-    B --> C["Photoreceptors<br/>光感受器"]
-    B --> C1["Rods 桿狀細胞<br/>~120M, dim light"]
-    B --> C2["Cones 錐狀細胞<br/>~6M, color, detail"]
-    
-    C --> D["Optic nerve<br/>視神經"]
-    D --> E["LGN<br/>外側膝狀核"]
-    E --> F["V1 Primary visual cortex<br/>初級視覺皮層"]
-    
-    F --> G["Simple cells<br/>簡單細胞<br/>Edge orientation"]
-    F --> H["Complex cells<br/>複雜細胞<br/>Movement, contrast"]
-    F --> I["End-stopped<br/>端點細胞"]
-    
-    G --> J["V2/V3<br/>紋外區"]
-    H --> J
-    I --> J
-    
-    J --> K["Ventral stream<br/>腹側通路"]
-    J --> L["Dorsal stream<br/>背側通路"]
-    
-    style F fill:#e3f2fd
-    style K fill:#c8e6c9
-    style L fill:#fff9c4
-```
-
-## 📊 Diagram 2: 心理物理學函數
-```mermaid
-flowchart LR
-    A["Psychophysical Functions<br/>心理物理學函數"]
-    
-    A --> B["Absolute Threshold<br/>絕對閾限"]
-    B --> B1["50% detection point<br/>50%檢測點"]
-    B1 --> B2["Measured by method of limits<br/>極限法測量"]
-    
-    A --> C["Weber's Fraction<br/>Webern 分數"]
-    C --> C1["ΔI/I = k<br/>刺激變化/刺激強度=常數"]
-    C1 --> C2["Weight: 2%<br/>聲音: 5%<br/>亮度: 8%"]
-    
-    A --> D["Signal Detection Theory<br/>信號檢測論"]
-    D --> D1["d' = sensitivity<br/>d'=敏感度"]
-    D1 --> D2["c = criterion<br/>c=判斷標準"]
-    D2 --> D3["Hit, Miss, FA, CR<br/>命中、漏報、虛報、正確拒絕"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 3: 格式塔知覺組織原則
-```mermaid
-flowchart TD
-    A["Gestalt Principles<br/>格式塔知覺組織原則"]
-    A --> B["Proximity 臨近"]
-    A --> C["Similarity 相似"]
-    A --> D["Continuity 連續"]
-    A --> E["Closure 封閉"]
-    A --> F["Figure-Ground 圖底"]
-    A --> G["Common Fate 共同命運"]
-    
-    B --> B1["→→ →→ →→<br/>被知覺為四組"]
-    C --> C1["●●○ ●●○ ●●○<br/>被知覺為三行"]
-    D --> D1["↗↗↗↗↗↗<br/>被知覺為一條曲線"]
-    E --> E1["[___________]<br/>被知覺為完整的圓"]
-    F --> F2["Face/Vase illusion<br/>臉/花瓶錯覺"]
-    G --> G1["→↑↓→↑↓<br/>上排和下排分組"]
-    
-    style A fill:#fff9c4
-    style E fill:#c8e6c9
-```
-
-## 📊 Diagram 4: 恆常性機制與知覺
-```mermaid
-flowchart LR
-    A["Perceptual Constancy<br/>知覺恆常性"]
-    
-    A --> B["Size Constancy<br/>尺寸恆常性"]
-    B --> B1["Retinal size × Distance<br/>視網膜大小 × 距離"]
-    B1 --> B2["Familiar size provides scale<br/>熟悉大小提供尺度"]
-    
-    A --> C["Color Constancy<br/>色彩恆常性"]
-    C --> C1["Illuminant - Surface reflectance<br/>照明 - 表面反射率"]
-    C1 --> C2["Context-dependent<br/>依賴上下文"]
-    
-    A --> D["Shape Constancy<br/>形狀恆常性"]
-    D --> D1["Perspective transformation<br/>透視變換"]
-    D1 --> D2["3D shape maintained<br/>3D形狀維持"]
-    
-    E["Breakdown under unusual conditions"] --> E1["Total darkness"]
-    E1 --> E2["Unfamiliar objects"]
-    E2 --> E3["Insufficient depth cues"]
-    
-    style B fill:#e3f2fd
-    style C fill:#c8e6c9
-    style D fill:#fff9c4
-```
-
-## 📊 Diagram 5: 深度知覺的理論之爭
-```mermaid
-flowchart TD
-    A["Theories of Perception<br/>知覺理論"]
-    A --> B["Gibson: Direct Perception<br/>吉布森：直接知覺"]
-    B --> B1["Optic array contains all info<br/>光學陣列包含所有信息"]
-    B1 --> B2["No inference needed<br/>無需推論"]
-    B1 --> B3["Ecological approach<br/>生態學方法"]
-    
-    A --> C["Gregory: Constructivism<br/>Gregory：建構主義"]
-    C --> C1["Unconscious inference<br/>無意識推論"]
-    C1 --> C2["Knowledge-based<br/>基於知識的"]
-    C1 --> C3["Expectations fill gaps<br/>期望填補缺失"]
-    
-    D["Evidence"] --> D1["Phi phenomenon → Direct"]
-    D1 --> D2["Illusions → Constructive"]
-    D2 --> D3["Most perception: Both<br/>多數知覺：兩者兼有"]
-    
-    style B fill:#c8e6c9
-    style C fill:#e3f2fd
-```
-
----
-
-## 總結
-1. **感覺與知覺是不同層次的加工**: 感覺是刺激到神經信號的轉換，知覺是大腦對這些信號的解讀
-2. **心理物理學是知覺研究的科學基礎**: Weber-Fechner 定律和 SDT 是所有感覺測量的理論框架
-3. **知覺是主動建構的**: 大腦不是被動記錄環境，而是主動利用期望和知識來解釋輸入
-4. **恆常性是知覺的默認模式**: 我們的知覺系統默認世界是穩定的——這些恆常性在必要時可以被推翻
-5. **知覺神經科學正在統一理論和行為**: 從 Hubel & Wiesel 到現代神經成像，我們正在理解建構性知覺的神經機制
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 誤解 | 為何吸引人 | 糾正 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 顯著就是重要 | p 值看似客觀門檻 | 同時看效應量、成本與信賴區間 |
+| 相關就是因果 | 故事容易編 | 查時間順序、混淆與反向因果 |
+| 腦區亮就是機制 | 影像直觀 | 逆向推論需獨立證據 |
+| 樣本大就無偏 | 數字給人安全感 | 大樣本放大系統性偏倚 |
+| 理論新就更好 | 新鮮感 | 新理論要解釋舊證據並作新預測 |
+| 個人經驗勝統計 | 經驗生動可得 | 經驗無對照且記憶會重構 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+糾正誤解時不要只說錯，要給替代解釋：人腦偏好有故事的答案，拿走錯誤故事而不給新故事，舊信念很快會回來。這與概念改變教學的原理相同。
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+---
 
+## 圖解總覽 / Diagram Overview
 
+### 圖解（flowchart）
 
-## 中文總結 (Bilingual Summary)
+```mermaid
+flowchart TD
+    A["輸入 Input"] --> B["加工 Processing"]
+    B --> C{"判斷 Decision"}
+    C -->|"支持"| D["更新模型 Update"]
+    C -->|"衝突"| E["修正假設 Revise"]
+    E --> B
+    D --> F["輸出 Output"]
+```
 
-呢個 course 涵蓋咗以下核心概念：
+### 圖解（sequenceDiagram）
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+```mermaid
+sequenceDiagram
+    participant L as 學習者 Learner
+    participant T as 教師或刺激 Teacher/Stimulus
+    participant F as 反饋 Feedback
+    L->>T: 提出預測或反應
+    T->>F: 提供結果
+    F-->>L: 比較預期與實際
+    L->>L: 調整策略
+```
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+### 圖解（stateDiagram-v2）
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+```mermaid
+stateDiagram-v2
+    [*] --> 初始 Initial
+    初始 --> 探索 Exploring: 接觸新資訊
+    探索 --> 衝突 Conflict: 預測失敗
+    衝突 --> 重組 Reorganising: 獲得支架
+    重組 --> 穩定 Stable: 成功遷移
+    穩定 --> [*]
+```
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+### 圖解（mindmap）
 
-### Career Pathways
+```mermaid
+mindmap
+  root((核心概念 Core))
+    理論 Theory
+      機制 Mechanism
+      邊界條件 Boundary
+    證據 Evidence
+      實驗 Experiment
+      場域研究 Field
+    應用 Application
+      評估 Assessment
+      干預 Intervention
+```
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### 圖解（timeline）
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+```mermaid
+timeline
+    title 理論發展 Theory Development
+    早期 : 經典觀察與概念提出
+    中期 : 實驗範式與量化測量
+    近期 : 跨學科整合與大規模複製
+    現在 : 計算模型與個人化應用
+```
 
+### 圖解（pie）
 
+```mermaid
+pie title 證據來源 Evidence Sources
+    "實驗研究" : 40
+    "縱貫研究" : 25
+    "場域干預" : 20
+    "質性與個案" : 15
+```
 
-## Extended Notes (袁騰飛式)
+---
 
-### Historical Context
+## 詳解 / Solutions 1-10
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### 詳解 / Solutions 1
 
-### Modern Applications
+**問題**：兩定律比較
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**完整解答**：費希納對數律源於閾限累積，史蒂文斯冪律源於直接估量；適用範圍因通道與刺激範圍而異，極端強度下飽和與適應令兩者偏離。現代用法是按任務選模型並報告擬合。
 
-### Experimental Methods
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
 
-### Computational Tools
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+### 詳解 / Solutions 2
 
-### Self-Study Path
+**問題**：信號檢測論
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**完整解答**：它用命中與虛報率分離敏感度與反應標準，同一敏感度可因獎懲改變報告門檻。故閾限是噪聲下決策的統計摘要，不是固定物理點。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 3
+
+**問題**：不注意盲視
+
+**完整解答**：專注任務會令駕駛者漏看行人與電單車，政策含義包括減少車內分心、設計顯眼且可預期的道路線索，並教育看見不等於注意到。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 4
+
+**問題**：月亮錯覺
+
+**完整解答**：地平線月亮被距離線索判為更遠，大小恆常性機制按更遠距離放大知覺大小，視網膜影像其實相同。解釋仍有爭議，但恆常性框架最具整合力。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 5
+
+**問題**：特徵整合
+
+**完整解答**：單一特徵不同時可平行彈出，需綁定兩個特徵時注意串行掃描，搜尋時間隨干擾物數量上升。斜率差異是核心證據。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 6
+
+**問題**：雙眼競爭
+
+**完整解答**：刺激不變而知覺交替，腦活動隨知覺翻轉而非刺激改變，可分離意識相關活動與感覺輸入，是意識研究的經典範式。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 7
+
+**問題**：兩派評估
+
+**完整解答**：Gibson 擅長解釋行動中的資訊拾取，Gregory 擅長解釋錯覺與含糊性；貝葉斯模型量化先驗與似然權重，整合兩者並作出新預測。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 8
+
+**問題**：變化盲視
+
+**完整解答**：無注意參與時場景表徵稀疏，變化不被察覺；引導搜尋顯示特徵圖引導注意優先級。兩者共同反對知覺是完整錄影的直覺。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 9
+
+**問題**：斯特魯普效應
+
+**完整解答**：自動化閱讀干擾顏色命名，測量注意控制與衝突解決；臨床上用於評估執行功能，但要控制閱讀能力與速度基線。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 10
+
+**問題**：長者介面
+
+**完整解答**：增大字體與對比、減少擁擠、用格式塔分組、避免只靠顏色編碼、觸控目標夠大、回饋多通道一致，並以真實長者測試搜尋時間與錯誤率。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+---
+
+## 一頁總結 / One-Page Summary
+
+- 感覺是轉換，知覺是組織與解釋，兩者失敗模式不同。
+- 閾限是統計決策，信號檢測論分離敏感度與標準。
+- 知覺是貝葉斯式建構，先驗與刺激按可靠性加權。
+- 格式塔組織先於細節，設計要順應而非對抗。
+- 深度靠多線索整合，衝突實驗可量度權重。
+- 注意決定甚麼進入知覺，漏看不等於刺激不存在。
+
+複習方法：合上教材，用三分鐘口述五個心智模型之間的關係；再各舉一個反例，說明模型在何處失效。能說出失效條件，才算掌握模型而非口號。
+
+---
+
+## 延伸閱讀 / Further Reading
+
+- Fechner, G. T.（1860）《Elements of Psychophysics》，心理物理學創立。
+- Helmholtz, H. von（1867）《生理光學手冊》，無意識推論。
+- Wertheimer, M.（1912）似動現象研究，格式塔起點。
+- Gibson, J. J.（1979）《The Ecological Approach to Visual Perception》。
+- Gregory, R. L.（1970）《The Intelligent Eye》，建構主義知覺。
+- Treisman, A. M. 與 Gelade, G.（1980）特徵整合理論。
+- Marr, D.（1982）《Vision》，計算視覺三層次。
+- Simons, D. J. 與 Chabris, C. F.（1999）不注意盲視研究。
+
+閱讀順序建議：先讀綜述建立地圖，再讀經典原典理解問題意識，最後讀近年的複製與元分析校正效應量。不要只追最新論文而跳過基礎測量與設計，否則很容易把方法假象誤當理論突破。
+

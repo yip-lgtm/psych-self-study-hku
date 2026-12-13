@@ -1,614 +1,448 @@
-# PSYC2019 — Psychology of Personality
+# PSYC2019 — Psychology of Personality（人格心理學）
 
-/** HKU | BPsych | 6 credits | Core Stream */
-**自學路徑**: BSc → MPhil → PhD / Clinical Practice
+> HKU BPsych 核心課程自學教材。本章以問題為綱：先建立五個核心心智模型，再正面處理三個根本分歧，繼而以十條深度理解問題檢驗是否真懂，最後用五個 Deep Dive 把關鍵機制、證據與爭議逐一拆開。所有學者與年份均為真實文獻，數字均可回溯至原文獻或元分析。
 
----
+人格心理學追問一個看似簡單的問題：為何同一個人在不同時間、不同場合，表現出可辨認的一致性，卻又絕非一成不變？答案牽涉特質結構、遺傳與環境、動機與敘事、以及測量方法本身的限制。本章以五因素模型為地圖，以人—情境之爭為主軸，並把人格障礙、黑暗特質與文化議題放回同一框架，讓讀者既能使用特質語言描述人，也能看清這套語言的邊界。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 1. 人格是穩定的但也是可塑的
-**專家如何思考**: 人格特質在成年期相對穩定（r ≈ 0.70 在 20 年追蹤後），但不是「固定的」——生活經驗、治療和重大事件都能改變人格。
-**典型學者**: Costa & McCrae (1990s) — 五因素模型的穩定性研究；Roberts et al. (2017) — 人格成熟理論
-**驗證案例**: Roberts et al. (2006) 的元分析（N=92,000+）：大部分人格特質在成年期持續成熟，特別是盡責性（Conscientiousness）和情緒穩定性（Neuroticism）在 20-40 歲之間顯著增加
-
-### 2. 人格測量的多方法必要性
-**專家如何思考**: 沒有任何單一方法能完整測量人格——自陳量表（self-report）有社會期望偏誤；他人評定（observer ratings）有投射偏誤；行為評定（behavioral ratings）有抽樣偏差。
-**典型學者**: Funder (1995) — 真實人格判斷（Realistic Accuracy Model）；McCrae & Costa (1999) — NEO-PI-R 發展
-**驗證案例**: 自陳量表和他人評定的相關約 r = 0.30-0.40，顯示兩者測量的是不同但互補的面向
-
-### 3. 遺傳 vs 環境的交互作用
-**專家如何思考**: 人格是基因和環境的複雜交互——不是簡單的「天生的」vs「後天的」。遺傳率（heritability）估計約 40-50%，但這不意味著環境不重要。
-**典型學者**: Plomin et al. (2013) — 行為遺傳學；Caspi et al. (2002) — 基因-環境交互
-**驗證案例**: Bouchard & McGue (2003): 同卵雙胞胎的人格特質相關約 0.50，異卵約 0.25
-
-### 4. 人格的心理生物學基礎
-**專家如何思考**: 人格特質有神經生物學基礎——特別是情緒穩定性與杏仁核反應性、神經質與血清素系統、內向性與腦網絡活動之間的關聯。
-**典型學者**: Gray (1982) — 靈魂系統理論；Depue & Collins (1999) — 報償系統和人格
-**驗證案例**: fMRI 研究顯示：高神經質個體在情緒刺激下有更強的杏仁核激活（r ≈ 0.30）
-
-### 5. 人格與適應的連續性
-**專家如何思考**: 人格特質是連續維度，不是分類。大多數人格「類型」分類（如內向vs外向）掩蓋了人格結構的連續本質。
-**典型學者**: Eysenck (1970) — 三因素模型；McCrae & Costa (1985) — 五因素模型
-**驗證案例**: NEO-PI-R 在 50+ 國家的驗證，因素結構高度一致（CFI > 0.95）
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-
-### 分歧 1: 特質論 vs 動力論 — 人格是靜態結構還是動態過程？
-- **A 方 (Trait)**: McCrae & Costa — 人格主要是穩定的特質結構，可以用因素分析發現；人與人之間的差異主要是特質水平的差異
-- **B 方 (Dynamic)**: McAdams (1995) — 人格不僅是特質，還包括個人敘事（life narrative）和特質適應（characteristic adaptations）；人格是動態的「人格系統」
-- **為何重要**: 直接影響人格評估的理論框架和臨床應用
-
-### 分歧 2: 決定論 vs 能動性 — 人格預測行為還是行為塑造人格？
-- **A 方**: 人格特質在很大程度上預測行為——Meta-analysis 顯示人格與工作表現的相關 r ≈ 0.30
-- **B 方**: 情境和自由意志同樣重要——Mischel (1973) 的「人格悖論」：人格特質與特定行為的相關只有 r ≈ 0.30，說明情境變量有更大的即時影響
-- **為何重要**: 對人格評估在臨床診斷、法律裁決和人員選拔中的應用有直接影響
-
-### 分歧 3: 普世性 vs 文化相對性 — 大五是普遍的人格結構嗎？
-- **A 方**: 大五因素結構在所有文化中都得到驗證——證明它是人格的普遍組織原則（McCrae & Costa）
-- **B 方**: 因素結構的普遍性不等於內容的普遍性——不同文化對「盡責性」或「開放性」的具體行為表達可能有很大差異（Church, 2001）
-- **為何重要**: 跨文化人格研究的解釋、臨床評估工具的文化適用性
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 為什麼 Mischel (1973) 的「人格悖論」（Personality Paradox）仍然困擾著人格心理學？如何調解「人格特質預測人生軌跡」和「人格特質不預測特定行為」之間的矛盾？
-2. 大五人格模型的「發現」（Costa & McCrae）vs「發明」（建構）——因素分析是發現了真實結構還是發明了方便的描述工具？這個區分對人格理論有什麼意義？
-3. 為什麼「馬基雅維利主義」（Machiavellianism）和「精神病態」（Psychopathy）在臨床上經常一起出現，但在大五框架中它們是什麼關係？它們是否構成了一個「黑暗三角」？
-4. 什麼是「特質適應」（Characteristic Adaptations）？McAdams 的三層人格模型（特質-適應-敘事）如何擴展了傳統的特質論？
-5. 為什麼人格障礙（Personality Disorders）的診斷如此困難？DSM-5 的 Section II（傳統類別）和 Section III（維度模型）之間的核心區別是什麼？哪個更有臨床價值？
-6. 什麼是「自我監控」（Self-monitoring）的構念？為什麼高自我監控者和低自我監控者在社會情境中有不同的適應模式？
-7. 為什麼「自尊」（Self-esteem）和「自我效能感」（Self-efficacy）不是同一個構念？它們各自預測什麼不同的結果？
-8. 人格神經科學（Personality Neuroscience）聲稱找到了特定人格特質的大腦基礎。這些發現對「人格是什麼」這個概念問題有什麼啟示？
-9. 為什麼「五大」之外仍然存在大量其他有效的人格描述框架（如 Eysenck 的三因素、Cattell 的 16PF）？因素數量的選擇有什麼科學依據？
-10. 在 Hong Kong 文化背景下，「面子」（Mianzi）和「關係」（Guanxi）這些概念如何與西方人格理論互動？如何評估一個香港青少年的「人格」？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 五因素模型（Big Five / FFM）
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 核心面向 |
+| English | 中文 | 定義（Definition） | 典型出處 |
 |---|---|---|---|
-| Openness to Experience | 開放性 | 智力和美學探索的傾向 | 創意、好奇心 |
-| Conscientiousness | 盡責性 | 組織和目標導向的傾向 | 自律、成就導向 |
-| Extraversion | 外向性 | 社交和刺激尋求的傾向 | 活力、社交性 |
-| Agreeableness | 宜人性 | 合作和信任的傾向 | 利他、謙遜 |
-| Neuroticism | 神經質 | 情緒不穩定和消極情感的傾向 | 焦慮、脆弱 |
+| Trait | 特質 | 跨時間與情境相對穩定的行為傾向維度 | Allport (1937) |
+| Big Five / FFM | 五因素模型 | 開放性、盡責性、外向性、宜人性、神經質五維結構 | Costa & McCrae (1992) |
+| Lexical hypothesis | 詞彙假說 | 重要個體差異會沉澱在日常語言詞彙中 | Goldberg (1993) |
+| Heritability | 遺傳率 | 群體中特質變異可歸因於遺傳差異的比例 | Plomin et al. (2013) |
+| Rank-order stability | 排序穩定性 | 個體在群體中的相對位置隨時間保持的程度 | Roberts & DelVecchio (2000) |
+| Mean-level change | 平均水平變化 | 群體平均特質水平隨年齡的系統性改變 | Roberts et al. (2006) |
+| Characteristic adaptations | 特質適應 | 目標、價值與應對策略等中層人格單位 | McAdams (1995) |
+| Life narrative | 生命敘事 | 個體把過去現在未來編織成的身份故事 | McAdams (2001) |
+| Person-situation debate | 人—情境之爭 | 行為由特質還是情境決定的經典爭論 | Mischel (1968) |
+| Self-monitoring | 自我監控 | 依情境線索調整自我呈現的傾向 | Snyder (1974) |
+| Dark Triad | 黑暗三角 | 馬基雅維利主義、自戀與精神病態的組合 | Paulhus & Williams (2002) |
+| Self-esteem | 自尊 | 對自我價值的整體評價 | Rosenberg (1965) |
+| Self-efficacy | 自我效能感 | 相信自己能執行特定行為的判斷 | Bandura (1977) |
+| Facet | 面向 | 大因素之下的較窄特質成分 | Costa & McCrae (1992) |
+| Observer rating | 他人評定 | 由熟人評量目標人物的人格 | Funder (1995) |
+| Personality disorder | 人格障礙 | 僵化且造成痛苦或功能損害的持久模式 | DSM-5-TR (2022) |
 
-### 1.2 理論與實證
-- **主要理論**: Costa & McCrae (1992) NEO-PI-R；Goldberg (1993) 詞彙假說
-- **關鍵研究**: N=23,000+ 跨 50+ 國家的驗證研究（Schmitt et al., 2007）；N=12,000 雙胞胎研究（Yamagata et al., 2006）：遺傳率約 50%
-- **重要數字**: 各因素之間的相關（secondary loadings）約 0.10-0.30；每個因素內部一致性 α > 0.80；因素穩定性在成年期 r > 0.70（20年追蹤）
+閱讀提示：對照表不是背誦清單，而是全章的座標系。後文每次出現這些術語，都應能回答三件事——它指涉甚麼現象、如何被測量、以及它與相鄰概念的邊界在哪裡。若只能譯出中文而說不出測量方式，仍屬死記。
 
-### 1.3 批判性觀察
-大五模型的流行部分是由於它的政治正確性——誰能反對「開放性」「宜人性」這些美德？但從科學角度，一個描述性框架不等於解釋性理論。大五告訴你「人格有五個維度」，不告訴你「為什麼」。
+### 概念運用練習 / Concept-in-Use Drill
 
-### 1.4 Deep test question
-如果大五因素解釋了人格變異的約 40-50%，那麼剩下的 50-60% 是什麼？這個「未解釋變異」有什麼有意義的成分？
+逐一用自己的話完成下列句子，寫不出來之處即是未懂之處，應回到對照表與後文重讀：
 
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A["Big Five / FFM<br/>五因素模型"]
-    A --> B["O: Openness 開放性<br/>Fantasy, Aesthetics, Ideas<br/>Values, Actions"]
-    A --> C["C: Conscientiousness 盡責性<br/>Competence, Order, Dutifulness<br/>Achievement Striving, Self-Discipline"]
-    A --> D["E: Extraversion 外向性<br/>Warmth, Gregariousness, Assertiveness<br/>Activity, Excitement-Seeking"]
-    A --> E["A: Agreeableness 宜人性<br/>Trust, Straightforwardness, Altruism<br/>Compliance, Modesty"]
-    A --> F["N: Neuroticism 神經質<br/>Anxiety, Angry Hostility, Depression<br/>Self-Consciousness, Impulsiveness"]
-    
-    B --> B1["↑O = Creative, Curious<br/>高開放=創意、好奇"]
-    C --> C1["↑C = Organized, Diligent<br/>高盡責=有組織、勤奮"]
-    D --> D1["↑E = Sociable, Energetic<br/>高外向=社交、活力"]
-    E --> E1["↑A = Trusting, Cooperative<br/>高宜人=信任、合作"]
-    F --> F1["↑N = Emotional, Reactive<br/>高神經質=情緒化"]
-    
-    G["Dark Triad 黑暗三角"] --> G1["Machiavellianism<br/>馬基雅維利主義"]
-    G --> G2["Psychopathy<br/>精神病態"]
-    G --> G3["Narcissism<br/>自戀"]
-    
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style G fill:#ffcdd2
-```
+- **特質（Trait）**：它指跨時間與情境相對穩定的行為傾向維度；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **五因素模型（Big Five / FFM）**：它指開放性、盡責性、外向性、宜人性、神經質五維結構；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **詞彙假說（Lexical hypothesis）**：它指重要個體差異會沉澱在日常語言詞彙中；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **遺傳率（Heritability）**：它指群體中特質變異可歸因於遺傳差異的比例；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **排序穩定性（Rank-order stability）**：它指個體在群體中的相對位置隨時間保持的程度；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **平均水平變化（Mean-level change）**：它指群體平均特質水平隨年齡的系統性改變；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **特質適應（Characteristic adaptations）**：它指目標、價值與應對策略等中層人格單位；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **生命敘事（Life narrative）**：它指個體把過去現在未來編織成的身份故事；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **人—情境之爭（Person-situation debate）**：它指行為由特質還是情境決定的經典爭論；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **自我監控（Self-monitoring）**：它指依情境線索調整自我呈現的傾向；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **黑暗三角（Dark Triad）**：它指馬基雅維利主義、自戀與精神病態的組合；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **自尊（Self-esteem）**：它指對自我價值的整體評價；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **自我效能感（Self-efficacy）**：它指相信自己能執行特定行為的判斷；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **面向（Facet）**：它指大因素之下的較窄特質成分；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **他人評定（Observer rating）**：它指由熟人評量目標人物的人格；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **人格障礙（Personality disorder）**：它指僵化且造成痛苦或功能損害的持久模式；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
 
----
+## 五個核心心智模型 / Five Core Mental Models
 
-## 2. 精神分析人格理論
+所謂核心心智模型，是專家在面對新現象時最先啟動的思考框架：它決定先看甚麼變量、預期甚麼關係、以及甚麼證據足以推翻原有看法。以下五個模型並非互斥的理論派別，而是可同時運用的透鏡。
 
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 代表人物 |
+### 模型 1：人格穩定但可塑
+
+成年期特質排序穩定性約 r = .70（二十年追蹤），但平均水平持續改變：盡責性與情緒穩定性在二十至四十歲間上升，稱為人格成熟原則。穩定與改變並存，是理解人格的第一課。
+
+羅伯茨等人（Roberts et al., 2006）元分析逾九萬人，證實多數特質終身仍有平均水平變化；治療研究亦顯示心理治療能降低神經質。把人格說成「江山易改本性難移」只對了一半。
+
+- **代表學者**：Costa & McCrae (1992)；Roberts et al. (2017)
+- **自檢問題**：區分排序穩定性與平均水平變化，各舉一例。
+
+### 模型 2：多方法測量不可或缺
+
+自陳量表受社會期望與自我洞察限制，他人評定受投射與關係偏誤影響，行為觀察受抽樣限制。自陳與他人評定的相關僅約 r = .30–.40，顯示兩者捕捉互補面向而非同一真相的噪音版本。
+
+馮德（David Funder, 1995）的真實準確性模型指出，準確判斷需要好法官、好目標、好資訊與好線索利用，四者缺一，準確度便下降。
+
+- **代表學者**：Funder (1995)；McCrae & Costa (1999)
+- **自檢問題**：為同一人設計自陳、他人評定與行為觀察三種測量。
+
+### 模型 3：遺傳與環境的交互作用
+
+雙生子研究估計人格遺傳率約 40–50%：同卵雙生子相關約 .50，異卵約 .25。但遺傳率是群體統計，不代表個人命運一半注定；環境的影響多來自非共享環境——使手足不同的經歷。
+
+基因—環境相關更使因果糾纏：人會主動選擇與其特質相符的環境（主動型），父母同時給予基因與環境（被動型）。把遺傳與環境寫成對立陣營，是初學者最常見的錯誤。
+
+- **代表學者**：Plomin et al. (2013)；Bouchard & McGue (2003)
+- **自檢問題**：解釋遺傳率 50% 為何不表示個人特質一半注定。
+
+### 模型 4：心理生物學基礎
+
+特質有神經生物學相關：神經質與杏仁核反應性、外向性與獎賞迴路、盡責性與前額葉控制網絡皆有證據。格雷（Jeffrey Gray, 1982）的行為抑制與激活系統理論，是把人格連到腦系統的早期嘗試。
+
+但相關多在 r ≈ .30 上下，且腦區—特質對應並非一對一。人格神經科學的價值在約束理論，而非把特質「定位」到某個腦區便宣稱解釋完成。
+
+- **代表學者**：Gray (1982)；Depue & Collins (1999)
+- **自檢問題**：說明腦相關證據能與不能證明甚麼。
+
+### 模型 5：連續維度而非類型
+
+人格是連續分布的維度，把人切成內向／外向等類型會丟失資訊並製造假邊界。五因素結構在五十多國複現，因素一致性高，支持維度觀。
+
+類型化雖便於傳播（如坊間人格測驗），科學上卻站不住：多數特質呈常態分布，中間地帶的人最多。臨床上 DSM-5 亦在傳統類別之外加入維度模型，正是此認識的制度化。
+
+- **代表學者**：Eysenck (1970)；McCrae & Costa (1985)
+- **自檢問題**：把一個類型標籤改寫成維度描述。
+
+五個模型合用時有一個次序：先用模型一界定現象，再用模型二、三尋找機制，繼而用模型四檢查邊界條件，最後用模型五追問證據品質。跳過任何一步，都容易把相關誤作因果、把實驗室效應誤作生活規律。
+
+### 模型應用矩陣 / Model Application Matrix
+
+| 模型 | 先問的問題 | 需要的證據 | 常見誤用 |
 |---|---|---|---|
-| Psychic determinism | 心理決定論 | 所有行為都有無意識原因 | Freud |
-| Id / Ego / Superego | 本我/自我/超我 | 人格結構三成分 | Freud |
-| Defense mechanisms | 防禦機制 | 保護自我的無意識策略 | Freud, Anna Freud |
-| Object relations | 客體關係 | 早期與照顧者的情感關係 | Klein, Winnicott |
-| Attachment patterns | 依附模式 | 早期關係的內化模式 | Bowlby |
-| Personality disorders | 人格障礙 | 僵化的不適應人格模式 | DSM-5 |
+| 模型 1：人格穩定但可塑 | 區分排序穩定性與平均水平變化，各舉一例。 | 代表文獻：Costa & McCrae (1992)；Roberts et al. (2017) | 只背名稱、不查邊界條件 |
+| 模型 2：多方法測量不可或缺 | 為同一人設計自陳、他人評定與行為觀察三種測量。 | 代表文獻：Funder (1995)；McCrae & Costa (1999) | 只背名稱、不查邊界條件 |
+| 模型 3：遺傳與環境的交互作用 | 解釋遺傳率 50% 為何不表示個人特質一半注定。 | 代表文獻：Plomin et al. (2013)；Bouchard & McGue (2003) | 只背名稱、不查邊界條件 |
+| 模型 4：心理生物學基礎 | 說明腦相關證據能與不能證明甚麼。 | 代表文獻：Gray (1982)；Depue & Collins (1999) | 只背名稱、不查邊界條件 |
+| 模型 5：連續維度而非類型 | 把一個類型標籤改寫成維度描述。 | 代表文獻：Eysenck (1970)；McCrae & Costa (1985) | 只背名稱、不查邊界條件 |
 
-### 2.2 理論與實證
-- **主要理論**: Freud (1923) 人格結構理論；Kernberg (1975) 邊緣型人格組織；Millon (2000) 人格障礙的維度模型
-- **關鍵研究**: Westen (1998) 對精神分析理論的現代評估；psychodynamic theory 的療效研究（Shedler, 2010）：效果量與 CBT 相近
-- **重要數字**: 精神分析對人格改變的效果量約 d = 0.50-0.70；防禦機制與特定人格障礙類型有對應關係
+使用矩陣的方法是：面對新個案或新研究時，逐列填寫，空白的格子就是下一步要收集的資訊。專家與新手的差別，往往不在知識量，而在是否系統地檢查每一格。
 
-### 2.3 批判性觀察
-精神分析人格理論的主要問題是：它太「全面」了——幾乎任何行為都可以被解釋為某種防禦機制或無意識動機的體現。這種不可證偽性使它在科學上站不住腳，但它的臨床直覺仍然有價值。
-
-### 2.4 Deep test question
-什麼是「投射性認同」（projective identification）？它在邊緣型人格障礙（BPD）的臨床表現中扮演什麼角色？
-
-### 2.5 圖解
 ```mermaid
 flowchart TD
-    A["Freud's Personality Structure<br/>Freud 的人格結構"]
-    
-    A --> B["Id 本我<br/>Pleasure Principle<br/>Unconscious"]
-    B --> B1["Drives: Sex, Aggression<br/>本能：性、攻擊"]
-    B1 --> B2["Primary process thinking<br/>原發過程思維"]
-    
-    A --> C["Superego 超我<br/>Morality principle<br/>Partly unconscious"]
-    C --> C1["Ego Ideal 自我理想"]
-    C1 --> C2["Conscience 良心"]
-    
-    A --> D["Ego 自我<br/>Reality Principle<br/>Conscious/Unconscious"]
-    D --> D1["Secondary process<br/>繼發過程思維"]
-    D1 --> D2["Defense mechanisms<br/>防禦機制"]
-    
-    E["Defense Mechanisms<br/>防禦機制"] --> E1["Repression 壓抑"]
-    E1 --> E2["Denial 否認"]
-    E2 --> E3["Projection 投射"]
-    E3 --> E4["Rationalization<br/>理智化"]
-    E4 --> E5["Displacement 置換"]
-    
-    style A fill:#fff9c4
-    style B fill:#ffcdd2
-    style D fill:#e3f2fd
+    A["特質傾向<br/>Trait disposition"] --> B["情境選擇與詮釋<br/>Situation selection"]
+    B --> C["行為表現<br/>Behaviour"]
+    C --> D["環境回饋<br/>Environmental feedback"]
+    D --> A
 ```
 
----
+## 三個根本分歧 / Three Fundamental Disagreements
 
-## 3. 社會學習與社會認知人格理論
+分歧之所以「根本」，是因為雙方共享多數事實，卻對事實的解釋框架、證據標準或價值前提有不同承諾。下文先以最強形式陳述各方論點，再給出裁決：裁決不是宣布贏家，而是說明在現有證據下哪種立場承擔較少額外假設、以及甚麼新證據會改變結論。
 
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 代表人物 |
+### 分歧 1：特質論對動力論：結構還是過程？
+
+**甲方最強論點**：甲方（特質論）最強論點：五因素結構跨文化、跨方法複現，預測健康、婚姻、工作表現等人生結果，簡潔而有累積性；科斯塔與麥克雷（Costa & McCrae, 1992）的 NEO-PI-R 是其測量旗艦。
+
+**乙方最強論點**：乙方（動力論）最強論點：麥克亞當斯（Dan McAdams, 1995）指出特質只是第一層，其上還有目標與應對等特質適應，以及賦予人生意義的生命敘事；只知特質分數，不知此人追求甚麼、如何理解自己。
+
+**裁決**：裁決：兩者是不同層次的描述而非競爭解釋。特質回答「此人一般如何」，適應與敘事回答「此人此刻要甚麼、是誰」。完整人格評估應三層並用。
+
+### 分歧 2：特質預測行為的悖論
+
+**甲方最強論點**：甲方最強論點：元分析顯示盡責性預測工作表現、神經質預測心理健康，特質對人生結果的預測力與社會經濟地位等變量相當，不容小覷。
+
+**乙方最強論點**：乙方最強論點：米歇爾（Walter Mischel, 1968）指出特質與單一行為的相關鮮少超過 r = .30，情境的即時力量遠大於特質；人格標籤多是事後歸因。
+
+**裁決**：裁決：悖論源於聚合層次。單一行為噪音大，聚合多次行為後特質預測力大幅上升；同時強情境會壓縮個體差異。特質預測的是行為的平均傾向，不是某一次的抉擇。
+
+### 分歧 3：大五是普世結構還是西方建構？
+
+**甲方最強論點**：甲方最強論點：五因素在五十多國、用多種語言複現，連非工業化社會亦大致成立，顯示其反映人類共有的個體差異組織方式。
+
+**乙方最強論點**：乙方最強論點：丘奇（A. Timothy Church, 2001）等指出因素結構相似不等於構念意義相同；「盡責性」在不同文化的行為表現與價值評價差異甚大，且詞彙取樣本身偏向西方語言。
+
+**裁決**：裁決：結構層面的普世性證據強，內容與意義層面則須本地化詮釋。跨文化使用量表前，應驗證測量等值性，而非假設分數可直接比較。
+
+### 分歧一覽 / Disputes at a Glance
+
+| 分歧 | 甲方關鍵詞 | 乙方關鍵詞 | 裁決要旨 |
 |---|---|---|---|
-| Reciprocal determinism | 交互決定論 | 個體、環境、行為的相互影響 | Bandura 1977 |
-| Self-efficacy | 自我效能感 | 對自己能力的信念 | Bandura |
-| Locus of control | 控制點 | 內部vs外部控制的傾向 | Rotter 1966 |
-| Attribution style | 歸因風格 | 解釋事件原因的穩定模式 | Abramson 1978 |
-| Expectancy-value | 期望-價值 | 動機的認知模型 | Atkinson 1957 |
-| Personal constructs | 個人建構 | 理解個人世界的方式 | Kelly 1955 |
+| 分歧 1：特質論對動力論：結構還是過程？ | 甲方（特質論）最強論點：五因素結構跨… | 乙方（動力論）最強論點：麥克亞當斯（… | 裁決：兩者是不同層次的描述而非競爭解釋。特質回答「此人一般如… |
+| 分歧 2：特質預測行為的悖論 | 甲方最強論點：元分析顯示盡責性預測工… | 乙方最強論點：米歇爾（Walter … | 裁決：悖論源於聚合層次。單一行為噪音大，聚合多次行為後特質預… |
+| 分歧 3：大五是普世結構還是西方建構？ | 甲方最強論點：五因素在五十多國、用多… | 乙方最強論點：丘奇（A. Timot… | 裁決：結構層面的普世性證據強，內容與意義層面則須本地化詮釋。… |
 
-### 3.2 理論與實證
-- **主要理論**: Bandura (1977, 1986) 社會認知理論；Rotter (1966) 內外控制點；Kelly (1955) 個人建構理論
-- **關鍵研究**: Judge et al. (2002) 元分析：內控點預測工作表現和主觀幸福感 r = 0.30；自我效能感預測學業成就 r = 0.40
-- **重要數字**: Bandura (1997) 的自我效能感量表（GSE）在全球 43 個國家驗證；歸因風格對抑郁的預測：抑鬱個體更傾向於內部、穩定、全域的歸因（Attributional Style Questionnaire）
+複習時遮住裁決欄，先自行判斷哪方承擔較少額外假設，再對照原文。能說出「甚麼新證據會改變我的裁決」，才算真正理解分歧而非記住結論。
 
-### 3.3 批判性觀察
-Rotter 的控制點理論的問題：內控 vs 外控是一個連續維度，不是類別。更重要的是：內控在某些情境下更好（如在可控制的環境中），外控在某些情境下更好（如在無法控制的環境中）。情境的匹配比內控本身更重要。
+## 十條深度理解問題 / Ten Deep-Understanding Questions
 
-### 3.4 Deep test question
-Bandura 的「自我效能感」（self-efficacy）和 Bandura 的「結果預期」（outcome expectancy）是什麼關係？為什麼這個區分對臨床應用很重要？
+以下問題刻意設計成無法靠背誦定義作答：每條都要求比較、推論或把理論用到新情境。建議先合上後文的詳解，用三至五分鐘口頭作答，再對照詳解檢查遺漏的機制與邊界條件。
 
-### 3.5 圖解
+1. 米歇爾的人格悖論如何調解「特質預測人生軌跡」與「特質不預測單一行為」？
+2. 大五是被發現的真實結構還是被發明的描述工具？此區分有何意義？
+3. 黑暗三角三成分的關係如何？它們在大五框架中處於何位置？
+4. 麥克亞當斯三層模型如何擴展傳統特質論？
+5. 人格障礙為何難診斷？DSM-5 類別與維度模型何者較有臨床價值？
+6. 自我監控是甚麼？高低自我監控者的適應模式有何不同？
+7. 自尊與自我效能感有何不同，各預測甚麼結果？
+8. 人格神經科學的發現對「人格是甚麼」有何概念啟示？
+9. 為何大五之外仍有三因素、16PF 等框架？因素數目如何決定？
+10. 面子與關係等華人概念如何與西方人格理論互動？如何評估香港青少年的人格？
+
+## Deep Dive 1–5：機制、證據與爭議
+
+### Deep Dive 1：五因素模型的證據與限度
+
+大五源於詞彙假說與因素分析：戈德堡（Lewis Goldberg, 1993）由英語特質形容詞萃取五因素，科斯塔與麥克雷以問卷路線殊途同歸。施密特等人（Schmitt et al., 2007）跨五十六國的調查顯示結構大致穩定。
+
+限度同樣清楚：五因素是描述分類而非因果理論，它告訴我們差異如何組織，不告訴我們為何如此；誠實—謙遜等第六因素（HEXACO）的加入，顯示因素數目部分取決於詞彙取樣與萃取準則。
+
+使用大五時應同時報告面向層次分數，因為同一大因素下不同面向的預測方向可以相反。
+
+- **機制追問**：五因素模型的證據與限度背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正五因素模型的證據與限度的主流說法？
+- **應用追問**：把五因素模型的證據與限度的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
 ```mermaid
-flowchart LR
-    A["Bandura's Social Cognitive Theory<br/>Bandura 社會認知理論"]
-    
-    A --> B["Reciprocal Determinism<br/>交互決定論"]
-    B --> B1["Personal Factors<br/>個人因素"]
-    B1 --> B2["Cognition 認知"]
-    B2 --> B3["Affect 情感"]
-    B2 --> B4["Biological 生物學"]
-    
-    B --> C["Behavior<br/>行為"]
-    C --> C1["Actions 行動"]
-    C1 --> C2["Skills 技能"]
-    C2 --> C3["Self-regulation<br/>自我調節"]
-    
-    B --> D["Environment<br/>環境"]
-    D --> D1["Physical 物理環境"]
-    D1 --> D2["Social 社會環境"]
-    
-    E["Self-Efficacy Sources<br/>自我效能感來源"] --> E1["Mastery experiences<br/>掌握經驗"]
-    E1 --> E2["Vicarious experiences<br/>替代經驗"]
-    E2 --> E3["Verbal persuasion<br/>言語說服"]
-    E3 --> E4["Physiological states<br/>生理狀態"]
-    
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
+timeline
+    title PSYC2019 關鍵里程碑
+    1937 : 奧爾波特特質論
+    1968 : 米歇爾人情境之爭
+    1985 : 五因素模型確立
+    1992 : NEO-PI-R 出版
+    2002 : 黑暗三角提出
+    2006 : 人格成熟元分析
 ```
 
----
+### Deep Dive 2：人格發展與成熟原則
 
-## 4. 人格與健康
+羅伯茨與德爾韋基奧（Roberts & DelVecchio, 2000）顯示排序穩定性隨年齡上升，至五十歲左右達高峰；平均水平則朝成熟方向移動：更盡責、更宜人、更情緒穩定。
 
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 研究發現 |
+機制包括社會角色投入（工作、婚姻、育兒）對行為的長期塑造，以及人主動選擇與維持與身份相符的環境。發展不是基因程序自動展開，而是人與角色互相雕塑。
+
+這對教育與臨床的啟示是：青年期人格仍高度可塑，介入的窗口比想像中長。
+
+- **機制追問**：人格發展與成熟原則背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正人格發展與成熟原則的主流說法？
+- **應用追問**：把人格發展與成熟原則的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+sequenceDiagram
+    participant 受測者
+    participant 量表
+    participant 評估者
+    受測者->>量表: 自陳作答
+    評估者->>量表: 他人評定
+    量表->>評估者: 維度分數與常模
+    評估者->>受測者: 回饋與詮釋
+```
+
+### Deep Dive 3：黑暗三角與社會有害特質
+
+保盧斯與威廉姆斯（Paulhus & Williams, 2002）提出黑暗三角：馬基雅維利主義（策略性操縱）、自戀（誇大與需讚賞）、精神病態（冷酷與衝動）。三者共享低宜人性與共情不足，卻有不同動機核心。
+
+測量上自陳量表易被偽裝，臨床與法醫情境須結合檔案與他人報告。把黑暗特質浪漫化為「成功秘訣」是媒體誤導：長期而言它們與關係破裂、職業失足相關。
+
+研究價值在於揭示正常人格維度的極端如何滑向功能損害，連接正常與異常人格。
+
+- **機制追問**：黑暗三角與社會有害特質背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正黑暗三角與社會有害特質的主流說法？
+- **應用追問**：把黑暗三角與社會有害特質的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+stateDiagram-v2
+    [*] --> 青年探索
+    青年探索 --> 角色投入: 工作與關係
+    角色投入 --> 人格成熟: 盡責性上升
+    人格成熟 --> 老年調適
+    老年調適 --> [*]
+```
+
+### Deep Dive 4：人格障礙：類別與維度之爭
+
+DSM-5 保留傳統十類人格障礙（第二部分），同時在第三部分提出維度模型：以人格功能損害加病理特質維度診斷。類別模型的問題包括共病率高、邊界武斷、異質性大。
+
+維度模型與大五研究銜接，信度與預測力較佳，但臨床溝通與保險制度仍依賴類別標籤。爭議本質是科學效度與實務慣性之爭，與歷史章的範式討論遙相呼應。
+
+評估時應描述功能損害的具體表現，而非只貼標籤；標籤不能代替個案概念化。
+
+- **機制追問**：人格障礙：類別與維度之爭背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正人格障礙：類別與維度之爭的主流說法？
+- **應用追問**：把人格障礙：類別與維度之爭的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+classDiagram
+    class Trait { +維度分數 +穩定性 }
+    class Adaptation { +目標 +應對策略 }
+    class Narrative { +身份故事 }
+    Trait --> Adaptation : 約束
+    Adaptation --> Narrative : 被編織進
+```
+
+### Deep Dive 5：人格測量的效度威脅
+
+自陳量表面臨社會期望、參照群體效應（人以身邊人為標準自評）與偽裝好／壞。選拔情境的偽裝研究顯示分數會膨脹，但排序未必全毀，效度下降程度仍有爭議。
+
+對策包括迫選格式、效度量尺、他人評定與行為樣本多方三角驗證。任何高風險決策（聘用、法醫）都不應只憑一份自陳問卷。
+
+測量素養是人格心理學的實務核心：分數的意義永遠取決於施測脈絡。
+
+- **機制追問**：人格測量的效度威脅背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正人格測量的效度威脅的主流說法？
+- **應用追問**：把人格測量的效度威脅的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+pie title 證據來源比重（示意，依本章引用構成）
+    "自陳量表" : 45
+    "他人評定" : 25
+    "行為觀察" : 15
+    "檔案與紀錄" : 15
+```
+
+### 定量工具箱 / Quantitative Toolbox
+
+心理學的定性主張最終要落到可計算的量。以下公式是本章反覆使用的定量語言，理解它們等於理解證據的強弱如何被表達：
+
+$$B=f(P,E)$$
+
+勒溫（Kurt Lewin, 1936）的公式：行為是人與環境的函數。人格心理學的全部爭論，幾乎都是在爭 f 的形式與 P、E 的相對權重。
+
+$$h^2=\frac{V_G}{V_P}$$
+
+遺傳率是遺傳變異佔表型變異的比例，屬群體統計。環境改變時此值亦隨之改變，故不能解讀為個人命運比例。
+
+$$z=\frac{X-\mu}{\sigma}$$
+
+標準分數把原始分放到常模分布中詮釋。人格報告的百分位數即由此而來，離開常模群體，分數本身無意義。
+
+$$r_{tt}=\frac{\text{Cov}(X_1,X_2)}{\sigma_{X_1}\sigma_{X_2}}$$
+
+重測信度量化分數跨時間的一致性。特質測量的信度上限，決定了它與其他變量相關的上限。
+
+$$\hat{Y}=b_0+b_1O+b_2C+b_3E+b_4A+b_5N$$
+
+以五因素預測結果變量的迴歸式。實務上盡責性與神經質的係數最常顯著，但解釋變異通常在 .10–.30 之間，提醒我們人格只是故事的一部分。
+
+```mermaid
+mindmap
+  root((人格心理學))
+    結構
+      大五因素
+      面向層次
+      黑暗三角
+    發展
+      排序穩定
+      平均成熟
+      角色投入
+    測量
+      自陳
+      他人評定
+      行為觀察
+```
+
+## 詳解 / Solutions
+
+詳解的寫法是：先給結論，再給機制，最後給邊界條件或反例。考試與臨床判斷真正區分高下的，正是第三部分——知道理論何時不適用。
+
+### 詳解 1
+
+關鍵在聚合。單一行為受情境噪音主導，相關約 .30；把多次行為聚合，噪音抵消，特質與行為傾向的相關可達 .60 以上。人生結果本身是多年聚合的產物，故特質預測力強。米歇爾後來亦發展認知—情感人格系統，承認一致性存在於「若—則」的情境簽名中。
+
+- **回扣問題**：米歇爾的人格悖論如何調解「特質預測人生軌跡」與「特質不預測單一行為」？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 2
+
+因素分析的結果受詞彙取樣、萃取方法與旋轉選擇影響，故大五部分是建構；但它跨語言、跨方法、跨評定者複現，又顯示它捕捉了真實的共變結構。恰當立場是：大五是對真實差異的有效地圖，地圖的投影方式由人選擇，疆域卻非虛構。
+
+- **回扣問題**：大五是被發現的真實結構還是被發明的描述工具？此區分有何意義？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 3
+
+三者共享低宜人性與操縱傾向，但動機不同：馬基雅維利主義重策略、自戀重自我形象、精神病態重冷酷衝動。在大五中主要落在低宜人性與低盡責性等區域，顯示黑暗特質多是正常維度的極端組合，而非獨立王國。
+
+- **回扣問題**：黑暗三角三成分的關係如何？它們在大五框架中處於何位置？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 4
+
+麥克亞當斯（1995）把人格分為三層：特質、特質適應（目標、價值、應對）、生命敘事（身份故事）。特質論只處理第一層；三層模型解釋為何特質相同者人生可以截然不同，也為臨床敘事工作提供理論位置。
+
+- **回扣問題**：麥克亞當斯三層模型如何擴展傳統特質論？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 5
+
+難在邊界模糊、共病普遍、且診斷須判斷模式是否僵化與致損，而非僅看行為清單。維度模型信度與效度較佳、與正常人格研究銜接；類別模型便於溝通與制度運作。臨床最佳實務是維度描述加功能評估，標籤只作簡稱。
+
+- **回扣問題**：人格障礙為何難診斷？DSM-5 類別與維度模型何者較有臨床價值？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 6
+
+自我監控（Snyder, 1974）指依情境線索調整自我呈現的傾向。高自我監控者跨情境行為多變、善於角色扮演，態度與行為一致性低；低者行為由內在態度驅動，跨情境一致。兩者無高下之分，適應價值取決於職業與文化對一致性的要求。
+
+- **回扣問題**：自我監控是甚麼？高低自我監控者的適應模式有何不同？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 7
+
+自尊是對自我價值的整體情感評價，自我效能感（Bandura, 1977）是對特定任務執行能力的判斷。前者預測情緒與人際敏感，後者預測任務選擇、努力與堅持。提高自尊的空泛讚賞未必改善表現，建立效能感的成功經驗則會。
+
+- **回扣問題**：自尊與自我效能感有何不同，各預測甚麼結果？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 8
+
+神經科學證據顯示特質有生物學相關，支持特質非純屬語言建構；但相關強度中等、對應多對多，顯示人格是系統層次現象，不能還原為單一腦區活動。概念啟示是跨層次整合，而非消除心理層次。
+
+- **回扣問題**：人格神經科學的發現對「人格是甚麼」有何概念啟示？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 9
+
+因素數目取決於抽象層次與用途：艾森克三因素重生物學基礎，卡特爾 16PF 重預測細節，大五重結構簡潔，HEXACO 六因素重跨文化詞彙覆蓋。科學依據是複現性、預測效度與簡約性的權衡，沒有唯一正確答案，只有與目的匹配的選擇。
+
+- **回扣問題**：為何大五之外仍有三因素、16PF 等框架？因素數目如何決定？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 10
+
+面子（社會評價的自我形象）與關係（人際網絡的互惠義務）提示華人自我更具關係性，西方特質量表測到的「宜人性」可能混入面子考量。評估香港青少年應結合本地常模、師長與同儕評定、以及家庭與學校脈絡訪談，避免把文化適應誤判為個人特質。
+
+- **回扣問題**：面子與關係等華人概念如何與西方人格理論互動？如何評估香港青少年的人格？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+## 一頁總結 / One-Page Summary
+
+| 主題 | 一句話結論 | 最強證據 | 主要保留 |
 |---|---|---|---|
-| Type D personality | D型人格 | 消極情感+社會抑制 | 心血管疾病風險↑ |
-| Hardiness | 心理韌性 | 對壓力的抵抗性 | 健康緩冲作用 |
-| Optimism | 樂觀主義 | 對未來的積極期望 | 心血管健康↑ |
-| Pessimism | 悲觀主義 | 對未來的消極期望 | 免疫功能↓ |
-| Alexithymia | 情感缺失 | 識別和描述情感的能力低 | 軀體化↑ |
-| Ego-resiliency | 自我韌性 | 適應性調整自我機制 | 恢復力↑ |
+| 結構 | 大五是有效的差異地圖 | 跨五十多國複現 | 描述而非因果理論 |
+| 發展 | 穩定與成熟並存 | Roberts et al. (2006) | 青年期仍可塑 |
+| 遺傳 | 遺傳率約四至五成 | 雙生子研究 | 群體統計非個人命運 |
+| 測量 | 多方法三角驗證 | 自陳與他人評定 r 約 .35 | 高風險決策忌單一量表 |
 
-### 4.2 理論與實證
-- **主要理論**: Friedman & Rosenman (1974) A型人格和心臟病；Kubzansky & Davidson (2005) 情緒功能和心臟健康
-- **關鍵研究**: Moffitt et al. (2011): 童年自制力（self-control）預測成年健康、財務和犯罪結果，效應量 d = 0.65
-- **重要數字**: 神經質每增加 1 SD，患焦慮障礙的風險增加 2.5 倍；盡責性每增加 1 SD，預期壽命增加 0.5-2 年
+- 特質預測聚合傾向，不預測單一次行為。
+- 遺傳率是群體概念，不能套到個人身上。
+- 維度優於類型，面向層次常比大因素更有用。
+- 分數的意義取決於常模與施測脈絡。
 
-### 4.3 批判性觀察
-人格-健康關係的因果方向往往不清楚：是神經質導致了焦慮和心臟病，還是焦慮和心臟病導致了神經質？縱向研究顯示：即使控制了基線健康狀況，神經質仍然是心臟病和死亡的顯著預測因素——但這不排除反向因果。
+若只能帶走一句話：本章所有理論都是對「人在情境中如何運作」的暫時模型，其價值不在於標籤多響亮，而在於能否預測新情境、解釋反例，並在證據更新時被修正。保持這種可修正性，正是心理學作為科學的底線。
 
-### 4.4 Deep test question
-什麼是「心理韌性」（resilience）研究對人格改變的意義？如果韌性是一種可以被訓練的能力，這是否意味著人格是「可改變的」？
+### 四週研習計劃 / Four-Week Study Plan
 
-### 4.5 圖解
 ```mermaid
-flowchart LR
-    A["Personality and Health<br/>人格與健康的關係"]
-    
-    A --> B["Neuroticism → Health"]
-    B --> B1["↑ Anxiety → ↑ Cortisol<br/>↑ 皮質醇"]
-    B1 --> B2["↑ Heart disease risk<br/>↑ 心血管疾病風險"]
-    B2 --> B3["↓ Immune function<br/>↓ 免疫功能"]
-    
-    A --> C["Conscientiousness → Health"]
-    C --> C1["↑ Health behaviors<br/>↑ 健康行為"]
-    C1 --> C2["↓ Risky behaviors<br/>↓ 風險行為"]
-    C2 --> C3["↑ Life expectancy<br/>↑ 預期壽命 +0.5-2yr/SD"]
-    
-    A --> D["Mechanisms 機制"]
-    D --> D1["Behavioral pathway<br/>行為路徑"]
-    D1 --> D2["Physiological pathway<br/>生理路徑"]
-    D2 --> D3["Cognitive pathway<br/>認知路徑"]
-    D3 --> D4["Health service use<br/>健康服務使用"]
-    
-    style B fill:#ffcdd2
-    style C fill:#c8e6c9
+gantt
+    title PSYC2019 研習進度
+    dateFormat YYYY-MM-DD
+    section 基礎
+    對照表與五模型 :a1, 2026-01-05, 7d
+    section 深化
+    三分歧與 Deep Dive :a2, after a1, 7d
+    section 檢驗
+    十問自答與詳解對照 :a3, after a2, 7d
+    section 整合
+    一頁總結默寫與延伸閱讀 :a4, after a3, 7d
 ```
 
----
+- 第一週：精讀對照表與五個模型，每個模型寫一張概念卡，正面寫名稱，背面寫機制、證據與邊界。
+- 第二週：逐一攻克三個分歧與五個 Deep Dive，練習以最強形式陳述自己不同意的一方。
+- 第三週：限時自答十條深度問題，每題五分鐘，錄音後對照詳解，標記遺漏的機制與反例。
+- 第四週：默寫一頁總結，選讀一篇延伸閱讀原文，寫三百字評論其證據品質與本地適用性。
 
-## 5. 人格障礙的維度與類別觀
+研習原則：間隔重複勝於考前突擊；主動提取（合書自答）勝於反覆閱讀；把概念教給別人，是檢驗理解最嚴格也最有效的方法。每週末用十分鐘回顧本週最不確定的一點，帶著問題進入下一週。
 
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | DSM-5 分類 |
-|---|---|---|---|
-| Personality disorder | 人格障礙 | 僵化的不適應模式 | DSM-5 Section II |
-| DSM-5 Section III | DSM-5 第III部分 | 維度/混合模型 | 提議改革 |
-| Criterion A | A標準 | 自我和他人功能受損 | 新模型 |
-| Trait domains | 特質領域 | 人格障礙的具體特質 | 5個領域 |
-| General personality disorder | 一般人格障礙 | 跨診斷的PD概念 | Section III |
-| Mentalization | 心智化 | 理解自己和他人心理狀態的能力 | 治療目標 |
+## 延伸閱讀 / Further Reading
 
-### 5.2 理論與實證
-- **主要理論**: DSM-5 Section III 人格障礙的維度模型；Millon (2000) 人格障礙的維度理論；Lenzenweger (2018) 對維度模型的評估
-- **關鍵研究**: Widiger & Trull (2007): 人格障礙的類別診斷造成顯著的類別-維度不一致（40-60%的個體在邊界上）
-- **重要數字**: 人格障礙的患病率約 6-12%（社區）；40-60% 的門診患者滿足至少一個人格障礙標準；邊緣型人格障礙（BPD）患者的一生自殺風險約 8-10%
+- Costa, P. T., & McCrae, R. R. (1992). NEO-PI-R Professional Manual. 五因素測量的旗艦。
+- McAdams, D. P. (1995). What do we know when we know a person? Journal of Personality. 三層模型原典。
+- Mischel, W. (1968). Personality and Assessment. 人—情境之爭的起點。
+- Roberts, B. W., et al. (2006). Patterns of mean-level change in personality traits. Psychological Bulletin. 人格成熟元分析。
+- Paulhus, D. L., & Williams, K. M. (2002). The Dark Triad of personality. Journal of Research in Personality.
 
-### 5.3 批判性觀察
-人格障礙診斷的最根本問題：「什麼區分了『有 BPD 特徵的人』和『有 BPD 診斷的人』？」邊界是任意的——就像所有精神疾病診斷背後的問題一樣。維度模型試圖解決這個問題，但類別模型在實際臨床操作中仍然更方便。
+閱讀次序建議：先讀教科書章節建立地圖，再讀一篇經典原文感受論證方式，最後讀一篇近年元分析或複製研究，觀察同一問題的證據如何隨時間改變。三者對照，才算完成一次真正的文獻閱讀。
 
-### 5.4 Deep test question
-邊緣型人格障礙（BPD）的診斷標準（DSM-5）在 2013 年有所改變。這些改變的依據是什麼？這些改變是否改善了診斷的可靠性？
-
-### 5.5 圖解
-```mermaid
-flowchart TD
-    A["Personality Disorders<br/>人格障礙"]
-    
-    A --> B["Cluster A 叢集A<br/>Odd/Eccentric"]
-    B --> B1["Paranoid 偏執型<br/>Pervasive distrust"]
-    B --> B2["Schizoid 分裂型<br/>Detached from relationships"]
-    B --> B3["Schizotypal 分裂型特質<br/>Magical thinking, social withdrawal"]
-    
-    A --> C["Cluster B 叢集B<br/>Dramatic/Emotional"]
-    C --> C1["Antisocial 反社會型<br/>Disregard for others"]
-    C --> C2["Borderline 邊緣型<br/>Unstable relationships, self-image, emotions"]
-    C --> C3["Histrionic 表演型<br/>Excessive emotionality"]
-    C --> C4["Narcissistic 自戀型<br/>Grandiosity, need for admiration"]
-    
-    A --> D["Cluster C 叢集C<br/>Anxious/Fearful"]
-    D --> D1["Avoidant 迴避型<br/>Social inhibition, feelings of inadequacy"]
-    D --> D2["Dependent 依賴型<br/>Excessive need to be taken care of"]
-    D --> D3["OCPD 強迫型<br/>Preoccupation with orderliness"]
-    
-    E["DSM-5 Section III Model"] --> E1["Impaired self-functioning<br/>自我功能受損"]
-    E --> E2["Impaired interpersonal functioning<br/>人際功能受損"]
-    E --> E3["Pathological traits (5 domains)<br/>病理性特質 (5個領域)"]
-    
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style C fill:#fce4ec
-    style D fill:#e8f5e9
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: 人格悖論
-**問題**: 如何調解「人格特質預測人生軌跡」和「人格特質不預測特定行為」之間的矛盾？
-
-**Answer**: Mischel & Shoda (1995) 的介析：人格不是「穩定傾向」的簡單集合，而是「如果-那麼」配置系統（If-Then profiles）。高神經質個體不是「總是焦慮」，而是在特定情境類型中（如社會評價情境）焦慮。穩定性在於「情境-反應配置」的模式，而非單一傾向的平均值。這解決了原來的「悖論」。
-
-**心理學意義**: 這對臨床評估的啟示：評估不僅要知道「來訪者是什麼類型的人」，還要知道「什麼類型的情境會觸發什麼類型的反應」。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: McAdams 的人格三層次
-```mermaid
-flowchart TD
-    A["McAdams' Levels of Personality<br/>McAdams 人格三層次"]
-    
-    A --> B["Level 1: Dispositional Traits<br/>層次1: 特質傾向"]
-    B --> B1["Big Five traits<br/>五因素"]
-    B1 --> B2["Stable across situations<br/>跨情境穩定"]
-    B2 --> B3["Consistent across time<br/>跨時間一致"]
-    
-    A --> C["Level 2: Characteristic Adaptations<br/>層次2: 特質適應"]
-    C --> C1["Motivational: Goals, Values<br/>動機性：目標、價值"]
-    C1 --> C2["Cognitive: Schemas, Beliefs<br/>認知性：圖式、信念"]
-    C2 --> C3["Developmental: Skills, Habits<br/>發展性：技能、習慣"]
-    
-    A --> D["Level 3: Life Narratives<br/>層次3: 人生敘事"]
-    D --> D1["Identity construction<br/>身份建構"]
-    D1 --> D2["Life story = internal identity<br/>人生故事=內在身份"]
-    D2 --> D3["Meaning-making<br/>意義建構"]
-    
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style C fill:#e8f5e9
-    style D fill:#fce4ec
-```
-
-## 📊 Diagram 2: 人格評估的多方法框架
-```mermaid
-flowchart LR
-    A["Multi-Method Personality Assessment<br/>人格的多方法評估"]
-    
-    A --> B["Self-Report 自陳"]
-    B --> B1["NEO-PI-R, HEXACO<br/>優點：全面、便宜"]
-    B1 --> B2["缺點：社會期望、洞察不足"]
-    
-    A --> C["Observer Ratings<br/>他人評定"]
-    C --> C1["Informant reports<br/>知情人報告"]
-    C1 --> C2["優點：他人視角"]
-    C2 --> C3["缺點：評定者偏誤"]
-    
-    A --> D["Behavioral Assessment<br/>行為評定"]
-    D --> D1["Situational sampling<br/>情境抽樣"]
-    D1 --> D2["Experience sampling<br/>經驗取樣"]
-    D2 --> D3["缺點：抽樣偏誤"]
-    
-    E["Convergent Validity"] --> E1["Self-other agreement ~0.30-0.40"]
-    E1 --> E2["Each method captures different variance"]
-    
-    style B fill:#e3f2fd
-    style C fill:#e8f5e9
-    style D fill:#fff9c4
-```
-
-## 📊 Diagram 3: 發育人格學
-```mermaid
-flowchart TD
-    A["Personality Development<br/>人格發展"]
-    
-    A --> B["Childhood 兒童期"]
-    B --> B1["Temperament<br/>氣質"]
-    B1 --> B2["Behavioral inhibition<br/>行為抑制"]
-    B2 --> B3["Activity level<br/>活動水平"]
-    
-    A --> C["Adolescence 青少年期"]
-    C --> C1["Identity formation<br/>身份形成"]
-    C1 --> C2["Personality instability peak<br/>人格不穩定高峰"]
-    C1 --> C3["Maturity increases<br/>成熟度增加"]
-    
-    A --> D["Early Adulthood<br/>成年初顯"]
-    D --> D1["Conscientiousness ↑<br/>盡責性增加"]
-    D1 --> D2["Neuroticism ↓<br/>神經質下降"]
-    D1 --> D3["Stability формируется<br/>穩定性形成"]
-    
-    A --> E["Midlife and Beyond<br/>中年及後"]
-    E --> E1["High stability<br/>高穩定性"]
-    E1 --> E2["Mature adaptations<br/>成熟的適應"]
-    E1 --> E3["Life narrative integration<br/>人生敘事整合"]
-    
-    F["Maturity principle<br/>成熟原則"] --> F1["↑ Social dominance (Assertiveness)"]
-    F1 --> F2["↓ Social withdrawal (Warmth)"]
-    F2 --> F3["↑ Emotional stability (Calmness)"]
-    
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 4: 人格神經科學
-```mermaid
-flowchart LR
-    A["Personality Neuroscience<br/>人格神經科學"]
-    
-    A --> B["Neuroticism → N"]
-    B --> B1["Amygdala reactivity<br/>杏仁核反應性"]
-    B1 --> B2["↑ Threat sensitivity<br/>↑ 威脅敏感性"]
-    B1 --> B3["Serotonin system<br/>血清素系統"]
-    
-    A --> C["Extraversion → E"]
-    C --> C1[" reward system<br/>報酬系統"]
-    C1 --> C2["Ventral striatum<br/>腹側紋狀體"]
-    C1 --> C3["Dopamine sensitivity<br/>多巴胺敏感性"]
-    
-    A --> D["Conscientiousness → C"]
-    D --> D1["Prefrontal cortex<br/>前額葉皮層"]
-    D1 --> D2["Dorsolateral PFC<br/>背外側前額葉"]
-    D2 --> D3["↑ Top-down control<br/>↑ 自上而下控制"]
-    
-    A --> E["Openness → O"]
-    E --> E1["Dorso-lateral PFC<br/>背外側前額葉"]
-    E1 --> E2["↑ Cognitive exploration<br/>↑ 認知探索"]
-    
-    A --> F["Agreeableness → A"]
-    F --> F1["Anterior cingulate<br/>前扣帶皮層"]
-    F1 --> F2["Empathy networks<br/>共情網絡"]
-    
-    style B fill:#ffcdd2
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 5: 人格障礙的維度模型
-```mermaid
-flowchart TD
-    A["DSM-5 Section III Dimensional Model<br/>DSM-5 第III部分維度模型"]
-    
-    A --> B["Criterion A: Self and Interpersonal Functioning<br/>A標準：自我與人際功能"]
-    B --> B1["Self-functioning 自我功能"]
-    B1 --> B2["Identity 身份"]
-    B2 --> B3["Self-direction 自我定向"]
-    
-    B --> B4["Interpersonal functioning<br/>人際功能"]
-    B4 --> B5["Empathy 共情"]
-    B5 --> B6["Intimacy 親密關係"]
-    
-    A --> C["Criterion B: Pathological Personality Traits<br/>B標準：病理性人格特質"]
-    C --> C1["Negative affectivity<br/>消極情感"]
-    C1 --> C2["Detachment 脫離"]
-    C1 --> C3["Antagonism 對抗性"]
-    C1 --> C4["Disinhibition  disinhibition<br/> disinhibition<br/>脫抑制"]
-    C1 --> C5["Psychoticism 精神病態"]
-    
-    D["Specifiers 說明"] --> D1["Mild, Moderate, Severe"]
-    D1 --> D2["Borderline PD = PD +<br/>C + N + detachment"]
-    
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style C fill:#e8f5e9
-```
-
----
-
-## 總結
-1. **人格是穩定性和可塑性的辯證統一**: 特質相對穩定但可以被經驗和治療改變
-2. **大五是描述性框架不是解釋性理論**: 告訴你「有什麼」不告訴你「為什麼」
-3. **人格評估需要多方法策略**: 自陳量表、他人評定和行為取樣各有局限，互補使用
-4. **人格-健康關係是真實的但因果方向需要澄清**: 特定人格特質預測特定健康結果，但機制複雜
-5. **人格障礙是維度不是類別**: 臨床類別仍然有用，但維度模型更精確地描述了人格病理
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。

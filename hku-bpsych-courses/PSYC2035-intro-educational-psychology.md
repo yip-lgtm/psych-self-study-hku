@@ -1,555 +1,477 @@
-# PSYC2035 — Introduction to Educational Psychology
+# PSYC2035 教育心理學導論 / Introduction to Educational Psychology
 
-/** HKU | BPsych | 6 credits | Applied Stream */
-**自學路徑**: BSc → MPhil → PhD / Educational Psychology Practice
+> HKU BPsych 6 credits｜應用方向｜學習、教學、動機與評估
 
----
-
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
-
-### 1. 建構主義 — 知識是學習者主動建構的
-**專家如何思考**: 知識不是被動接收的，而是學習者在已有知識結構的基礎上主動建構的。教學的任務不是「傳遞」知識，而是設計能激活學生原有知識的經驗。
-**典型學者**: Jean Piaget (1936) — 認知建構主義：兒童通過同化(assimilation)和調適(accommodation)建構知識；Lev Vygotsky (1934) — 社會建構主義：知識在社會互動中協商產生
-**驗證案例**: Chi & Bjork (1991) 研究：當學生被告知記憶是「會衰退的自然過程」（而非「能通過努力改善的技能」）時，他們使用記憶策略的動機顯著降低——證明對學習的元認知信念會改變學習行為
-
-### 2. 區域發展 — 學習的階梯性 (Zone of Proximal Development)
-**專家如何思考**: 教學必須在學生的「現有水平」和「潛在發展水平」之間操作——在 ZPD 內的任務太難無法獨自完成，但有適當支架(scaffolding)時可以掌握。
-**典型學者**: Vygotsky (1934) — ZPD 概念是所有補救教學和個別化教育的理論基礎；Wood, Bruner & Ross (1976) 首次系統化了支架概念
-**驗證案例**: Campione et al. (1984) 實驗：被給予「逐步提示」的學生，與獨立完成任務的學生相比，後續在類似任務上的遷移效果顯著更好，證明支架是過渡性的、支持最終獨立成功的工具
-
-### 3. 習得性無助 vs 成長型思維 — 可塑性信念
-**專家如何思考**: 學生對自己能力性質的信念（實驗型 vs 實體型）深刻影響他們的學習策略、對失敗的反應和最終成就。Carol Dweck 的研究證明：這種信念是可以被干預改變的。
-**典型學者**: Carol Dweck (2006, *Mindset*) — 固定型思維(fixed mindset) vs 成長型思維(growth mindset)；Martin Seligman (1967) — 習得性無助(learned helplessness)
-**驗證案例**: Yeager et al. (2019, N=15,000+ 學生)：成長型思維的在線干預提升了邊緣群體學生的 GPA 0.1 個標準差——效果量雖小但在政策層面有意義；在控制組中，沒有接受此干預的學生，GPA 沒有變化
-
-### 4. 認知負荷理論 — 記憶容量的有限性
-**專家如何思考**: 工作記憶容量是有限的，教學設計必須避免超載（extraneous load），最大化與學習目標相關的（germane load），並確保內容本身（intrinsic load）不超出學生處理能力。
-**典型學者**: John Sweller (1988) — 認知負荷理論(Cognitive Load Theory)；Richard Mayer (2002) — 多媒體學習原則
-**驗證案例**: Mayer & Moreno (2003) 元分析：動畫+解說的組合比單獨動畫或單獨解說的學習效果好 d=0.74——但前提是動畫和解說必須是同步的，不能 split-attention（分散注意力）；當訊息以 split-attention 呈現時，學習效果下降 30-50%
-
-### 5. 自我調節學習 — 元認知是學習的核心
-**專家如何思考**: 優秀的學習者不是靠更多時間或更強記憶，而是靠更好的元認知監控、策略選擇和自我動機管理。自我調節(self-regulated learning)是所有成功學習的最終目標。
-**典型學者**: Barry Zimmerman (1989) — 自我調節學習的階段模型； Flavell (1979) — 元認知理論
-**驗證案例**: Dignath & Büttner (2008) 元分析（N=201項研究）：明確教導自我調節策略（planning, monitoring, evaluating）的數學和閱讀干預，平均效果量 d=0.71；這種策略教學在低收入家庭的學生中效果更顯著，幫助縮小成就差距
+教育心理學研究人如何在正式與非正式環境中學習，以及教學設計如何改變學習結果。它不是把一般心理學原理機械搬進課堂：課堂同時包含認知限制、社會關係、制度激勵與文化期待，任何干預都要在這些約束下運作。本章保留建構主義、最近發展區、思維模式、認知負荷與自我調節五條主線，並以證據強度而非流行程度評價主張。
 
 ---
 
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 直接教學 vs 發現學習 — 教師應該傳遞還是引導？
-- **A 方 (Direct Instruction)**: Hirumi & Bieber (1990) — 在基礎技能（閱讀、算術）的早期學習中，直接、明確的教學比探索式學習更有效；Klahr & Nigam (2004) 實驗：直接教學組的學生比發現學習組在測量實驗設計的 transfer 任務上表現更好
-- **B 方 (Discovery Learning)**: Bruner (1961) — 學生通過發現建構的知識比被告知的知識更持久、更靈活；Konstantinos (2015) 的元分析發現：純發現學習在某些條件下效果不如直接教學
-- **為何重要**: 這個爭論影響全球基礎教育的課程設計——特別是東亞（傾向直接教學）vs 西方教育哲學（傾向發現學習）的衝突
-
-### 分歧 2: 學習風格 — 適配教學真的有效嗎？
-- **A 方 (Learning Styles)**: 視覺/聽覺/動覺學習者各有偏好的信息編碼方式；根據學生偏好的方式調整教學可以提升學習效果；大量教師培訓項目和暢銷書籍支持這個觀點
-- **B 方 (Pashler et al., 2008) — 科學反對)**: 沒有可靠的證據證明「匹配」學習風格的教學能提升學習效果；Pashler 等人呼籲研究界停止這個缺乏證據支持的實踐；Marcus Bachler (2018) 的系統回顧發現：只有極少數良好控制的實驗支持學習風格匹配
-- **為何重要**: 如果教師根據「學習風格」分配資源但實際無效，這是對教育資源的浪費；更糟的是，這可能讓學生錯誤地認為自己「不是某種學習者」
-
-### 分歧 3: 科技能否改變學習 — 數字化學習的有效性
-- **A 方 (EdTech Optimists)**: 自適應學習平台（Khan Academy, Duolingo）可以實現真正的個人化學習；AI 輔助教學可以提供即時反饋和個別化練習；meta-analysis 顯示混合學習(blended learning)效果優於純傳統教學
-- **B 方 (Skeptics)**: John Hattie 的 visible learning meta-analysis 顯示：大多數技術整合對學習效果的影響很小（d<0.3）；Educause (2019) 報告：單純的技術引入不等於學習改善；動機和實施質量比技術本身更重要
-- **為何重要**: 全球各國對教育科技的巨額投資（COVID-19 後加速）需要基於證據的指導
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. Piaget 的認知發展階段論在現代認知科學視角下有哪些局限性？為什麼說「準備好了才能學習」這個結論可能是錯誤的？
-2. Vygotsky 的 ZPD 概念如何改變了我們對「智力年齡」和「學習障礙」的理解？這個概念在多元文化背景下（如香港的 Confucian 教育傳統）有哪些應用限制？
-3. Dweck 的「成長型思維」干預在 2019 年的系統回顧（Yeager et al.）中發現效果量很小（d=0.1），這是否意味著這個概念在實踐中無效？還是測量方法有問題？
-4. 認知負荷理論的三種負荷（intrinsic, extraneous, germane）如何應用在實際的課堂教學設計中？什麼是「split-attention effect」？
-5. 為什麼「記憶宮殿」（method of loci）等記憶術在提升短時表現上非常有效，但研究顯示它們主要提升的是程序性記憶而非真正的理解？這個區分對教師意味著什麼？
-6. 什麼是「最近發展區」(ZPD) 的測量問題？我們如何知道一個學生「在有支架的情況下能學什麼」？
-7. 為什麼「學習風格」理論在沒有科學支持的情況下仍然在教師培訓和流行文化中如此流行？這種現象在心理學中被稱為什麼？
-8. 當一個學生有「學習障礙」（如閱讀障礙）時，該如何區分「認知能力不足」和「教學方法不匹配」？這個區分對教育安置政策有何意義？
-9. 「教育機會均等」和「因材施教」這兩個教育理想之間有什麼張力？如何在不固化階級差距的情況下實現個人化教育？
-10. 如果你是一個教育心理學家，你要設計一個評估項目來衡量香港一所中學的「教育質量」，你會測量哪些變量？如何設計控制組？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 建構主義 — Constructivism
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 教學應用 |
+| 中文 | English | 精確定義 | 判別要點 |
 |---|---|---|---|
-| Constructivism | 建構主義 | 知識由學習者主動建構 | 探究式學習 |
-| Assimilation | 同化 | 將新信息整合入已有結構 | 確認學生原有概念 |
-| Accommodation | 調適 | 改變原有結構以容納新信息 | 概念改變教學 |
-| Schema | 圖式 | 組織知識的心理框架 | 前測了解起點 |
-| Scaffolding | 支架 | 臨時性支持，隨技能增長撤除 | 提示卡、示範 |
-| Zone of Proximal Development | 最近發展區 | 獨立完成和協助完成之間的距離 | 目標設定 |
-| Transfer | 遷移 | 將習得的知識應用於新情境 | 多樣化練習 |
+| 建構主義 | Constructivism | 學習者在既有知識上主動組織新資訊 | 不等於放任發現 |
+| 同化 | Assimilation | 把新經驗納入既有圖式 | 圖式未變 |
+| 調適 | Accommodation | 修改圖式以容納衝突資訊 | 圖式改變 |
+| 圖式 | Schema | 組織知識與預期的心理結構 | 影響注意與回憶 |
+| 最近發展區 | Zone of Proximal Development | 獨立表現與受助表現之間的區間 | 需動態評估 |
+| 支架 | Scaffolding | 隨能力增長而撤除的臨時支持 | 關鍵在消退 |
+| 固定型思維 | Fixed Mindset | 把能力視為難以改變的特質 | 失敗被解讀為能力證據 |
+| 成長型思維 | Growth Mindset | 把能力視為可經策略與練習發展 | 不等於空泛讚美努力 |
+| 認知負荷 | Cognitive Load | 工作記憶加工需求總量 | 分內在、外在、相關 |
+| 分散注意效應 | Split-attention Effect | 需在分離資訊源間來回整合造成負荷 | 整合標註可緩解 |
+| 自我調節學習 | Self-regulated Learning | 計劃、監控與反思學習的循環 | 含動機管理 |
+| 元認知 | Metacognition | 對自身認知過程的認識與控制 | 知道不等於做到 |
+| 自我效能 | Self-efficacy | 對完成特定任務能力的信念 | 具任務特異性 |
+| 遷移 | Transfer | 把所學用於新情境 | 近遷移易、遠遷移難 |
+| 形成性評估 | Formative Assessment | 用評估資訊調整下一步教學 | 重點在回饋使用 |
+| 學習風格匹配 | Learning-styles Matching | 按偏好模態配對教學的主張 | 缺乏可靠支持 |
 
-### 1.2 理論與實證
-- **主要理論**: Piaget (1936) 認知建構主義；Vygotsky (1934) 社會建構主義；Bruner (1961) 螺旋課程
-- **關鍵研究**: Hatano & Inagaki (1991)：「機械性熟練」vs「適應性熟練」——僅靠重複無法達到真正的理解；Chi & Bjork (1991) 關於「習得性無助」的信念對學習策略的影響
-- **重要數字**: 當新舊知識衝突時（cognitive conflict），學習效果提升 d=0.5-0.8；但前提是學生有足夠的背景知識來理解衝突
-
-### 1.3 批判性觀察
-建構主義的危險在於被過度解讀為「不要教，讓學生自己發現」。這是一種對理論的誤讀：Piaget 和 Vygotsky 都認為有質量的教學是必要的——問題是「教什麼」和「怎麼教」。在數學和科學基礎技能的早期學習中，沒有足夠基礎知識的「發現」往往是無效的。
-
-### 1.4 Deep test question
-什麼是「前概念」（misconception）？為什麼僅僅告知學生正確答案往往不足以改變他們的前概念？給出兩個基於認知科學的干預策略。
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A["Constructivist Learning Cycle<br/>建構主義學習循環"] --> B["Activate Prior Knowledge<br/>激活原有知識"]
-    B --> C["Encounter Cognitive Conflict<br/>遭遇認知衝突"]
-    C --> D["Social Negotiation<br/>社會協商"]
-    D --> E["Construct New Schema<br/>建構新圖式"]
-    E --> F["Apply to New Contexts<br/>遷移到新情境"]
-    F --> G{"Stable?<br/>穩定?"}
-    G -->|"Yes"| H["Integration<br/>整合"]
-    G -->|"No"| C
-    H --> B
-    style B fill:#e3f2fd
-    style C fill:#fff3e0
-    style E fill:#c8e6c9
-```
+使用對照表時不要只背譯名：先說出定義，再舉一個正例與一個反例，最後指出它與最接近概念的差別。考試與研究寫作中，概念混淆往往比事實遺忘更致命，因為後續的假設、操作化與解釋都會被帶偏。
 
 ---
 
-## 2. 區域發展區 (Zone of Proximal Development)
+## 5 個核心心智模型 / Five Core Mental Models
 
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 實踐應用 |
+### 核心心智模型 1：建構主義：知識是建構出來的，不是倒進去的
+
+Jean Piaget（1936）提出兒童以同化與調適建構圖式；Lev Vygotsky（1934）強調知識在社會互動與語言中協商。兩者共同反對傳輸隱喻：教師說完不等於學生學會，學生必須把新資訊與舊概念連接，必要時推翻舊概念。Chi 與 Bjork（1991）的研究顯示，學生對記憶本質的信念會改變策略使用，說明元認知信念本身也是學習系統的一部分。
+
+教學含義是先診斷前概念。前概念常有局部合理性，例如把電流想成被電器消耗掉；只宣布正確答案，舊模型仍會在新題目中復活。有效做法是製造可理解的認知衝突、提供替代模型、讓學生用新模型預測並解釋，Hatano 與 Inagaki（1991）所說的適應性熟練正需要這種可遷移的理解，而非機械熟練。
+
+邊界條件同樣重要：新手缺乏背景知識時，純發現學習會把工作記憶耗在搜尋上。建構主義要求的是有設計的建構，不是取消講解。Jerome Bruner（1961）的螺旋課程主張同一核心概念以漸深形式重訪，正是把建構與課程結構結合。
+
+### 核心心智模型 2：最近發展區：教學應瞄準正在形成的能力
+
+Vygotsky（1978，《Mind in Society》英譯本）把最近發展區定義為獨立解題水平與在成人或更有能力同儕協助下解題水平之間的距離。Wood、Bruner 與 Ross（1976）把支架系統化：招募注意、簡化任務、標示關鍵特徵、控制挫折、示範理想解法，隨學習者進步逐步撤除。
+
+這個模型改變評估問題：不只問學生現在會甚麼，也問甚麼樣的提示能讓他做到更多。Campione 等人（1984）的逐步提示研究顯示，受助學習的反應能預測後續遷移，動態評估因此比單次靜態測驗更接近教學決策所需資訊。
+
+風險在於把最近發展區當成可直接量度的固定寬度。提示的種類、語言、關係與文化規範都會改變受助表現；在強調師道權威的香港課堂，學生可能因怕出錯而不暴露真實困難，令支架看似無效。正確用法是把它當設計原則：任務略高於獨立水平、支持可消退、最終以獨立表現驗收。
+
+### 核心心智模型 3：可塑性信念：對能力的解釋改變面對失敗的行為
+
+Carol Dweck（2006，《Mindset》）區分固定型與成長型思維；Martin Seligman（1967）的習得性無助研究顯示，反覆不可控失敗會令個體放棄嘗試。Mueller 與 Dweck（1998）發現，被讚聰明的兒童在困難任務上更易退縮與說謊報告成績，被讚努力與策略者較願意堅持。
+
+Yeager 等人（2019）在逾一萬五千名學生中測試簡短線上成長思維干預，對低成就學生的成績有約十分之一個標準差的提升，效果小但在人口層面並非無意義。正確解讀不是神化口號，而是承認信念干預需要與課堂規範、回饋方式與真實成功經驗配合，否則學生只學會複述標語。
+
+還要避免把結構問題個人化：資源不足、課程不匹配或未被識別的閱讀障礙，不能靠叫學生更努力解決。成長思維的倫理版本同時要求教師提供有效策略與可達成的挑戰。
+
+### 核心心智模型 4：認知負荷：工作記憶是教學設計的硬約束
+
+John Sweller（1988）提出認知負荷理論：內在負荷源於內容元素互動性，外在負荷源於不良呈現，相關負荷用於圖式建構。工作記憶容量有限，Cowan（2001）估計約四個組塊，遠少於早期 Miller（1956）的七加減二在未分組情境下的表面數字。
+
+Richard Mayer（2001）的多媒體學習原則與 Mayer 與 Moreno（2003）的綜述顯示，圖文整合、同步解說與分段呈現可減少分散注意；把圖與說明文字分開，學習者要在兩處來回搜尋對應關係，效果可明顯下降。範例教學對新手有效，因為它免除盲目搜尋；但對已有圖式的進階者，過多範例反而冗餘，這稱為專家逆轉效應。
+
+設計檢查表因此是：先降低外在負荷，再按先備知識調節內在負荷，最後用生成性任務引導相關加工。減少負荷不是把內容變淺，而是把有限容量花在目標關係上。
+
+### 核心心智模型 5：自我調節學習：最終目標是讓學生能自己學
+
+Barry Zimmerman（1989，2002）把自我調節描述為預備、執行、反思的循環，包含目標設定、策略選擇、自我監控、歸因與調整。John Flavell（1979）的元認知理論區分元認知知識與元認知體驗；知道自己不懂是起點，能據此換策略才是調節。
+
+Dignath 與 Büttner（2008）對二百零一項研究的元分析發現，明確教授計劃、監控與評估策略對小學生數學與閱讀的平均效應約 d 等於 0.71，且在弱勢學生中尤為重要。關鍵詞是明確：只叫學生反思通常無效，教師要示範出聲思考、提供檢查清單，再逐步撤除。
+
+自我調節也有動機面：目標價值、自我效能與情緒管理決定學生是否啟動策略。把失敗歸因於可改策略而非固定能力，能保護下一輪投入，這正是它與思維模式模型的接合點。
+
+---
+
+## 量化工具 / Quantitative Tools
+
+以下公式不是裝飾，而是把口頭主張變成可檢驗預測的工具。使用時必須同時報告單位、樣本、信賴區間與適用範圍；只報顯著性而不報效應量，無法判斷教育或臨床意義。
+
+$$d=\frac{\bar{X}_1-\bar{X}_2}{s_p}$$
+
+Cohen 效應量 d：組間平均差除以合併標準差，把不同量尺的干預放在同一尺度比較。
+
+$$\text{Load}_{total}=\text{Intrinsic}+\text{Extraneous}+\text{Germane}\le \text{WM capacity}$$
+
+認知負荷加總不得長期超出工作記憶容量；教學設計優先削減外在負荷。
+
+$$R=e^{-t/S}$$
+
+遺忘曲線的簡化模型：保持率隨時間下降，記憶穩定度提升可減緩衰減，間隔提取能提高穩定度。
+
+$$\text{Gain}=\frac{\text{Post}-\text{Pre}}{100-\text{Pre}}$$
+
+標準化學習增益把進步放在可進步空間中理解，但受天花板效應影響，須與原始分數並報。
+
+$$\alpha=\frac{k}{k-1}\left(1-\frac{\sum \sigma_i^2}{\sigma_X^2}\right)$$
+
+Cronbach alpha 估計內部一致性；高 alpha 不等於效度高，題目冗餘也會抬高它。
+
+---
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：直接教學還是發現學習
+
+**甲方的最強論點**
+
+Klahr 與 Nigam（2004）顯示，在教授控制變量策略時，直接教學組比發現組更能掌握並遷移；對基礎技能與新手，明確示範、練習與回饋的證據強，搜尋空間過大只會製造錯誤圖式與挫折。
+
+**乙方的最強論點**
+
+Bruner（1961）主張發現能產生更持久、可遷移的理解；探究也能培養提問、證據評估與科學身份，這些結果不會出現在只測程序熟練的試卷上。建構主義提醒我們，聽懂示範不等於能獨立運用。
+
+**裁決**
+
+裁決是按先備知識與目標分工：新手與程序性基礎用直接教學加範例，概念整合與探究能力用有支架的發現。爭論的真正敵人是無支架的放任與無理解的操練，兩者都不是上述理論的完整版本。
+
+### 根本分歧 2：學習風格匹配是否有效
+
+**甲方的最強論點**
+
+支持者指出學生確有偏好，尊重偏好可提升投入與師生關係；多元呈現方式也可能幫助所有人，因為圖文互補本來就符合雙編碼。
+
+**乙方的最強論點**
+
+Pashler 等人（2008）指出，檢驗匹配主張需要交叉互動設計：視覺型學生用視覺教學勝過聽覺，聽覺型則相反。現有嚴謹研究未找到這種可靠互動；偏好不等於學習優勢。
+
+**裁決**
+
+裁決是停止按風格標籤分流資源，改按內容性質選模態：空間關係用圖，發音用聲音，程序用示範加練習。給所有人多重表徵，但理由是認知原理，不是風格神話。
+
+### 根本分歧 3：教育科技能否改變學習
+
+**甲方的最強論點**
+
+自適應平台可提供即時回饋、間隔練習與個別化難度，這些機制本身有學習科學支持；混合學習在多項元分析中略勝純面授，部分來自額外學習時間與回饋密度。
+
+**乙方的最強論點**
+
+Hattie 的可見學習綜述顯示多數技術整合效應偏小；設備與平台不會自動帶來好教學，實施質量、教師培訓與課程對齊決定成敗，螢幕也可能增加外在負荷與分心。
+
+**裁決**
+
+裁決是問機制不問媒介：科技若能增加有效練習、回饋速度或診斷精度就值得用；若只是把工作紙搬上平板，預期效應接近零。評估時要控制額外時間這個混淆變量。
+
+---
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. Piaget 階段論在現代證據下有哪些局限，為何準備好才能學可能是錯誤結論？
+2. 最近發展區如何改變對學習障礙的理解，在香港課堂文化中有何限制？
+3. 成長思維干預效應約 d 等於 0.1，應如何判斷它在實踐上是否值得？
+4. 三種認知負荷如何用來診斷一堂失敗的數學課？
+5. 記憶宮殿為何提升回憶卻不保證理解，教師應如何使用？
+6. 最近發展區的測量問題是甚麼，動態評估如何回應？
+7. 學習風格為何在缺乏證據下仍流行，這反映哪些認知與制度因素？
+8. 如何區分認知能力限制與教學不匹配，對安置政策有何含義？
+9. 機會均等與因材施教之間有何張力，如何避免個人化固化差距？
+10. 設計評估香港中學教育質量的研究：變量、對照與效度威脅是甚麼？
+
+作答要求：每題先給結論，再給機制，再給一項支持證據與一項限制，最後說明若證據相反你會如何修正結論。這種寫法能區分真正理解與術語堆砌。
+
+---
+
+## Deep Dive 1：前概念與概念改變
+
+前概念不是空白，而是學生用日常經驗建立的可用模型。概念改變教學要先讓學生公開預測，再呈現預測失敗的現象，接著提供更有解釋力的替代模型並在多個情境練習。只糾正答案而不處理舊模型，考試後舊模型常會回來。
+
+評估也要測解釋而非只測選擇：同一正確選項可能來自正確模型，也可能來自猜測或口訣。要求學生說明理由與邊界例子，才能判斷圖式是否真的重組。
+
+## Deep Dive 2：回饋的時機與層次
+
+Hattie 與 Timperley（2007）把回饋分為任務、過程、自我調節與自我四層，前三層通常比讚美個人更有效。回饋要回答三問：目標是甚麼、現在在哪、下一步做甚麼。只給分數幾乎不提供下一步資訊。
+
+即時回饋適合程序錯誤，延遲回饋有時有利於提取練習與反思；關鍵是學生仍有機會修訂。沒有修訂機會的回饋只是判決。
+
+## Deep Dive 3：提取練習與間隔
+
+Roediger 與 Karpicke（2006）顯示，測驗本身能強化長期記憶，效果常勝重讀；Cepeda 等人（2006）的元分析支持間隔練習。機制包括提取路徑強化與在遺忘邊緣重建。
+
+課堂應用是低風險小測、累積複習與交錯練習。要注意提取練習測的是可提取性，若題目只測逐字回憶，理解遷移仍需變式題。
+
+## Deep Dive 4：評估效度與公平
+
+效度是對分數解釋的支持程度，不是測驗本身的固定屬性。Cronbach 與 Meehl（1955）的構念效度要求理論網絡與證據互相印證。語言負荷過高的數學題可能測到閱讀而非數學，對非母語學生不公平。
+
+公平不等於所有人同一張卷而不作調整；通用學習設計主張從一開始提供多種表徵與表達方式，減少與構念無關的障礙。
+
+## Deep Dive 5：教師期望與課堂文化
+
+Rosenthal 與 Jacobson（1968）的期望效應研究雖有方法爭議，但後續研究確認教師期望可經提問機會、回饋質量與任務難度影響學生。期望不是魔法，而是資源分配的累積。
+
+建立高期望文化要同時給高支持：公開成功標準、提供範例、允許修訂、把錯誤正常化。低支持的高要求只會製造焦慮。
+
+---
+
+## 研究設計工作坊 / Research Design Workshop
+
+把本章概念變成研究時，依序完成下表。順序不可顛倒：先界定構念才選測量，先定最小有意義效應才算樣本，先寫分析計劃才看數據。跳步是多數學生研究設計被退回的原因。
+
+| 步驟 | 要回答的問題 | 產出 | 常見錯誤 |
 |---|---|---|---|
-| ZPD | 最近發展區 | 現有能力與潛在能力之間的區間 | 區分性教學 |
-| Scaffolding | 支架 | 根據學生需要動態調整的支持 | 提示層次 |
-| Mediation | 調節 | 教師作為認知工具的中介 | 提問而非告知 |
-| Fading | 消退 | 隨能力提升逐步減少支持 | 逐漸撤除 |
-| Independent level | 獨立水平 | 學生能獨自完成的任務難度 | 目標範圍下限 |
-| Potential level | 潛在水平 | 在幫助下可完成的任務難度 | 目標範圍上限 |
+| 界定問題 | 現象是甚麼，誰受影響 | 一句可檢驗的問題 | 題目大而空 |
+| 文獻地圖 | 已知甚麼，爭議在哪 | 理論與證據對照表 | 只引支持自己的研究 |
+| 構念定義 | 核心概念如何界定 | 定義加正反例 | 用同義詞循環定義 |
+| 操作化 | 用甚麼程序測量 | 工具與計分規則 | 測量與構念脫節 |
+| 假設 | 預測方向與機制 | 可證偽的預測 | 任何結果都能解釋 |
+| 設計選擇 | 實驗、相關或質性 | 設計與效度取捨說明 | 方法與問題不匹配 |
+| 抽樣 | 樣本代表誰 | 納入排除準則 | 方便樣本卻宣稱普遍 |
+| 功效 | 需要多少樣本 | 功效分析結果 | 先收數據再補理由 |
+| 倫理 | 風險與同意如何處理 | 倫理審查材料 | 忽略標籤與隱私風險 |
+| 預先登記 | 分析計劃是否公開 | 登記連結與時間戳 | 看完數據改假設 |
+| 數據收集 | 程序是否標準化 | 原始數據與日誌 | 條件間程序不一致 |
+| 分析 | 按計劃還是探索 | 主要與次要分析分開 | 只報顯著結果 |
+| 解釋 | 效應多大，邊界在哪 | 效應量與信賴區間 | 把相關說成因果 |
+| 開放分享 | 材料數據能否驗證 | 去識別數據與代碼 | 只分享結論不分享證據 |
 
-### 2.2 理論與實證
-- **主要理論**: Vygotsky (1978, *Mind in Society*)：ZPD 是對傳統 IQ 測驗的根本挑戰——IQ 只測量「已達到的」，而 ZPD 測量「可以達到的」
-- **關鍵研究**: Griffin & Cole (1984)：在 Vygotsky 的框架下，評估的重點應該是「什麼類型的幫助能讓這個孩子做到更多」，而非「這個孩子能做什麼」
-- **重要數字**: 在 ZPD 內的任務，學習效率是獨立任務的 2-3 倍；在 ZPD 外的任務，無論多少支架都難以達到掌握
+完成工作坊後，用一句話寫出你的研究若失敗會學到甚麼。答不出來，代表設計還不能區分競爭解釋，需要回到假設與測量步驟重做。
 
-### 2.3 批判性觀察
-ZPD 概念的最大挑戰是測量問題：我們如何知道某個學生在「有支架的情況下」能做什麼，而不是猜測？動態評估（dynamic assessment）嘗試解決這個問題，但尚未成為標準實踐。
+## 評估量規 / Assessment Rubric
 
-### 2.4 Deep test question
-一個 8 歲學生在獨立完成時只能解決簡單的加法，但在他人的提示下可以解決兩位數減法——這個「差距」告訴你關於這個學生什麼？這個信息對教學計劃有什麼具體含義？
-
-### 2.5 圖解
-```mermaid
-flowchart LR
-    A[Developmental Level<br/>發展水平] --> B["Actual Development Level<br/>現有水平<br/>What child can do ALONE"]
-    A --> C["ZPD<br/>最近發展區<br/>What child can do WITH help"]
-    A --> D["Potential Level<br/>潛在水平<br/>What is beyond reach"]
-    C --> E["Scaffolding Zone<br/>支架區<br/>Teaching should operate HERE"]
-    style C fill:#fff9c4
-    style E fill:#c8e6c9
-    style B fill:#e3f2fd
-```
-
----
-
-## 3. 成長型 vs 固定型思維 — Mindset Theory
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 教育應用 |
+| 維度 | 優秀 | 合格 | 不足 |
 |---|---|---|---|
-| Fixed mindset | 固定型思維 | 能力是固定的，無法實質改變 | 避免比較 |
-| Growth mindset | 成長型思維 | 能力可以通過努力和策略發展 | 表揚過程 |
-| Entity theory | 實體論 | 智力和才能是不變的實體 | 強調努力 |
-| Incremental theory | 增量論 | 智力和才能是可發展的技能 | 強調策略 |
-| Attributional retraining | 歸因訓練 | 改變學生對成功/失敗原因的解釋 | 成長型框架 |
-| Mastery orientation | 掌握導向 | 聚焦於理解而非表現 | 過程表揚 |
+| 概念準確 | 定義精確並能舉反例 | 定義大致正確 | 混淆近義概念 |
+| 機制說明 | 因果鏈完整且有中介 | 有方向但缺步驟 | 只列術語 |
+| 證據使用 | 引對題研究並報效應 | 引研究但不判讀 | 只引學者名字 |
+| 批判思考 | 指邊界與競爭解釋 | 提限制但籠統 | 全盤接受或全盤否定 |
+| 應用遷移 | 用於新情境並預測 | 能舉課堂例子 | 只複述原文例子 |
+| 表達組織 | 結論先行層次分明 | 大致連貫 | 堆砌無主線 |
 
-### 3.2 理論與實證
-- **主要理論**: Dweck (2006) *Mindset*；Seligman (1975) 解釋風格理論；Weiner (1985) 歸因理論
-- **關鍵研究**: Mueller & Dweck (1998)：被表揚「聰明」的學生（vs「努力」）在遇到困難時放棄率高出 50%；Mueller & Dweck 的實驗揭示：讚美方式（過程 vs 個人）直接影響學生的後續表現
-- **重要數字**: Yeager et al. (2019) 大型研究：成長型思維干預在 N=15,000+ 學生中的效果量 d=0.1——雖然顯著但不大，學者開始討論「干預的長期效果」和「動機變數vs認知變數的區分」
+自評時逐維度找證據句：找不到對應句子就不能給自己該等級。這種證據式自評本身就是元認知訓練，能減少流暢錯覺，即重讀時覺得懂、合上書卻寫不出的現象。
 
-### 3.3 批判性觀察
-成長型思維干預的效果量在後續研究中普遍比實驗室環境中小得多——這不是「成長型思維是錯的」，而是「改變根深蒂固的信念很難」。單次的「成長型思維」演講不如持續的教師反饋改變學生的信念系統。
+## 常見誤解與糾正 / Common Misconceptions
 
-### 3.4 Deep test question
-如果一個學生相信「數學是天生的才能，不是努力可以彌補的」，你如何通過具體的教學策略來挑戰這個信念，而不僅僅是告訴他們「你有成長型思維」？
-
-### 3.5 圖解
-```mermaid
-flowchart TD
-    A["Mindset Framework<br/>思維模式框架"] --> B["Fixed Mindset 固定型"]
-    A --> C["Growth Mindset 成長型"]
-    B --> B1["Challenge → Threat<br/>挑戰 → 威脅"]
-    B1 --> B2["Effort → Failure sign<br/>努力 → 失敗的標誌"]
-    B2 --> B3["Feedback → Rejection<br/>反饋 → 拒絕"]
-    B3 --> B4["Task → Performance goal<br/>任務 → 表現目標"]
-    C --> C1["Challenge → Growth<br/>挑戰 → 成長機會"]
-    C1 --> C2["Effort → Path to mastery<br/>努力 → 掌握之路"]
-    C2 --> C3["Feedback → Information<br/>反饋 → 信息"]
-    C3 --> C4["Task → Learning goal<br/>任務 → 學習目標"]
-    style B fill:#ffcdd2
-    style C fill:#c8e6c9
-```
-
----
-
-## 4. 認知負荷理論 — Cognitive Load Theory
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 設計原則 |
-|---|---|---|---|
-| Working memory | 工作記憶 | 有限的即時加工容量 | 分段呈現 |
-| Intrinsic load | 內在負荷 | 由內容本身複雜性決定的負荷 | 預習、分步 |
-| Extraneous load | 外在負荷 | 由呈現方式引起的無效負荷 | 消除干擾 |
-| Germane load |相關負荷 | 用於建構和自動化圖式的加工 | 生成性加工 |
-| Split-attention | 注意力分散 | 必須在多個來源之間來回切換 | 整合訊息源 |
-| Modality effect | 模態效應 | 視覺+聽覺比純視覺更有效 | 多媒體設計 |
-| Segmenting | 分段原則 | 將複雜材料分成小段呈現 | 預測-觀看-總結 |
-
-### 4.2 理論與實證
-- **主要理論**: Sweller (1988, 2011) 認知負荷理論；Mayer (2001) 多媒體學習的認知理論
-- **關鍵研究**: Mayer & Moreno (2003)：在 split-attention 條件下，學習效果降低 30-50%；Sweller 的同事發現：同時使用文字和圖片的「冗餘效應」（redundancy effect）反而會增加負荷
-- **重要數字**: 人類工作記憶容量約 4±1 chunks（而非 Miller 的 7±2）；當外在負荷高時，即使內在負荷低的內容也無法被有效處理
-
-### 4.3 批判性觀察
-認知負荷理論在「減少無效負荷」方面非常有效，但「最大化相關負荷」（germane load）更難以操作化——因為我們無法直接測量學生的大腦正在做什麼相關加工。這個概念的測量問題仍然是活躍的研究領域。
-
-### 4.4 Deep test question
-設計一堂中學數學課，解釋「畢氏定理」。用認知負荷理論分析：你會避免哪些常見的錯誤呈現方式？
-
-### 4.5 圖解
-```mermaid
-flowchart TD
-    A["Cognitive Load Theory<br/>認知負荷理論"] --> B["Intrinsic Load<br/>內在負荷"]
-    A --> C["Extraneous Load<br/>外在負荷"]
-    A --> D["Germane Load<br/>相關負荷"]
-    B --> B1["Content complexity<br/>內容複雜性"]
-    B1 --> B2["Reduce with:<br/>預習 / 圖式先行"]
-    C --> C1["Poor presentation<br/>不良呈現方式"]
-    C1 --> C2["Eliminate by:<br/>整合訊息 / 減少干擾"]
-    D --> D1["Schema construction<br/>圖式建構"]
-    D1 --> D2["Maximize by:<br/>生成性加工 / 間隔重複"]
-    style B fill:#e3f2fd
-    style C fill:#ffcdd2
-    style D fill:#c8e6c9
-```
-
----
-
-## 5. 自我調節學習 — Self-Regulated Learning
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 教學策略 |
-|---|---|---|---|
-| Self-regulation | 自我調節 | 主動控制自己的學習過程 | 策略教學 |
-| Metacognition | 元認知 | 對自己認知過程的認識和控制 | Thinking aloud |
-| Planning | 計劃 | 在學習前設定目標和策略 | 目標設定 |
-| Monitoring | 監控 | 在學習中追蹤自己的理解 | 自測 |
-| Evaluation | 評估 | 在學習後評估成果和策略效果 | 反思日誌 |
-| Self-efficacy | 自我效能感 | 對自己能完成特定任務的信念 | 成功經驗 |
-| Attribution | 歸因 | 對成功/失敗原因的解釋 | 歸因再訓練 |
-
-### 5.2 理論與實證
-- **主要理論**: Zimmerman (1989, 2002) 自我調節學習循環（forethought, performance, self-reflection）；Winne & Hadwin (1998) 信息加工視角的 SRL 模型
-- **關鍵研究**: Dignath & Büttner (2008) 元分析（N=201研究）：明確的策略教學對小學生的數學和閱讀效果量 d=0.71；沒有明確策略教學的干預，效果量接近 0
-- **重要數字**: 自我調節學習能力在 12-15 歲之間有顯著發展；這個能力的個體差異可以解釋學業成就差異的 20-30%
-
-### 5.3 批判性觀察
-自我調節學習的教學面臨一個悖論：要教會學生自我調節，老師必須一開始介入很多，然後逐漸撤除。但「什麼時候撤除」是個藝術——太快，學生無所適從；太慢，學生依賴教師。
-
-### 5.4 Deep test question
-一個 14 歲學生知道自己的學習策略有問題（這是元認知），但每次考試前仍然使用相同的低效策略（這是自我調節失敗）。解釋這個現象並提出具體干預方案。
-
-### 5.5 圖解
-```mermaid
-flowchart LR
-    A["Self-Regulated Learning Cycle<br/>自我調節學習循環"]
-    A --> B["Forethought<br/>預備階段"]
-    B --> C["Goal setting 目標設定"]
-    B --> D["Self-efficacy beliefs<br/>自我效能信念"]
-    C --> E["Performance<br/>執行階段"]
-    E --> F["Self-observation<br/>自我觀察"]
-    E --> G["Strategy use<br/>策略使用"]
-    F --> H["Self-Reflection<br/>自我反思"]
-    H --> I["Attribution 再歸因"]
-    H --> J["Self-evaluation<br/>自我評估"]
-    I --> B
-    J --> B
-    style B fill:#e3f2fd
-    style H fill:#fff9c4
-    style E fill:#c8e6c9
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: Piaget 的局限與現代認知科學
-**問題**: Piaget 的認知發展階段論在現代認知科學視角下有哪些局限性？
-
-**Answer**: Piaget 的主要局限：（1）低估了兒童的能力——3 歲兒童在某些任務上的表現比 Piaget 認為的更複雜；（2）階段論太僵硬——現代研究顯示認知發展是連續的，沒有明確的階段邊界；（3）忽略了社會文化因素——Vygotsky 批評 Piaget 只關注個體發展，忽略了社會互動的核心作用；（4）忽視了領域特殊性——兒童在不同領域（物理、社會、數學）的認知發展速度不同。
-
-**心理學意義**: 這不是說 Piaget 是錯的，而是說他的理論需要被補充。現代認知發展心理學整合了 Piaget 的建構主義、Vygotsky 的社會文化理論和計算認知模型。
-
----
-
-## 詳解 2: ZPD 與學習障礙的診斷
-**問題**: ZPD 概念如何改變我們對「學習障礙」的理解？
-
-**Answer**: 傳統觀點：學習障礙 = 認知能力低（通過 IQ 測量）。Vygotskian 觀點：學習障礙 = ZPD 內的任務學生無法在支架下完成（而非完全無法學習）。這個區分是革命性的：它意味著很多被標籤為「學習障礙」的學生，其實是遇到了「不適合他們發展水平的教學」。診斷的重點應該從「他有多笨」轉向「什麼樣的幫助能讓他學會」。
-
-**心理學意義**: 這是「差異性教學」(differentiated instruction) 和「 Universal Design for Learning」(UDL) 的理論基礎——教學設計應該從一開始就考慮學生的多樣性，而非事後補救。
-
----
-
-## 詳解 3: 成長型思維的效果量爭論
-**問題**: 為什麼 Yeager et al. (2019) 的大型研究中成長型思維干預效果量很小？
-
-**Answer**: 有幾種解釋：（1）干預的「劑量」不足——一次性演講 vs 持續的教師反饋文化；（2）測量問題——GPA 是個粗糙的結果變量；（3）干預內容的差異——不同干預方法的有效性差異很大；（4）選擇效應——真正相信固定型思維的學生最需要干預，但他們也最難被改變。重要的是：效果量小不等於無效，d=0.1 在政策層面（如 N=15,000）有意義。
-
-**心理學意義**: 這個發現呼籲研究者和實踐者超越「是否有效」的二元問題，問「什麼樣的干預、在什麼條件下、對什麼類型的學生最有效」。
-
----
-
-## 詳解 4: 認知負荷理論的實際應用
-**問題**: 如何用認知負荷理論分析一堂糟糕的數學課？
-
-**Answer**: 一個糟糕的數學課可能同時犯多個錯誤：黑板同時有文字、公式、圖形，但沒有整合（split-attention effect）；每張幻燈片信息量過大（high intrinsic load + high extraneous load）；沒有分步呈現（no segmenting）；沒有提供例子（worked examples 對新手有效）；同時教授多個新概念（simultaneous schema overload）。
-
-**心理學意義**: 認知負荷理論的價值在於它提供了一個「診斷框架」：當學生學習困難時，教師可以問「是內在負荷太高、外在負荷太多，還是相關負荷不足？」
-
----
-
-## 詳解 5: 記憶術與理解的區分
-**問題**: 為什麼記憶宮殿（method of loci）提升的是程序性記憶而非理解？
-
-**Answer**: 記憶宮殿是一種組織策略（chunking + spatial encoding），它幫助你更有效地編碼和提取信息，但不幫助你理解信息的意義。當你使用記憶宮殿記憶「水的沸點是 100°C」時，你記住了事實，但不理解為什麼水在這個溫度沸騰。真正的理解需要你將新知識與現有知識網絡連接，建立因果關係，這是「相關負荷」的加工，而非「保持負荷」的加工。
-
-**心理學意義**: 這就是為什麼「死記硬背」可以在考試中得高分，但無法遷移到新問題；考試應該測試應用、分析和創造，而非僅僅回憶。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 教育心理學的理論光譜
-```mermaid
-flowchart TD
-    A["Educational Psychology Theories<br/>教育心理學理論光譜"]
-    A --> B["Behaviorist 行為主義"]
-    A --> C["Cognitivist 認知主義"]
-    A --> D["Constructivist 建構主義"]
-    A --> E["Sociocultural 社會文化"]
-    
-    B --> B1["Pavlov, Skinner<br/>刺激-反應"]
-    B1 --> B2["Token economy<br/>代幣制度"]
-    C --> C1["Piaget, Information Processing<br/>認知結構"]
-    C1 --> C2["Cognitive maps<br/>認知地圖"]
-    D --> D1["Vygotsky, Bruner<br/>主動建構"]
-    D1 --> D2["Discovery learning<br/>發現學習"]
-    E --> E1["Situated learning<br/>情境學習"]
-    E1 --> E2["Community of practice<br/>實踐共同體"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-    style E fill:#fce4ec
-```
-
-## 📊 Diagram 2: 自我調節學習的循環
-```mermaid
-flowchart LR
-    A["Self-Regulated Learning<br/>自我調節學習"] --> B["1. Forethought<br/>預備"]
-    B --> C["Set goals 設定目標"]
-    C --> D["Activate self-efficacy<br/>激活自我效能"]
-    D --> E["2. Performance<br/>執行"]
-    E --> F["Use strategies<br/>使用策略"]
-    F --> G["Self-monitor<br/>自我監控"]
-    G --> H["3. Reflection<br/>反思"]
-    H --> I["Evaluate outcomes<br/>評估結果"]
-    I --> J["Adjust strategies<br/>調整策略"]
-    J --> B
-    style B fill:#e3f2fd
-    style E fill:#c8e6c9
-    style H fill:#fff9c4
-```
-
-## 📊 Diagram 3: 認知負荷的三種類型
-```mermaid
-flowchart TD
-    A["Total Cognitive Load<br/>總認知負荷"] --> B["Intrinsic Load<br/>內在負荷"]
-    A --> C["Extraneous Load<br/>外在負荷"]
-    A --> D["Germane Load<br/>相關負荷"]
-    B --> B1["Content complexity<br/>內容複雜度"]
-    B1 --> B2["Reduce: chunk, sequence<br/>降低：分塊、排序"]
-    C --> C1["Poor design<br/>設計不良"]
-    C1 --> C2["Eliminate: integrate sources<br/>消除：整合來源"]
-    D --> D1["Schema building<br/>圖式建構"]
-    D1 --> D2["Maximize: generative tasks<br/>最大化：生成任務"]
-    style B fill:#e3f2fd
-    style C fill:#ffcdd2
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 4: Vygotsky 的社會文化框架
-```mermaid
-flowchart TD
-    A["Sociocultural Theory<br/>社會文化理論"]
-    A --> B["More Knowledgeable Other<br/>更有知識的他者"]
-    A --> C["ZPD<br/>最近發展區"]
-    A --> D["Cultural Tools<br/>文化工具"]
-    
-    B --> E["Teacher / Peer / Tool<br/>教師 / 同伴 / 工具"]
-    C --> F["Between actual and potential<br/>現有能力與潛在能力之間"]
-    D --> G["Language / Symbols / Tech<br/>語言 / 符號 / 技術"]
-    
-    E --> H["Scaffolding<br/>支架"]
-    G --> H
-    H --> I["Internalization<br/>內化"]
-    I --> J["Independent performance<br/>獨立表現"]
-    
-    style C fill:#fff9c4
-    style H fill:#c8e6c9
-```
-
-## 📊 Diagram 5: 教學策略的證據金字塔
-```mermaid
-flowchart TD
-    A["Evidence-Informed Teaching<br/>循證教學"] --> B["High effect size<br/>大效果量 d>0.6"]
-    A --> C["Moderate effect size<br/>中等效果量 d=0.3-0.6"]
-    A --> D["Small effect size<br/>小效果量 d<0.3"]
-    
-    B --> B1["Direct instruction (basic skills)"]
-    B1 --> B2["Feedback (timely, specific)"]
-    B2 --> B3["Self-regulation strategies"]
-    
-    C --> C1["Peer tutoring"]
-    C1 --> C2["Problem-based learning"]
-    C2 --> C3["Worked examples"]
-    
-    D --> D1["Individualized tutoring"]
-    D1 --> D2["Discovery learning (alone)"]
-    D2 --> D3["Learning styles matching"]
-    
-    style B fill:#c8e6c9
-    style C fill:#fff9c4
-    style D fill:#ffcdd2
-```
-
----
-
-## 總結
-1. **建構主義是教育的核心哲學**: 知識是主動建構的，教學是創建有利於建構的條件
-2. **ZPD 改變了評估的目標**: 不僅要知道學生會什麼，更要了解在適當幫助下學生能做什麼
-3. **成長型思維是長期目標**: 干預效果量小，但「建立成長型文化」比「單次干預」更重要
-4. **認知負荷是教學設計的硬約束**: 任何課程設計都必須尊重工作記憶的有限容量
-5. **自我調節是最終教學目標**: 最好的教學是讓自己失業——當學生能獨立學習時，教學使命完成
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 誤解 | 為何吸引人 | 糾正 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 顯著就是重要 | p 值看似客觀門檻 | 同時看效應量、成本與信賴區間 |
+| 相關就是因果 | 故事容易編 | 查時間順序、混淆與反向因果 |
+| 腦區亮就是機制 | 影像直觀 | 逆向推論需獨立證據 |
+| 樣本大就無偏 | 數字給人安全感 | 大樣本放大系統性偏倚 |
+| 理論新就更好 | 新鮮感 | 新理論要解釋舊證據並作新預測 |
+| 個人經驗勝統計 | 經驗生動可得 | 經驗無對照且記憶會重構 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+糾正誤解時不要只說錯，要給替代解釋：人腦偏好有故事的答案，拿走錯誤故事而不給新故事，舊信念很快會回來。這與概念改變教學的原理相同。
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+---
 
+## 圖解總覽 / Diagram Overview
 
+### 圖解（flowchart）
 
-## 中文總結 (Bilingual Summary)
+```mermaid
+flowchart TD
+    A["輸入 Input"] --> B["加工 Processing"]
+    B --> C{"判斷 Decision"}
+    C -->|"支持"| D["更新模型 Update"]
+    C -->|"衝突"| E["修正假設 Revise"]
+    E --> B
+    D --> F["輸出 Output"]
+```
 
-呢個 course 涵蓋咗以下核心概念：
+### 圖解（sequenceDiagram）
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+```mermaid
+sequenceDiagram
+    participant L as 學習者 Learner
+    participant T as 教師或刺激 Teacher/Stimulus
+    participant F as 反饋 Feedback
+    L->>T: 提出預測或反應
+    T->>F: 提供結果
+    F-->>L: 比較預期與實際
+    L->>L: 調整策略
+```
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+### 圖解（stateDiagram-v2）
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+```mermaid
+stateDiagram-v2
+    [*] --> 初始 Initial
+    初始 --> 探索 Exploring: 接觸新資訊
+    探索 --> 衝突 Conflict: 預測失敗
+    衝突 --> 重組 Reorganising: 獲得支架
+    重組 --> 穩定 Stable: 成功遷移
+    穩定 --> [*]
+```
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+### 圖解（mindmap）
 
-### Career Pathways
+```mermaid
+mindmap
+  root((核心概念 Core))
+    理論 Theory
+      機制 Mechanism
+      邊界條件 Boundary
+    證據 Evidence
+      實驗 Experiment
+      場域研究 Field
+    應用 Application
+      評估 Assessment
+      干預 Intervention
+```
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### 圖解（timeline）
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+```mermaid
+timeline
+    title 理論發展 Theory Development
+    早期 : 經典觀察與概念提出
+    中期 : 實驗範式與量化測量
+    近期 : 跨學科整合與大規模複製
+    現在 : 計算模型與個人化應用
+```
 
+### 圖解（pie）
 
+```mermaid
+pie title 證據來源 Evidence Sources
+    "實驗研究" : 40
+    "縱貫研究" : 25
+    "場域干預" : 20
+    "質性與個案" : 15
+```
 
-## Extended Notes (袁騰飛式)
+---
 
-### Historical Context
+## 詳解 / Solutions 1-10
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### 詳解 / Solutions 1
 
-### Modern Applications
+**問題**：Piaget 局限
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**完整解答**：階段邊界並不僵硬，兒童在熟悉領域可表現超前，任務語言與社會支持也會改變表現；發展更像連續重組而非整齊階梯。等待準備好才教會錯失支架能創造的學習，教學本身能推動發展，這正是 Vygotsky 的修正。
 
-### Experimental Methods
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
 
-### Computational Tools
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+### 詳解 / Solutions 2
 
-### Self-Study Path
+**問題**：最近發展區與障礙
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**完整解答**：傳統標籤把困難定位在學生內部，動態評估則問甚麼提示能 unlock 表現；若適當支架下能學，問題可能在教學匹配。香港課堂的面子與權威規範可能抑制求助，評估需私下、低風險並允許母語表達。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 3
+
+**問題**：小效應的價值
+
+**完整解答**：判斷要看成本、可擴展性與受惠人群：廉價干預帶來 d 等於 0.1 且集中在低成就學生，政策上可能值得；但不能把它包裝成單獨解決成就差距的方案，也要檢查長期效應與實施保真度。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 4
+
+**問題**：診斷認知負荷
+
+**完整解答**：先看元素互動性是否超出先備知識，再看圖文分離、冗餘朗讀、跳步等外在負荷，最後看學生有否做生成性加工。修法包括預教詞彙、整合標註、分段、範例與逐步撤除。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 5
+
+**問題**：記憶術
+
+**完整解答**：位置法利用空間組織與提取線索，提升項目回憶，卻不自動建立因果模型。教師可用它記術語，但須另設解釋、比較與應用任務，並在評估中測遷移。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 6
+
+**問題**：測量最近發展區
+
+**完整解答**：受助表現取決於提示類型與關係，沒有單一真值。動態評估用標準化提示階梯記錄所需提示量與遷移表現，把測量對象從分數改為學習反應。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 7
+
+**問題**：學習風格流行
+
+**完整解答**：直覺偏好、商業培訓、確認偏誤與教師想照顧差異的善意共同維持它；心理學上可從可得性與錯誤共識理解。糾正時要提供替代做法，否則教師只會感到被否定。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 8
+
+**問題**：能力與匹配
+
+**完整解答**：需用多源證據：不同教學法下的反應、動態評估、語言與感官篩查、學習機會記錄。若換方法後進步明顯，先改教學；安置應以所需支持而非標籤決定。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 9
+
+**問題**：均等與個人化
+
+**完整解答**：完全相同待遇可能不公平，完全分流又可能固化期望。做法是共同高標準加差異化支架，個人化路徑但不降低終點，並監察不同背景學生的機會與結果。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 10
+
+**問題**：評估教育質量
+
+**完整解答**：變量應含學習增益、遷移、動機、歸屬感、教師回饋與畢業後去向；用匹配對照或隨機分派干預，控制生源差異，預先登記主要結果並報告效度威脅如流失與測量偏差。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+---
+
+## 一頁總結 / One-Page Summary
+
+- 建構主義：學習是圖式重組，教學要診斷前概念並製造可處理的衝突。
+- 最近發展區：瞄準受助能達成的水平，支架必須消退並以獨立表現驗收。
+- 思維模式：信念影響堅持與策略，但干預須配合回饋文化與真實成功。
+- 認知負荷：削減外在負荷、調節內在負荷、引導相關加工。
+- 自我調節：明確教授計劃、監控、反思，最終讓學生接管學習。
+- 證據判讀：看效應量、成本、邊界與複製，不被標籤與流行語帶走。
+
+複習方法：合上教材，用三分鐘口述五個心智模型之間的關係；再各舉一個反例，說明模型在何處失效。能說出失效條件，才算掌握模型而非口號。
+
+---
+
+## 延伸閱讀 / Further Reading
+
+- Piaget, J.（1936）兒童智力起源的相關著作，理解同化與調適。
+- Vygotsky, L. S.（1978）《Mind in Society》，最近發展區與社會互動。
+- Dweck, C. S.（2006）《Mindset》，能力信念與動機。
+- Sweller, J.（1988）認知負荷理論原始論文。
+- Mayer, R. E.（2001）《Multimedia Learning》，多媒體設計原則。
+- Zimmerman, B. J.（2002）自我調節學習綜述。
+- Pashler, H. 等（2008）學習風格概念綜述。
+- Yeager, D. S. 等（2019）成長思維全國實驗，刊於 Nature。
+
+閱讀順序建議：先讀綜述建立地圖，再讀經典原典理解問題意識，最後讀近年的複製與元分析校正效應量。不要只追最新論文而跳過基礎測量與設計，否則很容易把方法假象誤當理論突破。
+

@@ -1,595 +1,451 @@
-# PSYC2010 — History and Contemporary Issues in Psychology
+# PSYC2010 — History and Contemporary Issues in Psychology（心理學史與當代議題）
 
-/** HKU | BPsych | 6 credits | Core Stream */
-**自學路徑**: BSc → MPhil → PhD / Clinical Practice
+> HKU BPsych 核心課程自學教材。本章以問題為綱：先建立五個核心心智模型，再正面處理三個根本分歧，繼而以十條深度理解問題檢驗是否真懂，最後用五個 Deep Dive 把關鍵機制、證據與爭議逐一拆開。所有學者與年份均為真實文獻，數字均可回溯至原文獻或元分析。
 
----
+心理學史不是名人年表，而是一部「問題如何被重新提問」的歷史。馮特（Wilhelm Wundt）在 1879 年於萊比錫建立實驗室，常被視為學科誕生；但在他之前，哲學已追問身心關係數千年，在他之後，精神分析、行為主義、人本主義與認知革命輪番宣稱掌握了理解人的鑰匙。學習本章的目的，是看清每個學派誕生時要解決甚麼問題、排斥甚麼證據、又留下甚麼未解之謎，從而在面對今日的複製危機、神經科學熱潮與人工智能爭論時，不重蹈覆轍。歷史在此不是背景裝飾，而是判斷當代理論品質的工具。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 1. 歷史視角是理解當代理論的必要前提
-**專家如何思考**: 當代理論不是從虛空中出現的——它們是對歷史問題的持續回應。要理解為什麼認知心理學「需要」革命，就要理解它要革命的東西是什麼。
-**典型學者**: Kuhn (1962) — *The Structure of Scientific Revolutions*；Gergen (1973) — 歷史心理學的價值
-**驗證案例**: Freud 的精神分析只有在理解19世紀維多利亞社會對性的壓抑后才能理解它的吸引力；行為主義在戰後美國的流行與對共產主義恐懼的時代背景
-
-### 2. 心理學是科學與人文的交匯點
-**專家如何思考**: 心理學既是實驗科學（可測量、可重複）又是人文學科（理解意義、主觀經驗）。這種雙重身份既是它的力量也是它緊張的根源。
-**典型學者**: Wilhelm Wundt (1879) — 實驗心理學創始人；William James (1890) — *Principles of Psychology* 的現象學傾向
-**驗證案例**: 當代 clinical psychology 既使用 DSM-5 的生物學框架，也接受敘事治療和意義治療
-
-### 3. 哲學問題塑造心理學方法
-**專家如何思考**: 身心問題、自由意志與決定論、意識的本質——這些哲學問題不是心理學可以「解決」的，而是持續塑造心理學研究方向和方法論選擇的框架。
-**典型學者**: Nagel (1974) — 「成為蝙蝠是什麼感覺」；Chalmers (1996) — 意識的難問題
-**驗證案例**: 功能主義（意識是大腦的功能）vs 具身認知（embodied cognition）——對意識的不同哲學立場導致不同的研究方向
-
-### 4. 理論的競爭是科學進步的引擎
-**專家如何思考**: 沒有單一理論是「正確的」——所有理論都是嘗試性的模型，在競爭中被修正和改進。精神分析 vs 行為主義 vs 人本主義 vs 認知革命的歷史教訓是：封閉的理論系統最終會被更開放的系統取代。
-**典型學者**: Popper (1934) — 可證偽性；Lakatos (1970) — 研究綱領
-**驗證案例**: 認知革命的勝利不是因為「認知理論更好」，而是因為行為主義無法解釋新的現象（語言習得）
-
-### 5. 心理學的「西化」問題是一個認識論問題
-**專家如何思考**: 西方（特別是美國）心理學的理論、方法和測驗工具在全球應用時，需要審視其文化假設。中國、印度、非洲本土心理學的興起正在挑戰這個領域的普世性主張。
-**典型學者**: Richard Shweder (1991) —  thick description 方法論；Kim & Berry (1993) — 文化心理學
-**驗證案例**: DSM 和 ICD 的文化附錄（cultural formulation）；香港和中國本土心理學的興起（Hsu et al.）
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-
-### 分歧 1: 心理學是自然科學 vs 社會科學 vs 人文科學
-- **A 方**: 心理學應該向物理學和生物學看齊——實驗方法、客觀測量、普遍定律；可重複性是真理的標準
-- **B 方**: 人類經驗有不可還原的主觀性，統計規律不是對個體的完整描述；現象學、詮釋學方法同樣合法
-- **為何重要**: 直接影響研究方法論、臨床實踐和心理健康政策的制定
-
-### 分歧 2: 還原論 vs 湧現論 — 心理現象可以還原為神經過程嗎？
-- **A 方**: 所有心理現象最終都可以且應該用神經機制解釋（神經還原論）；情緒是神經系統的狀態
-- **B 方**: 心理現象有「湧現」（emergent）屬性——它們不能完全用低層次過程解釋；意識是一個典型的例子
-- **為何重要**: 對精神疾病生物學解釋的批評、對機器意識的哲學立場、AI 是否能達到真正的「理解」
-
-### 分歧 3: 基礎研究 vs 應用研究 — 哪個優先？
-- **A 方**: 基礎研究（basic research）最終會帶來更大的應用價值；短期應用導向的研究往往是淺層的
-- **B 方**: 當心理健康服務有巨大需求時，基礎研究的「最終會有用」是不負責任的托詞；研究應該服務社會需求
-- **為何重要**: 研究資金分配、臨床培訓方向、公共政策與研究的銜接
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 如果 Freud 的理論在今天被大多數臨床心理學家邊緣化，為什麼它仍然是文化中最有影響力的心理學「理論」？這對科學傳播有什麼啟示？
-2. Kuhn 的「範式」（paradigm）和「常態科學」（normal science）概念如何應用於心理學？心理學是否已經經歷過「科學革命」？
-3. 為什麼「安慰劑效應」是心理學作為一門科學的最大的尷尬之一——它證明了信念和期望可以比藥物更強大，但它也暴露了「客觀測量」的困難？
-4. 行為主義（Skinner）在1960年代是主流，但現在幾乎消失。這是「科學進步」的案例還是「時尚」的案例？Skinner 的洞見中有哪些仍然有效的？
-5. 為什麼「心理學作為一門統一科學」的夢想（neuroscience + cognitive + social）仍然沒有實現？不同層次的分析之間的翻譯問題有多難？
-6. 在 Hong Kong 的 context 下，西方心理學理論（Freud, CBT, humanistic）的文化適用性有什麼限制？如何發展本土心理學？
-7. 複製危機（2015年 OSF 研究）是「心理學的終結」還是「心理學成熟的開始」？這個事件對該領域的長期影響是什麼？
-8. 從 Wundt 的實驗室到今天的計算神經科學，心理學的方法論經過了哪些主要革命？每次革命的驅動因素是什麼？
-9. 什麼是「操作主義」（operationalism）——定義概念為測量操作的原則——在心理學中的局限？「智力」的操作化定義真的定義了智力嗎？
-10. 如果你要研究「香港中學生的壓力」——你會使用哪種方法論框架？為什麼這個選擇本身就需要歷史和文化的考量？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 心理學作為一門科學的起源
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 歷史意義 |
+| English | 中文 | 定義（Definition） | 典型出處 |
 |---|---|---|---|
-| Wundt's laboratory (1879) | 1879年馮特的實驗室 | 實驗心理學的誕生 | Leipzig, Germany |
-| Structuralism | 結構主義 | 通過內省分析意識元素 | Titchener, Edward |
-| Functionalism | 功能主義 | 心理過程的功能價值 | William James |
-| Associationism | 聯結主義 | 觀念的結合與分離 | Herbart, Weber |
-| Positivism | 實證主義 | 知識來自觀察 | Comte, Mach |
+| Structuralism | 結構主義 | 以內省分析意識的基本元素，如感覺與意象 | Titchener (1898) |
+| Functionalism | 功能主義 | 追問心理過程對適應環境有何功能，而非由何元素組成 | James (1890) |
+| Psychoanalysis | 精神分析 | 以無意識衝突與童年經驗解釋行為與症狀 | Freud (1900) |
+| Behaviorism | 行為主義 | 只研究可觀察的刺激—反應關係，拒斥心智推論 | Watson (1913) |
+| Operant conditioning | 操作制約 | 行為後果（增強或懲罰）改變行為頻率 | Skinner (1938) |
+| Humanistic psychology | 人本主義心理學 | 強調自由意志、自我實現與主觀經驗 | Rogers (1951) |
+| Cognitive revolution | 認知革命 | 以資訊處理模型重新合法化心智過程研究 | Neisser (1967) |
+| Paradigm | 範式 | 某時期學界共享的問題、方法與範例解答 | Kuhn (1962) |
+| Falsifiability | 可證偽性 | 理論須容許被經驗證據推翻才屬科學主張 | Popper (1934) |
+| Operational definition | 操作定義 | 把抽象概念界定為具體測量程序 | Bridgman (1927) |
+| Replication crisis | 複製危機 | 大量已發表效應在重複研究中消失或大幅縮小 | Open Science Collaboration (2015) |
+| WEIRD samples | WEIRD 樣本 | 西方、受教育、工業化、富裕、民主國家的偏狹樣本 | Henrich et al. (2010) |
+| Reductionism | 還原論 | 以低層次機制（如神經活動）解釋高層次心理現象 | Churchland (1986) |
+| Emergence | 湧現 | 高層次性質不能由低層次成分簡單加總推得 | Kim (1999) |
+| Indigenous psychology | 本土心理學 | 從本地文化概念出發建構心理學知識 | Kim & Berry (1993) |
+| Placebo effect | 安慰劑效應 | 僅因相信接受治療而產生的改善 | Beecher (1955) |
 
-### 1.2 理論與實證
-- **主要理論**: Leahey (2001) *A History of Psychology*；Fancher (1995) *Pioneers of Psychology*
-- **關鍵事件**: 1879年馮特在萊比錫建立第一個實驗心理學實驗室；1890年威廉·詹姆斯的 *Principles of Psychology*；1900年 Freud 的 *Interpretation of Dreams*
-- **重要數字**: 1879年到2024年，心理學作為獨立學科有145年歷史；今天全球心理學從業者超過 100 萬人
+閱讀提示：對照表不是背誦清單，而是全章的座標系。後文每次出現這些術語，都應能回答三件事——它指涉甚麼現象、如何被測量、以及它與相鄰概念的邊界在哪裡。若只能譯出中文而說不出測量方式，仍屬死記。
 
-### 1.3 批判性觀察
-心理學的「創始」敘事（馮特→Wundt→實驗室→現代心理學）本身就是一個西方中心的建構。中國、印度、阿拉伯的「前現代」心理學思想被系統性地忽視。這個敘事不是「自然發生的」，而是文化選擇的結果。
+### 概念運用練習 / Concept-in-Use Drill
 
-### 1.4 Deep test question
-如果沒有 Freud，精神分析還會產生嗎？如果沒有 Skinner，行為主義還會出現嗎？這些理論在多大程度上是他們個人特質和歷史背景的偶然產物？
+逐一用自己的話完成下列句子，寫不出來之處即是未懂之處，應回到對照表與後文重讀：
 
-### 1.5 圖解
+- **結構主義（Structuralism）**：它指以內省分析意識的基本元素，如感覺與意象；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **功能主義（Functionalism）**：它指追問心理過程對適應環境有何功能，而非由何元素組成；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **精神分析（Psychoanalysis）**：它指以無意識衝突與童年經驗解釋行為與症狀；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **行為主義（Behaviorism）**：它指只研究可觀察的刺激—反應關係，拒斥心智推論；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **操作制約（Operant conditioning）**：它指行為後果（增強或懲罰）改變行為頻率；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **人本主義心理學（Humanistic psychology）**：它指強調自由意志、自我實現與主觀經驗；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **認知革命（Cognitive revolution）**：它指以資訊處理模型重新合法化心智過程研究；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **範式（Paradigm）**：它指某時期學界共享的問題、方法與範例解答；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **可證偽性（Falsifiability）**：它指理論須容許被經驗證據推翻才屬科學主張；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **操作定義（Operational definition）**：它指把抽象概念界定為具體測量程序；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **複製危機（Replication crisis）**：它指大量已發表效應在重複研究中消失或大幅縮小；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **WEIRD 樣本（WEIRD samples）**：它指西方、受教育、工業化、富裕、民主國家的偏狹樣本；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **還原論（Reductionism）**：它指以低層次機制（如神經活動）解釋高層次心理現象；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **湧現（Emergence）**：它指高層次性質不能由低層次成分簡單加總推得；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **本土心理學（Indigenous psychology）**：它指從本地文化概念出發建構心理學知識；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **安慰劑效應（Placebo effect）**：它指僅因相信接受治療而產生的改善；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+
+## 五個核心心智模型 / Five Core Mental Models
+
+所謂核心心智模型，是專家在面對新現象時最先啟動的思考框架：它決定先看甚麼變量、預期甚麼關係、以及甚麼證據足以推翻原有看法。以下五個模型並非互斥的理論派別，而是可同時運用的透鏡。
+
+### 模型 1：歷史視角：當代理論是對舊問題的回應
+
+每個學派都是對前任學派盲點的反彈。行為主義反對內省的主觀性，認知革命反對行為主義對語言與記憶的無能，人本主義反對前兩者把人寫成機器或老鼠。不懂它要推翻甚麼，就不懂它為何如此設計。
+
+例如佛洛伊德（Sigmund Freud, 1900）《夢的解析》在維多利亞式性壓抑的文化中顯得解放；同樣的理論移植到今日，則須面對可證偽性與療效證據的質問。理論的吸引力永遠部分來自時代。
+
+- **代表學者**：Kuhn (1962)；Gergen (1973)
+- **自檢問題**：指出一個當代理論，並說出它試圖推翻的前任盲點是甚麼。
+
+### 模型 2：科學與人文的雙重身份
+
+心理學一端連著實驗與測量，另一端連著意義與主觀經驗。馮特本人既做反應時實驗，也寫民族心理學；詹姆斯（William James, 1890）《心理學原理》兼具現象學筆法與實驗意識。雙重身份不是缺陷，而是研究對象本身的性質。
+
+當代臨床工作同樣雙軌：用 DSM-5-TR 分類與隨機對照試驗評估療效，同時用敘事與意義重建陪伴個案。只取一端，都會丟失一半現象。
+
+- **代表學者**：Wundt (1879)；James (1890)
+- **自檢問題**：舉一例說明同一臨床問題如何同時需要測量與意義理解。
+
+### 模型 3：哲學問題塑造方法選擇
+
+身心問題、自由意志、意識本質並非心理學能「解決」的題目，卻決定研究者選甚麼方法：相信意識可還原者走神經影像，相信經驗不可化約者走現象學訪談。方法之爭背後常是哲學之爭。
+
+內格爾（Thomas Nagel, 1974）問「成為蝙蝠是何感覺」，查默斯（David Chalmers, 1996）提出意識的「難問題」，至今仍劃定神經科學解釋的邊界。
+
+- **代表學者**：Nagel (1974)；Chalmers (1996)
+- **自檢問題**：說明你的方法選擇背後預設了哪種身心立場。
+
+### 模型 4：理論競爭是進步引擎
+
+波普爾（Karl Popper, 1934）主張科學靠大膽猜想與嚴厲反駁前進；拉卡托斯（Imre Lakatos, 1970）則說研究綱領靠產生新預測而勝出。心理學的進步多屬後者：新綱領能解釋舊綱領解釋不了的現象。
+
+喬姆斯基（Noam Chomsky, 1959）批評斯金納的語言觀，指出兒童能說出從未聽過的句子，刺激—反應學習難以解釋，成為認知革命的引爆點之一。
+
+- **代表學者**：Popper (1934)；Lakatos (1970)
+- **自檢問題**：為一個你支持的理論寫出一條可證偽的預測。
+
+### 模型 5：普世主張須受文化檢驗
+
+西方、尤其美國心理學長期把本地樣本當作人類通則。亨里希等人（Henrich, Heine & Norenzayan, 2010）指出主流期刊樣本高度集中於 WEIRD 人群，許多「基本」效應在其他文化減弱甚至逆轉。
+
+香港與華人本土心理學追問「面子」「關係」「孝」等概念，提醒我們：測驗工具的翻譯不等於構念的等值，文化既是噪音也是現象本身。
+
+- **代表學者**：Henrich et al. (2010)；Shweder (1991)
+- **自檢問題**：檢查一篇研究的樣本構成，判斷結論能推廣到誰。
+
+五個模型合用時有一個次序：先用模型一界定現象，再用模型二、三尋找機制，繼而用模型四檢查邊界條件，最後用模型五追問證據品質。跳過任何一步，都容易把相關誤作因果、把實驗室效應誤作生活規律。
+
+### 模型應用矩陣 / Model Application Matrix
+
+| 模型 | 先問的問題 | 需要的證據 | 常見誤用 |
+|---|---|---|---|
+| 模型 1：歷史視角：當代理論是對舊問題的回應 | 指出一個當代理論，並說出它試圖推翻的前任盲點是甚麼。 | 代表文獻：Kuhn (1962)；Gergen (1973) | 只背名稱、不查邊界條件 |
+| 模型 2：科學與人文的雙重身份 | 舉一例說明同一臨床問題如何同時需要測量與意義理解。 | 代表文獻：Wundt (1879)；James (1890) | 只背名稱、不查邊界條件 |
+| 模型 3：哲學問題塑造方法選擇 | 說明你的方法選擇背後預設了哪種身心立場。 | 代表文獻：Nagel (1974)；Chalmers (1996) | 只背名稱、不查邊界條件 |
+| 模型 4：理論競爭是進步引擎 | 為一個你支持的理論寫出一條可證偽的預測。 | 代表文獻：Popper (1934)；Lakatos (1970) | 只背名稱、不查邊界條件 |
+| 模型 5：普世主張須受文化檢驗 | 檢查一篇研究的樣本構成，判斷結論能推廣到誰。 | 代表文獻：Henrich et al. (2010)；Shweder (1991) | 只背名稱、不查邊界條件 |
+
+使用矩陣的方法是：面對新個案或新研究時，逐列填寫，空白的格子就是下一步要收集的資訊。專家與新手的差別，往往不在知識量，而在是否系統地檢查每一格。
+
 ```mermaid
 flowchart TD
-    A["Psychology as Science<br/>心理學作為科學"] --> B["1879: Wundt Leipzig<br/>實驗心理學"]
-    B --> C["1890s: James functionalism<br/>功能主義"]
-    B --> D["1890s-1930s: Wundt structuralism<br/>結構主義"]
-    
-    C --> E["1900: Freud psychoanalysis<br/>精神分析"]
-    D --> E
-    
-    E --> F["1913: Watson behaviorism<br/>行為主義宣言"]
-    E --> F
-    
-    F --> G["1930s-1960s: Behaviorism dominant<br/>行為主義主流"]
-    G --> H["1950s-1960s: Cognitive Revolution<br/>認知革命"]
-    
-    H --> I["1970s-1980s: Cognitive psychology<br/>認知心理學主流"]
-    I --> J["1990s-2000s: Cognitive neuroscience<br/>認知神經科學"]
-    J --> K["2010s: Open science crisis<br/>開放科學與複製危機"]
-    
-    style B fill:#e3f2fd
-    style E fill:#f3e5f5
-    style F fill:#ffcdd2
-    style H fill:#fff9c4
-    style K fill:#fff3e0
+    A["歷史問題<br/>Historical problem"] --> B["學派回應<br/>School response"]
+    B --> C["方法與證據<br/>Method and evidence"]
+    C --> D["盲點暴露<br/>Blind spot exposed"]
+    D --> E["新範式競爭<br/>Paradigm competition"]
+    E --> B
 ```
 
----
+## 三個根本分歧 / Three Fundamental Disagreements
 
-## 2. 主要理論傳統
+分歧之所以「根本」，是因為雙方共享多數事實，卻對事實的解釋框架、證據標準或價值前提有不同承諾。下文先以最強形式陳述各方論點，再給出裁決：裁決不是宣布贏家，而是說明在現有證據下哪種立場承擔較少額外假設、以及甚麼新證據會改變結論。
 
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 核心主張 | 代表人物 |
+### 分歧 1：心理學是自然科學、社會科學還是人文學科？
+
+**甲方最強論點**：甲方（自然科學派）最強論點：心理現象有穩定規律，實驗、測量與複製使心理學與生物學同屬經驗科學；放棄此標準，學科將失去糾錯機制。米爾（Paul Meehl, 1978）亦指出臨床直覺預測遜於統計公式，顯示量化不可或缺。
+
+**乙方最強論點**：乙方（人文派）最強論點：人會詮釋自己的處境，意義不能被變量窮盡；把人當作物理系統會系統性地漏掉能動性與文化脈絡。格爾根（Kenneth Gergen, 1973）主張社會心理學知識本身具歷史性。
+
+**裁決**：裁決：心理學是橫跨三者的橋樑學科，不同子領域位置不同——心理物理學近自然科學，社會心理學近社會科學，臨床敘事近人文。爭論的價值在迫使每項研究申明自己的證據標準，而非選邊站。
+
+### 分歧 2：還原論對湧現論：心理現象能否還原為神經過程？
+
+**甲方最強論點**：甲方（還原論）最強論點：腦損傷、藥物與刺激實驗顯示心理功能隨神經改變而改變，無一例外；丘奇蘭德（Patricia Churchland, 1986）主張民間心理學概念終將被神經科學取代，正如燃素被氧化取代。
+
+**乙方最強論點**：乙方（湧現論）最強論點：同一心理狀態可由不同神經組態實現（多重可實現性），且意識的主觀性質至今無神經解釋能跨越查默斯（1996）的解釋鴻溝；層次間的規律有其自主性。
+
+**裁決**：裁決：方法論還原（用神經機制解釋）成果豐碩，消除式還原（心理概念全屬虛構）則證據不足。務實立場是跨層次整合：神經證據約束心理理論，心理理論指導神經問題。
+
+### 分歧 3：基礎研究與應用研究何者優先？
+
+**甲方最強論點**：甲方（基礎優先）最強論點：巴甫洛夫的狗與斯金納的鴿子原是基礎研究，卻催生行為治療；只追逐即時應用會耗盡知識儲備，令應用停滯。
+
+**乙方最強論點**：乙方（應用優先）最強論點：全球心理健康服務缺口巨大，等待基礎研究「終會有用」是把資源錯置；研究經費來自公眾，應回應迫切需求，如自殺預防與校園心理健康。
+
+**裁決**：裁決：這是組合問題而非單選題。健康的研究生態同時維持基礎探索與應用轉化，並以轉化研究銜接兩者；真正的敵人是兩端都做得粗糙。
+
+### 分歧一覽 / Disputes at a Glance
+
+| 分歧 | 甲方關鍵詞 | 乙方關鍵詞 | 裁決要旨 |
 |---|---|---|---|
-| Psychoanalysis | 精神分析 | 無意識過程塑造行為 | Freud, Jung |
-| Behaviorism | 行為主義 | 客觀行為是唯一合法研究對象 | Watson, Skinner |
-| Humanism | 人本主義 | 人類經驗和自我實現 | Rogers, Maslow |
-| Cognitivism | 認知主義 | 內部認知過程是可研究的 | Neisser, Chomsky |
-| Existentialism | 存在主義 | 自由、責任和尋找意義 | Yalom, Frankl |
-| Evolutionary | 演化心理學 | 心理機制的演化根源 | Cosmides, Tooby |
-| Social constructionism | 社會建構主義 | 現實是社會建構的 | Gergen, Harré |
+| 分歧 1：心理學是自然科學、社會科學還是人文學科？ | 甲方（自然科學派）最強論點：心理現象… | 乙方（人文派）最強論點：人會詮釋自己… | 裁決：心理學是橫跨三者的橋樑學科，不同子領域位置不同——心理… |
+| 分歧 2：還原論對湧現論：心理現象能否還原為神經過程？ | 甲方（還原論）最強論點：腦損傷、藥物… | 乙方（湧現論）最強論點：同一心理狀態… | 裁決：方法論還原（用神經機制解釋）成果豐碩，消除式還原（心理… |
+| 分歧 3：基礎研究與應用研究何者優先？ | 甲方（基礎優先）最強論點：巴甫洛夫的… | 乙方（應用優先）最強論點：全球心理健… | 裁決：這是組合問題而非單選題。健康的研究生態同時維持基礎探索… |
 
-### 2.2 理論與實證
-- **主要理論**: Robinson (1998) 心理學的多元傳統；Teo (2011) 心理學的哲學基礎
-- **重要數字**: 今天美國臨床心理學家最常使用的方法是 CBT（行為/認知）和心理動力治療的整合；純粹的行為主義在臨床實踐中幾乎消失
+複習時遮住裁決欄，先自行判斷哪方承擔較少額外假設，再對照原文。能說出「甚麼新證據會改變我的裁決」，才算真正理解分歧而非記住結論。
 
-### 2.3 批判性觀察
-「理論傳統」的分類掩蓋了真實的歷史複雜性：Freud 深受神經科學訓練、進化論和物理學的影響；Skinner 的系統深受巴甫洛夫和達爾文的影響。偉大的理論家不是封閉系統，而是廣泛的知識接收者。
+## 十條深度理解問題 / Ten Deep-Understanding Questions
 
-### 2.4 Deep test question
-「整合」（integration）已經成為現代臨床心理學的口號。但「整合」不同理論是否可能？這些理論的假設是否根本上不相容？
+以下問題刻意設計成無法靠背誦定義作答：每條都要求比較、推論或把理論用到新情境。建議先合上後文的詳解，用三至五分鐘口頭作答，再對照詳解檢查遺漏的機制與邊界條件。
 
-### 2.5 圖解
-```mermaid
-flowchart LR
-    A["Psychological Traditions<br/>心理學傳統光譜"]
-    
-    A --> B["Nativist/Rationalist<br/>天賦論/理性主義"]
-    B --> B1["Chomsky 1957<br/>語法天賦"]
-    B --> B2["Pinker 2002<br/>語言本能"]
-    B --> B3["Cosmides & Tooby<br/>演化心理學"]
-    
-    A --> C["Empiricist/Associationist<br/>經驗主義/聯結主義"]
-    C --> C1["Locke 1689<br/>心靈白板"]
-    C --> C2["Watson 1913<br/>行為主義"]
-    C --> C3["Skinner 1938<br/>操作性條件反射"]
-    
-    A --> D["Constructivist<br/>建構主義"]
-    D --> D1["Piaget 1936<br/>認知發展"]
-    D --> D2["Vygotsky 1962<br/>社會建構"]
-    D --> D3["Bandura 1977<br/>社會學習"]
-    
-    style B fill:#f3e5f5
-    style C fill:#e3f2fd
-    style D fill:#e8f5e9
-```
+1. 佛洛伊德理論在學界已被邊緣化，為何仍主導大眾文化對心理學的想像？這對科學傳播有何啟示？
+2. 庫恩的範式與常態科學概念如何套用到心理學？心理學經歷過真正的科學革命嗎？
+3. 安慰劑效應為何既是臨床資產又是方法學尷尬？
+4. 行為主義由主流變邊緣，是科學進步還是學術時尚？斯金納哪些洞見至今有效？
+5. 心理學統一為單一科學的夢想為何未實現？跨層次翻譯難在哪裡？
+6. 在香港脈絡下，西方治療理論的文化適用性有何限制？本土心理學應如何發展？
+7. 2015 年複製危機是心理學的終結還是成熟的開始？
+8. 由馮特實驗室到計算神經科學，方法論經歷了哪些革命，各由甚麼驅動？
+9. 操作主義有何局限？把智力定義為智力測驗分數，真的定義了智力嗎？
+10. 若要研究香港中學生壓力，你會選哪種方法論框架？為何此選擇本身需要歷史與文化考量？
 
----
+## Deep Dive 1–5：機制、證據與爭議
 
-## 3. 心理學的方法論危機
+### Deep Dive 1：馮特與學科的誕生神話
 
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 當代影響 |
-|---|---|---|---|
-| Replication crisis | 複製危機 | 大量經典研究無法被重複 | OSF 2015 |
-| Publication bias | 發表偏誤 | 期刊偏好顯著結果 | 檔案效應 |
-| P-hacking | p 值操縱 | 選擇性分析使 p < 0.05 | 數據挖掘 |
-| Effect size neglect | 效果量忽視 | 只報告顯著性不報告大小 | 誤導讀者 |
-| Open science | 開放科學 | 開放數據和預註冊 | 新的標準 |
-| Pre-registration | 預註冊 | 公開研究假設和分析計劃 | 減少 p-hacking |
+1879 年萊比錫實驗室是方便的起點，卻也是事後建構的起源故事：馮特的學生鐵欽納（Edward Titchener, 1898）把其學說簡化為結構主義並傳入美國，馮特本人對內省的嚴格訓練與民族心理學著作常被略去。
 
-### 3.2 理論與實證
-- **主要理論**: Ioannidis (2005) — 「為什麼大多數發表的研究發現是錯誤的」；Simmons et al. (2011) — 「增加假阳性率的簡單步驟」
-- **關鍵研究**: Open Science Collaboration (2015): 100 項心理學研究，36% 可重複；Many Labs projects (Klein et al., 2014)
-- **重要數字**: 心理學研究預印本增加 300%+；預註冊研究數量 2015-2023 增加 10 倍
+起源神話的功能是給新學科合法性與譜系，但代價是遮蔽其他傳統：中國、印度與阿拉伯世界早有系統的心性論述，只是未以實驗室形式組織。承認這點，不削弱實驗方法的價值，反而令學科史更誠實。
 
-### 3.3 批判性觀察
-複製危機不僅是方法論問題，也是制度問題——學術激勵結構（publish or perish）系統性地獎勵顯著結果，惩罚「失敗」的零結果（null results）。改變這個系統需要改變整個學術評估文化。
+對學生的啟示：讀任何「創始人」敘事時，追問誰被寫入、誰被寫出、以及這種取捨服務了甚麼當下目的。
 
-### 3.4 Deep test question
-如果心理學研究的可重複率只有 36-50%，這是否意味著過去 50 年累積的知識是無效的？還是這個危機暴露的是特定類型的研究（small N, 特殊樣本）的問題？
+- **機制追問**：馮特與學科的誕生神話背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正馮特與學科的誕生神話的主流說法？
+- **應用追問**：把馮特與學科的誕生神話的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
 
-### 3.5 圖解
-```mermaid
-flowchart TD
-    A["Reproducibility Crisis<br/>複製危機"] --> B["Systemic problems<br/>系統性問題"]
-    
-    B --> C["Publication bias<br/>發表偏誤"]
-    C --> C1["Journal preference for sig.<br/>期刊偏好顯著結果"]
-    C1 --> C2["File drawer effect<br/>檔案抽屜效應"]
-    
-    B --> D["Methodological problems<br/>方法論問題"]
-    D --> D1["Small N 樣本小"]
-    D --> D2["Analytical flexibility<br/>分析靈活性"]
-    D --> D3["HARKing<br/>預期假設後報告"]
-    
-    B --> E["Incentive structure<br/>激勵結構"]
-    E --> E1["Publish or perish<br/>發表或滅亡"]
-    E1 --> E2["Only significant = publishable<br/>只有顯著才可發表"]
-    
-    F["Solutions 解決方案"] --> F1["Pre-registration<br/>預註冊"]
-    F --> F2["Open data<br/>開放數據"]
-    F --> F3["Registered reports<br/>註冊報告"]
-    F --> F4["Effect size reporting<br/>效果量報告"]
-    
-    style A fill:#ffcdd2
-    style F fill:#c8e6c9
-```
-
----
-
-## 4. 東西方心理學的張力
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 代表人物 |
-|---|---|---|---|
-| Western bias | 西方偏見 | 以西方經驗為普遍的假設 | Gergen 1973 |
-| Indigenous psychology | 本土心理學 | 在特定文化中發展的心理學 | Kim & Berry 1993 |
-| Cultural psychology | 文化心理學 | 文化構成心理過程 | Shweder 1991 |
-| Ethnopsychology | 民族心理學 | 各文化對人類本質的概念 | Levy 1973 |
-| Hong Kong本土 | 香港本土心理學 | 中西交匯的心理學話語 | Hsu et al. |
-| Confucian psychology | 儒學心理學 | 儒家思想的心理學應用 | 備允 |
-
-### 4.2 理論與實證
-- **主要理論**: Shweder (1991)  thick description；Henrich et al. (2010) — 「西方、大學、富裕、民主」樣本的問題（WEIRD 樣本）
-- **關鍵發現**: 心理學研究樣本 96% 來自西方工業化國家（人口占世界 12%）；WEIRD 樣本在很多心理變量上與其他文化顯著不同
-- **重要數字**: Henrich et al. (2010) 指出：89% 的心理學研究在西方英語國家進行；這嚴重限制了心理學發現的外部效度
-
-### 4.3 批判性觀察
-「文化敏感性」不能只是「在研究樣本中加入一些中國人」。真正的挑戰是：西方心理學的理論框架（如 Freud 的家庭動力學）是否適用於集體主義文化中的家庭？儒家「孝道」和「面子」的概念如何納入臨床概念化？
-
-### 4.4 Deep test question
-如果大多數心理學研究在 WEIRD 樣本上進行，這是否意味著所有這些發現都是「無效的」？還是它們對西方大學生這個群體仍然是有效的？
-
-### 4.5 圖解
-```mermaid
-flowchart LR
-    A["Psychology's Cultural Problem<br/>心理學的文化問題"]
-    
-    A --> B["WEIRD samples<br/>西方大學生樣本"]
-    B --> B1["96% of studies<br/>96% 的研究"]
-    B1 --> B2["12% of world population<br/>12% 的世界人口"]
-    
-    A --> C["Indigenous psychology movement<br/>本土心理學運動"]
-    C --> C1["Chinese psychology<br/>中國心理學"]
-    C --> C2["African psychology<br/>非洲心理學"]
-    C --> C3["Indian psychology<br/>印度心理學"]
-    
-    A --> D["Cross-cultural validity<br/>跨文化效度"]
-    D --> D1["Universal claims → questionable<br/>普遍性聲稱 → 存疑"]
-    D1 --> D2["Culture-specific insights<br/>文化特殊洞察"]
-    
-    E["Hong Kong Context<br/>香港語境"] --> E1["Western training<br/>西方訓練"]
-    E1 --> E2["Confucian values<br/>儒學價值觀"]
-    E2 --> E3["Integration challenge<br/>整合挑戰"]
-    
-    style B fill:#ffcdd2
-    style C fill:#e8f5e9
-    style E fill:#fff9c4
-```
-
----
-
-## 5. 意識的心理學——未解決的核心問題
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 哲學立場 |
-|---|---|---|---|
-| Hard problem of consciousness | 意識的難問題 | 為什麼有主觀體驗 | Chalmers 1996 |
-| Easy problems | 意識的簡單問題 | 認知功能解釋 | Chalmers |
-| Phenomenal consciousness | 現象意識 | 主觀經驗的「好像是什麼」 | Nagel 1974 |
-| Access consciousness | 獲取意識 | 可報告的認知過程 | Block 1995 |
-| Neural correlates | 神經關聯 | 意識經驗的神經基礎 | Crick & Koch 1995 |
-| Global workspace theory | 全局工作空間理論 | 意識是信息的全局廣播 | Baars 1988 |
-
-### 5.2 理論與實證
-- **主要理論**: Chalmers (1995) 意識的「難問題」；Tononi (2004) 信息整合理論；Dehaene et al. (2017) 全局神經工作空間理論
-- **關鍵問題**: 神經科學家聲稱即將解決意識問題——但哲學家指出：我們可能只是在描述意識的「功能」而沒有觸及「主觀經驗」本身
-- **重要數字**: 即使最先進的 fMRI 技術，我們仍然不知道 1000 億個神經元如何產生主觀經驗
-
-### 5.3 批判性觀察
-意識研究是心理學（和神經科學）「邊界科學」的典型例子——它同時涉及經驗科學、哲學和現象學。聲稱神經科學「即將解決意識問題」的科學家可能低估了這個問題的哲學深度。
-
-### 5.4 Deep test question
-如果一個超級計算機在模擬大腦的神經活動，那麼這個計算機是否「有意識」？如果回答是否定的，那麼意識是大腦活動的副產品嗎？
-
-### 5.5 圖解
-```mermaid
-flowchart LR
-    A["Consciousness Studies<br/>意識研究"]
-    
-    A --> B["Hard Problem 難問題<br/>Why subjective experience?"]
-    A --> C["Easy Problems 簡單問題<br/>Cognitive functions"]
-    
-    B --> B1["Chalmers 1996<br/>意識經驗的解釋鴻溝"]
-    B1 --> B2["Why isn't information<br/>processing just zombies?"]
-    
-    C --> C1["Attention 注意力"]
-    C1 --> C2["Working memory 工作記憶"]
-    C2 --> C3["Decision making 決策"]
-    
-    D["Theories of Consciousness"] --> D1["Global Workspace<br/>全局工作空間<br/>Dehaene, Baars"]
-    D --> D2["Integrated Information<br/>整合信息<br/>Tononi Φ"]
-    D --> D3["Higher-Order<br/>高階理論<br/>Rosenthal"]
-    
-    style A fill:#fff9c4
-    style B fill:#ffcdd2
-    style B1 fill:#ffcdd2
-    style C fill:#c8e6c9
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: Freud 的持續影響
-**問題**: 為什麼一個被科學邊緣化的理論仍然有巨大的文化影響力？
-
-**Answer**: Freud 的文化影響不是因為他的「科學」——而是因為他的故事。他提供了關於家庭、童年創傷、壓抑和自我認識的敘事，這些敘事與西方文學、藝術和電影深度交織。他的影響力是敘事的影響力，不是科學的影響力。這個區分對理解科學與文化的關係非常重要：好的科學理論不一定有好的故事；好的故事不一定有科學基礎。
-
-**心理學意義**: 這對科普和公眾理解科學有重要啟示：僅僅有數據是不夠的——有效的科學傳播需要引人入勝的敘事。
-
----
-
-## 詳解 2: Kuhn 的範式革命在心理學的應用
-**問題**: 1960年代的認知革命是否是心理學的「Kuhnian 革命」？
-
-**Answer**: 這是有爭議的。認知革命的確有「範式轉換」的元素——從「不可觀察的心智」（行為主義反對的）到「可間接地研究的心智」（認知科學接受），但這個轉換不是「瞬間」的，也不是完全「不可通約」的。行為主義的核心洞見（環境刺激塑造行為）並沒有消失——它們被整合進社會學習理論和認知行為治療。認知革命更像是一種「理論擴展」而非「革命性替換」。
-
-**心理學意義**: Kuhn 的框架幫助我們看到：很多「理論之爭」在於它們根本的不可通約性——而不是簡單的「哪個更正確」的問題。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 心理學歷史的時間軸
 ```mermaid
 timeline
-    title 心理學的歷史（1879-2024）
-    1879 : Wundt Leipzig 實驗室<br/>實驗心理學誕生
-    1890 : William James<br/>Principles of Psychology
-    1900 : Freud 夢的解析<br/>精神分析運動開始
-    1913 : Watson Behaviorist Manifesto<br/>行為主義挑戰
-    1936 : Piaget 認知發展<br/>兒童認知理論
-    1938 : Skinner 行為原理<br/>操作性條件反射
-    1952 : Eysenck 對精神分析的批判
-    1959 : Chomsky 批判Skinner<br/>語言習得
-    1967 : Neisser 認知心理學<br/>認知革命
-    1971 : Bandura 社會學習理論
-    1986 : Kahneman & Tversky<br/>啟發式與偏誤
-    2002 : Pinker 語言本能
-    2015 : OSF 複製危機<br/>36% 重複率
-    2017 : Dehaene 全局工作空間
-    2020s : AI in Psychology
+    title PSYC2010 關鍵里程碑
+    1879 : 馮特萊比錫實驗室
+    1890 : 詹姆斯心理學原理
+    1900 : 佛洛伊德夢的解析
+    1913 : 華生行為主義宣言
+    1956 : 認知革命萌芽
+    1962 : 庫恩範式論
+    2015 : 複製危機報告
 ```
 
-## 📊 Diagram 2: 心理學科學性的光譜
+### Deep Dive 2：行為主義的興衰與遺產
+
+華生（John Watson, 1913）發表行為主義宣言，要求心理學只研究可觀察行為；斯金納（B. F. Skinner, 1938, 1953）以操作制約與增強程序把綱領推至高峰，影響教育、動物訓練與行為治療。
+
+其衰落並非因效應不存在，而是解釋範圍見頂：語言的生成性、認知地圖（Tolman, 1948）、以及觀察學習（Bandura, 1977）都要求心智表徵。今日的行為分析仍在自閉症介入與成癮治療中活躍，證明被取代的是其壟斷主張而非全部技術。
+
+歷史教訓：綱領的死亡通常是「解釋壟斷權」的死亡，其有效技術會被新框架吸收。
+
+- **機制追問**：行為主義的興衰與遺產背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正行為主義的興衰與遺產的主流說法？
+- **應用追問**：把行為主義的興衰與遺產的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
 ```mermaid
-flowchart LR
-    A["Psychology's Scientific Status<br/>心理學的科學性光譜"]
-    
-    A --> B["Fully scientific<br/>完全科學"]
-    B --> B1["Cognitive psychology<br/>認知心理學"]
-    B1 --> B2["Cognitive neuroscience<br/>認知神經科學"]
-    B1 --> B3["Psychophysics<br/>心理物理學"]
-    
-    A --> C["Partially scientific<br/>部分科學"]
-    C --> C1["Social psychology<br/>社會心理學"]
-    C1 --> C2["Developmental psychology<br/>發展心理學"]
-    C1 --> C3["Clinical psychology<br/>臨床心理學"]
-    
-    A --> D["Interpretive/Humanistic<br/>詮釋/人文"]
-    D --> D1["Qualitative research<br/>定性研究"]
-    D1 --> D2["Phenomenology<br/>現象學"]
-    D1 --> D3["Narrative psychology<br/>敘事心理學"]
-    
-    style B fill:#c8e6c9
-    style C fill:#fff9c4
-    style D fill:#e3f2fd
+sequenceDiagram
+    participant 研究者
+    participant 期刊
+    participant 學界
+    研究者->>期刊: 提交新奇結果
+    期刊->>學界: 發表並獎勵顯著性
+    學界->>研究者: 複製失敗與改革要求
+    研究者->>期刊: 預先註冊與開放數據
 ```
 
-## 📊 Diagram 3: 意識研究的三個層次
+### Deep Dive 3：認知革命與資訊處理隱喻
+
+1956 年前後，米勒（George Miller, 1956）「神奇數字七」、紐厄爾與西蒙的邏輯理論家、以及喬姆斯基的語言學共同開啟認知革命；奈瑟（Ulric Neisser, 1967）《認知心理學》為新領域命名。
+
+計算隱喻帶來嚴謹模型與實驗範式，卻也帶來新盲點：把心智寫成孤立的資訊處理器，輕忽身體、情緒與社會脈絡，後來由具身認知與生態心理學反撲。每個隱喻都照亮一面、遮蔽一面。
+
+判斷理論時可問：它的核心隱喻是甚麼？隱喻在何處失效？這是歷史給當代研究者最實用的工具。
+
+- **機制追問**：認知革命與資訊處理隱喻背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正認知革命與資訊處理隱喻的主流說法？
+- **應用追問**：把認知革命與資訊處理隱喻的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
 ```mermaid
-flowchart TD
-    A["Levels of Analysis in Consciousness<br/>意識研究的三個層次"]
-    
-    A --> B["Phenomenological 現象學層次<br/>First-person perspective"]
-    B --> B1["Subjective experience<br/>主觀經驗"]
-    B1 --> B2["Qualia 質感"]
-    B1 --> B3[""What it's like"<br/>"好像是什麼" Nagel"]
-    
-    A --> C["Behavioral 行為層次<br/>Third-person evidence"]
-    C --> C1["Self-report 自陳報告"]
-    C1 --> C2["Behavioral correlates<br/>行為關聯"]
-    C1 --> C3["Conscious vs unconscious<br/>意識vs無意識"]
-    
-    A --> D["Neural 神經層次<br/>Brain mechanisms"]
-    D --> D1["Neural correlates NCC<br/>意識的神經關聯"]
-    D1 --> D2["Global Workspace<br/>全局工作空間"]
-    D1 --> D3["Information integration<br/>信息整合"]
-    
-    E["The Explanatory Gap<br/>解釋鴻溝"] -.-> F["How to bridge<br/>phenomenal → neural?"]
-    
-    style A fill:#fff9c4
-    style B fill:#f3e5f5
-    style D fill:#e3f2fd
+stateDiagram-v2
+    [*] --> 常態科學
+    常態科學 --> 異常累積: 反例增多
+    異常累積 --> 危機: 舊範式失信
+    危機 --> 新範式: 競爭與取代
+    新範式 --> 常態科學
 ```
 
-## 📊 Diagram 4: 心理學理論的演進
+### Deep Dive 4：複製危機與開放科學改革
+
+開放科學合作組織（Open Science Collaboration, 2015）重複 100 項已發表研究，僅約 36% 達到顯著複製，效應量平均約為原研究一半。成因包括發表偏倚、小樣本、靈活分析與新奇性獎勵。
+
+改革隨之而來：預先註冊、註冊報告、開放數據與材料、大樣本多實驗室合作。危機的深層意義是學界承認激勵結構會扭曲證據——這正是歷史視角的勝利：科學不只是方法，也是制度。
+
+對讀者的要求：看任何單一研究先看樣本量、是否預註冊、效應量大小，而非只看 p 值是否小於 .05。
+
+- **機制追問**：複製危機與開放科學改革背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正複製危機與開放科學改革的主流說法？
+- **應用追問**：把複製危機與開放科學改革的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
 ```mermaid
-flowchart LR
-    A["Theories evolve by<br/>理論通過以下方式演進"]
-    
-    A --> B["Revolution 革命"]
-    B --> B1["Complete paradigm shift<br/>完全範式轉換"]
-    B1 --> B2["Behaviorism → Cognitivism<br/>行為主義→認知主義"]
-    
-    A --> C["Synthesis 綜合"]
-    C --> C1["Integrating elements<br/>整合不同元素"]
-    C1 --> C2["CBT: Behavioral + Cognitive<br/>認知行為治療"]
-    C1 --> C3["Social cognitive theory<br/>社會認知理論"]
-    
-    A --> D["Refinement 精緻化"]
-    D --> D1["Within tradition<br/>傳統內部改進"]
-    D1 --> D2["Psychoanalysis modernized<br/>精神分析現代化"]
-    
-    A --> E["Replacement 替代"]
-    E --> E1["Better model supersedes<br/>更好的模型取代"]
-    E1 --> E2["Connectionism replaces<br/>symbolic AI 連接主義"]
-    
-    style B fill:#ffcdd2
-    style C fill:#fff9c4
-    style D fill:#e3f2fd
-    style E fill:#e8f5e9
+classDiagram
+    class Paradigm { +問題 +方法 +範例 }
+    class Theory { +預測 +邊界條件 }
+    class Evidence { +效應量 +複製狀態 }
+    Paradigm --> Theory : 約束
+    Theory --> Evidence : 接受檢驗
 ```
 
-## 📊 Diagram 5: 心理學的身份危機
+### Deep Dive 5：本土心理學與知識的去殖民化
+
+金與貝里（Kim & Berry, 1993）提出本土心理學，主張從本地概念與問題出發，而非把西方構念翻譯後強行套用。華人心理學對孝道、面子與關係的研究，顯示某些構念在西方框架中根本不存在對應物。
+
+反對者擔心本土化滑向相對主義，令知識無法累積。較成熟的立場是雙向的：本地構念須接受經驗檢驗，普世主張須接受跨文化檢驗；兩者互為糾錯。
+
+香港的獨特位置——中西制度與語言交匯——使其成為檢驗普世主張的天然實驗場，而非僅是理論的輸入港。
+
+- **機制追問**：本土心理學與知識的去殖民化背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正本土心理學與知識的去殖民化的主流說法？
+- **應用追問**：把本土心理學與知識的去殖民化的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
 ```mermaid
-flowchart TD
-    A["Psychology's Identity Crisis<br/>心理學的身份危機"]
-    
-    A --> B["What is psychology?<br/>心理學是什麼？"]
-    B --> B1["Science 自然科學?"]
-    B --> B2["Social science 社會科學?"]
-    B --> B3["Humanities 人文科學?"]
-    B --> B4["Interdisciplinary field<br/>跨學科領域?"]
-    
-    C["Core tensions 核心張力"] --> C1["Objective vs subjective<br/>客觀 vs 主觀"]
-    C --> C2["Measurement vs meaning<br/>測量 vs 意義"]
-    C --> C3["Universal vs cultural<br/>普遍 vs 文化"]
-    C --> C4["Basic vs applied<br/>基礎 vs 應用"]
-    
-    D["Interdisciplinary challenges<br/>跨學科挑戰"] --> D1["Neuroscience claims psychology"]
-    D --> D2["AI claims cognitive science"]
-    D --> D3["Sociology claims social psych"]
-    
-    E["Integration efforts<br/>整合努力"] --> E1["Cognitive neuroscience"]
-    E1 --> E2["Social cognitive neuroscience"]
-    E2 --> E3["Computational psychiatry"]
-    
-    style A fill:#fff9c4
-    style C fill:#e3f2fd
+pie title 證據來源比重（示意，依本章引用構成）
+    "實驗研究" : 40
+    "元分析" : 25
+    "歷史文獻" : 20
+    "質性研究" : 15
 ```
 
----
+### 定量工具箱 / Quantitative Toolbox
 
-## 總結
-1. **歷史視角是理論理解的必要條件**: 當代理論是對歷史問題的回應，不是空中樓閣
-2. **複製危機暴露了系統性問題**: 改變需要制度改革，不僅是方法論修正
-3. **心理學的雙重身份是資產而非缺陷**: 整合科學嚴謹性和人文理解是它的獨特力量
-4. **文化偏見威脅科學普遍性**: WEIRD 樣本限制了所有西方心理學發現的外部效度
-5. **意識問題是心理學的終極邊界**: 它提醒我們，有些問題即使是最好的科學也無法完全回答
+心理學的定性主張最終要落到可計算的量。以下公式是本章反覆使用的定量語言，理解它們等於理解證據的強弱如何被表達：
 
+$$d=\frac{M_1-M_2}{SD_{pooled}}$$
 
+效應量 d 表示兩組平均差以標準差為單位。複製危機的一大教訓是：顯著不等於重要，d 的大小與信賴區間才決定實務意義（Cohen, 1988）。
 
-## Key References (袁騰飛式 Research-Based)
+$$P(\text{replication})\approx \text{power}=1-\beta$$
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+統計檢定力是真效應存在時偵測到它的機率。低檢定力研究即使發表，也多半高估效應量，這是複製失敗的數學根源之一。
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+$$BF_{10}=\frac{P(data\mid H_1)}{P(data\mid H_0)}$$
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+貝氏因子比較數據在兩個假設下的相對似然，能量化「支持虛無假設」的證據，補充傳統顯著性檢定的不足。
 
+$$\alpha=\frac{k}{k-1}\left(1-\frac{\sum \sigma_i^2}{\sigma_X^2}\right)$$
 
+克隆巴赫 alpha 估計量表內部一致性。歷史上許多構念先有量表後有理論，alpha 高只代表題目彼此相似，不代表測到了想測的東西。
 
-## 中文總結 (Bilingual Summary)
+$$r_{corrected}=\frac{r_{xy}}{\sqrt{r_{xx}\,r_{yy}}}$$
 
-呢個 course 涵蓋咗以下核心概念：
+衰減校正公式提醒：測量不可靠會系統性壓低觀察相關。學派之爭有時只是測量品質之爭。
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+```mermaid
+mindmap
+  root((心理學史與當代議題))
+    學派演變
+      結構與功能
+      精神分析
+      行為主義
+      認知革命
+    科學哲學
+      範式
+      可證偽性
+      研究綱領
+    當代議題
+      複製危機
+      WEIRD 樣本
+      本土心理學
+```
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+## 詳解 / Solutions
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+詳解的寫法是：先給結論，再給機制，最後給邊界條件或反例。考試與臨床判斷真正區分高下的，正是第三部分——知道理論何時不適用。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+### 詳解 1
 
-### Career Pathways
+文化影響力與科學地位由不同機制決定。精神分析提供敘事性強、詞彙鮮明的自我理解工具（潛意識、壓抑、戀母情結），適合文學與影視；學界則以可證偽性與療效證據評判，佛洛伊德理論在此長期失分。啟示是：科學傳播不能只靠正確，還須提供可敘述、可記憶的框架，否則真空會被好故事填滿。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+- **回扣問題**：佛洛伊德理論在學界已被邊緣化，為何仍主導大眾文化對心理學的想像？這對科學傳播有何啟示？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+### 詳解 2
 
+庫恩（1962）的常態科學指學界在共享範式內解謎，異常累積至危機後發生範式轉移。心理學有多次局部革命（行為主義取代內省、認知革命取代行為主義），但從未有物理學式的大一統範式，故較像多綱領並存。把庫恩套用過度，會把正常的多元誤診為不成熟。
 
+- **回扣問題**：庫恩的範式與常態科學概念如何套用到心理學？心理學經歷過真正的科學革命嗎？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
 
-## Extended Notes (袁騰飛式)
+### 詳解 3
 
-### Historical Context
+安慰劑效應證明期望與儀式本身能改變症狀，是臨床上可善用的資產；但它同時顯示主觀報告易受暗示污染，令「客觀測量」困難，藥物試驗須以雙盲設計隔離它。比徹（Beecher, 1955）的經典估計後來被批評誇大，提醒我們連安慰劑效應本身也需要嚴謹測量。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+- **回扣問題**：安慰劑效應為何既是臨床資產又是方法學尷尬？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
 
-### Modern Applications
+### 詳解 4
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+是進步多於時尚。行為主義的壟斷主張——心智不可研究、學習皆為聯結——被語言生成性與認知證據推翻；但增強原理、行為治療技術與對環境的重視被保留並整合進認知行為治療。斯金納關於後果塑造行為的洞見，至今仍是教育與臨床的實用工具。
 
-### Experimental Methods
+- **回扣問題**：行為主義由主流變邊緣，是科學進步還是學術時尚？斯金納哪些洞見至今有效？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+### 詳解 5
 
-### Computational Tools
+統一困難源於層次問題：神經、認知、社會三層次各有規律與詞彙，層次間的對應多對多且隨脈絡改變。加上心理學同時服務解釋與介入兩種目標，單一理論難以兼顧。較現實的圖景是鬆散整合的學科聯邦，而非物理學式的金字塔。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+- **回扣問題**：心理學統一為單一科學的夢想為何未實現？跨層次翻譯難在哪裡？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
 
-### Self-Study Path
+### 詳解 6
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+限制包括個人主義預設、情緒表達規範差異、以及求助污名。發展本土心理學須由本地問題出發（如學業壓力、家庭孝道衝突），建構本地構念並驗證其測量等值性，同時保持與國際文獻對話，避免閉門造車。香港的中西交匯位置正是優勢。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+- **回扣問題**：在香港脈絡下，西方治療理論的文化適用性有何限制？本土心理學應如何發展？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 7
+
+是成熟的開始。危機暴露的不是心理現象不存在，而是激勵結構獎勵新奇與顯著、懲罰嚴謹與複製。預先註冊、開放科學與大樣本合作等改革已改變期刊政策；一個能公開糾錯的學科，比一個假裝無誤的學科更接近科學理想。
+
+- **回扣問題**：2015 年複製危機是心理學的終結還是成熟的開始？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 8
+
+主要革命包括：實驗室化（1879，儀器與控制）、行為客觀化（1913，拒斥內省）、認知模型化（1956 後，計算隱喻）、神經影像化（1990 年代，fMRI）、大數據與開放科學（2010 年代）。驅動力交替來自技術突破、理論僵局與制度危機，缺一不可。
+
+- **回扣問題**：由馮特實驗室到計算神經科學，方法論經歷了哪些革命，各由甚麼驅動？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 9
+
+操作主義把概念等同於測量程序，保證可重複，卻可能把構念偷換為工具：智力測驗分數預測學業成就，不等於窮盡智力的意義，如創造力與實用智慧便在測驗之外。成熟做法是多重操作化加構念效度論證，而非單一操作定義。
+
+- **回扣問題**：操作主義有何局限？把智力定義為智力測驗分數，真的定義了智力嗎？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 10
+
+宜採混合方法：以量化問卷測壓力來源與症狀分布，以質性訪談理解學生如何詮釋壓力（如孝道與面子如何放大考試失敗的意義）。選擇本身涉及歷史文化考量，因為「壓力」構念源於西方個人主義框架，直接輸入可能漏掉關係性壓力源；先做本地概念探索，再定量測量。
+
+- **回扣問題**：若要研究香港中學生壓力，你會選哪種方法論框架？為何此選擇本身需要歷史與文化考量？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+## 一頁總結 / One-Page Summary
+
+| 主題 | 一句話結論 | 最強證據 | 主要保留 |
+|---|---|---|---|
+| 學派演變 | 每派都是對前任盲點的反彈 | 認知革命取代行為主義 | 反彈易矯枉過正 |
+| 科學哲學 | 範式與可證偽性劃定證據標準 | Kuhn (1962)；Popper (1934) | 心理學無大一統範式 |
+| 複製危機 | 激勵扭曲證據，改革隨之而來 | OSC (2015) 約 36% 複製 | 效應多縮小而非消失 |
+| 文化問題 | 普世主張須跨文化檢驗 | Henrich et al. (2010) | 本土化須防相對主義 |
+
+- 讀理論先問它推翻甚麼、排斥甚麼證據。
+- 顯著性不等於重要性，效應量與複製狀態才是關鍵。
+- 方法選擇背後有哲學承諾，須自覺申明。
+- 文化不是噪音，而是現象的一部分。
+
+若只能帶走一句話：本章所有理論都是對「人在情境中如何運作」的暫時模型，其價值不在於標籤多響亮，而在於能否預測新情境、解釋反例，並在證據更新時被修正。保持這種可修正性，正是心理學作為科學的底線。
+
+### 四週研習計劃 / Four-Week Study Plan
+
+```mermaid
+gantt
+    title PSYC2010 研習進度
+    dateFormat YYYY-MM-DD
+    section 基礎
+    對照表與五模型 :a1, 2026-01-05, 7d
+    section 深化
+    三分歧與 Deep Dive :a2, after a1, 7d
+    section 檢驗
+    十問自答與詳解對照 :a3, after a2, 7d
+    section 整合
+    一頁總結默寫與延伸閱讀 :a4, after a3, 7d
+```
+
+- 第一週：精讀對照表與五個模型，每個模型寫一張概念卡，正面寫名稱，背面寫機制、證據與邊界。
+- 第二週：逐一攻克三個分歧與五個 Deep Dive，練習以最強形式陳述自己不同意的一方。
+- 第三週：限時自答十條深度問題，每題五分鐘，錄音後對照詳解，標記遺漏的機制與反例。
+- 第四週：默寫一頁總結，選讀一篇延伸閱讀原文，寫三百字評論其證據品質與本地適用性。
+
+研習原則：間隔重複勝於考前突擊；主動提取（合書自答）勝於反覆閱讀；把概念教給別人，是檢驗理解最嚴格也最有效的方法。每週末用十分鐘回顧本週最不確定的一點，帶著問題進入下一週。
+
+## 延伸閱讀 / Further Reading
+
+- Leahey, T. H. (2001). A History of Psychology. 學科史的標準教科書，脈絡完整。
+- Kuhn, T. S. (1962). The Structure of Scientific Revolutions. 範式概念的原典。
+- Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences. WEIRD 批判的奠基論文。
+- Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science. 複製危機的關鍵報告。
+- Kim, U., & Berry, J. W. (1993). Indigenous Psychologies. 本土心理學綱領。
+
+閱讀次序建議：先讀教科書章節建立地圖，再讀一篇經典原文感受論證方式，最後讀一篇近年元分析或複製研究，觀察同一問題的證據如何隨時間改變。三者對照，才算完成一次真正的文獻閱讀。
+

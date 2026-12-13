@@ -1,262 +1,413 @@
-# PSYC2101 — Foundations of Neuroscience 1
+# PSYC2101 — Foundations of Neuroscience 1 神經科學基礎（一）
 
-/** HKU | BPsych | 6 credits | Neuroscience Stream */
-**自學路徑**: BSc → MPhil → Cognitive Neuroscience / Clinical Neuroscience
+**HKU | BPsych | 6 credits | Neuroscience Stream**
+**自學路徑：** BSc → MPhil → Cognitive Neuroscience / Clinical Neuroscience
+**本課主線：** 從神經元的電化學訊號出發，經突觸傳遞與神經遞質系統，到皮層組織、可塑性與發育關鍵期，最後落到神經成像方法的取捨。
 
----
+## 為何心理學學生要學神經科學
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+心理過程不是懸空的：知覺、記憶、情緒與決策都有神經實現。
+但「有神經基礎」不等於「用腦區名稱解釋心理」。
+成熟的理解要在三個層次之間移動：
+- **分子與細胞層次：** 離子通道、受體、突觸可塑性。
+- **迴路與系統層次：** 腦區網絡、振盪、功能連接。
+- **認知與行為層次：** 任務表現、症狀、主觀經驗。
+David Marr（1982）的分析層次提醒我們：計算目標、演算法與硬件實現是不同問題，混為一談會產生偽解釋。
+本課訓練的正是這種跨層次推理：每個心理宣稱都要問證據來自哪個層次、能否互相印證。
 
-### 1. 神經元學說 — 信息處理的細胞基礎
-**專家如何思考**: 所有神經系統活動的基礎是神經元——接收、整合和傳播電化學信號的細胞。神經元之間通過突觸連接，形成複雜的網絡，支撑所有認知和情感過程。
-**典型學者**: Santiago Ramón y Cajal (1904) — 神經元學說；Hodgkin & Huxley (1952) — 動作電位模型
-**驗效案例**: Hodgkin-Huxley 模型精確預測了動作電位的離子機制，獲得了 1963 年諾貝爾獎
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 神經傳導的化學語言 — 突觸傳遞
-**專家如何思考**: 神經元之間的溝通主要通過化學傳導——神經遞質穿過突觸，激活後神經元的受體。這個過程是所有精神藥物的靶點。
-**典型學者**: Otto Loewi (1921) — 首次證明化學傳導；Snyder (1971) — 精神藥理學
-**驗效案例**: SSRI 通過抑制血清素再攝取，增加突觸血清素水平——這是抗抑郁的基礎
-
-### 3. 皮層組織的功能特化 — 大腦不是均質的
-**專家如何思考**: 大腦皮層有區域功能特化——但這種特化是統計的、傾向性的，而非絕對的。功能連接（functional connectivity）研究正在重新定義我們對腦區功能的理解。
-**典型學者**: Brodmann (1909) — 52 個皮層分區；Mesulam (1998) — 大腦網絡組織
-**驗效案例**: Brodmann 分區圖仍是現代神經影像研究的地圖，但每個分區的功能比 Brodmann 以為的更動態
-
-### 4. 神經可塑性 — 經驗改變大腦結構
-**專家如何思考**: 成年大腦仍然有可塑性——突觸連接可以重塑，神經元之間可以形成新的連接。這個可塑性是所有學習和記憶的神經基礎。
-**典型學者**: Hebb (1949) — Hebbian 學習規則；Kolb & Whishaw (2009) — 成人神經可塑性
-**驗效案例**: Maguire et al. (2000)：倫敦出租車司機海馬後部灰質容量顯著大於對照組——導航經驗塑造了大腦結構
-
-### 5. 神經發育的關鍵期 — 基因與經驗的時序交互
-**專家如何思考**: 大腦發育有「用進廢退」的特點——在某些關鍵期，神經元需要特定經驗才能正常發育。這對早期干預有深遠意義。
-**典型學者**: Hubel & Wiesel (1963) — 視覺系統關鍵期；Kuhl (2010) — 語言知覺關鍵期
-**驗效案例**: Hubel & Wiesel：在關鍵期內遮蓋一隻眼睛，該眼對應的視覺皮層區域會被另一眼「接管」——這個發現為弱視的早期治療提供了神經科學依據
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧
-
-### 分歧 1: 區域論 vs 連接論
-- 大腦功能主要依賴特定腦區還是分布式網絡？這個爭論仍在持續，fMRI 研究同時支持兩種觀點。
-
-### 分歧 2: 先天論 vs 經驗依賴論
-- 大腦結構在多大程度上是基因預定又在多大程度上依賴經驗？表觀遺傳學提供了整合框架。
-
-### 分歧 3: 離子通道決定論 vs 網絡動力學
-- 動作電位是離子通道的簡單因果結果，還是網絡興奮性的湧現特性？這個問題在計算神經科學中很重要。
-
----
-
-## 問題 3：10 個深度問題
-1. 什麼是動作電位的離子機制？為什麼「全有或全無」的動作電位在信息傳遞中如此重要？
-2. 什麼是髓鞘在動作電位傳導中的作用？為什麼髓鞘化提高了傳導速度 50-100 倍？
-3. 什麼是「神經可塑性」的分子機制？LTP 和 LTD 的分子基礎是什麼？
-4. 什麼是「默認模式網絡」（Default Mode Network）？為什麼它在休息時仍然高度激活？
-5. 什麼是「丘腦-皮層-基底神經節」迴路？這個迴路與運動控制和認知功能有何關係？
-6. 什麼是「神經發育障礙」（neurodevelopmental disorders）？自閉症和 ADHD 的神經發育假說是什麼？
-7. 什麼是「血腦屏障」（blood-brain barrier）？為什麼它對精神藥物的設計如此重要？
-8. 什麼是「神經炎症」（neuroinflammation）與心理疾病的關係？這個發現如何改變了我們對抑郁的理解？
-9. 什麼是「神經成像方法」的空間和時間分辨率限制？fMRI、EEG、MEG 各適合研究什麼類型的認知過程？
-10. 如果你要用神經成像研究「雙語者」的大腦機制，你會使用哪種方法？為什麼？
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 神經元結構與動作電位
-```mermaid
-flowchart TD
-    A["Neuron Structure<br/>神經元結構"]
-    A --> B["Dendrites<br/>樹突"]
-    A --> C["Soma<br/>胞體"]
-    A --> D["Axon hillock<br/>軸丘"]
-    A --> E["Axon<br/>軸突"]
-    A --> F["Terminal buttons<br/>終端按鈕"]
-    C --> D --> E --> F
-    D --> G["Action potential<br/>動作電位"]
-    G --> G1["Na⁺ influx → Depolarization<br/>鈉離子內流 → 去極化"]
-    G1 --> G2["K⁺ efflux → Repolarization<br/>鉀離子外流 → 復極化"]
-    style G fill:#ffcdd2
-```
-
-## 📊 Diagram 2: 主要神經遞質系統
-```mermaid
-flowchart TD
-    A["Major Neurotransmitter Systems<br/>主要神經遞質系統"]
-    A --> B["Dopamine 多巴胺"]
-    A --> C["Serotonin 血清素"]
-    A --> D["Glutamate 穀氨酸"]
-    A --> E["GABA"]
-    B --> B1["VTA → NAcc (reward)<br/>獎賞回路"]
-    C --> C1["Raphe → whole brain<br/>縫隙核→全腦"]
-    D --> D1["Major excitatory NT<br/>主要興奮性"]
-    E --> E1["Major inhibitory NT<br/>主要抑制性"]
-    style B fill:#fce4ec
-    style C fill:#e3f2fd
-    style D fill:#fff9c4
-    style E fill:#c8e6c9
-```
-
-## 📊 Diagram 3: 主要腦區
-```mermaid
-flowchart LR
-    A["Major Brain Regions<br/>主要腦區"]
-    A --> B["Frontal 額葉"]
-    A --> C["Parietal 頂葉"]
-    A --> D["Temporal 顳葉"]
-    A --> E["Occipital 枕葉"]
-    B --> B1["PFC: Executive<br/>前額葉：執行功能"]
-    C --> C1["Sensory integration<br/>感覺整合"]
-    D --> D1["Auditory, memory<br/>聽覺、記憶"]
-    E --> E1["Visual cortex<br/>視覺皮層"]
-    style B fill:#e3f2fd
-    style E fill:#fff9c4
-```
-
-## 📊 Diagram 4: 神經可塑性：LTP 機制
-```mermaid
-flowchart TD
-    A["LTP Mechanism<br/>長時程增強機制"]
-    A --> B["Glutamate binds NMDA + AMPA"]
-    B --> C["Ca²⁺ influx"]
-    C --> D["Kinase cascade"]
-    D --> E["AMPA receptor insertion"]
-    E --> F["Strengthened synapse<br/>增強的突觸"]
-    style F fill:#c8e6c9
-```
-
-## 📊 Diagram 5: 主要神經成像方法
-```mermaid
-flowchart TD
-    A["Neuroimaging Methods<br/>神經成像方法"]
-    A --> B["fMRI"]
-    B --> B1["Spatial: 1-3mm"]
-    B1 --> B2["Temporal: 1-2s"]
-    A --> C["EEG"]
-    C --> C1["Temporal: <1ms"]
-    C1 --> C2["Spatial: poor"]
-    A --> D["PET"]
-    D --> D1["Metabolic activity<br/>代謝活動"]
-    style B fill:#e3f2fd
-    style C fill:#c8e6c9
-```
-
----
-
-## 總結
-1. **神經元是認知和情感的信息處理單位**: 所有心理過程都有神經基礎
-2. **突觸可塑性是學習和記憶的基礎**: LTP 和 LTD 是神經可塑性的分子機制
-3. **神經發育的關鍵期定義了干預的窗口**: 早期經驗對大腦結構有持久影響
-4. **精神藥物靶向神經傳導系統**: 神經化學是理解精神疾病的關鍵
-5. **神經影像正在革命化認知神經科學**: 但每種方法都有時間和空間分辨率的取捨
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 中文 | English | 一句定義 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 神經元學說 | Neuron doctrine | 神經系統由離散神經元組成，經突觸溝通 |
+| 靜息膜電位 | Resting membrane potential | 未受刺激時膜內相對膜外的電位差 |
+| 動作電位 | Action potential | 沿軸突傳播的全有或全無電訊號 |
+| 去極化 | Depolarization | 膜電位變得較不負的過程 |
+| 髓鞘 | Myelin sheath | 包裹軸突、加速傳導的絕緣層 |
+| 跳躍式傳導 | Saltatory conduction | 動作電位在蘭氏結之間跳躍傳播 |
+| 突觸 | Synapse | 神經元之間傳遞訊號的接合處 |
+| 神經遞質 | Neurotransmitter | 突觸前釋放、作用於受體的化學訊號 |
+| 再攝取 | Reuptake | 遞質被運輸蛋白回收進突觸前末梢 |
+| 興奮性突觸後電位 | EPSP | 使後神經元更易放電的電位變化 |
+| 抑制性突觸後電位 | IPSP | 使後神經元較難放電的電位變化 |
+| 長時程增強 | Long-term potentiation, LTP | 突觸傳遞效率的持久增強 |
+| 長時程抑制 | Long-term depression, LTD | 突觸傳遞效率的持久減弱 |
+| 神經可塑性 | Neuroplasticity | 經驗改變神經結構與功能的性質 |
+| 關鍵期 | Critical period | 經驗對發育影響特別強的時間窗 |
+| 血腦屏障 | Blood-brain barrier | 限制血液物質進入腦組織的選擇性屏障 |
+| 預設模式網絡 | Default mode network, DMN | 休息與自我參照時活躍的腦網絡 |
+| 功能連接 | Functional connectivity | 腦區活動時間序列的統計關聯 |
+| 神經炎症 | Neuroinflammation | 腦內免疫反應參與的神經功能改變 |
+| 丘腦 | Thalamus | 多數感覺訊號通往皮層的中繼站 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 5 個核心心智模型
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 心智模型 1：神經元學說，訊息處理的細胞基礎
+
+Santiago Ramón y Cajal（1904）以高爾基染色繪製神經元形態，提出神經系統由獨立細胞組成、經接觸點溝通，挑戰當時網狀學說。
+專家由此出發看一切：感覺是受體細胞把能量轉成放電，認知是神經元群體的活動模式，學習是連接權重的改變。
+Alan Hodgkin 與 Andrew Huxley（1952）用槍烏賊巨大軸突與電壓鉗建立動作電位的離子模型，1963 年獲諾貝爾獎。
+模型的核心洞見是：膜電位變化由鈉、鉀離子通透性的時間動力學決定，不需要神秘的「神經力」。
+同時要記住膠質細胞不是配角：星形膠質細胞調節遞質與離子，少突膠質細胞形成中樞髓鞘，小膠質細胞參與免疫與突觸修剪。
+
+### 心智模型 2：突觸的化學語言
+
+Otto Loewi（1921）以蛙心實驗證明神經可釋放化學物質影響另一器官，開啟化學傳導研究。
+典型突觸傳遞：動作電位到達末梢，鈣離子內流，囊泡與膜融合，遞質釋放至突觸間隙，結合後膜受體，產生 EPSP 或 IPSP，最後遞質被酶分解或再攝取清除。
+受體分兩大類：離子型受體直接開關離子通道，快而短；代謝型受體經 G 蛋白與第二信使，慢而持久，能調節細胞狀態。
+精神藥物多在此層面作用：選擇性血清素再攝取抑制劑阻斷運輸蛋白，提高突觸間隙血清素；但療效出現需數週，提示下游適應與可塑性才是關鍵，而非即時濃度本身。
+專家看藥物時同時問四件事：靶點、腦內濃度、迴路後果、行為與副作用。
+
+### 心智模型 3：皮層組織的功能特化，但不是地圖決定論
+
+Korbinian Brodmann（1909）按細胞構築把皮層分為 52 區，至今仍是神經成像的參考地圖。
+初級視覺、聽覺、體感與運動皮層有清晰的拓撲組織；聯合皮層則整合多模態訊息，支援語言、計劃與社會認知。
+Marcel Mesulam（1998）提出大規模神經認知網絡，強調功能來自分布式網絡的協調，而非單區獨演。
+專家因此避免「某區就是某功能」的說法：杏仁核參與顯著性與威脅學習，但不是「恐懼中心」；前額葉參與控制，但不是「理性中心」。
+反向推論——由某區活躍推斷某心理過程存在——必須有行為證據與對照條件支持。
+
+### 心智模型 4：神經可塑性，經驗重塑連接
+
+Donald Hebb（1949）提出：同時活躍的神經元，連接會加強。「一起放電，一起連線」是 LTP 的直覺版本。
+Bliss 與 Lømo（1973）在兔海馬發現高頻刺激後突觸反應持久增強，為學習的突觸機制提供實驗模型。
+Eleanor Maguire 等人（2000）發現倫敦的士司機後海馬灰質體積較大，且與駕駛年資相關，顯示長期空間經驗與腦結構的關聯；這是相關證據，後續縱貫研究進一步支持訓練效應。
+可塑性有代價與邊界：過度增強會飽和並損害新學習，需要 LTD 與穩態可塑性平衡；成人可塑性存在，但速度與範圍通常不及發育期。
+
+### 心智模型 5：發育關鍵期，基因與經驗的時序交互
+
+David Hubel 與 Torsten Wiesel（1963）發現，關鍵期內遮蓋幼貓一隻眼，會使視覺皮層眼優勢柱向另一眼偏移，弱視治療的時機由此獲得神經科學依據。
+Patricia Kuhl（2010）總結嬰兒語言知覺研究：嬰兒先能分辨多種語言的語音對比，約一歲前逐漸專化於母語，社會互動品質影響學習。
+關鍵期不是開關，而是敏感度曲線：期內經驗影響最大，期外改變較慢但未必不可能。
+分子層面，抑制性迴路成熟、髓鞘化與細胞外基質變化共同「關閉」高可塑狀態；研究顯示某些操作可重新開啟可塑性，但臨床轉化仍須謹慎。
+
+## 核心方程式
+
+靜息電位主要由鉀離子平衡電位決定，Nernst 方程式給出單一離子的平衡電位：
+
+$$E_{ion}=\frac{RT}{zF}\ln\frac{[ion]_{out}}{[ion]_{in}}$$
+
+多種離子同時通透時，用 Goldman-Hodgkin-Katz 方程式加權：
+
+$$V_m=\frac{RT}{F}\ln\frac{P_K[K^+]_{out}+P_{Na}[Na^+]_{out}+P_{Cl}[Cl^-]_{in}}{P_K[K^+]_{in}+P_{Na}[Na^+]_{in}+P_{Cl}[Cl^-]_{out}}$$
+
+Hodgkin-Huxley 模型把膜電流拆成離子電流與電容電流：
+
+$$C_m\frac{dV}{dt}=I_{ext}-g_{Na}m^3h(V-E_{Na})-g_Kn^4(V-E_K)-g_L(V-E_L)$$
+
+Hebb 學習的簡化寫法是權重改變正比於前後神經元活動乘積：
+
+$$\Delta w_{ij}=\eta\,x_i\,y_j$$
+
+功能連接常用 Pearson 相關概括兩腦區時間序列的同步程度：
+
+$$r_{xy}=\frac{\sum_t (x_t-\bar{x})(y_t-\bar{y})}{\sqrt{\sum_t (x_t-\bar{x})^2}\sqrt{\sum_t (y_t-\bar{y})^2}}$$
+
+## 3 個根本分歧
+
+### 分歧 1：區域論 vs 連接論
+
+**區域論的最強論點：** 損傷與刺激研究顯示相對特化的必要性：布洛卡區損傷影響言語產生，梭狀回面孔區對面孔反應強，初級視覺皮層損傷造成視野缺損。沒有特化，就無法解釋雙重分離。
+**連接論的最強論點：** 同一腦區參與多種任務，同一任務招募多個網絡；功能連接與網絡動力學能預測表現與症狀，單區活動量往往預測力有限。Mesulam（1998）的網絡框架更符合複雜認知。
+**裁決：** 特化與分布並存：節點有計算偏好，功能在網絡互動中實現。寫作與考試中應同時報告節點與連接，避免「中心」語言。
+
+### 分歧 2：先天預定 vs 經驗依賴
+
+**先天論的最強論點：** 基因決定神經元類型、軸突導引與大體迴路佈局；同卵雙生研究顯示多種腦結構與認知特質有可觀遺傳度；新生兒已有偏好與學習準備。
+**經驗論的最強論點：** 關鍵期、環境豐富化、訓練與文化經驗可量度地改變結構與功能；表觀遺傳機制讓經驗調節基因表達。
+**裁決：** 問題不在比例分配，而在交互時序：基因設定反應範圍與時間窗，經驗在窗內選擇與穩定連接。問「哪個更重要」通常不如問「何時、對哪個迴路、經何機制」。
+
+### 分歧 3：離子通道決定論 vs 網絡動力學
+
+**通道層面的最強論點：** 通道病變可造成癲癇、偏頭痛與運動障礙；藥物阻斷特定通道能改變放電，Hodgkin-Huxley（1952）模型在單細胞層面預測精確。
+**網絡層面的最強論點：** 相同通道改變在不同迴路狀態下後果不同；振盪、興奮抑制平衡與反饋使行為成為湧現性質，單細胞模型無法直接給出認知。
+**裁決：** 兩層都需要，並要用跨層次實驗連接：記錄群體活動、操縱特定細胞類型、同時量度行為。解釋時標明層次，不跨層跳躍。
+
+## 圖解總覽
+
+```mermaid
+flowchart TD
+    A[樹突接收輸入] --> B[胞體整合 EPSP 與 IPSP]
+    B --> C{達到閾值?}
+    C -->|是| D[軸丘產生動作電位]
+    C -->|否| E[電位衰減]
+    D --> F[軸突傳導]
+    F --> G[末梢鈣內流]
+    G --> H[遞質釋放]
+```
+
+```mermaid
+sequenceDiagram
+    participant Pre as 突觸前神經元
+    participant Cleft as 突觸間隙
+    participant Post as 突觸後神經元
+    Pre->>Pre: 動作電位到達末梢
+    Pre->>Cleft: 囊泡融合釋放遞質
+    Cleft->>Post: 結合受體
+    Post->>Post: 產生 EPSP 或 IPSP
+    Cleft->>Pre: 再攝取清除遞質
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> 靜息電位
+    靜息電位 --> 去極化: 刺激達閾值
+    去極化 --> 復極化: 鈉通道失活與鉀外流
+    復極化 --> 超極化: 鉀通道緩慢關閉
+    超極化 --> 靜息電位: 離子泵與漏通道恢復
+    靜息電位 --> [*]
+```
+
+```mermaid
+mindmap
+  root((神經遞質系統))
+    興奮
+      穀氨酸
+    抑制
+      GABA
+      甘氨酸
+    調節
+      多巴胺
+      血清素
+      去甲腎上腺素
+      乙醯膽鹼
+```
+
+```mermaid
+timeline
+    title 神經科學里程碑
+    1904 : Cajal 神經元學說
+    1921 : Loewi 化學傳導
+    1949 : Hebb 學習規則
+    1952 : Hodgkin 與 Huxley 模型
+    1963 : Hubel 與 Wiesel 關鍵期
+    1973 : Bliss 與 Lømo 發現 LTP
+    2000 : Maguire 的士司機研究
+```
+
+```mermaid
+classDiagram
+    class 神經元 {
+        +樹突
+        +胞體
+        +軸突
+        +放電()
+    }
+    class 突觸 {
+        +遞質
+        +受體
+        +傳遞()
+    }
+    class 膠質細胞 {
+        +支持
+        +調節
+    }
+    神經元 --> 突觸 : 經由
+    膠質細胞 --> 神經元 : 支持與調節
+```
+
+## 10 條深度理解問題
+
+1. 動作電位的離子機制是甚麼？全有或全無為何對訊息傳遞重要？
+2. 髓鞘如何提高傳導速度？脫髓鞘疾病的症狀如何由此解釋？
+3. LTP 與 LTD 的分子機制是甚麼？它們與學習的關係證據有多強？
+4. 預設模式網絡在休息時為何活躍？它與自我參照思維有何關係？
+5. 皮層—基底神經節—丘腦迴路如何參與運動與認知選擇？
+6. 自閉症與 ADHD 的神經發育假說各自強調甚麼？證據限制在哪裡？
+7. 血腦屏障的結構是甚麼？它對精神藥物設計有何含義？
+8. 神經炎症與抑鬱的關係證據如何？因果方向如何檢驗？
+9. fMRI、EEG、MEG 的空間與時間分辨率取捨是甚麼？
+10. 研究雙語者大腦機制應選哪種方法？如何設計對照？
+
+## Deep Dive 1：動作電位逐步拆解
+
+靜息時膜內約負七十毫伏，主要因鉀漏通道開放、鈉鉀泵維持梯度。
+刺激使膜去極化至閾值，電壓門控鈉通道大量開啟，鈉內流造成正反饋，電位急升至約正四十毫伏。
+鈉通道隨即失活，鉀通道開啟，鉀外流使電位回落，甚至短暫超極化。
+絕對不應期內再強刺激也不能引發新動作電位，保證訊號單向傳播並限制最高放電率。
+訊息強度不靠動作電位大小，而靠放電頻率與參與的神經元數目編碼。
+
+## Deep Dive 2：興奮與抑制的平衡
+
+穀氨酸是主要興奮性遞質，GABA 是主要抑制性遞質。
+抑制不是簡單的「關閉」：前饋抑制 sharpen 感覺調諧，反饋抑制防止網絡失控，側抑制增強對比。
+興奮抑制失衡被假設參與癲癇、自閉症與精神分裂症，但「失衡」必須具體化：哪種細胞、哪個迴路、哪個發育階段、量度方法是甚麼。
+籠統說腦「太興奮」或「太抑制」幾乎沒有解釋力。
+
+## Deep Dive 3：多巴胺與獎賞預測誤差
+
+Wolfram Schultz 等人（1997）記錄猴中腦多巴胺神經元，發現其放電由獎賞本身轉移到預測獎賞的線索；獎賞不如預期時放電受抑。
+這支持多巴胺編碼獎賞預測誤差，而非單純快感。
+Berridge 與 Robinson（1998）區分「想要」與「喜歡」：多巴胺較接近動機顯著性，享樂反應涉及其他系統。
+成癮、柏金遜症與精神分裂症都牽涉多巴胺，但迴路與方向不同，不能用一句「多巴胺太多或太少」概括。
+
+## Deep Dive 4：海馬與記憶鞏固
+
+Brenda Milner 對病人 H.M. 的研究（Scoville 與 Milner, 1957）顯示，內側顳葉切除後形成新陳述性記憶嚴重受損，但程序學習相對保留。
+海馬被理解為快速綁定情境與事件的索引，睡眠期間的回放被認為支援系統鞏固，逐漸把記憶整合到皮層網絡。
+O'Keefe 與 Dostrovsky（1971）發現位置細胞，顯示海馬同時編碼空間地圖；記憶與導航共用機制並非巧合。
+考試答題要分清：海馬不是「記憶倉庫」，損傷影響的是形成與提取的特定環節。
+
+## Deep Dive 5：神經成像證據的讀法
+
+fMRI 量度血氧水平依賴訊號，是神經活動的間接血管指標，時間滯後數秒。
+EEG 直接量度皮層神經元群體電活動，時間精細但空間定位困難；MEG 量度磁場，定位稍佳但設備昂貴、對深部源不敏感。
+讀一篇成像研究要檢查：任務對照是否乾淨、樣本量與多重比較校正、效應量、是否預註冊、結論有否反向推論。
+Poldrack（2006）警告反向推論的邏輯弱點：某區在許多任務中都活躍時，由其活躍推斷特定心理過程的證據很弱。
+
+## 詳解 / Solutions
+
+### 詳解 1
+機制見 Deep Dive 1。全有或全無保證訊號長距離傳播不衰減、抗噪聲，並使編碼轉向頻率與群體模式。代價是單一神經元資訊率有限，需要大量並行神經元與精確時序補償。
+
+### 詳解 2
+髓鞘絕緣軸突膜，離子交換集中在蘭氏結，動作電位跳躍式傳導，速度可達無髓鞘纖維的數十倍。軸突直徑亦影響速度。多發性硬化症中免疫攻擊中樞髓鞘，傳導變慢、阻滯或串擾，症狀取決於受累迴路，如視力、運動協調與感覺異常。
+
+### 詳解 3
+LTP 典型路徑：穀氨酸激活 AMPA 受體去極化，解除 NMDA 受體鎂阻斷，鈣內流激活 CaMKII 等激酶，促進 AMPA 受體插入突觸後膜，傳遞增強。低頻刺激較易誘發 LTD，涉及磷酸酶與 AMPA 受體內吞。藥理與基因操縱可同時影響 LTP 與某些學習，支持關聯；但實驗室 LTP 不等同自然學習，仍需行為層面驗證。
+
+### 詳解 4
+Raichle 等人（2001）提出 DMN 概念：內側前額葉、後扣帶與角回等在休息與自我參照、心智遊移、回憶與未來想像時較活躍，專注外在任務時通常受抑。休息活躍不代表「無所事事」，而是內在導向加工與監測。DMN 異常與多種疾病相關，但方向與因果因病而異。
+
+### 詳解 5
+皮層投射到紋狀體，經直接與間接路徑調節蒼白球與黑質輸出，解除或加強對丘腦的抑制，丘腦再回投皮層。直接路徑促進選定行動，間接路徑抑制競爭行動。此迴路參與運動啟動、習慣、獎賞學習與認知選擇；多巴胺調節兩條路徑的平衡，柏金遜症與亨廷頓舞蹈症可由此理解。
+
+### 詳解 6
+自閉症假說強調早期腦生長、突觸形成與修剪、興奮抑制與社會迴路發展；ADHD 假說強調前額葉—紋狀體迴路、多巴胺與去甲腎上腺素調節、延遲成熟。兩者都是高度異質、多基因與環境交互的狀況，群體平均差異不能用來診斷個人，成像生物標記尚未達到臨床診斷標準。
+
+### 詳解 7
+血腦屏障由腦毛細血管內皮細胞緊密連接、基底膜與星形膠質細胞終足組成，限制大分子與多數親水物質進入，同時有主動運輸系統供應葡萄糖等養分。藥物設計要考慮脂溶性、分子大小、運輸蛋白與外排泵；許多在體外有效的分子因無法入腦而失敗。屏障亦保護腦免受血液波動與毒素影響。
+
+### 詳解 8
+部分抑鬱患者炎症標記升高，細胞因子可影響單胺代謝、穀氨酸與可塑性；干擾素治療可誘發抑鬱症狀，提供因果線索。但炎症亦與肥胖、睡眠、壓力與身體疾病共變，方向未明。檢驗因果需要縱貫設計、隨機抗炎介入試驗與分層分析，找出哪個亞群真正受惠。
+
+### 詳解 9
+fMRI 空間分辨率約毫米級，時間分辨率受血流動力學限制約秒級；EEG 時間毫秒級，空間定位差；MEG 時間毫秒級，空間定位中等，對切向源較敏感。選擇取決於問題：問「在哪裡」偏向 fMRI，問「何時、次序如何」偏向 EEG 或 MEG，問因果則考慮 TMS 或損傷證據。
+
+### 詳解 10
+若問題是雙語切換的時序與控制，EEG 的事件相關電位適合量度切換成本的時間進程；若問題是語言控制網絡定位，fMRI 較佳；理想設計結合兩者。對照要匹配詞彙頻率、熟練度、切換方向與任務難度，並記錄語言經驗問卷。結論應限於所研究的雙語類型，不可泛化所有雙語者。
+
+## 補充筆記：主要腦區速查
+
+- **額葉：** 運動皮層、布洛卡區、前額葉執行與計劃。
+- **頂葉：** 體感、空間注意、數量與身體圖式。
+- **顳葉：** 聽覺、語言理解、海馬與記憶、物體辨認。
+- **枕葉：** 初級與高級視覺加工。
+- **島葉：** 內感受、味覺、顯著性與身體狀態覺察。
+- **扣帶皮層：** 衝突監測、疼痛情感、動機。
+- **杏仁核：** 顯著性、威脅與獎賞學習、情緒記憶調節。
+- **海馬：** 情景記憶綁定、空間地圖、鞏固。
+- **基底神經節：** 行動選擇、習慣、獎賞學習。
+- **丘腦：** 感覺中繼、睡眠覺醒調節、皮層迴路門控。
+- **下丘腦：** 體溫、飢餓、渴、內分泌與自主調節。
+- **小腦：** 運動協調、時序、預測與某些認知功能。
+- **腦幹：** 覺醒、呼吸、心血管與顱神經功能。
+
+## 補充筆記：學習方法
+
+- 每學一個腦區，同時寫下輸入、輸出與損傷後果。
+- 每學一種遞質，同時寫下合成、受體、清除與藥物例子。
+- 每讀一項成像發現，檢查對照條件與反向推論。
+- 用時間線複習學者與證據，避免只記結論。
+- 把方程式與圖像一起記：電位曲線對應離子通透性變化。
+- 練習跨層次解釋：分子改變如何經迴路到達行為。
+- 對「中心」「失衡」「活化」等詞保持警覺，要求具體化。
+
+## 補充筆記：主要神經遞質速查
+
+| 遞質 | 主要來源 | 主要功能 | 相關藥物或疾病線索 |
+|---|---|---|---|
+| 穀氨酸 | 全腦興奮性神經元 | 學習、可塑性、興奮傳遞 | NMDA 受體與記憶、興奮毒性 |
+| GABA | 抑制性中間神經元 | 抑制、調諧、睡眠 | 苯二氮平類增強 GABA 作用 |
+| 多巴胺 | 黑質、腹側被蓋區 | 運動、獎賞學習、動機 | 柏金遜症、成癮、精神分裂症 |
+| 血清素 | 中縫核 | 情緒、睡眠、食慾、衝動 | 再攝取抑制劑的靶點 |
+| 去甲腎上腺素 | 藍斑核 | 覺醒、注意、壓力反應 | 注意與情緒藥物靶點 |
+| 乙醯膽鹼 | 基底前腦、腦幹 | 注意、記憶、肌肉收縮 | 阿茲海默症膽鹼假說 |
+| 組胺 | 下丘腦結節乳頭核 | 覺醒 | 抗組織胺引起嗜睡 |
+| 內源性鴉片肽 | 多個迴路 | 止痛、獎賞、依附 | 鴉片類藥物作用系統 |
+
+讀表時注意三點：
+- 同一遞質在不同迴路功能不同。
+- 受體亞型決定效應方向與時間尺度。
+- 「某遞質太少導致某病」多數是過度簡化。
+
+## 補充筆記：研究方法與證據強度
+
+| 方法 | 能回答 | 不能直接回答 |
+|---|---|---|
+| 單細胞記錄 | 神經元何時放電、調諧甚麼 | 人類主觀經驗 |
+| 損傷研究 | 某結構是否必要 | 正常運作的充分機制 |
+| TMS | 暫時干擾某區的因果效應 | 深部結構與長期效應 |
+| fMRI | 任務相關腦區與網絡 | 神經放電的精確時序 |
+| EEG | 認知過程的時間進程 | 精確空間來源 |
+| 藥理操縱 | 受體系統的因果參與 | 單一腦區定位 |
+| 基因研究 | 風險與機制線索 | 個人命運預測 |
+| 動物模型 | 迴路機制的精細操縱 | 人類文化與語言現象 |
+
+證據強度來自匯聚：
+- 相關證據提出候選迴路。
+- 操縱證據檢驗因果。
+- 行為證據確認心理意義。
+- 跨物種證據要檢查同源性與差異。
+
+## 常見誤解澄清
+
+- **誤解：** 人只用百分之十的大腦。
+  **澄清：** 成像與損傷證據顯示絕大部分腦區都有功能，休息時亦活躍。
+- **誤解：** 左腦理性、右腦感性。
+  **澄清：** 兩半球有偏側化，但多數功能需雙側協作。
+- **誤解：** 某腦區活躍證明某心理過程發生。
+  **澄清：** 這是反向推論，需要行為與對照證據。
+- **誤解：** 化學失衡解釋所有精神疾病。
+  **澄清：** 遞質參與其中，但迴路、發育與環境同樣重要。
+- **誤解：** 成人腦不能改變。
+  **澄清：** 成人可塑性存在，只是範圍與速度受限。
+- **誤解：** fMRI 直接拍攝思想。
+  **澄清：** 它量度血氧相關訊號，解碼是統計推論。
+
+## 考試答題框架
+
+遇到「解釋某現象的神經基礎」時，按四步作答：
+1. 界定心理現象與行為量度。
+2. 提出迴路假設：節點、連接、遞質。
+3. 列證據：相關、損傷、操縱各一例。
+4. 寫限制：樣本、反向推論、因果方向、泛化範圍。
+
+遇到「比較兩種方法」時，按五個維度作答：
+- 量度的是甚麼訊號。
+- 空間分辨率。
+- 時間分辨率。
+- 因果推論能力。
+- 成本、安全與適用人群。
 
 
+## 一頁總結 / One-Page Summary
 
-## 中文總結 (Bilingual Summary)
+- Cajal（1904）神經元學說：離散細胞經突觸溝通。
+- Hodgkin 與 Huxley（1952）：動作電位是鈉鉀通透性的動力學。
+- Loewi（1921）化學傳導；藥物多作用於突觸靶點。
+- Brodmann（1909）分區是地圖，Mesulam（1998）網絡是功能單位。
+- Hebb（1949）與 LTP：一起放電的連接會加強。
+- Hubel 與 Wiesel（1963）關鍵期：經驗時序決定迴路命運。
+- 髓鞘加速傳導；脫髓鞘使訊號變慢或阻滯。
+- DMN 在休息與自我參照時活躍，不是「關機」狀態。
+- 成像方法各有取捨；反向推論需要謹慎。
+- 跨層次推理是本課核心能力：分子、迴路、行為要互相印證。
 
-呢個 course 涵蓋咗以下核心概念：
+## 延伸閱讀 / Further Reading
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+- Bliss, T. V. P., & Lømo, T. (1973). Long-lasting potentiation of synaptic transmission. *Journal of Physiology, 232*, 331–356.
+- Berridge, K. C., & Robinson, T. E. (1998). What is the role of dopamine in reward? *Brain Research Reviews, 28*, 309–369.
+- Brodmann, K. (1909). *Vergleichende Lokalisationslehre der Grosshirnrinde*. Barth.
+- Hebb, D. O. (1949). *The Organization of Behavior*. Wiley.
+- Hodgkin, A. L., & Huxley, A. F. (1952). A quantitative description of membrane current. *Journal of Physiology, 117*, 500–544.
+- Hubel, D. H., & Wiesel, T. N. (1963). Receptive fields of cells in striate cortex. *Journal of Neurophysiology, 26*, 978–993.
+- Kuhl, P. K. (2010). Brain mechanisms in early language acquisition. *Neuron, 67*, 713–727.
+- Loewi, O. (1921). Über humorale Übertragbarkeit der Herznervenwirkung. *Pflügers Archiv, 189*, 239–242.
+- Maguire, E. A., et al. (2000). Navigation-related structural change in the hippocampi of taxi drivers. *PNAS, 97*, 4398–4403.
+- Marr, D. (1982). *Vision*. Freeman.
+- Mesulam, M.-M. (1998). From sensation to cognition. *Brain, 121*, 1013–1052.
+- Poldrack, R. A. (2006). Can cognitive processes be inferred from neuroimaging data? *Trends in Cognitive Sciences, 10*, 59–63.
+- Raichle, M. E., et al. (2001). A default mode of brain function. *PNAS, 98*, 676–682.
+- Ramón y Cajal, S. (1904). *Textura del sistema nervioso del hombre y de los vertebrados*. Moya.
+- Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. *Science, 275*, 1593–1599.
+- Scoville, W. B., & Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. *Journal of Neurology, Neurosurgery & Psychiatry, 20*, 11–21.

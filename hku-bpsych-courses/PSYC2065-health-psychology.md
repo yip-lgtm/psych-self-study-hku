@@ -1,277 +1,449 @@
-# PSYC2065 — Health Psychology
+# PSYC2065 — Health Psychology 健康心理學
 
-/** HKU | BPsych | 6 credits | Applied Stream */
-**自學路徑**: BSc → MPhil → Health Psychology Practice / Public Health
+HKU BPsych 6 credits，應用範疇。健康心理學研究心理與社會因素如何影響
+健康、疾病、就醫與康復：人為何吸煙或運動、為何延遲求醫、壓力如何
+進入身體、慢性病患者如何重建生活、醫患溝通如何影響依從。
+它與行為醫學、公共衛生相鄰，但核心貢獻是可檢驗的行為與認知模型，
+以及以這些模型為基礎的干預設計。
 
----
+本教材保留原有事實骨幹：Engel（1977）的生物心理社會模型、
+Rosenstock（1966）的健康信念模型、Fishbein 與 Ajzen（1975）及
+Ajzen（1991）的計劃行為理論、Kiecolt-Glaser 與 Glaser（1986）開創的
+心理神經免疫學、Taylor（1983）的認知適應理論。原稿無關的物理公式
+已移除，改以本學科的量化關係取代。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+學習目標：能用主要模型解釋一項健康行為、指出模型的證據強度與盲點、
+說明壓力影響免疫的路徑、並為本地社群設計可評估的健康促進項目。
 
-### 1. 生物心理社會模型 — 健康與疾病的多因素視角
-**專家如何思考**: 健康和疾病不能用純生物學或純社會學來解釋——它們是生物、心理和社會因素動態交互的產物。這個整合模型是現代健康心理學的哲學基礎。
-**典型學者**: Engel (1977) — 生物心理社會模型；Antonovsky (1979) — 健康源模型；Sarafino (1994)
-**驗效案例**: Chida & Steptoe (2009) 元分析（N=148研究）：心理因素（如敵意、抑郁）與心血管事件風險的相關 HR=1.29（心理因素增加 29% 的心血管事件風險）——這個發現只能用生物心理社會模型整合解釋
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 健康信念模型 — 預防行為的心理動機
-**專家如何思考**: 人們什麼時候會採納預防健康行為？這個問題的答案是由「感知到的易感性」、「感知到的嚴重性」、「感知到的益處」、「感知到的障礙」和「行動提示」共同決定的。
-**典型學者**: Rosenstock (1966) — 健康信念模型；Becker (1974) — 健康信念模型的發展
-**驗效案例**: Jones et al. (2015) 元分析：健康信念模型解釋了健康行為意圖約 15-25% 的變異；「感知到的行動障礙」是最強的預測變量——當人們認為行動的代價高於收益時，即使知道風險也不會行動
-
-### 3. 計劃行為理論 — 意圖到行動的橋樑
-**專家如何思考**: 態度（attitude）、主觀規範（subjective norm）和感知行為控制（perceived behavioral control）共同決定行為意圖，進而預測實際行為。這個模型從 TRA 到 TPB 的演進，增加了「感知到的控制」維度。
-**典型學者**: Fishbein & Ajzen (1975) — 計劃行為理論（TPB）；Ajzen (1991) — TPB 的完整表述
-**驗效案例**: McEachan et al. (2011) 元分析（N=237研究）：TPB 解釋了健康行為意圖約 27% 的變異，行為本身約 15%；感知行為控制是行為的最強預測變量之一
-
-### 4. 心理神經免疫學 — 壓力與免疫系統的對話
-**專家如何思考**: 心理壓力通過 HPA 軸和交感神經系統影響免疫功能——這個發現將心理學和免疫學聯繫起來。慢性壓力抑制免疫功能，而急性可控制壓力可能暫時激活它。
-**典型學者**: Kiecolt-Glaser & Glaser (1986) — 心理神經免疫學；Segerstrom & Miller (2004) — 壓力與免疫的元分析
-**驗效案例**: Kiecolt-Glaser et al. (1984)：長期照顧阿茲海默症家屬（慢性壓力）的人，與年齡匹配的非照顧者相比，巨噬細胞活性、NK 細胞毒性和其他免疫指標顯著降低；這個群體的流感疫苗效果也更差
-
-### 5. 調整與適應 — 慢性病的心理社會維度
-**專家如何思考**: 慢性病的心理社會調整不僅取決於疾病本身的嚴重性，還取決於個人資源（如應對風格、社會支持）和環境因素（如醫療可及性、經濟壓力）。
-**典型學者**: Moos & Holahan (2003) — 應對模型；Taylor (1983) — 疾病調整的認知適應理論
-**驗效案例**: Taylor 的認知適應理論：疾病調整最好的患者往往經歷了三個過程：（1）尋找意義（sense-making）；（2）恢復主控感（mastery）；（3）重建積極自我形象（self-enhancement）——這個模式在多種慢性病（癌症、心臟病、糖尿病）中得到複製
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-
-### 分歧 1: 疾病信念 vs 生物指標 — 什麼決定就醫行為？
-- **A 方 (Health Belief Model)**: 感知到的疾病易感性和嚴重性決定就醫意圖；健康信念是健康行為的主要決定因素
-- **B 方 (Behavioral Medicine)**: 生物指標（如實際的健康狀況）和就醫經驗往往是就醫行為更好的預測指標
-
-### 分歧 2: 心理干預能否改善生理健康結果？
-- **A 方**: 心理干預（如認知行為療法、正念減壓）可以改善生理健康指標（免疫功能、血壓、疼痛感知）；Stanton et al. (2014) 的元分析支持心理社會干預對癌症存活率有正面影響
-- **B 方**: 大多數研究的生理效果量很小；對死亡率影響的證據仍然不足；心理干預可能更多改善生活質量而非生理指標
-
-### 分歧 3: 依從性的本質 — 自願服從 vs 環境約束
-- **A 方**: 依從性是患者主動選擇的結果；強調患者自主性和知情同意
-- **B 方**: 依從性在現實中更多是環境約束的結果；系統因素（藥物可及性、醫患溝通）往往比心理因素更重要
-
----
-
-## 問題 3：10 個深度問題
-1. 什麼是「安慰劑效應」的神經基礎？為什麼「期望」能影響大腦中的內啡肽系統和生理指標？
-2. 什麼是「疾病調整的階段模型」（如 Kübler-Ross 的悲傷階段）？這個模型在應用於慢性病時有哪些局限性？
-3. 什麼是「心身問題」（psychosomatic）？為什麼現代健康心理學拒絕這個標籤，但又保留了其核心洞察？
-4. 什麼是「疼痛感知」的生物心理社會模型？為什麼慢性疼痛的心理干預（認知行為療法）可以減少實際的疼痛感知？
-5. 什麼是「疫苗猶豫」（vaccine hesitancy）的心理基礎？如何用健康信念模型和 TPB 來解釋和干預疫苗猶豫？
-6. 什麼是「創傷後成長」（post-traumatic growth）？它與創傷後應激障礙（ PTSD）有何區別和聯繫？
-7. 什麼是「安慰劑」vs 「反安慰劑」效應？為什麼消極期望可能會實際上使疾病惡化？
-8. 什麼是「電子健康」（eHealth）和「移動健康」（mHealth）干預？它們的優勢和局限性是什麼？
-9. 什麼是「生物反饋」（biofeedback）和「正念減壓」（MBSR）？兩者的神經機制有什麼不同？
-10. 如果你要設計一個基於社區的健康促進項目，針對香港中年男性的心血管健康，你會如何整合健康心理學原理？
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 生物心理社會模型
-```mermaid
-flowchart TD
-    A["Biopsychosocial Model<br/>生物心理社會模型"]
-    A --> B["Biological 生物因素"]
-    A --> C["Psychological 心理因素"]
-    A --> D["Social 社會因素"]
-    B --> B1["Genetics 基因"]
-    B1 --> B2["Neurobiology 神經生物"]
-    B2 --> B3["Immune system 免疫系統"]
-    C --> C1["Cognition 認知"]
-    C1 --> C2["Emotion 情緒"]
-    C2 --> C3["Behavior 行為"]
-    D --> D1["Social support 社會支持"]
-    D1 --> D2["SES 社會經濟地位"]
-    D2 --> D3["Culture 文化"]
-    B --> E[Interaction<br/>交互作用]
-    C --> E
-    D --> E
-    style A fill:#fff9c4
-    style E fill:#c8e6c9
-```
-
-## 📊 Diagram 2: 健康信念模型
-```mermaid
-flowchart TD
-    A["Health Belief Model<br/>健康信念模型"]
-    A --> B["Perceived Susceptibility<br/>感知易感性"]
-    A --> C["Perceived Severity<br/>感知嚴重性"]
-    A --> D["Perceived Benefits<br/>感知益處"]
-    A --> E["Perceived Barriers<br/>感知障礙"]
-    B --> F["Likelihood of Action<br/>行動可能性"]
-    C --> F
-    D --> F
-    E --> F
-    F --> G{"Action taken?<br/>是否行動?"}
-    G -->|"Yes"| H["Health Behavior<br/>健康行為"]
-    G -->|"No"| I["Cues to Action<br/>行動提示"]
-    style F fill:#fff9c4
-```
-
-## 📊 Diagram 3: 心理神經免疫學
-```mermaid
-flowchart LR
-    A["Psychoneuroimmunology<br/>心理神經免疫學"]
-    A --> B["Psychological Stress<br/>心理壓力"]
-    B --> C["HPA Axis<br/>下丘腦-垂體-腎上腺軸"]
-    B --> D["SNS Activation<br/>交感神經系統激活"]
-    C --> E["Cortisol Release<br/>皮質醇釋放"]
-    D --> F["Catecholamines<br兒茶酚胺"]
-    E --> G["Immune Suppression<br/>免疫抑制"]
-    F --> G
-    G --> G1["↓ NK cells"]
-    G1 --> G2["↓ Cytokines"]
-    style A fill:#fff9c4
-    style G fill:#ffcdd2
-```
-
-## 📊 Diagram 4: 計劃行為理論
-```mermaid
-flowchart LR
-    A["Theory of Planned Behavior<br/>計劃行為理論"]
-    A --> B["Attitude toward behavior<br/>行為態度"]
-    A --> C["Subjective norm<br/>主觀規範"]
-    A --> D["Perceived behavioral control<br/>感知行為控制"]
-    B --> E["Behavioral intention<br/>行為意圖"]
-    C --> E
-    D --> E
-    E --> F["Behavior<br/>行為"]
-    style E fill:#fff9c4
-```
-
-## 📊 Diagram 5: 慢性病調整模型
-```mermaid
-flowchart TD
-    A["Chronic Illness Adjustment<br/>慢性病調整"]
-    A --> B["Sense-Making<br/>尋找意義"]
-    A --> C["Mastery<br/>重建主控感"]
-    A --> D["Self-Enhancement<br/>重建積極自我"]
-    B --> B1["Why me?<br/>為什麼是我？"]
-    B1 --> B2["Finding meaning in illness<br/>在疾病中尋找意義"]
-    C --> C1["Coping strategies<br/>應對策略"]
-    C1 --> C2["Control restoration<br/>控制感恢復"]
-    D --> D1["Positive reevaluation<br/>積極重新評估"]
-    D1 --> D2["Post-traumatic growth<br/>創傷後成長"]
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
----
-
-## 總結
-1. **生物心理社會模型是健康心理學的哲學基礎**: 沒有單一因素能完整解釋健康和疾病
-2. **健康信念和計劃行為是健康干預的理論框架**: 理解這些模型才能設計有效的健康促進項目
-3. **心理神經免疫學連接了心理和生理**: 壓力是健康和疾病之間的關鍵橋樑
-4. **調整是動態過程**: 慢性病調整不是一次性事件，而是持續的適應過程
-5. **電子健康正在改變健康干預的方式**: 移動健康工具提供了前所未有的規模化和個人化可能
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 中文 | English | 定義要點 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 生物心理社會模型 | Biopsychosocial model | 健康是生物、心理、社會因素交互產物 |
+| 健康信念模型 | Health Belief Model | 易感性、嚴重性、益處、障礙決定行動 |
+| 計劃行為理論 | Theory of Planned Behavior | 態度、主觀規範、感知控制形成意圖 |
+| 感知行為控制 | Perceived behavioral control | 自覺執行行為的難易與資源 |
+| 自我效能 | Self-efficacy | 相信自己能完成特定行為 |
+| 心理神經免疫學 | Psychoneuroimmunology | 心理、神經、內分泌與免疫的交互 |
+| 下丘腦—垂體—腎上腺軸 | HPA axis | 壓力下釋放皮質醇的主要路徑 |
+| 依從性 | Adherence | 行為與醫囑一致的程度 |
+| 安慰劑效應 | Placebo effect | 期望與情境引發的症狀改善 |
+| 反安慰劑效應 | Nocebo effect | 消極期望引發的症狀惡化 |
+| 認知適應 | Cognitive adaptation | 尋找意義、重建主控、重建自我 |
+| 創傷後成長 | Post-traumatic growth | 逆境後在價值與關係上的正向改變 |
+| 疫苗猶豫 | Vaccine hesitancy | 延遲或拒絕接種的複雜態度光譜 |
+| 移動健康 | mHealth | 以手機與穿戴裝置支持健康行為 |
+| 生物反饋 | Biofeedback | 即時呈現生理訊號以學習調節 |
+| 正念減壓 | Mindfulness-based stress reduction | 以正念練習調節壓力反應的課程 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 核心心智模型 1：生物心理社會模型
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+Engel（1977）在《Science》批評純生物醫學模型：同一病原在不同人
+身上結果迥異，疾病的體驗、求醫時機與康復都受信念、情緒、家庭與
+社會經濟地位塑造。他提出生物、心理、社會三層次交互的框架。
+Antonovsky（1979）的健康源（salutogenesis）補充另一問法：
+不只問人為何生病，也問人如何在壓力下保持健康，其核心是
+一致感（sense of coherence）：世界可理解、可管理、有意義。
 
+證據方面，Chida 與 Steptoe（2009）整合心理因素與心血管事件的
+研究，報告敵意、抑鬱等心理困擾與事件風險上升有關，風險比約
+1.29。這類數字須謹慎詮釋：
 
+$$HR = \frac{h_1(t)}{h_0(t)} \approx 1.29$$
 
-## 中文總結 (Bilingual Summary)
+風險比 1.29 指任一時刻事件瞬時風險高約三成，不等於絕對風險
+增加 29 個百分點。混淆（如吸煙、貧困同時影響情緒與心血管）
+與反向因果（疾病引發抑鬱）是此領域的長期挑戰。
 
-呢個 course 涵蓋咗以下核心概念：
+模型的弱點是過於包羅：甚麼都相關等於甚麼都沒預測。成熟用法是
+把它當地圖而非理論，在具體問題上指定機制、方向與時間尺度，
+例如抑鬱經依從性下降與炎症上升兩條路徑影響心臟病預後。
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+```mermaid
+flowchart TD
+    A["健康與疾病"] --> B["生物因素"]
+    A --> C["心理因素"]
+    A --> D["社會因素"]
+    B --> E["基因與免疫"]
+    C --> F["認知情緒行為"]
+    D --> G["支持與社會經濟地位"]
+    E --> H["交互作用"]
+    F --> H
+    G --> H
+    H --> A
+```
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+## 核心心智模型 2：健康信念模型
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+Rosenstock（1966）與 Becker（1974）為解釋預防行為而提出：
+人評估自己多易感、疾病多嚴重、行動有何益處、有何障礙，
+加上行動提示（症狀、提醒、媒體），決定是否行動。
+後來加入自我效能，承認「知道應該做」與「相信做得到」不同。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+Jones 等人（2015）的元分析顯示模型解釋意圖變異約一至兩成半，
+感知障礙通常是最強預測因子。直覺含義重要：降低障礙（方便、
+便宜、少痛、少尷尬）往往比恐嚇風險更有效。恐懼訴求若無
+可行行動配搭，會引發否認與迴避。
 
-### Career Pathways
+模型盲點：它假設理性計算，忽略習慣、情緒、身份與環境預設。
+人吸煙不是因為算錯易感性，而是尼古丁依賴、社交場合與壓力
+調節共同作用。模型適合篩檢、接種等一次性預防決策，
+對成癮與日常習慣解釋力有限。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+可把行動傾向寫成加權和，提醒干預須同時處理多項：
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+$$P(action) = f(Susceptibility + Severity + Benefits - Barriers + Cues + SelfEfficacy)$$
 
+```mermaid
+mindmap
+  root((健康信念模型))
+    威脅評估
+      感知易感性
+      感知嚴重性
+    行動評估
+      感知益處
+      感知障礙
+    觸發與能力
+      行動提示
+      自我效能
+```
 
+## 核心心智模型 3：計劃行為理論與意圖—行為鴻溝
 
-## Extended Notes (袁騰飛式)
+Fishbein 與 Ajzen（1975）的理性行動理論認為態度與主觀規範
+形成意圖；Ajzen（1991）加入感知行為控制，成為計劃行為理論
+（TPB），處理非完全自願的行為。McEachan 等人（2011）整合
+237 項研究：TPB 解釋意圖變異約 27%，行為約 15%，感知控制
+是行為的重要預測因子。
 
-### Historical Context
+意圖只解釋部分行為，留下著名的意圖—行為鴻溝：人真心打算
+運動，卻被天氣、工作與遺忘擊敗。Gollwitzer（1999）的
+執行意圖（implementation intentions）以「若—則」計劃
+（若下班到家，則先換運動服出門）把決策預先綁定情境線索，
+元分析顯示中度效應。習慣理論再補一刀：重複在穩定情境的
+行為逐漸自動化，意圖的重要性下降，環境設計的重要性上升。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+Bandura（1977）的自我效能貫穿各模型：成功經驗、替代經驗、
+言語說服與生理狀態解讀四個來源中，親身成功最有力，
+故干預應設計小步成功而非只講道理。
 
-### Modern Applications
+$$Intention = w_1 Attitude + w_2 Norm + w_3 PBC$$
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+$$Behaviour = v_1 Intention + v_2 PBC + v_3 Habit + \varepsilon$$
 
-### Experimental Methods
+```mermaid
+sequenceDiagram
+    participant P as 個人
+    participant E as 環境
+    P->>P: 態度規範與感知控制形成意圖
+    P->>E: 設定若則執行計劃
+    E-->>P: 情境線索觸發
+    P->>P: 執行行為並獲得回饋
+    P-->>P: 自我效能更新
+```
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+## 核心心智模型 4：心理神經免疫學——壓力如何進入身體
 
-### Computational Tools
+心理神經免疫學研究大腦、內分泌與免疫的雙向對話。壓力激活
+兩條路徑：交感神經系統快速釋放兒茶酚胺；下丘腦—垂體—
+腎上腺軸（HPA 軸）較慢釋放皮質醇。急性壓力可短暫動員免疫
+細胞至皮膚等前線，具適應意義；慢性壓力則使皮質醇節律紊亂、
+免疫細胞對皮質醇敏感度下降，炎症失調與抗病毒防禦減弱並存。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+Kiecolt-Glaser 等人（1984）發現長期照顧阿茲海默症家屬者
+免疫指標較差、流感疫苗反應較弱；傷口癒合研究亦顯示照顧者
+癒合較慢。Segerstrom 與 Miller（2004）整合三百多項研究：
+壓力種類與時長決定效應方向，慢性壓力最一致地抑制多項
+免疫功能。
 
-### Self-Study Path
+臨床含義須克制：免疫指標改變不等於臨床疾病，效應量通常
+小至中度，且受睡眠、運動、酒精等行為中介。壓力管理對
+生活質素的證據強，對延長癌症存活的證據弱，兩者不可混談。
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+```mermaid
+stateDiagram-v2
+    [*] --> 基線
+    基線 --> 急性壓力: 威脅出現
+    急性壓力 --> 基線: 威脅消退與恢復
+    急性壓力 --> 慢性壓力: 威脅持續無控制感
+    慢性壓力 --> 免疫失調: 皮質醇節律紊亂
+    免疫失調 --> 基線: 壓力源移除加睡眠運動
+```
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+## 核心心智模型 5：慢性病調整是動態過程
+
+Taylor（1983）的認知適應理論源於乳癌患者研究：調整較佳者
+經歷尋找意義（為何是我、從中學到甚麼）、重建主控感
+（我能做甚麼影響病程或生活）、重建積極自我（向下比較、
+肯定自身價值）。Moos 與 Holahan（2003）強調調整受疾病
+特性、個人資源與環境資源共同塑造，並隨病程起伏，
+不是一次性階段。
+
+Kübler-Ross（1969）的悲傷五階段（否認、憤怒、討價還價、
+抑鬱、接受）廣為人知，但實證支持薄弱：人並非依序經歷，
+許多人以韌性為主調。把階段當處方會病理化正常反應，
+亦會令醫護誤判。現代觀點是軌跡多樣：韌性、恢復、慢性
+困擾與延遲反應並存，須縱向評估。
+
+社會支持是調整的關鍵資源，但支持的質重於量：不請自來的
+建議、過度保護可侵蝕主控感；感知到的支持可用性，
+往往比實際接受的支持更能預測適應。
+
+```mermaid
+classDiagram
+    class 認知適應 {
+        尋找意義
+        重建主控感
+        重建積極自我
+    }
+    class 資源 {
+        應對風格
+        社會支持
+        醫療可及性
+        經濟資源
+    }
+    class 結果 {
+        生活質素
+        依從性
+        情緒適應
+    }
+    資源 --> 認知適應 : 支持
+    認知適應 --> 結果 : 促進
+```
+
+## 根本分歧 1：信念還是生物指標決定就醫？
+
+甲方最強論點：症狀本身不說話，詮釋才驅動行動。同一胸痛，
+歸因於胃酸者等待，歸因於心臟者召救護車；健康信念模型與
+疾病表徵研究顯示，信念預測求醫延遲、篩檢與依從，
+且信念可被教育改變，是干預槓桿。
+
+乙方最強論點：信念自陳受事後合理化污染，實際就醫更受
+症狀嚴重度、既往經驗、醫療可及性與費用支配；貧困地區
+信念再正確也無醫可就。把行為歸因於信念，有責備受害者之嫌。
+
+裁決：兩層都要。生物與結構因素劃定可行集，信念在可行集內
+決定時機與選擇。干預先移除結構障礙，再處理信念；
+評估時同時測量兩者，避免把系統失敗誤讀為態度問題。
+
+## 根本分歧 2：心理干預能否改善生理結果？
+
+甲方最強論點：認知行為治療改善慢性疼痛功能、正念減壓降低
+壓力與部分炎症標記、心理社會干預改善心臟病患者的生活質素
+與部分臨床指標；安慰劑研究證明期望能經內源性鴉片系統
+改變疼痛生理，心理—生理路徑真實存在。
+
+乙方最強論點：對死亡率等硬終點，效應小且不一致，早期
+癌症存活研究未能穩定複製；發表偏差與多重比較膨脹了
+樂觀結論。宣稱心理干預治癌會誤導患者、延誤治療。
+
+裁決：分終點說話。對症狀、功能、生活質素與依從性，
+證據支持心理干預為標準照護的一部分；對延長存活，
+證據不足，不應承諾。誠實的期望管理本身就是治療倫理。
+
+## 根本分歧 3：依從性是個人選擇還是環境產物？
+
+甲方最強論點：尊重自主是醫學倫理核心，患者有權在知情下
+拒絕；動機式訪談等以自主為本的方法提升依從，證明把人
+當決策者比命令有效。
+
+乙方最強論點：依從率約半數患者未按醫囑，原因多在系統：
+藥費、副作用無人跟進、醫囑複雜、健康素養與語言隔閡、
+覆診時間與工作衝突。標籤「不依從」把系統問題個人化。
+
+裁決：用「依從」而非「服從」一詞，正是承認協商關係。
+實務上先做系統審計（簡化方案、同步取藥、提醒、費用支援），
+再以動機式訪談處理矛盾心態；兩者缺一，效果都打折。
+
+## 深度理解問題
+
+1. 安慰劑效應的神經基礎是甚麼？期望如何影響內啡肽系統？
+2. 階段模型應用於慢性病有何局限？
+3. 現代健康心理學為何拒絕「心身」標籤卻保留其洞察？
+4. 慢性疼痛的生物心理社會模型如何解釋認知行為治療的效用？
+5. 疫苗猶豫的心理基礎是甚麼？如何以模型解釋與干預？
+6. 創傷後成長與創傷後壓力症有何區別與聯繫？
+7. 反安慰劑效應如何使症狀惡化？
+8. 電子健康與移動健康的優勢與局限是甚麼？
+9. 生物反饋與正念減壓的機制有何不同？
+10. 如何為香港中年男性設計心血管健康促進項目？
+
+## Deep Dive 1：安慰劑、期望與條件反射
+
+安慰劑效應不是「想像出來的」：Benedetti 等人的研究顯示，
+期望止痛時大腦釋放內源性鴉片，納洛酮可阻斷部分安慰劑
+止痛；帕金森病安慰劑可引發多巴胺釋放。機制有二：自上而下
+的期望調節，以及條件反射——藥丸的外觀與儀式經重複配對
+後本身成為線索。開放標籤安慰劑（明知是安慰劑仍有效）
+挑戰了「必須欺騙」的假設，指向儀式與身體學習。
+
+研究含義：臨床試驗的安慰劑組改善混合了自然病程、迴歸
+均值與真安慰劑效應，三者須分開。臨床含義：醫患溝通、
+治療儀式與期望設定是療效的一部分，應誠實地善用，
+而非開具無效藥物欺騙患者。
+
+## Deep Dive 2：疼痛的閘門與中樞敏化
+
+Melzack 與 Wall（1965）的閘門控制理論革命性地指出：
+脊髓層面存在調節疼痛訊號的閘門，下行通路受注意力、
+情緒與期望影響，疼痛不是組織損傷的直接讀數。
+慢性疼痛更涉及中樞敏化：神經系統增益調高，輕觸亦痛，
+且疼痛與原損傷脫鈎。
+
+這解釋了認知行為治療為何有效：它不修復組織，而是降低
+災難化思維、恐懼迴避與活動退縮的惡性循環，逐步恢復
+活動與自我效能。目標是功能與生活，而非承諾零疼痛；
+把疼痛強度當唯一終點，反而製造失敗感。
+
+$$Pain = Nociception \times Gain - DescendingInhibition$$
+
+## Deep Dive 3：行為改變技術與環境設計
+
+Michie 等人（2011）的行為改變輪提醒：能力、機會、動機
+三者缺一不可。只提升動機（宣講）而機會不變（無時間、
+無設施、食物環境惡劣），行為不變。有效的項目組合
+自我監測、目標設定、回饋、社會支持與環境重構。
+
+助推（nudge）利用預設值與顯著性，如把健康餐放眼平、
+自動加入退休儲蓄式篩檢預約。倫理界線在透明與可退出：
+助推應幫助人實現自己認可的目標，而非操縱。對成癮行為，
+價格、供應限制等結構政策的效應通常大於教育。
+
+```mermaid
+timeline
+    title 健康心理學里程碑
+    1965 : 閘門控制理論
+    1966 : 健康信念模型
+    1977 : 生物心理社會模型
+    1986 : 心理神經免疫學興起
+    1991 : 計劃行為理論
+```
+
+## Deep Dive 4：疫苗猶豫與信任
+
+疫苗猶豫不是無知：它混合風險知覺（疾病風險對疫苗風險）、
+信任（政府、藥廠、醫護）、身份與價值觀、以及便利性。
+健康信念模型可解釋易感性與障礙，TPB 可解釋規範與控制，
+但信任是兩者之外的關鍵變量。恐懼訴求與強制令在信任低的
+社群可產生反彈。
+
+有效溝通包括：由受信任的本地醫護與社群領袖傳遞、承認
+不確定性、預先反駁常見謠言的接種（prebunking）、降低
+接種摩擦（地點、時間、預約）。把猶豫者標籤為反科學，
+只會鞏固身份對立。
+
+## Deep Dive 5：數碼健康與測量革命
+
+移動健康以提醒、自我監測、即時回饋與個人化訊息，把干預
+送進日常生活；穿戴裝置提供步數、睡眠與心率的連續數據。
+優勢是規模與時機（在行為發生處介入），局限是參與度
+快速衰減、數碼鴻溝、數據私隱，以及「測量即干預」令
+評估複雜。生態瞬時評估在自然情境多次採樣情緒與行為，
+減少回憶偏差，揭示壓力—進食等日內動態。
+
+評估數碼干預須報告留存率而非只報告下載量，並以意向治療
+分析處理流失；否則只剩最有動機者，效應被高估。
+
+```mermaid
+gantt
+    title 社區健康項目時程
+    dateFormat YYYY-MM-DD
+    section 形成研究
+    訪談與基線 :a1, 2026-01-01, 45d
+    section 干預
+    工作坊與跟進 :a2, after a1, 90d
+    section 評估
+    追蹤測量 :a3, after a2, 60d
+```
+
+## 詳解 / Solutions
+
+### 詳解 1
+期望止痛激活前額葉—中腦下行調節通路，釋放內源性鴉片，
+納洛酮阻斷證明其藥理實在性；條件反射使治療情境本身成為
+線索。期望改變的不是報告意願，而是疼痛加工的神經增益，
+故生理指標亦隨之改變。
+
+### 詳解 2
+階段模型缺乏縱向證據支持固定順序，個體軌跡多樣，韌性
+常見；把階段當規範會令未「接受」者自責、令醫護誤判需求。
+慢性病是長期起伏而非單向悲傷，應以動態調整與軌跡觀取代。
+
+### 詳解 3
+「心身」標籤暗示某些病是「想出來的」、與真病對立，
+帶來污名與診斷延誤。保留的洞察是心理因素經神經內分泌
+免疫與行為路徑影響所有疾病的病程與體驗；生物心理社會
+框架把這一點普遍化，而非只貼在少數疾病上。
+
+### 詳解 4
+慢性疼痛由組織訊號、中樞敏化、災難化思維、恐懼迴避與
+活動退縮共同維持。認知行為治療改變思維與迴避、以分級
+活動恢復功能、提升自我效能，降低神經增益與失能，
+即使組織狀態不變，疼痛體驗與生活質素亦改善。
+
+### 詳解 5
+疫苗猶豫源於風險權衡、信任缺口、身份價值與便利障礙。
+健康信念模型指向降低障礙與提升易感性知覺，TPB 指向
+規範與感知控制；干預還須修復信任、由可信使者溝通、
+減少摩擦，並避免標籤化與單向恐嚇。
+
+### 詳解 6
+創傷後壓力症是侵入、迴避、警覺等症狀群；創傷後成長是
+在關係、人生優先次序、個人力量等領域的正向改變報告。
+兩者可並存，成長不取消痛苦，亦非人人經歷；強迫尋找
+成長會造成二次傷害。測量上成長多為回顧自陳，須防
+防衛性樂觀的混淆。
+
+### 詳解 7
+消極期望經焦慮與注意力放大症狀監測，激活膽囊收縮素等
+致痛通路，使副作用與疼痛真實加重；藥物說明書羅列副作用
+本身可提高報告率。溝通上應平衡告知風險與強調多數人
+耐受良好，並提供應對方案。
+
+### 詳解 8
+優勢是規模、個人化、即時回饋與數據連續性；局限是參與
+衰減、數碼鴻溝、私隱與監管、以及缺乏人際支持時行為
+改變難以維持。設計須與線下服務整合，評估須報告留存
+與公平影響。
+
+### 詳解 9
+生物反饋把心率、肌電等訊號即時呈現，讓人學習自主調節
+特定生理參數，機制是操作制約與內感受學習；正念減壓
+訓練以非批判注意力對待經驗，改變與壓力念頭的關係，
+機制是去中心化與反應性降低。前者調節訊號本身，
+後者調節對訊號的關係。
+
+### 詳解 10
+先做形成研究：中年男性求醫延遲、工作時間長、飲食應酬、
+對「健康講座」興趣低。項目以工作場所與社區組織為場地，
+提供方便篩檢（血壓、血脂、血糖）、降低障礙、由同儕
+大使帶領運動與飲食小組、設定具體小目標與執行意圖、
+手機提醒與自我監測、轉介跟進。評估以整群設計比較
+風險因素、行為與參與公平性，並追蹤維持而非只看即時滿意。
+
+## 一頁總結 / One-Page Summary
+
+健康心理學以 Engel（1977）的生物心理社會模型為地圖，
+以 Rosenstock（1966）的健康信念模型與 Ajzen（1991）的
+計劃行為理論解釋預防與就醫行為，兩模型解釋意圖約兩至
+三成，感知障礙與感知控制是關鍵槓桿；意圖—行為鴻溝
+靠執行意圖、習慣與環境設計跨越。壓力經交感與 HPA 軸
+進入免疫系統，Kiecolt-Glaser 與 Glaser（1986）以來的
+心理神經免疫學證明慢性壓力抑制防禦，但臨床效應須克制
+詮釋。慢性病調整如 Taylor（1983）所述是尋找意義、重建
+主控與自我的動態過程，而非固定階段。三個分歧的裁決：
+結構劃定可行集、信念決定集內選擇；心理干預改善症狀與
+功能證據強、延長存活證據弱；依從性先修系統、再談動機。
+貫穿全科的原則是：降低障礙比恐嚇有效，誠實期望比承諾
+治癒更合倫理，評估要看行為與公平而非只看滿意。
+
+## 延伸閱讀 / Further Reading
+
+- Engel, G. L. (1977). The need for a new medical model. Science.
+- Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes.
+- McEachan, R. R. C., et al. (2011). Prospective prediction of health-related behaviours. Health Psychology Review.
+- Segerstrom, S. C., & Miller, G. E. (2004). Psychological stress and the human immune system. Psychological Bulletin.
+- Taylor, S. E. (1983). Adjustment to threatening events. American Psychologist.
+- Bandura, A. (1977). Self-efficacy. Psychological Review.
+- Melzack, R., & Wall, P. D. (1965). Pain mechanisms. Science.
+- Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel. Implementation Science.

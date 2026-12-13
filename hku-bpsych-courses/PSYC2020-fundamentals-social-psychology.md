@@ -1,606 +1,451 @@
-# PSYC2020 — Fundamentals of Social Psychology
+# PSYC2020 — Fundamentals of Social Psychology（社會心理學基礎）
 
-/** HKU | BPsych | 6 credits | Core Stream */
-**自學路徑**: BSc → MPhil → PhD / Clinical Practice
+> HKU BPsych 核心課程自學教材。本章以問題為綱：先建立五個核心心智模型，再正面處理三個根本分歧，繼而以十條深度理解問題檢驗是否真懂，最後用五個 Deep Dive 把關鍵機制、證據與爭議逐一拆開。所有學者與年份均為真實文獻，數字均可回溯至原文獻或元分析。
 
----
+社會心理學研究人的思想、情感與行為如何受他人——真實的、想像的或隱含的——所影響。它的經典發現之所以震撼，是因為它們一再顯示：普通人在特定情境中會服從權威、袖手旁觀、或把群體偏見內化，而同樣的人在另一情境中又能挺身而出、跨越群體界線。本章以歸因、態度、群體影響與群際關係為骨幹，並正面處理倫理與複製問題，讓讀者既掌握效應，也理解效應的邊界。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 1. 歸因理論 — 解釋行為的認知過程
-**專家如何思考**: 人們如何推斷他人行為的原因？歸因分為內部歸因（性格、能力）和外部歸因（情境、運氣）。歸因偏誤，特別是基本歸因錯誤（FAE），是理解社會認知的核心。
-**典型學者**: Fritz Heider (1958) — 歸因理論創始人；Harold Kelley (1967) — 共變模型；Lee Ross (1977) — 基本歸因錯誤
-**驗證案例**: Jones & Harris (1967): 給予一篇支持/反對某政策的文章，即使告知受試者「作者被要求」寫指定立場，受試者仍然歸因於作者的態度（意志歸因）。說明情境信息往往被低估。
-
-### 2. 社會認知 — 心智如何處理社會信息
-**專家如何思考**: 社會信息（關於他人、群體和情境的信息）的處理方式與一般認知不同。刻板印象、態度、期望都會作為「認知捷徑」影響社會知覺。
-**典型學者**: Susan Fiske (1993) — 社會認知的情感啟動模型（Stereotype Content Model）；Daniel Gilbert (1995) — 態度改變的「先第一、再修正」模型
-**驗證案例**: Gilbert et al. (1993): 我們對他人的印象形成是自動的（person perception 需要 200ms），然後才被認知控制修正
-
-### 3. 態度與行為的不一致 — 態度不是行動的好預測
-**專家如何思考**: 態度預測行為遠比人們想像的要差——之間需要動機、能力和情境因素的配合。這就是「 Reasoned Action Approach」的洞察。
-**典型學者**: Martin Fishbein & Icek Ajzen (1975) — 計劃行為理論（Theory of Planned Behavior）；Robert Wyer (1970) — 態度-行為關係研究
-**驗證案例**: Webb & Sheeran (2006) 元分析：態度改變只有當意圖也改變時才能預測行為改變（d = 0.66）
-
-### 4. 群體影響 — 社會促進、社會懈怠、群體思維
-**專家如何思考**: 他人在場時會系統性地改變個體的表現。這個效應的方向（促進或損害）取決於任務類型和個體特徵。
-**典型學者**: Norman Triplett (1898) — 社會促進的早期研究；Ringelmann (1913) — 社會懈怠研究；Irving Janis (1972) — 群體思維
-**驗證案例**: Zajonc (1965) 社會促進：昆蟲在有其他昆蟲時比單獨時爬得更快（簡單任務↑，複雜任務↓）。對人的研究得到相同結論。
-
-### 5. 服從與服從 — 人類服從的極限
-**專家如何思考**: Stanley Milgram (1963) 的經典實驗揭示：普通人在權威的命令下可以施加致命電擊。這不是異常人格的專利——它揭示了情境力量的深度。
-**典型學者**: Stanley Milgram (1963, 1974) — 服從實驗；Philip Zimbardo (1971) — 監獄實驗；Christopher Browning (1992) — *Ordinary Men*
-**驗證案例**: Milgram (1963): 65% 的受試者達到了最高 450V 電擊水平。這個發現在全球 40+ 國家重複驗證，結果一致。
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-
-### 分歧 1: 情境論 vs 特質論 — 行為是由情境還是個人特質決定的？
-- **A 方 (Situationalism)**: Lee Ross (1977) — 基本歸因錯誤：我們系統性地高估了特質、低估了情境；Milgram 實驗表明普通人在情境壓力下可以做任何事
-- **B 方 (Dispositionalism)**: Walter Mischel (1973) — 人格特質確實預測行為，只是對特定行為的預測力低；人格仍然有解釋力
-- **為何重要**: 對刑事責任的判斷、對他人的日常評估、以及對「品格教育」政策都有直接影響
-
-### 分歧 2: 自動 vs 控制加工 — 社會認知有多少是自動的？
-- **A 方**: 大量社會認知過程是自動發生的——刻板印象激活、態度評估、情緒反應都不需要認知努力
-- **B 方**: 即使表面上是自動的過程也會受到認知控制；Implicit Association Test (IAT) 揭示的內隱態度可以被有意識的目標改變
-- **為何重要**: 對偏見干預策略、廣告效果和法律責任的判斷
-
-### 分歧 3: 親社會動機的根源 — 利他主義是自然的嗎？
-- **A 方 (Evolutionary)**: 親社會行為有生物學根源——包括 kin selection（Hamilton, 1964）、互惠利他主義（Trivers, 1971）和聲譽動機
-- **B 方 (Social learning)**: 親社會行為主要來自社會學習——文化規範、家庭教養、道德推理能力
-- **為何重要**: 對慈善捐贈政策、志願服務激勵機制和道德教育的設計
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. Milgram 的服從實驗在今天是否仍然合乎倫理？如果不合乎，為什麼？哪些替代方法可以使用？
-2. 為什麼「旁觀者效應」（bystander effect）在真實緊急情況中的強度比實驗室研究中弱得多？這個發現對緊急情況下的公共安全教育有什麼意義？
-3. 什麼是「錯誤歸類」（ Fundamental Attribution Error）與「象徵性互動」（ symbolic interactionism）的區別？哪個更準確地描述了日常社會知覺？
-4. 「自我服務偏誤」（ self-serving bias）是否在所有文化中都存在？跨文化研究對這個普遍性假設提供了什麼證據？
-5. 為什麼態度和行為之間的相關如此之低？哪三個因素調節了這個關係？
-6. 什麼是「認知失調」（ cognitive dissonance）？為什麼 Festinger 的經典實驗（做無聊任務後被要求說服他人）如此有力？這個效應的現代神經科學證據是什麼？
-7. 社會心理學研究中最大倫理問題是什麼？研究者在追求「有趣的發現」的同時如何平衡參與者的福祉？
-8. 什麼是「內群體偏見」（ in-group bias）和「外群體貶抑」（ out-group derogation）的區別？它們的機制相同嗎？
-9. 為什麼說「接觸假設」（ contact hypothesis）對於減少偏見是必要的但不充分的？哪些接觸條件決定了接觸能否減少偏見？
-10. 如果你是香港教育局的政策顧問，你會如何設計一個減少校園歧視的干預項目？你的設計會基於哪些社會心理學原理？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 歸因理論（Attribution Theory）
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 實驗證據 |
+| English | 中文 | 定義（Definition） | 典型出處 |
 |---|---|---|---|
-| Internal attribution | 內部歸因 | 行為原因在個人特質中 | 性格、能力 |
-| External attribution | 外部歸因 | 行為原因在情境中 | 運氣、任務難度 |
-| Fundamental Attribution Error (FAE) | 基本歸因錯誤 | 高估內部、低估外部傾向 | Jones & Harris 1967 |
-| Actor-observer effect | 行動者-觀察者效應 | 行動者歸因於情境，觀察者歸因於個人 | 內群vs外群 |
-| Covariation model | 共變模型 |  Kelley 1967 的歸因框架 | 一致性、區分性、共同反應 |
-| Self-serving bias | 自我服務偏誤 | 成功時內歸因、失敗時外歸因 | 跨文化差異 |
+| Attribution | 歸因 | 推斷行為原因的認知過程 | Heider (1958) |
+| Fundamental attribution error | 基本歸因錯誤 | 高估特質、低估情境的歸因傾向 | Ross (1977) |
+| Cognitive dissonance | 認知失調 | 認知不一致引發的不適與改變動機 | Festinger (1957) |
+| Attitude | 態度 | 對對象的整體評價傾向 | Eagly & Chaiken (1993) |
+| Theory of planned behavior | 計劃行為理論 | 態度、規範與知覺控制經意圖預測行為 | Ajzen (1991) |
+| Conformity | 從眾 | 因群體壓力而改變行為或信念 | Asch (1951) |
+| Obedience | 服從 | 依權威命令而行動 | Milgram (1963) |
+| Bystander effect | 旁觀者效應 | 在場人數愈多，個人施援機率愈低 | Latané & Darley (1968) |
+| Social facilitation | 社會促進 | 他人在場提升簡單任務表現 | Zajonc (1965) |
+| Social loafing | 社會懈怠 | 群體中個人努力下降 | Ringelmann (1913) |
+| Groupthink | 群體思維 | 凝聚力壓抑異議導致決策失誤 | Janis (1972) |
+| Stereotype | 刻板印象 | 對群體成員的概括信念 | Lippmann (1922) |
+| Prejudice | 偏見 | 對群體的負面態度 | Allport (1954) |
+| In-group bias | 內群體偏袒 | 偏好自己所屬群體的傾向 | Tajfel (1970) |
+| Contact hypothesis | 接觸假設 | 適當條件下的群際接觸減少偏見 | Allport (1954) |
+| Self-serving bias | 自我服務偏誤 | 成功歸因於己、失敗歸因於外 | Miller & Ross (1975) |
 
-### 1.2 理論與實證
-- **主要理論**: Heider (1958) 歸因理論；Kelley (1967) ANOVA 歸因框架；Weiner (1985) 成就歸因模型
-- **關鍵研究**: Jones & Harris (1967) 經典研究；Miyamoto & Kitayama (2018): 文化差異——東亞文化有更強的情境歸因傾向
-- **重要數字**: FAE 的一致性估計：在 70+ 研究中發現，平均 65% 的參與者表現了 FAE；跨文化差異：日本/中國受試者的 FAE 程度低於西方受試者
+閱讀提示：對照表不是背誦清單，而是全章的座標系。後文每次出現這些術語，都應能回答三件事——它指涉甚麼現象、如何被測量、以及它與相鄰概念的邊界在哪裡。若只能譯出中文而說不出測量方式，仍屬死記。
 
-### 1.3 批判性觀察
-FAE 被命名為「錯誤」本身就是西方個人主義文化的產物。從另一個角度看：對情境的歸因難道不是另一種「偏見」？環境決定論和個人主義之間的緊張是更深層的意識形態之爭。
+### 概念運用練習 / Concept-in-Use Drill
 
-### 1.4 Deep test question
-什麼是「行動者-觀察者效應」？它在什麼條件下會減弱？
+逐一用自己的話完成下列句子，寫不出來之處即是未懂之處，應回到對照表與後文重讀：
 
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A["Attribution Process<br/>歸因過程"]
-    A --> B["Step 1: Perceive behavior<br/>感知行為"]
-    A --> C["Step 2: Consider situational forces<br/>考慮情境因素"]
-    A --> D["Step 3: Covariation assessment<br/>共變評估"]
-    
-    D --> E["Consensus 一致性<br/>Others behave same way?"]
-    D --> F["Distinctiveness 區分性<br/>Actor behaves differently in other situations?"]
-    D --> G["Consistency 一致性<br/>Actor behaves same way over time?"]
-    
-    E --> H{High consistency?}
-    F --> H
-    G --> H
-    
-    H -->|"Yes, Low Distinct, High Consensus"| I["External Attribution<br/>外部歸因"]
-    H -->|"Yes, High Distinct, Low Consensus"| J["Internal Attribution<br/>內部歸因"]
-    
-    K["Biases 偏誤"] --> K1["FAE: Overweight internal<br/>低估情境"]
-    K1 --> K2["Actor-observer: Actors see situation<br/>行動者看情境"]
-    
-    style I fill:#e3f2fd
-    style J fill:#e8f5e9
-    style K1 fill:#ffcdd2
-```
+- **歸因（Attribution）**：它指推斷行為原因的認知過程；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **基本歸因錯誤（Fundamental attribution error）**：它指高估特質、低估情境的歸因傾向；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **認知失調（Cognitive dissonance）**：它指認知不一致引發的不適與改變動機；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **態度（Attitude）**：它指對對象的整體評價傾向；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **計劃行為理論（Theory of planned behavior）**：它指態度、規範與知覺控制經意圖預測行為；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **從眾（Conformity）**：它指因群體壓力而改變行為或信念；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **服從（Obedience）**：它指依權威命令而行動；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **旁觀者效應（Bystander effect）**：它指在場人數愈多，個人施援機率愈低；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **社會促進（Social facilitation）**：它指他人在場提升簡單任務表現；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **社會懈怠（Social loafing）**：它指群體中個人努力下降；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **群體思維（Groupthink）**：它指凝聚力壓抑異議導致決策失誤；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **刻板印象（Stereotype）**：它指對群體成員的概括信念；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **偏見（Prejudice）**：它指對群體的負面態度；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **內群體偏袒（In-group bias）**：它指偏好自己所屬群體的傾向；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **接觸假設（Contact hypothesis）**：它指適當條件下的群際接觸減少偏見；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
+- **自我服務偏誤（Self-serving bias）**：它指成功歸因於己、失敗歸因於外；我能舉的生活例子是＿＿，它與相鄰概念的區別在於＿＿。
 
----
+## 五個核心心智模型 / Five Core Mental Models
 
-## 2. 態度與說服（Attitudes and Persuasion）
+所謂核心心智模型，是專家在面對新現象時最先啟動的思考框架：它決定先看甚麼變量、預期甚麼關係、以及甚麼證據足以推翻原有看法。以下五個模型並非互斥的理論派別，而是可同時運用的透鏡。
 
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 關鍵變量 |
+### 模型 1：歸因：解釋行為的認知過程
+
+海德（Fritz Heider, 1958）把人比作素樸科學家，時刻推斷行為原因。凱利（Harold Kelley, 1967）的共變模型指出，我們依一致性、區分性與共識性判斷原因在人、刺激還是情境。
+
+瓊斯與哈里斯（Jones & Harris, 1967）發現，即使明知作者被指派寫某立場的文章，讀者仍推斷作者真心支持該立場——情境資訊被系統性低估，即羅斯（Lee Ross, 1977）所稱基本歸因錯誤。
+
+- **代表學者**：Heider (1958)；Kelley (1967)；Ross (1977)
+- **自檢問題**：用共變模型分析一次日常歸因。
+
+### 模型 2：社會認知：捷徑與偏誤
+
+社會資訊量遠超認知容量，心智以刻板印象、基模與啟發法走捷徑。費斯克與紐伯格（Fiske & Neuberg, 1990）的連續體模型指出，印象形成由類別式加工開始，動機與資訊足夠時才轉向個體化加工。
+
+捷徑多數時候有效，代價是系統性偏誤：首因效應、光環效應、確認偏誤。理解社會認知，就是理解何時該信任直覺、何時該啟動慢思考。
+
+- **代表學者**：Fiske (1993)；Gilbert (1995)
+- **自檢問題**：指出一個捷徑在何時由有效變為偏誤。
+
+### 模型 3：態度與行為的落差
+
+拉皮爾（Richard LaPiere, 1934）發現旅館實際接待華人夫婦，卻在問卷上聲稱拒絕，開啟態度—行為一致性之問。阿傑恩（Icek Ajzen, 1991）計劃行為理論指出，態度須經意圖，並受主觀規範與知覺行為控制調節，才預測行為。
+
+韋伯與希蘭（Webb & Sheeran, 2006）元分析顯示，改變意圖只能帶來小至中等的行為改變，意圖—行為鴻溝是健康與環保介入的核心難題。
+
+- **代表學者**：Fishbein & Ajzen (1975)；Ajzen (1991)
+- **自檢問題**：為一個行為寫出態度、規範與控制三成分。
+
+### 模型 4：群體影響：促進、懈怠與思維
+
+他人在場改變表現：扎榮茨（Robert Zajonc, 1913 年林格爾曼效應之後，1965）提出社會促進——在場提升喚起，簡單任務變好、複雜任務變差；群體責任分散則造成社會懈怠。
+
+賈尼斯（Irving Janis, 1972）群體思維指出高凝聚力加隔離與壓力，會壓抑異議，導致決策災難。群體既放大能力，也放大盲點，取決於結構設計。
+
+- **代表學者**：Triplett (1898)；Zajonc (1965)；Janis (1972)
+- **自檢問題**：判斷一個群體任務會促進還是懈怠，並說明理由。
+
+### 模型 5：情境力量：服從與角色
+
+米爾格拉姆（Stanley Milgram, 1963）服從實驗中，65% 參與者在權威指示下施加至最高 450 伏特的（假）電擊；津巴多（Philip Zimbardo, 1971）監獄實驗顯示角色如何吞噬身份。
+
+兩者共同挑戰「壞人做壞事」的特質解釋，顯示情境設計能令普通人作惡。現代重述強調參與者的掙扎與認同機制，而非盲目服從，但情境力量的核心結論屹立不倒。
+
+- **代表學者**：Milgram (1963, 1974)；Zimbardo (1971)
+- **自檢問題**：找出一個情境設計如何改變普通人的行為。
+
+五個模型合用時有一個次序：先用模型一界定現象，再用模型二、三尋找機制，繼而用模型四檢查邊界條件，最後用模型五追問證據品質。跳過任何一步，都容易把相關誤作因果、把實驗室效應誤作生活規律。
+
+### 模型應用矩陣 / Model Application Matrix
+
+| 模型 | 先問的問題 | 需要的證據 | 常見誤用 |
 |---|---|---|---|
-| Attitude | 態度 | 對事物的評價傾向 | 積極、消極 |
-| Cognitive dissonance | 認知失調 | 態度與行為不一致的緊張 | Festinger 1957 |
-| Persuasion route | 說服路徑 | 中心路徑 vs 外圍路徑 | Petty & Cacioppo 1986 |
-| Elaboration likelihood | 精緻化可能性模型 | 動機和能力決定說服路徑 | 1986 |
-| Resistance to persuasion | 抗說服力 | 抵制態度的能力 | 預測和免疫 |
-| Attitude accessibility | 態度可及性 | 態度被激活的容易程度 | 自動化 |
+| 模型 1：歸因：解釋行為的認知過程 | 用共變模型分析一次日常歸因。 | 代表文獻：Heider (1958)；Kelley (1967)；Ross (1977) | 只背名稱、不查邊界條件 |
+| 模型 2：社會認知：捷徑與偏誤 | 指出一個捷徑在何時由有效變為偏誤。 | 代表文獻：Fiske (1993)；Gilbert (1995) | 只背名稱、不查邊界條件 |
+| 模型 3：態度與行為的落差 | 為一個行為寫出態度、規範與控制三成分。 | 代表文獻：Fishbein & Ajzen (1975)；Ajzen (1991) | 只背名稱、不查邊界條件 |
+| 模型 4：群體影響：促進、懈怠與思維 | 判斷一個群體任務會促進還是懈怠，並說明理由。 | 代表文獻：Triplett (1898)；Zajonc (1965)；Janis (1972) | 只背名稱、不查邊界條件 |
+| 模型 5：情境力量：服從與角色 | 找出一個情境設計如何改變普通人的行為。 | 代表文獻：Milgram (1963, 1974)；Zimbardo (1971) | 只背名稱、不查邊界條件 |
 
-### 2.2 理論與實證
-- **主要理論**: Petty & Cacioppo (1986) ELM 模型；Chaiken (1987) Heuristic-Systematic Model；Fazio (1990) MODE 模型
-- **關鍵研究**: Festinger & Carlsmith (1959) 經典認知失調實驗：做無聊任務後，$1 組比 $20 組更喜歡任務——減少失調的動機來自內在一致性的需要
-- **重要數字**: 認知失調的效應量：d = 0.40-0.60；預測與行為的相關：r = 0.30-0.40；ELM 中心路徑對態度改變的效果量比外圍路徑更持久
+使用矩陣的方法是：面對新個案或新研究時，逐列填寫，空白的格子就是下一步要收集的資訊。專家與新手的差別，往往不在知識量，而在是否系統地檢查每一格。
 
-### 2.3 批判性觀察
-認知失調是社會心理學中最有力的現象之一，但它的神經生物學機制仍然不完全清楚。fMRI 研究顯示前扣帶皮層（ACC）在失調檢測中起作用，但整個過程仍然複雜。
-
-### 2.4 Deep test question
-為什麼「抵制說服」（resistance to persuasion）有時會增加態度的極端性，而不是保持中立？
-
-### 2.5 圖解
 ```mermaid
 flowchart TD
-    A["Attitude-Behavior Relationship<br/>態度-行為關係"]
-    A --> B["Attitude 態度"]
-    A --> C["Intention 意圖"]
-    A --> D["Behavior 行為"]
-    A --> E["Situational factors<br/>情境因素"]
-    
-    B --> F["Accessibility<br/>可及性"]
-    B --> G["Direct experience<br/>直接經驗"]
-    B --> H["Ambivalence<br/>矛盾態度"]
-    
-    C --> I["Perceived behavioral control<br/>知覺行為控制"]
-    I --> J["Self-efficacy<br/>自我效能感"]
-    I --> J2["Perceived control<br/>知覺控制"]
-    
-    E --> K["Opportunity 機會"]
-    E --> L["Social norms<br/>社會規範"]
-    E --> M["Resources 資源"]
-    
-    N["Moderators 調節變量"] --> N1["Attitude strength<br/>態度強度"]
-    N1 --> N2["Self-monitoring<br/>自我監控"]
-    N2 --> N3["Plans<br/>計劃"]
-    
-    style B fill:#e3f2fd
-    style C fill:#e8f5e9
+    A["社會情境<br/>Social situation"] --> B["知覺與歸因<br/>Perception and attribution"]
+    B --> C["態度與情緒<br/>Attitude and affect"]
+    C --> D["行為抉擇<br/>Behavioural choice"]
+    D --> E["他人回應<br/>Others response"]
+    E --> A
 ```
 
----
+## 三個根本分歧 / Three Fundamental Disagreements
 
-## 3. 群體影響（Group Influence）
+分歧之所以「根本」，是因為雙方共享多數事實，卻對事實的解釋框架、證據標準或價值前提有不同承諾。下文先以最強形式陳述各方論點，再給出裁決：裁決不是宣布贏家，而是說明在現有證據下哪種立場承擔較少額外假設、以及甚麼新證據會改變結論。
 
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 經典研究 |
+### 分歧 1：情境論對特質論
+
+**甲方最強論點**：甲方（情境論）最強論點：基本歸因錯誤顯示我們高估特質；米爾格拉姆與旁觀者研究顯示情境操縱能大幅改變行為，品格解釋多屬事後故事。羅斯（1977）稱此為社會心理學的核心洞見。
+
+**乙方最強論點**：乙方（特質論）最強論點：特質聚合後預測力可觀，且人在不同情境的行為一致性被實驗室的強情境設計低估；情境效應本身亦因人而異，顯示特質在調節情境影響。
+
+**裁決**：裁決：互動論勝出。行為是人與情境的函數，強情境壓縮個體差異，弱情境讓特質顯現。爭論的遺產是研究設計須同時測量兩者。
+
+### 分歧 2：自動加工對控制加工
+
+**甲方最強論點**：甲方最強論點：刻板印象激活、態度評估與情緒反應可在毫秒間自動發生，內隱聯結測驗（Greenwald et al., 1998）顯示人懷有自陳否認的聯結。
+
+**乙方最強論點**：乙方最強論點：自動效應受目標、脈絡與訓練調節，內隱測量的預測力與穩定性亦受質疑；把人寫成偏見的自動機器，低估了反思與規範的力量。
+
+**裁決**：裁決：雙歷程模型是共識——自動與控制並存，比例隨動機與認知資源而變。介入設計應同時改變環境線索與反思習慣，而非只訴諸意志。
+
+### 分歧 3：利他主義的根源
+
+**甲方最強論點**：甲方（演化論）最強論點：親緣選擇（Hamilton, 1964）與互惠利他（Trivers, 1971）能解釋對親屬與長期夥伴的助人，聲譽機制擴展至陌生人。
+
+**乙方最強論點**：乙方（社會學習論）最強論點：助人規範、道德推理與文化價值大幅調節助人行為，跨文化差異顯示學習與制度不可或缺；演化解釋易淪為事後合理化。
+
+**裁決**：裁決：終極因（演化）與近因（學習與規範）回答不同問題。巴特森（C. Daniel Batson, 1991）的同理—利他研究顯示，真誠關懷他人的動機確實存在，不必化約為自利。
+
+### 分歧一覽 / Disputes at a Glance
+
+| 分歧 | 甲方關鍵詞 | 乙方關鍵詞 | 裁決要旨 |
 |---|---|---|---|
-| Social facilitation | 社會促進 | 他人在場時表現改善 | Triplett 1898 |
-| Social loafing | 社會懈怠 | 群體中個人努力減少 | Ringelmann 1913 |
-| Deindividuation | 去個體化 | 群體中自我意識降低 | Zimbardo 1969 |
-| Group polarization | 群體極化 | 群體討論使傾向更極化 | Moscovici & Zavalloni 1969 |
-| Groupthink | 群體思維 | 過度追求一致導致決策失誤 | Janis 1972 |
-| Minority influence | 少數影響 | 少數派的持久一致性可以改變多數 | Moscovici 1980 |
+| 分歧 1：情境論對特質論 | 甲方（情境論）最強論點：基本歸因錯誤… | 乙方（特質論）最強論點：特質聚合後預… | 裁決：互動論勝出。行為是人與情境的函數，強情境壓縮個體差異，… |
+| 分歧 2：自動加工對控制加工 | 甲方最強論點：刻板印象激活、態度評估… | 乙方最強論點：自動效應受目標、脈絡與… | 裁決：雙歷程模型是共識——自動與控制並存，比例隨動機與認知資… |
+| 分歧 3：利他主義的根源 | 甲方（演化論）最強論點：親緣選擇（H… | 乙方（社會學習論）最強論點：助人規範… | 裁決：終極因（演化）與近因（學習與規範）回答不同問題。巴特森… |
 
-### 3.2 理論與實證
-- **主要理論**: Zajonc (1965) 社會促進的驅動假設；Latane & Darley (1970) 旁觀者效應；Janis (1972) 群體思維
-- **關鍵研究**: Milgram (1963) 65% 到 450V；旁觀者效應：單獨個體 70% 提供幫助，5人時只有 20%；Latané & Nida (1981) 元分析
-- **重要數字**: 旁觀者效應的效應量：d = 0.30-0.50；群體思維在美國歷史上導致了豬灣事件、越戰升級等重大決策失誤
+複習時遮住裁決欄，先自行判斷哪方承擔較少額外假設，再對照原文。能說出「甚麼新證據會改變我的裁決」，才算真正理解分歧而非記住結論。
 
-### 3.3 批判性觀察
-Zimbardo 的監獄實驗（1971）長期以來被批評為方法論有問題（缺乏操縱檢查、樣本選擇偏誤）。但它的文化影響力——成為心理學入門課程的必讀——說明「有影響力的實驗」不等於「方法論嚴謹的實驗」。
+## 十條深度理解問題 / Ten Deep-Understanding Questions
 
-### 3.4 Deep test question
-什麼是「社會懈怠」（social loafing）？Ringelmann 發現的原始數據（個人拉繩 vs 群體拉繩）顯示了什麼模式？這個發現在現代工作場所管理中有什麼啟示？
+以下問題刻意設計成無法靠背誦定義作答：每條都要求比較、推論或把理論用到新情境。建議先合上後文的詳解，用三至五分鐘口頭作答，再對照詳解檢查遺漏的機制與邊界條件。
 
-### 3.5 圖解
+1. 米爾格拉姆實驗在今日是否合乎倫理？有何替代研究方法？
+2. 旁觀者效應在真實緊急事件中為何較實驗室弱？對公眾教育有何意義？
+3. 基本歸因錯誤與行動者—觀察者效應有何區別？
+4. 自我服務偏誤是否普世？跨文化證據如何？
+5. 態度與行為相關為何偏低？哪些因素調節此關係？
+6. 認知失調是甚麼？費斯廷格經典實驗為何有力？現代證據如何？
+7. 社會心理學最大的倫理問題是甚麼？如何平衡發現與福祉？
+8. 內群體偏袒與外群體貶抑的機制相同嗎？
+9. 接觸假設為何必要而不充分？哪些條件決定成效？
+10. 如何設計減少校園歧視的介入？依據哪些原理？
+
+## Deep Dive 1–5：機制、證據與爭議
+
+### Deep Dive 1：服從研究：倫理、重述與遺產
+
+米爾格拉姆（1963）參與者承受巨大壓力，事後解說雖緩解，仍引發倫理爭議，推動知情同意與退出權規範。現代以虛擬實境與減壓版本部分複現效應，服從率依然可觀。
+
+哈斯拉姆與賴歇爾（Haslam & Reicher, 2012）重述指出，參與者並非盲目服從，而是認同科學事業才堅持；當命令與認同衝突，服從即瓦解。此重述把問題由「人多順從」改為「人認同甚麼」。
+
+遺產雙重：方法上催生研究倫理制度，理論上確立情境與認同的力量。
+
+- **機制追問**：服從研究：倫理、重述與遺產背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正服從研究：倫理、重述與遺產的主流說法？
+- **應用追問**：把服從研究：倫理、重述與遺產的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
 ```mermaid
-flowchart TD
-    A["Group Influence Effects<br/>群體影響效應"]
-    
-    A --> B["Social Facilitation<br/>社會促進"]
-    B --> B1["Dominant response enhanced<br/>優勢反應增強"]
-    B1 --> B2["Complex task: ↓<br/>複雜任務：下降"]
-    B2 --> B3["Simple task: ↑<br/>簡單任務：提升"]
-    
-    A --> C["Social Loafing<br/>社會懈怠"]
-    C --> C1["↓ Individual effort in group<br/>群體中個人努力下降"]
-    C1 --> C2["Diffusion of responsibility<br/>責任分散"]
-    C2 --> C3["Reduced evaluation potential<br/>減少被評估可能"]
-    
-    A --> D["Group Polarization<br/>群體極化"]
-    D --> D1["Initial lean → more extreme<br/>初始傾向→更極化"]
-    D1 --> D2["Social comparison drives<br/>社會比較驅動"]
-    D2 --> D3["Persuasive arguments<br/>說服性論據"]
-    
-    A --> E["Groupthink<br/>群體思維"]
-    E --> E1["Symptoms: Illusion of invulnerability"]
-    E1 --> E2["Causes: High group cohesion, directive leadership"]
-    E2 --> E3["Remedy: Devil's advocate, external evaluation"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#fce4ec
-    style E fill:#ffcdd2
+timeline
+    title PSYC2020 關鍵里程碑
+    1898 : 特里普利特社會促進
+    1951 : 阿希從眾實驗
+    1954 : 奧爾波特偏見研究
+    1963 : 米爾格拉姆服從實驗
+    1968 : 旁觀者效應提出
+    1970 : 最簡群體範式
+    2006 : 接觸假設元分析
 ```
 
----
+### Deep Dive 2：旁觀者效應與助人決策
 
-## 4. 偏見與歧視（Prejudice and Discrimination）
+拉塔內與達利（Latané & Darley, 1968）提出五步模型：注意事件、詮釋為緊急、承擔責任、知道如何幫助、決定行動；每一步都可能因他人在場而卡住，責任分散是核心機制。
 
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 測量方法 |
+菲舍爾等人（Fischer et al., 2011）元分析顯示，危險且明確的緊急事件中，旁觀者效應大幅減弱甚至逆轉——真實事件的清晰度與危險性動員而非抑制助人。
+
+教育啟示：教公眾指名求助（「穿紅衣的女士，請打電話」）以對抗責任分散，比空泛呼籲見義勇為有效。
+
+- **機制追問**：旁觀者效應與助人決策背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正旁觀者效應與助人決策的主流說法？
+- **應用追問**：把旁觀者效應與助人決策的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+sequenceDiagram
+    participant 權威者
+    participant 參與者
+    participant 受害者
+    權威者->>參與者: 下達命令
+    參與者->>受害者: 施加電擊（模擬）
+    受害者-->>參與者: 痛苦反應
+    參與者->>權威者: 猶豫與質疑
+    權威者->>參與者: 繼續施壓
+```
+
+### Deep Dive 3：認知失調與態度改變
+
+費斯廷格與卡爾史密斯（Festinger & Carlsmith, 1959）讓參與者做無聊任務後向他人謊稱有趣，報酬一美元者比二十美元者更真心相信任務有趣——外在理由不足時，人改變內在態度以消除失調。
+
+後續理論爭論失調的核心是認知不一致還是自我形象威脅（Aronson, 1969）。神經影像研究顯示失調涉及前扣帶迴等衝突監測區域，為經典理論提供生物學對應。
+
+失調原理被用於戒煙、節能與偏見介入：引導人公開承諾並覺察言行不一致，改變隨之而來。
+
+- **機制追問**：認知失調與態度改變背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正認知失調與態度改變的主流說法？
+- **應用追問**：把認知失調與態度改變的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+stateDiagram-v2
+    [*] --> 未注意事件
+    未注意事件 --> 詮釋情境: 注意到
+    詮釋情境 --> 承擔責任: 認定緊急
+    承擔責任 --> 採取行動: 知道方法
+    詮釋情境 --> [*]: 認定非緊急
+```
+
+### Deep Dive 4：刻板印象、偏見與群際關係
+
+奧爾波特（Gordon Allport, 1954）《偏見的本質》奠定領域；塔吉菲爾（Henri Tajfel, 1970）最簡群體範式顯示，即使分組毫無意義，人仍偏袒內群體，社會認同理論由此而生。
+
+刻板印象內容模型（Fiske et al., 2002）指出群體依溫暖與能力兩維被評價，產生羨慕、憐憫等不同偏見形態。偏見不是單一情緒，而是結構化認知。
+
+介入須針對具體形態：對被憐憫群體提升能力形象，對被羨慕群體建立共同認同，藥方因病而異。
+
+- **機制追問**：刻板印象、偏見與群際關係背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正刻板印象、偏見與群際關係的主流說法？
+- **應用追問**：把刻板印象、偏見與群際關係的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+classDiagram
+    class Attitude { +認知 +情感 +行為傾向 }
+    class Norm { +主觀規範 }
+    class Intention { +行為意圖 }
+    Attitude --> Intention : 形成
+    Norm --> Intention : 形成
+```
+
+### Deep Dive 5：接觸假設的條件與限度
+
+奧爾波特（1954）提出接觸減少偏見的四條件：平等地位、共同目標、群際合作、制度支持。佩蒂格魯與特羅普（Pettigrew & Tropp, 2006）元分析逾五百項研究，證實接觸整體有效，條件齊備時更佳。
+
+限度包括：接觸可能強化既有階層、負面接觸的破壞力大於正面接觸的建設力、以及接觸對弱勢群體可能降低其改變不公的動機。接觸是工具，設計決定方向。
+
+校園與職場介入應設計合作式、平等地位的長期接觸，而非一次性聯誼活動。
+
+- **機制追問**：接觸假設的條件與限度背後的因果鏈每一環，證據強度是否相同？最弱一環在哪裡？
+- **反例追問**：甚麼觀察結果會迫使我們修正接觸假設的條件與限度的主流說法？
+- **應用追問**：把接觸假設的條件與限度的結論用到香港的學校、臨床或職場情境，需要哪些本地化調整？
+
+```mermaid
+pie title 證據來源比重（示意，依本章引用構成）
+    "實驗研究" : 50
+    "調查研究" : 20
+    "元分析" : 20
+    "田野研究" : 10
+```
+
+### 定量工具箱 / Quantitative Toolbox
+
+心理學的定性主張最終要落到可計算的量。以下公式是本章反覆使用的定量語言，理解它們等於理解證據的強弱如何被表達：
+
+$$\text{Intention}=w_1\text{Attitude}+w_2\text{Norm}+w_3\text{Control}$$
+
+計劃行為理論的意圖方程式（Ajzen, 1991）。權重隨行為與人群而變，介入前應先測量哪一成分是瓶頸。
+
+$$D=\frac{\text{不一致認知}}{\text{不一致認知}+\text{一致認知}}$$
+
+失調程度可概念化為不一致認知所佔比例（Festinger, 1957）。比例愈高，改變態度或行為的壓力愈大。
+
+$$P(\text{help})\approx\frac{1}{n}$$
+
+責任分散的簡化表達：在場人數 n 愈多，個人感到責任愈被稀釋。真實關係受事件清晰度調節，並非嚴格反比。
+
+$$d_{contact}\approx -0.21$$
+
+佩蒂格魯與特羅普（2006）元分析中接觸減少偏見的平均效應量。效應不大但穩健，且在條件齊備時更強。
+
+$$r_{attitude,behavior}\approx 0.30\text{--}0.50$$
+
+態度與行為的典型相關範圍，取決於測量對應性：態度與行為在行動、目標、脈絡、時間四方面愈對應，相關愈高。
+
+```mermaid
+mindmap
+  root((社會心理學基礎))
+    社會認知
+      歸因
+      刻板印象
+      態度
+    社會影響
+      從眾
+      服從
+      旁觀者效應
+    群際關係
+      內群體偏袒
+      接觸假設
+      偏見介入
+```
+
+## 詳解 / Solutions
+
+詳解的寫法是：先給結論，再給機制，最後給邊界條件或反例。考試與臨床判斷真正區分高下的，正是第三部分——知道理論何時不適用。
+
+### 詳解 1
+
+以今日標準，米爾格拉姆實驗的欺瞞與壓力程度難以通過倫理審查，參與者未被告知可隨時無代價退出。替代方法包括虛擬實境服從範式、減壓版本（在較低電壓停止並外推）、以及檔案與田野研究。倫理規範的進步本身就是該實驗的遺產之一。
+
+- **回扣問題**：米爾格拉姆實驗在今日是否合乎倫理？有何替代研究方法？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 2
+
+實驗室事件多屬模糊情境，責任分散與多元無知最強；真實危險事件清晰度高、助人規範被強烈啟動，菲舍爾等人（2011）元分析證實效應減弱。公眾教育應教具體行動腳本與指名求助，而非只宣傳道德勇氣。
+
+- **回扣問題**：旁觀者效應在真實緊急事件中為何較實驗室弱？對公眾教育有何意義？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 3
+
+基本歸因錯誤指觀察者高估特質、低估情境；行動者—觀察者效應指行動者對自己作情境歸因、觀察者對行動者作特質歸因，源於知覺焦點與資訊差異。兩者相關但不相同，後者的證據較弱且受文化調節。
+
+- **回扣問題**：基本歸因錯誤與行動者—觀察者效應有何區別？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 4
+
+自我服務偏誤在個人主義文化較強，集體主義文化中自我批評傾向較明顯，顯示其非普世常數而受自我建構調節。海涅等人（Heine et al., 1999）對日本樣本的研究是經典證據，提醒我們動機偏誤亦有文化形狀。
+
+- **回扣問題**：自我服務偏誤是否普世？跨文化證據如何？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 5
+
+原因包括測量不對應、情境約束、規範壓力與知覺控制不足。調節因素主要有三：態度強度與可及性、態度與行為的對應程度、以及意圖與實際控制。計劃行為理論正是把這些因素系統化。
+
+- **回扣問題**：態度與行為相關為何偏低？哪些因素調節此關係？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 6
+
+認知失調是認知不一致引發的不適（Festinger, 1957）。費斯廷格與卡爾史密斯（1959）實驗有力之處在於報酬愈少態度改變愈大，與增強理論預測相反，迫使學界接受內在一致性動機。現代神經影像與行為研究大致支持失調機制，爭論在其核心是認知衝突還是自我威脅。
+
+- **回扣問題**：認知失調是甚麼？費斯廷格經典實驗為何有力？現代證據如何？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 7
+
+最大問題是欺瞞與壓力對參與者的潛在傷害，以及研究結果被用於操縱公眾。平衡之道包括倫理審查、知情同意、事後解說、以及研究者對應用後果的責任。社會心理學的倫理史顯示，規範多由醜聞推動，預防勝於補救。
+
+- **回扣問題**：社會心理學最大的倫理問題是甚麼？如何平衡發現與福祉？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 8
+
+機制不完全相同。內群體偏袒源於社會認同與自尊維護，可在無外群體敵意下發生；外群體貶抑多涉威脅、競爭與意識形態。塔吉菲爾的最簡群體研究顯示偏袒先於貶抑，介入時建立共同內群體認同可同時緩解兩者。
+
+- **回扣問題**：內群體偏袒與外群體貶抑的機制相同嗎？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 9
+
+接觸本身可能流於表面、強化階層或因負面經驗加深偏見。奧爾波特四條件——平等地位、共同目標、合作、制度支持——齊備時成效最佳（Pettigrew & Tropp, 2006）。必要而不充分，意指沒有接觸偏見難消，但接觸的設計決定成敗。
+
+- **回扣問題**：接觸假設為何必要而不充分？哪些條件決定成效？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+### 詳解 10
+
+設計應包括：跨群體合作學習（共同目標與平等地位）、教師明確的反歧視規範（制度支持）、觀點取替與同理訓練、以及對受害者的支持與申訴渠道。評估須以行為指標（跨群體友誼、欺凌事件）而非僅態度問卷為準，並長期追蹤。
+
+- **回扣問題**：如何設計減少校園歧視的介入？依據哪些原理？
+- **答題骨架**：結論先行，繼以機制證據，最後交代邊界條件或反例。
+
+## 一頁總結 / One-Page Summary
+
+| 主題 | 一句話結論 | 最強證據 | 主要保留 |
 |---|---|---|---|
-| Stereotype | 刻板印象 | 關於群體成員的信念 | S Scale |
-| Prejudice | 偏見 | 對群體的情感態度 | IAT, GA scale |
-| Discrimination | 歧視 | 基於群體成員身份的差異對待 | 行為測量 |
-| In-group bias | 內群體偏見 | 偏愛自己群體成員 | Dictator game |
-| Out-group homogeneity | 外群體同質性 | 認為外群體比內群體更相似 | 感知差異 |
-| Microaggression | 微攻擊 | 隱性的歧視性交流 | 主觀報告 |
+| 歸因 | 人系統性低估情境力量 | Jones & Harris (1967) | 文化調節歸因傾向 |
+| 態度 | 意圖與控制決定行為落差 | Ajzen (1991) | 意圖—行為鴻溝 |
+| 影響 | 情境能令普通人服從與旁觀 | Milgram (1963) | 認同重述修正盲目服從說 |
+| 群際 | 條件齊備的接觸減少偏見 | Pettigrew & Tropp (2006) | 負面接觸破壞力大 |
 
-### 4.2 理論與實證
-- **主要理論**: Tajfel & Turner (1979) 社會認同理論；Dovidio et al. (2000) 刻板印象威脅理論；Steele & Aronson (1995)
-- **關鍵研究**: Tajfel (1971) 最簡群體範式（Minimal Group Paradigm）：即使群體分類完全任意（隨機分組），內群體偏見仍然出現——證明群體身份的力量
-- **重要數字**: IAT 內隱偏見在多數西方國家顯示對白人的偏好 d = 0.40-0.80；但IAT和行為的相關只有 r = 0.15-0.27
+- 先看情境設計，再評斷品格。
+- 態度介入須同時處理規範與控制感。
+- 助人教育教腳本，不教空泛勇氣。
+- 接觸的設計決定它消解還是鞏固偏見。
 
-### 4.3 批判性觀察
-IAT（內隱聯想測驗）是社會心理學中最有爭議的工具之一。它的批評者（Oswald et al., 2013）指出：IAT 不能預測歧視行為，內隱偏見測量與外顯偏見測量同樣不穩定。這個發現對整個「內隱偏見訓練」產業提出了根本性的質疑。
+若只能帶走一句話：本章所有理論都是對「人在情境中如何運作」的暫時模型，其價值不在於標籤多響亮，而在於能否預測新情境、解釋反例，並在證據更新時被修正。保持這種可修正性，正是心理學作為科學的底線。
 
-### 4.4 Deep test question
-什麼是「刻板印象威脅」（stereotype threat）？Steele 和 Aronson 的原始實驗是如何操作的？為什麼這個效應對教育公平性有深遠影響？
+### 四週研習計劃 / Four-Week Study Plan
 
-### 4.5 圖解
 ```mermaid
-flowchart TD
-    A["Social Identity Theory<br/>社會認同理論"]
-    
-    A --> B["Social Categorization<br/>社會分類"]
-    B --> B1["Self-categorization<br/>自我分類"]
-    B1 --> B2["In-group / Out-group<br/>內群 / 外群"]
-    
-    A --> C["Social Identification<br/>社會認同"]
-    C --> C1["In-group bias<br/>內群偏見"]
-    C1 --> C2["Out-group homogeneity<br/>外群同質性"]
-    C2 --> C3["Out-group derogation<br/>外群貶抑"]
-    
-    A --> D["Social Comparison<br/>社會比較"]
-    D --> D1["Positive social identity<br/>正向社會認同"]
-    D1 --> D2["Need for positive distinctiveness<br/>正向差異化需要"]
-    D2 --> D3["Ethnic / National pride<br/>族群/國家自豪"]
-    
-    E["Prejudice Mechanisms<br/>偏見機制"] --> E1["Cognitive: Stereotypes<br/>認知：刻板印象"]
-    E1 --> E2["Affective: Emotions<br/>情感：情緒"]
-    E2 --> E3["Behavioral: Discrimination<br/>行為：歧視"]
-    
-    style A fill:#fff9c4
-    style C fill:#e3f2fd
-    style E fill:#ffcdd2
+gantt
+    title PSYC2020 研習進度
+    dateFormat YYYY-MM-DD
+    section 基礎
+    對照表與五模型 :a1, 2026-01-05, 7d
+    section 深化
+    三分歧與 Deep Dive :a2, after a1, 7d
+    section 檢驗
+    十問自答與詳解對照 :a3, after a2, 7d
+    section 整合
+    一頁總結默寫與延伸閱讀 :a4, after a3, 7d
 ```
 
----
+- 第一週：精讀對照表與五個模型，每個模型寫一張概念卡，正面寫名稱，背面寫機制、證據與邊界。
+- 第二週：逐一攻克三個分歧與五個 Deep Dive，練習以最強形式陳述自己不同意的一方。
+- 第三週：限時自答十條深度問題，每題五分鐘，錄音後對照詳解，標記遺漏的機制與反例。
+- 第四週：默寫一頁總結，選讀一篇延伸閱讀原文，寫三百字評論其證據品質與本地適用性。
 
-## 5. 親社會行為（Prosocial Behavior）
+研習原則：間隔重複勝於考前突擊；主動提取（合書自答）勝於反覆閱讀；把概念教給別人，是檢驗理解最嚴格也最有效的方法。每週末用十分鐘回顧本週最不確定的一點，帶著問題進入下一週。
 
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 核心研究者 |
-|---|---|---|---|
-| Altruism | 利他主義 | 以他人福利為動機的無私行為 | Batson 2011 |
-| Bystander effect | 旁觀者效應 | 旁觀者越多，幫助可能性越低 | Latane & Darley 1970 |
-| Reciprocal altruism | 互惠利他主義 | 期待回報的利他行為 | Trivers 1971 |
-| Kin selection | 親屬選擇 | 幫助親屬有利於基因傳播 | Hamilton 1964 |
-| Empathy-altruism hypothesis | 共情-利他假說 | 共情引發真正的利他動機 | Batson 1991 |
-| Social exchange | 社會交換 | 行為基於成本-收益計算 | Thibaut & Kelley 1959 |
+## 延伸閱讀 / Further Reading
 
-### 5.2 理論與實證
-- **主要理論**: Batson (2011) 共情-利他假說；Pinker (2011) 親社會行為的文明化理論；Fehr & Fischbacher (2003) 親社會規範
-- **關鍵研究**: Darley & Latane (1968): 緊急情況中旁觀者數量與幫助可能性的倒U關係；Piliavin et al. (1969) 地鐵研究：看到倒下的乘客時，64% 的人離開座位去幫助
-- **重要數字**: 單獨個體幫助率 ~70%；5人群體中降到 ~20%；親社會行為的跨文化一致性高（效應量在所有測試文化中 d > 0.40）
+- Allport, G. W. (1954). The Nature of Prejudice. 偏見與接觸假設原典。
+- Milgram, S. (1974). Obedience to Authority. 服從研究的完整報告。
+- Festinger, L. (1957). A Theory of Cognitive Dissonance. 失調理論原典。
+- Pettigrew, T. F., & Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. Journal of Personality and Social Psychology.
+- Ross, L. (1977). The intuitive psychologist and his shortcomings. 基本歸因錯誤的命名論文。
 
-### 5.3 批判性觀察
-旁觀者效應的經典實驗往往是在大學生志願者中進行的——這些人在實驗室中的行為是否能推論到真實緊急情況？Levine 等人在巴西、英國等不同文化的現場研究顯示：旁觀者效應並非在所有文化中都同樣強。
+閱讀次序建議：先讀教科書章節建立地圖，再讀一篇經典原文感受論證方式，最後讀一篇近年元分析或複製研究，觀察同一問題的證據如何隨時間改變。三者對照，才算完成一次真正的文獻閱讀。
 
-### 5.4 Deep test question
-「共情-利他假說」（Batson）vs「 egoism-helping」（Cialdini）的爭論：利他動機真的存在嗎？神經科學如何幫助解決這個問題？
-
-### 5.5 圖解
-```mermaid
-flowchart TD
-    A["Prosocial Behavior Determinants<br/>親社會行為的決定因素"]
-    
-    A --> B["Personal factors<br/>個人因素"]
-    B --> B1["Empathy / perspective taking<br/>共情 / 觀點探取"]
-    B1 --> B2["Personal values<br/>個人價值觀"]
-    B2 --> B3["Mood states<br/>情緒狀態"]
-    
-    A --> C["Situational factors<br/>情境因素"]
-    C --> C1["Number of bystanders<br/>旁觀者數量"]
-    C1 --> C2["Ambiguity of emergency<br/>緊急情況模糊性"]
-    C2 --> C3["Diffusion of responsibility<br/>責任分散"]
-    
-    A --> D["Structural factors<br/>結構因素"]
-    D --> D1["Reward / punishment<br/>獎勵 / 懲罰"]
-    D1 --> D2["Social norms<br/>社會規範"]
-    D2 --> D3["Authority presence<br/>權威在場"]
-    
-    E["Helping Decision<br/>幫助決策"] --> E1["Notice the event<br/>注意事件"]
-    E1 --> E2["Interpret as emergency<br/>解讀為緊急"]
-    E2 --> E3["Assume responsibility<br/>承擔責任"]
-    E3 --> E4["Know how to help<br/>知道如何幫助"]
-    E4 --> E5["Implement helping behavior<br/>實施幫助行為"]
-    
-    style A fill:#fff9c4
-    style E fill:#c8e6c9
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: 服從實驗的倫理爭議
-**問題**: 為什麼 Milgram 的實驗現在被認為是不合乎倫理的？這個判斷是回顧性的嗎？
-
-**Answer**: 原始實驗中，受試者被告知他們在對「學習者」（實際上是同盟者）施加可能帶來痛苦的電擊。實驗後，42% 的受試者被診斷為「中度至強度緊張」。現代倫理標準要求：知情同意、更少的心理壓力、更徹底的去欺瞞說明。但批評者指出：回顧性的倫理標準不公平——Milgram 的時代對心理研究的倫理審查標准尚未建立。
-
-**心理學意義**: 這個案例催生了 IRB（倫理審查委員會）制度和現代研究倫理標準。它的「教育價值」——揭示普通人如何服從邪惡——是否足以為其不道德的過程辯護？這仍然是科學倫理的核心辯論。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 社會認知的雙歷程模型
-```mermaid
-flowchart LR
-    A["Social Information<br/>社會信息"]
-    
-    A --> B["Automatic Processing<br/>自動加工"]
-    B --> B1["Fast: ~200ms"]
-    B1 --> B2["Stereotype activation<br/>刻板印象激活"]
-    B2 --> B3["Affect tagging<br/>情感標記"]
-    B2 --> B4["No cognitive effort<br/>無需認知努力"]
-    
-    A --> C["Controlled Processing<br/>控制加工"]
-    C --> C1["Slow: >500ms"]
-    C1 --> C2["Correction & revision<br/>修正與調整"]
-    C2 --> C3["Consider situational factors<br/>考慮情境因素"]
-    C2 --> C4["Goal-directed<br/>目標導向"]
-    
-    D["Gilbert's Model<br/>Gilbert 模型"] --> D1[""Is" → automatic<br/>「是什麼」→自動"]
-    D1 --> D2[""Ought" → controlled<br/>「應該」→控制"]
-    
-    style B fill:#e3f2fd
-    style C fill:#c8e6c9
-```
-
-## 📊 Diagram 2: 認知失調的過程
-```mermaid
-flowchart TD
-    A["Cognitive Dissonance<br/>認知失調 Festinger 1957"]
-    
-    A --> B["Conditions 條件"]
-    B --> B1["Attitude-behavior inconsistency<br/>態度-行為不一致"]
-    B1 --> B2["Perceived choice<br/>知覺到的選擇"]
-    B2 --> B3["Personal responsibility<br/>個人責任"]
-    
-    A --> C["Reduction strategies<br/>減少策略"]
-    C --> C1["Change behavior<br/>改變行為"]
-    C1 --> C2["Change attitude<br/>改變態度"]
-    C2 --> C3["Add consonant cognition<br/>增加一致性認知"]
-    C3 --> C4["Trivialize inconsistency<br/>淡化不一致"]
-    
-    D["Neurobiology 神經生物學"] --> D1["Anterior Cingulate Cortex<br/>前扣帶皮層<br/>Conflict monitoring"]
-    D1 --> D2["Dorsolateral PFC<br/>背外側前額葉<br/>Attitude change"]
-    
-    E["Classic study"] --> E1["Festinger & Carlsmith 1959"]
-    E1 --> E2["$1 group liked task MORE than $20 group"]
-    E2 --> E3["Reduction: changed attitude to match behavior"]
-    
-    style A fill:#fff9c4
-    style C fill:#e3f2fd
-    style E1 fill:#c8e6c9
-```
-
-## 📊 Diagram 3: 說服的 ELM 模型
-```mermaid
-flowchart TD
-    A["Elaboration Likelihood Model<br/>Petty & Cacioppo 1986"]
-    
-    A --> B["Central Route 中心路徑"]
-    B --> B1["High elaboration likelihood<br/>高精緻化可能性"]
-    B1 --> B2["Systematic processing<br/>系統加工"]
-    B2 --> B3["Argument quality critical<br/>論據質量關鍵"]
-    B3 --> B4["Attitude change durable<br/>態度改變持久"]
-    
-    A --> C["Peripheral Route 外圍路徑"]
-    C --> C1["Low elaboration likelihood<br/>低精緻化可能性"]
-    C1 --> C2["Heuristic processing<br/>捷徑加工"]
-    C2 --> C3["Source credibility key<br/>來源可信度關鍵"]
-    C3 --> C4["Attitude change less durable<br/>態度改變較不持久"]
-    
-    D["Moderators 調節變量"] --> D1["Personal relevance<br/>個人相關性"]
-    D1 --> D2["Need for cognition<br/>認知需要"]
-    D2 --> D3["Mood states<br/>情緒狀態"]
-    D3 --> D4["Knowledge / expertise<br/>知識/專業"]
-    
-    style B fill:#c8e6c9
-    style C fill:#e3f2fd
-```
-
-## 📊 Diagram 4: 偏見改變的干預方法
-```mermaid
-flowchart TD
-    A["Prejudice Reduction Interventions<br/>偏見減少干預"]
-    
-    A --> B["Intergroup Contact<br/>群體接觸"]
-    B --> B1["Allport 1954: Contact Hypothesis"]
-    B1 --> B2["Conditions: Equal status, common goals<br/>條件：平等地位、共同目標"]
-    B2 --> B3["Cooperation, institutional support<br/>合作、體制支持"]
-    
-    A --> C["Cognitive Approaches<br/>認知方法"]
-    C --> C1["Stereotype replacement<br/>刻板印象替代"]
-    C1 --> C2["Individuation<br/>個體化"]
-    C2 --> C3["Counter-stereotypical exposure<br/>對抗刻板印象接觸"]
-    
-    A --> D["Motivational Approaches<br/>動機方法"]
-    D --> D1["Self-monitoring<br/>自我監控"]
-    D1 --> D2["Emotional regulation<br/>情緒調節"]
-    D2 --> D3["Value affirmation<br/>價值肯定"]
-    
-    E["Evaluation 評估"] --> E1["Contact: Effective when conditions met"]
-    E1 --> E2["But: Not sufficient alone<br/>接觸：必要但非充分"]
-    E2 --> E3["Best outcomes: Contact + Cooperation<br/>最佳效果：接觸+合作"]
-    
-    style B fill:#c8e6c9
-    style A fill:#fff9c4
-```
-
-## 📊 Diagram 5: 偏見、歧視和刻板印象
-```mermaid
-flowchart TD
-    A["Prejudice-Discrimination link<br/>偏見與歧視的關係"]
-    
-    A --> B["Stereotype 刻板印象<br/>Cognitive: Beliefs"]
-    A --> C["Prejudice 偏見<br/>Affective: Evaluation"]
-    A --> D["Discrimination 歧視<br/>Behavioral: Differential treatment"]
-    
-    B --> B1["Explicit: Controlled<br/>外顯：可控制"]
-    B1 --> B2["Implicit: Automatic<br/>內隱：自動化"]
-    B2 --> B3["IAT measures implicit<br/>IAT測量內隱偏見"]
-    
-    C --> C1["Emotions: Contempt, disgust, fear<br/>情緒：蔑視、厭惡、恐懼"]
-    C1 --> C2["Affective forecasting<br/>情感預測"]
-    
-    D --> D1["Institutional discrimination<br/>體制性歧視"]
-    D1 --> D2["Microaggressions<br/>微攻擊"]
-    D2 --> D3["Overt discrimination<br/>顯性歧視"]
-    
-    E["Stereotype Threat<br/>刻板印象威脅"] --> E1["Self-fulfilling prophecy<br/>自我實現預言"]
-    E1 --> E2["Performance ↓ under stereotype threat<br/>在刻板印象威脅下表現下降"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#ffcdd2
-```
-
----
-
-## 總結
-1. **情境力量超過我們的直覺**: Milgram 和 Darley/Latane 的研究揭示：普通人在特定情境下可以做出我們以為不可能的事
-2. **歸因是社會認知的核心**: 我們如何解釋他人行為決定了我們如何對待他們
-3. **偏見是認知、情感和行為的結合**: 改變偏見需要干預所有三個層次
-4. **態度和行為之間存在系統性鴻溝**: 知道一個人相信什麼並不能預測他們會做什麼
-5. **群體成員身份的力量是根本的**: 即使在最「任意」的群體分類下，內群體偏見仍然出現
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。

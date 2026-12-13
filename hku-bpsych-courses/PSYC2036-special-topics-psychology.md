@@ -1,296 +1,477 @@
-# PSYC2036 — Special Topics in Psychology
+# PSYC2036 心理學專題 / Special Topics in Psychology
 
-/** HKU | BPsych | 6 credits | Elective — Special Topics */
+> HKU BPsych 6 credits｜選修專題｜以方法與證據框架駕馭任何新主題
 
-> **⚠️ 注意**: 本文件是**通用模板**。Special Topics 課程的具體內容每學期都不同。請根據 HKU 心理學系每學期公布的具體主題，將下面的框架應用於你的特定主題。
-
----
-
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型
-
-### 這取決於具體主題。以下是通用模板：
-
-### 1. 理論驅動 vs 數據驅動研究
-**專家如何思考**: 所有心理學研究都在理論演繹（從理論推導假設）和數據歸納（從數據發現規律）之間來回擺動。好的研究需要兩者結合。
-**典型學者**: Popper (1934) — 演繹；Gigerenzer (1991) — 歸納
-**驗效案例**: 心理學的每一個重大進步都是理論和數據反覆交互的產物
-
-### 2. 方法論的選擇決定你能回答的問題
-**專家如何思考**: 實驗、相關、質性、計算、神經成像——每種方法都告訴你不同的東西，沒有「最好」的方法，只有「最適合」的方法。
-**典型學者**: 視具體主題而定
-**驗效案例**: 視具體主題而定
-
-### 3. 可重複性是科學有效性的最終標準
-**專家如何思考**: 任何發表在期刊上的發現，如果不會被其他實驗室獨立重複，就是可疑的。預註冊和開放數據是提高可重複性的工具。
-**典型學者**: Open Science Collaboration (2015)
-**驗效案例**: 36% 的心理學研究可重複
-
-### 4. 測量的效度先於分析的複雜性
-**專家如何思考**: 再複雜的統計分析也無法補救無效的測量。如果你的工具測量不是你要測量的東西，任何結論都是無效的。
-**典型學者**: Cronbach & Meehl (1955)
-**驗效案例**: 視具體主題而定
-
-### 5. 學科交叉是前沿的孵化器
-**專家如何思考**: 心理學最激動人心的發現往往發生在與其他學科的交叉點——神經科學、經濟學、計算機科學、人類學、哲學。
-**典型學者**: 視具體主題而定
-**驗效案例**: 認知神經科學、行為經濟學、計算精神病理學
+專題課程每學期主題不同，真正的學習目標不是背下某一年的題目，而是掌握一套可遷移的專家框架：如何界定構念、選擇方法、判讀效應、處理複製危機、跨學科整合，並把發現轉化為負責任的應用。本章以這套框架為主線，示範如何把任何新主題拆成可研究、可批判、可設計的問題。
 
 ---
 
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
+| 中文 | English | 精確定義 | 判別要點 |
+|---|---|---|---|
+| 構念 | Construct | 理論上假設的心理屬性或過程 | 需操作化 |
+| 操作化 | Operationalisation | 把構念轉成可測量程序 | 定義決定結論 |
+| 構念效度 | Construct Validity | 測量確實反映目標構念的程度 | 需證據網絡 |
+| 內部效度 | Internal Validity | 因果推論不受混淆污染的程度 | 隨機分派有助 |
+| 外部效度 | External Validity | 結果推廣到其他人與情境的程度 | 樣本與場景 |
+| 生態效度 | Ecological Validity | 任務接近真實生活條件的程度 | 不等於外部效度 |
+| 預先登記 | Preregistration | 在看數據前公開假設與分析計劃 | 限制事後挑選 |
+| 複製 | Replication | 獨立重做研究檢驗結果 | 分直接與概念複製 |
+| 效應量 | Effect Size | 效應大小的標準化或原始量度 | 比顯著性更實用 |
+| 統計功效 | Statistical Power | 真有效應時偵測到的概率 | 受樣本與效應影響 |
+| 多重比較 | Multiple Comparisons | 多次檢驗抬高假陽性風險 | 需校正或預先指定 |
+| 中介 | Mediation | 效應經由中間變量傳遞 | 需時間順序證據 |
+| 調節 | Moderation | 效應大小隨第三變量改變 | 回答何時有效 |
+| 元分析 | Meta-analysis | 定量合成多項研究效應 | 查異質性與出版偏誤 |
+| 開放科學 | Open Science | 公開材料、數據與分析以利驗證 | 含預註冊與共享 |
+| WEIRD 樣本 | WEIRD Samples | 西方受教育工業化富裕民主樣本偏倚 | 限制普遍性宣稱 |
 
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧（視具體主題調整）
-
-### 分歧 1: 實驗室 vs 現實世界 — 外部效度的邊界
-### 分歧 2: 發現 vs 驗證 — 探索性 vs 驗證性研究
-### 分歧 3: 單一學科 vs 跨學科 — 整合的利弊
-
----
-
-## 問題 3：深度問題模板
-
-使用這個模板來為你的特定主題生成 10 個深度問題：
-
-1. 這個領域的核心理論和實證之間存在什麼張力？
-2. 這個領域的主要方法論優缺點是什麼？
-3. 什麼是這個領域最著名的「經典研究」，為什麼它經久不衰？
-4. 這個領域的「複製危機」（如果有的話）揭示了什麼？
-5. 這個領域如何與其他心理學分支互動？有什麼跨學科影響？
-6. 這個領域對公共政策和社會有哪些影響？
-7. 這個領域的核心概念在跨文化背景下如何？
-8. 這個領域的最前沿研究問題是什麼？
-9. 這個領域有哪些臨床或實際應用？
-10. 如果你要在這個領域設計一個原創研究，你會做什麼？
+使用對照表時不要只背譯名：先說出定義，再舉一個正例與一個反例，最後指出它與最接近概念的差別。考試與研究寫作中，概念混淆往往比事實遺忘更致命，因為後續的假設、操作化與解釋都會被帶偏。
 
 ---
 
-# 核心心智模型深化（中英對照）
+## 5 個核心心智模型 / Five Core Mental Models
 
-## 這個框架如何應用於任何特殊主題
+### 核心心智模型 1：理論與數據的循環：演繹與歸納缺一不可
 
-### 步驟 1：識別你的具體主題
-查看 HKU 心理學系本學期的公告，找到 PSYC2036 的具體主題。
+Karl Popper（1934）強調理論應提出可證偽預測；Gerd Gigerenzer（1991）提醒統計工具會反過來塑造理論想像。成熟研究在兩端往返：理論限定搜尋空間，數據異常迫使理論修正。只演繹會變成護教，只歸納會在噪聲中挖出假規律。
 
-### 步驟 2：映射到已有框架
-使用以下 5 個「通用心智模型」來組織你的特定主題內容：
-1. Nature vs Nurture in your topic
-2. Scientific method in your topic  
-3. Levels of analysis in your topic
-4. Research methods in your topic
-5. Individual differences in your topic
+進入新專題的第一步是畫出理論地圖：核心構念、假設機制、競爭解釋、邊界條件。接著問每條箭頭有甚麼證據、證據來自何種設計。很多爭論其實是構念定義不同，而非數據互相矛盾。
 
-### 步驟 3：搜索具體理論和研究者
-使用 `web_search` 搜索：
-- `"{Your Topic}" psychology theories`
-- `"{Your Topic}" psychology research methods`
-- `"{Your Topic}" HKU psychology`
+實作上要區分探索與驗證：探索階段可自由看數據生成假設，驗證階段必須用新數據或預先登記的分析檢驗，否則同一數據既出題又答題，假陽性必然膨脹。
 
-### 步驟 4：撰寫具體內容
-將下面的模板填充進去：
-```markdown
-## 1. [你的核心心智模型] — 1.1-1.5
-```
+### 核心心智模型 2：方法選擇決定可回答的問題
 
----
+實驗擅長因果，相關研究擅長描述自然共變，縱貫設計看變化順序，質性研究揭示意義與過程，計算模型把機制寫成可模擬的規則，神經影像提供腦層面約束。沒有全能方法，只有問題與方法的匹配。
 
-# 通用深度自測問題詳解
+Donald Campbell 與 Julian Stanley（1963）的效度框架提醒我們，每種設計都在內部、外部、構念與結論效度之間取捨。實驗室控制強但情境人工，場域研究真實但混淆多，三角互證用多種方法的不同弱點互相抵消。
 
-## 詳解 1: 如何批判性評估一篇論文
-**問題**: 拿到一篇研究論文，你的第一步是什麼？
+讀專題文獻時先看方法再看結論：樣本是誰、操弄是否成功、測量是否可靠、對照組是否公平。方法不對，討論寫得再精彩也不能挽救推論。
 
-**Answer**: 批判性閱讀應該分三步：
-1. **方法批判**：這是什麼類型的研究？（實驗、相關、質性、綜述）？樣本量是否足夠？控制組是否合理？
-2. **結果批判**：效應量是多少？p 值背後的真實效果有多大？結果是否在樣本外可推論？
-3. **理論批判**：這個發現對現有理論意味著什麼？支持還是挑戰了現有框架？
+### 核心心智模型 3：可重複性是科學主張的入場券
 
----
+Open Science Collaboration（2015）嘗試複製一百項心理學研究，約百分之三十六達到顯著複製，效應量平均約為原研究一半。這不證明整個學科造假，而顯示出版偏誤、小樣本與分析彈性會系統性誇大效應。
 
-## 5 個 Mermaid 圖解
+John Ioannidis（2005）從貝葉斯角度指出，在先驗概率低、功效低、分析自由度高時，發表的顯著結果多數可能是假的。對策包括預先登記、足夠功效、公開數據與材料、報告全部條件與測量。
 
-## 📊 Diagram 1: 批判性閱讀流程
-```mermaid
-flowchart TD
-    A["Critical Reading Framework<br/>批判性閱讀框架"]
-    A --> B["1. Methods critique<br/>方法批判"]
-    A --> C["2. Results critique<br/>結果批判"]
-    A --> D["3. Theory critique<br/>理論批判"]
-    B --> B1["Design: RCT, correlational, case?"]
-    B1 --> B2["Sample: N, demographics, bias?"]
-    B2 --> B3["Controls: confounds managed?"]
-    C --> C1["Effect size: large or small?"]
-    C1 --> C2["p-value: but is it meaningful?"]
-    C2 --> C3["Replication: has it been replicated?"]
-    D --> D1["Theoretical implications?"]
-    D1 --> D2["What does it challenge?"]
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style C fill:#c8e6c9
-    style D fill:#fff9c4
-```
+複製失敗也要細讀：可能是原效應為假，也可能是複製的操弄、樣本或情境偏離關鍵條件。直接複製與概念複製回答不同問題，混為一談會誤判證據。
 
-## 📊 Diagram 2: 研究類型的推論能力
-```mermaid
-flowchart TD
-    A["Research Design → Inference Power"]
-    A --> B["Case study → Description only"]
-    A --> C["Correlational → Association"]
-    A --> D["Quasi-experimental → Limited causation"]
-    A --> E["RCT → Causation (if well-designed)"]
-    style B fill:#f3e5f5
-    style E fill:#c8e6c9
-```
+### 核心心智模型 4：測量效度先於分析複雜性
 
-## 📊 Diagram 3: 閱讀層次模型
-```mermaid
-flowchart TD
-    A["3-Pass Reading Method"]
-    A --> B["Pass 1: Survey"]
-    A --> C["Pass 2: Critical"]
-    A --> D["Pass 3: Synthesis"]
-    B --> B1["Title, abstract, intro"]
-    C --> C1["Methods, results in detail"]
-    D --> D1["Relate to your research"]
-    style A fill:#fff9c4
-```
+Lee Cronbach 與 Paul Meehl（1955）提出構念效度：測量要在理論網絡中表現出預期的聚合與區辨關係。Samuel Messick（1989）進一步把效度理解為對分數解釋與使用的整體評價，包含後果面向。
 
-## 📊 Diagram 4: 文獻搜索策略
-```mermaid
-flowchart LR
-    A["Literature Search"] --> B["PsycINFO"]
-    A --> C["Google Scholar"]
-    A --> D["Cochrane"]
-    A --> E["arXiv/medRxiv"]
-    B --> F["Snowball"]
-    F --> G["Citations forward"]
-    F --> H["References backward"]
-```
+再先進的模型也救不了測錯東西：自陳量表可能測到社會期許，反應時可能混入策略權衡，腦激活不等于心理過程的逆向推論。專題研究常引入新測量，必須先問信度、效度與測量不變性，跨文化比較尤其如此。
 
-## 📊 Diagram 5: 專題研究工作流
-```mermaid
-flowchart LR
-    A["Special Topic Research Flow"]
-    A --> B["Identify topic"]
-    B --> C["Build reading list"]
-    C --> D["3-pass reading"]
-    D --> E["Critical analysis"]
-    E --> F["Synthesize"]
-    F --> G["Present/write"]
-    style A fill:#fff9c4
-```
+實務檢查包括：題目內容是否覆蓋構念、與近構念是否可分、對已知群體差異是否敏感、干預後變化是否合理。測量站不住，後面的中介與調節都是空中樓閣。
+
+### 核心心智模型 5：跨學科整合是前沿孵化器
+
+認知神經科學、行為經濟學、計算精神病理學的突破都來自學科交叉：新工具帶來新測量，新形式化帶來新預測。Daniel Kahneman 與 Amos Tversky（1979）的前景理論把心理學證據寫進經濟決策模型，改變了兩個領域。
+
+整合的風險是借用術語而不借用約束：把腦區名稱當解釋、把演化故事當證據、把機器學習預測當機制理解，都是跨學科常見的假整合。真正的整合要產生單一學科做不出的可檢驗預測。
+
+評估跨學科主張時問三件事：新層次的證據是否獨立、層次之間如何對應、整合模型是否比原模型預測得更好。答不出來，多半只是換了詞彙。
 
 ---
 
-## 總結
-1. **Special Topics 的價值在於深度**: 學期時間有限，聚焦一個主題比覆蓋廣泛更有價值
-2. **通用框架適用於任何主題**: 5個核心心智模型是跨主題的
-3. **批判性評估是核心技能**: 學會問「這個研究真的告訴我這個結論嗎？」
-4. **前沿在交叉點**: 特殊主題往往在學科邊界——這裡是最激動人心的發現所在
-5. **這個模板是你個人的定製起點**: 每學期的具體主題都是新的，都值得重新應用這個框架
+## 量化工具 / Quantitative Tools
 
+以下公式不是裝飾，而是把口頭主張變成可檢驗預測的工具。使用時必須同時報告單位、樣本、信賴區間與適用範圍；只報顯著性而不報效應量，無法判斷教育或臨床意義。
 
+$$d=\frac{\bar{X}_1-\bar{X}_2}{s_p}$$
 
-## Key References (袁騰飛式 Research-Based)
+效應量 d 把組間差標準化，便於跨研究比較與功效計算。
 
-| Citation | Year | Contribution |
+$$1-\beta=P(\text{reject }H_0\mid H_1\text{ true})$$
+
+統計功效是真有效應時正確拒絕虛無假設的概率，常規目標約 0.80。
+
+$$P(H\mid D)=\frac{P(D\mid H)P(H)}{P(D)}$$
+
+貝葉斯定理說明先驗概率低時，顯著結果的可信度也會下降。
+
+$$r=\frac{\sum (x_i-\bar{x})(y_i-\bar{y})}{(n-1)s_xs_y}$$
+
+皮爾遜相關描述線性共變，不單獨支持因果方向。
+
+$$\alpha=\frac{k}{k-1}\left(1-\frac{\sum \sigma_i^2}{\sigma_X^2}\right)$$
+
+內部一致性係數；測量效度仍需構念層面的證據網絡。
+
+---
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：實驗室還是真實世界
+
+**甲方的最強論點**
+
+實驗室支持者強調控制混淆與精確操弄，沒有內部效度，場域觀察再真實也無法歸因；許多基礎機制只能在受控條件下分離。
+
+**乙方的最強論點**
+
+場域支持者指出人工任務、學生樣本與短時操弄令結果難以推廣；Henrich、Heine 與 Norenzayan（2010）顯示樣本高度集中於 WEIRD 人群，普遍性宣稱證據不足。
+
+**裁決**
+
+裁決是分工加橋接：實驗室建立機制，場域檢驗邊界與實際效應，設計時用更具代表性的樣本與更貼近生活的操弄縮小鴻溝。效度是取捨，不是單選題。
+
+### 根本分歧 2：探索還是驗證
+
+**甲方的最強論點**
+
+探索支持者認為新專題需要開放搜尋，過早預註冊會扼殺發現；大數據與質性研究常在未預期處產生洞見。
+
+**乙方的最強論點**
+
+驗證支持者指出分析自由度會製造假陽性，Nosek 等人（2018）倡議把預測與事後解釋分開標示，否則文獻會被噪聲淹沒。
+
+**裁決**
+
+裁決是兩階段都保留但誠實標籤：探索結果稱為假設生成，驗證要用新數據與預先登記。期刊與讀者應按標籤調整信任程度。
+
+### 根本分歧 3：單學科深度還是跨學科廣度
+
+**甲方的最強論點**
+
+深度支持者警告跨學科易流於淺嘗，專題訓練應先精通一門方法與理論傳統，否則無法判斷借用概念是否被誤用。
+
+**乙方的最強論點**
+
+廣度支持者指出心理現象本來跨層次，行為、腦、文化與制度互相塑造，單一層次解釋必然殘缺。
+
+**裁決**
+
+裁決是以問題為中心組織學科：先把問題寫清，再決定需要哪些層次的證據，並為每個借用概念交代對應規則。深度是判準，廣度是資源。
+
+---
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. 如何判斷一篇專題論文的構念定義是否足以支撐其結論？
+2. 複製危機揭示了哪些制度誘因，預先登記能解決其中哪些？
+3. 實驗、相關、質性與計算模型各自能回答甚麼問題，不能回答甚麼？
+4. 效應量小但顯著的研究，在政策上應如何解讀？
+5. WEIRD 樣本問題如何影響專題結論的普遍性宣稱？
+6. 中介分析為何不能單靠橫斷數據證明機制？
+7. 元分析的異質性與出版偏誤應如何檢查？
+8. 跨學科整合何時是真進步，何時只是換術語？
+9. 新測量工具引入專題領域前需通過哪些效度檢驗？
+10. 為一個自選專題設計原創研究：問題、設計、功效與開放科學計劃是甚麼？
+
+作答要求：每題先給結論，再給機制，再給一項支持證據與一項限制，最後說明若證據相反你會如何修正結論。這種寫法能區分真正理解與術語堆砌。
+
+---
+
+## Deep Dive 1：三遍閱讀法
+
+第一遍看標題、摘要、圖表與結論，判斷是否值得細讀；第二遍讀方法與結果，核對樣本、操弄、測量與分析；第三遍把研究放回文獻地圖，問它改變了甚麼信念、留下甚麼未解問題。
+
+做筆記時分開記錄作者主張、實際證據與你的推論，避免把討論部分的猜測誤記為結果。
+
+## Deep Dive 2：功效與樣本
+
+Jacob Cohen（1988）把功效分析帶入心理學常規。小樣本研究即使顯著，效應估計也常被誇大，這是贏家詛咒；不顯著也不能證明沒有效應。
+
+設計時先定最小有意義效應，再算樣本；報告時給信賴區間，讓讀者看到估計的不確定範圍。
+
+## Deep Dive 3：因果推論的階梯
+
+隨機實驗、準實驗、縱貫、橫斷相關的因果強度遞減，但每層都有補救：傾向分數、工具變量、負對照、敏感性分析。關鍵是明說識別假設。
+
+畫因果圖能暴露混淆與碰撞變量，避免把中介或結果變量誤當控制變量而引入偏誤。
+
+## Deep Dive 4：質性研究的嚴謹
+
+質性研究回答意義與過程問題，嚴謹來自透明抽樣、編碼一致性、反例搜尋與厚描述，而非把主題數當效應量。
+
+混合方法要事先說明整合點：質性用來生成假設、解釋量化異常，還是評估實施過程，三者設計不同。
+
+## Deep Dive 5：研究倫理與影響
+
+專題常涉及敏感人群與新技術，倫理不止知情同意，還包括數據再識別風險、標籤傷害與結果被誤用的可能。
+
+寫應用建議時交代證據等級與不確定性，避免把初步發現包裝成政策處方。
+
+---
+
+## 研究設計工作坊 / Research Design Workshop
+
+把本章概念變成研究時，依序完成下表。順序不可顛倒：先界定構念才選測量，先定最小有意義效應才算樣本，先寫分析計劃才看數據。跳步是多數學生研究設計被退回的原因。
+
+| 步驟 | 要回答的問題 | 產出 | 常見錯誤 |
+|---|---|---|---|
+| 界定問題 | 現象是甚麼，誰受影響 | 一句可檢驗的問題 | 題目大而空 |
+| 文獻地圖 | 已知甚麼，爭議在哪 | 理論與證據對照表 | 只引支持自己的研究 |
+| 構念定義 | 核心概念如何界定 | 定義加正反例 | 用同義詞循環定義 |
+| 操作化 | 用甚麼程序測量 | 工具與計分規則 | 測量與構念脫節 |
+| 假設 | 預測方向與機制 | 可證偽的預測 | 任何結果都能解釋 |
+| 設計選擇 | 實驗、相關或質性 | 設計與效度取捨說明 | 方法與問題不匹配 |
+| 抽樣 | 樣本代表誰 | 納入排除準則 | 方便樣本卻宣稱普遍 |
+| 功效 | 需要多少樣本 | 功效分析結果 | 先收數據再補理由 |
+| 倫理 | 風險與同意如何處理 | 倫理審查材料 | 忽略標籤與隱私風險 |
+| 預先登記 | 分析計劃是否公開 | 登記連結與時間戳 | 看完數據改假設 |
+| 數據收集 | 程序是否標準化 | 原始數據與日誌 | 條件間程序不一致 |
+| 分析 | 按計劃還是探索 | 主要與次要分析分開 | 只報顯著結果 |
+| 解釋 | 效應多大，邊界在哪 | 效應量與信賴區間 | 把相關說成因果 |
+| 開放分享 | 材料數據能否驗證 | 去識別數據與代碼 | 只分享結論不分享證據 |
+
+完成工作坊後，用一句話寫出你的研究若失敗會學到甚麼。答不出來，代表設計還不能區分競爭解釋，需要回到假設與測量步驟重做。
+
+## 評估量規 / Assessment Rubric
+
+| 維度 | 優秀 | 合格 | 不足 |
+|---|---|---|---|
+| 概念準確 | 定義精確並能舉反例 | 定義大致正確 | 混淆近義概念 |
+| 機制說明 | 因果鏈完整且有中介 | 有方向但缺步驟 | 只列術語 |
+| 證據使用 | 引對題研究並報效應 | 引研究但不判讀 | 只引學者名字 |
+| 批判思考 | 指邊界與競爭解釋 | 提限制但籠統 | 全盤接受或全盤否定 |
+| 應用遷移 | 用於新情境並預測 | 能舉課堂例子 | 只複述原文例子 |
+| 表達組織 | 結論先行層次分明 | 大致連貫 | 堆砌無主線 |
+
+自評時逐維度找證據句：找不到對應句子就不能給自己該等級。這種證據式自評本身就是元認知訓練，能減少流暢錯覺，即重讀時覺得懂、合上書卻寫不出的現象。
+
+## 常見誤解與糾正 / Common Misconceptions
+
+| 誤解 | 為何吸引人 | 糾正 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 顯著就是重要 | p 值看似客觀門檻 | 同時看效應量、成本與信賴區間 |
+| 相關就是因果 | 故事容易編 | 查時間順序、混淆與反向因果 |
+| 腦區亮就是機制 | 影像直觀 | 逆向推論需獨立證據 |
+| 樣本大就無偏 | 數字給人安全感 | 大樣本放大系統性偏倚 |
+| 理論新就更好 | 新鮮感 | 新理論要解釋舊證據並作新預測 |
+| 個人經驗勝統計 | 經驗生動可得 | 經驗無對照且記憶會重構 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+糾正誤解時不要只說錯，要給替代解釋：人腦偏好有故事的答案，拿走錯誤故事而不給新故事，舊信念很快會回來。這與概念改變教學的原理相同。
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+---
 
+## 圖解總覽 / Diagram Overview
 
+### 圖解（flowchart）
 
-## 中文總結 (Bilingual Summary)
+```mermaid
+flowchart TD
+    A["輸入 Input"] --> B["加工 Processing"]
+    B --> C{"判斷 Decision"}
+    C -->|"支持"| D["更新模型 Update"]
+    C -->|"衝突"| E["修正假設 Revise"]
+    E --> B
+    D --> F["輸出 Output"]
+```
 
-呢個 course 涵蓋咗以下核心概念：
+### 圖解（sequenceDiagram）
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+```mermaid
+sequenceDiagram
+    participant L as 學習者 Learner
+    participant T as 教師或刺激 Teacher/Stimulus
+    participant F as 反饋 Feedback
+    L->>T: 提出預測或反應
+    T->>F: 提供結果
+    F-->>L: 比較預期與實際
+    L->>L: 調整策略
+```
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+### 圖解（stateDiagram-v2）
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+```mermaid
+stateDiagram-v2
+    [*] --> 初始 Initial
+    初始 --> 探索 Exploring: 接觸新資訊
+    探索 --> 衝突 Conflict: 預測失敗
+    衝突 --> 重組 Reorganising: 獲得支架
+    重組 --> 穩定 Stable: 成功遷移
+    穩定 --> [*]
+```
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+### 圖解（mindmap）
 
-### Career Pathways
+```mermaid
+mindmap
+  root((核心概念 Core))
+    理論 Theory
+      機制 Mechanism
+      邊界條件 Boundary
+    證據 Evidence
+      實驗 Experiment
+      場域研究 Field
+    應用 Application
+      評估 Assessment
+      干預 Intervention
+```
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### 圖解（timeline）
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+```mermaid
+timeline
+    title 理論發展 Theory Development
+    早期 : 經典觀察與概念提出
+    中期 : 實驗範式與量化測量
+    近期 : 跨學科整合與大規模複製
+    現在 : 計算模型與個人化應用
+```
 
+### 圖解（pie）
 
+```mermaid
+pie title 證據來源 Evidence Sources
+    "實驗研究" : 40
+    "縱貫研究" : 25
+    "場域干預" : 20
+    "質性與個案" : 15
+```
 
-## Extended Notes (袁騰飛式)
+---
 
-### Historical Context
+## 詳解 / Solutions 1-10
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### 詳解 / Solutions 1
 
-### Modern Applications
+**問題**：構念判讀
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**完整解答**：看定義、操作化與效度證據是否一致：測量內容是否覆蓋構念、與近構念能否區分、作者結論有否超出測量範圍。若量表只測態度卻宣稱行為改變，結論不成立。
 
-### Experimental Methods
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
 
-### Computational Tools
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+### 詳解 / Solutions 2
 
-### Self-Study Path
+**問題**：複製危機
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**完整解答**：發表偏好顯著結果、小樣本與分析彈性共同抬高假陽性。預先登記限制事後挑選，但不能自動保證測量效度與樣本代表性，仍需功效與開放材料。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 3
+
+**問題**：方法分工
+
+**完整解答**：實驗推因果、相關描述共變、質性揭示意義、計算模型形式化機制。選方法前先寫清問題類型，再檢查該方法的前提是否滿足。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 4
+
+**問題**：小效應解讀
+
+**完整解答**：看成本、基數與累積：廉價干預的小效應在大人群中可有價值，但要扣除實施成本並檢查異質性，不能只看 p 值。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 5
+
+**問題**：WEIRD 問題
+
+**完整解答**：樣本集中令普遍性宣稱缺乏依據，文化可能調節機制本身。對策是跨文化抽樣、測量不變性檢驗與把文化當理論變量而非噪聲。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 6
+
+**問題**：中介限制
+
+**完整解答**：橫斷中介缺乏時間順序與未測混淆控制，統計顯著不等於機制成立。需縱貫或實驗操弄中介變量來加強推論。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 7
+
+**問題**：元分析檢查
+
+**完整解答**：看異質性指標、漏斗圖與選擇模型、預註冊研究子集效應；若效應只存在於小樣本研究，應懷疑出版偏誤。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 8
+
+**問題**：跨學科判準
+
+**完整解答**：真整合產生新預測並接受新層次證據約束；假整合只借名詞。問對應規則與增量預測力即可分辨。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 9
+
+**問題**：新測量檢驗
+
+**完整解答**：需內容效度、內部結構、聚合與區辨效度、測量不變性與對變化敏感性，並在目標人群中驗證，不能只報 alpha。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 10
+
+**問題**：原創設計
+
+**完整解答**：示例：先界定問題與最小有意義效應，做功效分析，預先登記假設、抽樣與分析，公開材料與去識別數據，並預設複製或穩健性檢查。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+---
+
+## 一頁總結 / One-Page Summary
+
+- 先界定構念與操作化，再談結果；測量效度先於分析複雜性。
+- 方法決定可回答的問題，內部與外部效度要取捨並明說。
+- 可重複性靠預先登記、足夠功效與開放材料共同保障。
+- 效應量、信賴區間與成本一起判讀，不迷信顯著性。
+- 跨學科整合要產生新預測，否則只是換術語。
+- 探索與驗證分開標籤，誠實是專題研究的入場券。
+
+複習方法：合上教材，用三分鐘口述五個心智模型之間的關係；再各舉一個反例，說明模型在何處失效。能說出失效條件，才算掌握模型而非口號。
+
+---
+
+## 延伸閱讀 / Further Reading
+
+- Popper, K.（1934）《科學發現的邏輯》，可證偽性。
+- Cronbach, L. J. 與 Meehl, P. E.（1955）構念效度經典論文。
+- Cohen, J.（1988）《Statistical Power Analysis》，功效分析。
+- Ioannidis, J. P. A.（2005）為何多數發表發現可能是假的。
+- Open Science Collaboration（2015）心理學複製研究，刊於 Science。
+- Henrich, J. 等（2010）WEIRD 人群問題，刊於 Behavioral and Brain Sciences。
+- Nosek, B. A. 等（2018）預先登記倡議，刊於 PNAS。
+- Kahneman, D. 與 Tversky, A.（1979）前景理論，刊於 Econometrica。
+
+閱讀順序建議：先讀綜述建立地圖，再讀經典原典理解問題意識，最後讀近年的複製與元分析校正效應量。不要只追最新論文而跳過基礎測量與設計，否則很容易把方法假象誤當理論突破。
+

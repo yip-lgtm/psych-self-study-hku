@@ -1,550 +1,477 @@
-# PSYC2038 — Psychology of Language
+# PSYC2038 語言心理學 / Psychology of Language
 
-/** HKU | BPsych | 6 credits | Cognitive Science Stream */
-**自學路徑**: BSc → MPhil → PhD / Linguistics / Cognitive Neuroscience
+> HKU BPsych 6 credits｜認知科學方向｜習得、理解、產生與雙語
 
----
-
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
-
-### 1. 語言是雙系統 — 語法模組與語義系統的分離
-**專家如何思考**: 語言處理依賴至少兩個相對獨立的神經系統：一個負責語法結構（規則系統），一個負責語義內容（詞彙系統）。這個分離在大腦受損（失語症）和神經影像研究中都有證據。
-**典型學者**: Noam Chomsky (1957, 1965) — 轉換生成語法：語法是一套離散的、規則支配的系統；Jerry Fodor (1983) — 語言模組論
-**驗證案例**: Broca 失語症患者能理解語義但語法加工嚴重受損（如跳過動詞形態）；Wernicke 失語症患者語法完好但語義理解受損——這個臨床分離支持了雙系統觀點；Grodzinsky (2000) 的回顧發現：句法加工區（Broca's area）和語義加工區（大範圍左半球網絡）有不同的神經基礎
-
-### 2. 語言習得的關鍵期 — 生物約束與經驗的交互
-**專家如何思考**: 語言習得有一個生物約束的敏感窗口（關鍵期），在此窗口內接觸語言可以達到母語水平；過了窗口後，習得速度顯著下降。這個模式支持了「某些語言能力是天生約束」的觀點，但並不否認經驗的必要性。
-**典型學者**: Eric Lenneberg (1967) — 首次提出關鍵期假說；Steven Pinker (1994) — 語言本能論；Elissa Newport (1990) — 習得年齡效應的神經解釋
-**驗證案例**: Kim et al. (1994)：早期雙語者的兩種語言都由 Broca's area 加工；晚期雙語者的兩種語言由不同區域加工——這證明了早期習得塑造了神經語言系統；Newport 的研究：早期接觸語言的成人比晚期接觸者在語法測驗上好得多，即使控制了接觸量
-
-### 3. 語言處理是層級性的 — 從語音到語用的連續加工
-**專家如何思考**: 語言理解不是一個簡單的從下而上（bottom-up）或從上而下（top-down）的過程，而是兩者交互的層級加工：語音編碼→詞彙提取→句法分析→語義整合→語用推理。每個層次都可能受上下文和期望影響。
-**典型學者**: Willem Levelt (1989, 1999) — 言語生成的交際模型；David Traxler (2012) — 心理語言學教材
-**驗證案例**: Levelt et al. (1999)：言語生成是一個連續的、多模組的過程——從意圖（preverbal message）到語法編碼到語音編碼到發音，每個步驟都需要時間；眼動追蹤研究（Altmann & Kamide, 1999）：即使在閱讀中，語境也會在早期（150-200ms）影響詞彙提取
-
-### 4. 記憶重構性 — 語言理解是一次建構而非記錄
-**專家如何思考**: 語言理解不是「記錄」輸入的過程，而是主動建構意義的過程。句法結構、語義內容和語用信息在理解的同時被整合成一個情境模型（situation model），而這個過程會受到記憶偏差的影響。
-**典型學者**: Walter Kintsch (1988, 1998) — 建構整合模型（Construction-Integration Model）；Johnson-Laird (1983) — 心理模型理論
-**驗證案例**: 歧義句的花園路效應（Garden Path Effect）：當句法分析走入死胡同時，讀者需要回溯（reanalysis），這會減慢閱讀速度 200-300ms；Glenberg et al. (1987)：即使語法正確，沒有情境模擬的情境（如「雨傘放在門外」）的句子比有模擬的句子（主語「雨傘」放在門內）更難以記住——支持「語言理解需要情境模擬」的觀點
-
-### 5. 語言相對論 vs 認知普遍性 — 語言塑造思維的邊界
-**專家如何思考**: 語言結構確實會影響認知加工，但這種影響是「注意力引導」而非「決定論」。語言差異是研究認知差異的天然實驗室——但語言普遍性（如所有語言都有主語-動詞-賓語的基本結構）也揭示了人類認知的共同基礎。
-**典型學者**: Sapir (1921), Whorf (1956) — 語言相對論；Boroditsky (2011) — 時間和空間概念的語言效應；Bloom & Keil (2001) — 反對語言決定論
-**驗證案例**: Winawer et al. (2007)：說俄語的人（有兩個藍色詞：goluboy/siniy）比說英語的人更快區分淺藍和深藍——但這個效應更支持「語言引導注意」而非「語言決定概念」；Gleitman & Papafragou (2012) 的回顧：大多數語言差異對認知加工的影響是微小的
+語言心理學研究人類如何習得、理解與產生語言，以及語言如何與記憶、注意和文化互動。它橫跨認知心理學、語言學與神經科學：同一個句子既是聲學信號、句法結構、意義建構，也是社會行動。本章以雙系統、關鍵期、層級加工、情境模型與語言相對論五條主線組織證據，並特別照顧粵語與英語雙語的香港情境。
 
 ---
 
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 天賦論 vs 使用論 — 語法能力是天生還是湧現的？
-- **A 方 (Nativism)**: Chomsky (1957-2005) — 人類大腦有一個先天的「語言習得裝置」（LAD），兒童接觸到的輸入遠不足以解釋他們習得的複雜語法；Pinker (1994) *The Language Instinct* 普及這個觀點；Elman et al. (1996) 的「早期抽樣假說」認為這個問題是未定的
-- **B 方 (Usage-based)**: Michael Tomasello (2003), Nick Ellis — 語法是從語言使用中逐漸抽象化的；不需要先天的語法模組；語法類別是從具體使用中統計學習的；Goldberg (1995) 的用法基礎構式語法
-- **為何重要**: 這個爭論直接影響對自閉症語言障礙、第二語言習得和人工智能語言系統的理解
-
-### 分歧 2: 模組論 vs 互動論 — 語言加工是模組化的嗎？
-- **A 方 (Modular)**: Fodor (1983) — 語言加工是模組化的，語法模組有 domain-specific 的約束；心理語言學的「標準模型」假設語法分析是模組化的，先於語義
-- **B 方 (Interactive)**: McClelland & Elman (1986) TRACE 模型；Dell & Brown (1991) — 所有層次的信息同時交互作用；早期語義信息可以影響句法分析（如歧義消解）
-- **為何重要**: 對閱讀困難（如 dyslexia）、失語症康復和人工智能自然語言處理的理論基礎
-
-### 分歧 3: 語言決定論 — 語言能否決定認知類別？
-- **A 方 (Strong Whorfianism)**: Boroditsky (2011) — 語言類別影響時間、空間、數量和顏色的認知加工；Lera Boroditsky 的實驗顯示：說不同語言的人對時間的隱喻有根本不同的認知結構
-- **B 方 (Cognitive Universalism)**: Pinker (2007), Bloom & Keil (2001) — 認知類別是普遍性的，語言只是表達工具；語言差異更多是表面的詞彙差異，不影響深層概念結構
-- **為何重要**: 對翻譯理論、多元文化教育、雙語教育的政策意義，以及人工智能中語言表示的設計
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 什麼是 McGurk 效應？這個聽覺-視覺整合錯覺如何揭示語音知覺的建構性本質？
-2. 為什麼「關鍵期假說」和「使用論」不是互斥的？如何設計一個實驗來區分這兩種解釋？
-3. Levelt 的言語生成模型描述了從意圖到發音的過程。這個模型能否解釋「口誤」（slips of the tongue）？口誤為什麼往往是系統性的而非隨機的？
-4. 什麼是「花園路效應」（Garden Path Effect）？為什麼即使是非常簡單的句子（如 "The horse raced past the barn fell"）也能讓讀者走進死胡同？
-5. 為什麼漢語、英語和日語的閱讀在眼球運動模式上有顯著差異？這個發現對漢字閱讀障礙的理論和治療有什麼啟示？
-6. 什麼是「語言習得裝置」（LAD）？Chomsky 如何用「柏拉圖問題」（Plato's Problem）來論證其存在？這個論證有哪些批評？
-7. 雙語者的兩種語言在大腦中是如何組織的？為什麼早期雙語者和晚期雙語者的語言腦網絡不同？這個發現對雙語教育政策有什麼意義？
-8. 什麼是「心理模型」（Mental Model）？為什麼閱讀理解不僅是對句子語義的解碼，而是對所描述情境的建構？
-9. 為什麼「翻譯」的精確極限不僅是詞彙的問題，更是概念結構和語境的問題？給出具體例子。
-10. 如果你是一個研究設計者，你要研究「香港青少年粵語-英語雙語者的語法切換」（code-switching）現象，你會使用哪些方法？每種方法的優缺點是什麼？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 語音知覺的離散性 — Phonological Perception
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 實驗證據 |
+| 中文 | English | 精確定義 | 判別要點 |
 |---|---|---|---|
-| Phoneme | 音素 | 語言中最小的有意義聲音區分 | Minimal pairs |
-| Allophone | 同位音 | 同一音素的不同變體 | 英語送氣/不送氣 |
-| Categorical perception | 類別知覺 | 將連續刺激感知為離散類別 | Voice onset time |
-| McGurk effect | 麥格克效應 | 視覺信息影響聽覺語音知覺 | /ba/-/da/ 錯覺 |
-| Perceptual assimilation | 知覺同化 | 非母語音素被同化為母語類別 | Japanese /r/-/l/ |
-| Voice onset time | 聲道 onset 時間 | 區分清濁輔音的時序參數 | /b/ vs /p/: 30ms |
+| 音素 | Phoneme | 能區分詞義的最小聲音單位 | 依語言而定 |
+| 類別知覺 | Categorical Perception | 連續聲學變化被感知為離散類別 | 邊界處辨別最敏 |
+| 麥格克效應 | McGurk Effect | 視覺口型改變聽到的語音 | 多感官整合 |
+| 詞彙提取 | Lexical Access | 由輸入激活心理詞彙條目 | 受頻率與語境影響 |
+| 句法分析 | Parsing | 把詞序建成層級結構 | 歧義時需重分析 |
+| 花園路效應 | Garden-path Effect | 初步分析走入死胡同需回溯 | 閱讀時間上升 |
+| 情境模型 | Situation Model | 對文本所描述情境的表徵 | 超越逐字記憶 |
+| 語言習得裝置 | Language Acquisition Device | 假設的先天語言學習機制 | 刺激貧乏論證 |
+| 關鍵期 | Critical Period | 習得特別敏感的生物窗口 | 敏感期更準確 |
+| 語碼轉換 | Code-switching | 在對話中交替使用兩種語言 | 受語法與社會規範約束 |
+| 舌尖現象 | Tip-of-the-tongue | 知道詞卻暫時提取不到語音形 | 語義先於語音 |
+| 失語症 | Aphasia | 腦損傷導致的語言障礙 | 分流暢與非流暢型 |
+| 構式 | Construction | 形式與意義配對的語言單位 | 用法基礎理論核心 |
+| 語用推理 | Pragmatic Inference | 依語境推斷言外之意 | 含含義與指稱 |
+| 心理詞彙 | Mental Lexicon | 詞形、語音與意義的儲存系統 | 網絡式組織 |
+| 語言相對論 | Linguistic Relativity | 語言類別影響認知加工的主張 | 弱版本證據較多 |
 
-### 1.2 理論與實證
-- **主要理論**: Liberman et al. (1967) 類別知覺理論；Kuhl et al. (1992) 母語知覺再調整
-- **關鍵研究**: Kuhl et al. (1992)：嬰兒在 6-12 個月之間對母語音素的知覺敏感性提升，對非母語音素的敏感性下降——這個「再調整」過程與語言環境密切相關；Kuhl 的研究也發現豐富的語言輸入（不是任何語言輸入）對語音知覺發展的關鍵作用
-- **重要數字**: 英語 /r/-/l/ 區分：VOT 差異約 30ms；說日語的成人幾乎無法區分這個差異，但說英語的嬰兒（6-8個月）在接觸日語環境前仍能區分
-
-### 1.3 批判性觀察
-類別知覺是語音知覺的預設模式，但不是唯一的。在某些條件下（如訓練、知覺學習），成人可以學會感知新的語音類別——挑戰了「類別知覺是不可改變的」的早期結論。
-
-### 1.4 Deep test question
-設計一個實驗來測試：普通話使用者能否區分英語的 /v/ 和 /w/？你會如何測量這個區分能力，並提供訓練？
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A["Phonological Processing<br/>語音處理"]
-    A --> B["Acoustic Signal<br/>聲學信號"]
-    B --> C["Phonetic Analysis<br/>語音分析"]
-    C --> D["Categorical Perception<br/>類別知覺"]
-    D --> E["Language-specific mapping<br/>語言特定映射"]
-    E --> F["Phoneme perception<br/>音素知覺"]
-    G["McGurk Effect"] --> H["Visual /ba/ + Audio /ga/<br/>視覺 /ba/ + 聽覺 /ga/"]
-    H --> I["Perceived as /da/<br/>感知為 /da/"]
-    style H fill:#fff3e0
-    style I fill:#ffcdd2
-```
+使用對照表時不要只背譯名：先說出定義，再舉一個正例與一個反例，最後指出它與最接近概念的差別。考試與研究寫作中，概念混淆往往比事實遺忘更致命，因為後續的假設、操作化與解釋都會被帶偏。
 
 ---
 
-## 2. 語言產生模型 — Language Production
+## 5 個核心心智模型 / Five Core Mental Models
 
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 典型發現 |
+### 核心心智模型 1：雙系統：語法與詞彙語義相對分離
+
+Noam Chomsky（1957，1965）把語法視為規則支配的生成系統；Jerry Fodor（1983）主張語言加工具有模組性。臨床證據顯示，布羅卡失語症患者產出費力、語法形態缺失但理解相對保留，韋尼克失語症患者說話流暢卻意義空洞、理解受損，構成雙重分離。
+
+Grodzinsky（2000）的綜述指出句法加工與語義整合的神經基礎不完全重疊。但分離不等於互不往來：現代神經影像顯示語言網絡是分散而互動的，傳統布羅卡與韋尼克二分過於簡化，損傷效應也受病灶大小與恢復重組影響。
+
+教學與臨床含義是評估要分開測：詞彙量正常不代表句法理解正常，流暢說話也不代表理解。分系統評估才能設計針對性治療。
+
+### 核心心智模型 2：關鍵期：生物約束與經驗的交互
+
+Eric Lenneberg（1967）提出語言習得關鍵期；Steven Pinker（1994）以語言本能論普及此觀。Elissa Newport（1990）對手語習得年齡的研究顯示，晚接觸者即使使用多年，語法判斷仍遜於早接觸者，支持敏感窗口存在。
+
+Kim 等人（1997）的影像研究發現早期雙語者兩種語言在布羅卡區重疊較多，晚期雙語者分離較明顯，提示習得年齡塑造神經組織。但關鍵期不是懸崖：成人仍能學好第二語言，詞彙學習終身可行，受影響較大的是語音與自動化語法。
+
+政策含義要謹慎：早期接觸有優勢不等於越早沉浸越好，輸入質量、母語發展與學習動機同樣重要。把敏感期誤讀為過期作廢，會不必要地打擊成人學習者。
+
+### 核心心智模型 3：層級加工：從語音到語用的連續互動
+
+Willem Levelt（1989）把言語產生分為概念化、形式化與發音，形式化再分語法編碼與語音編碼；Levelt、Roelofs 與 Meyer（1999）細化詞彙提取的時間進程。理解端則由語音分析、詞彙提取、句法分析、語義整合到語用推理。
+
+層級不等於嚴格串行。Altmann 與 Kamide（1999）的眼動研究顯示，語境在句子早期已引導注視，聽者會預測即將出現的詞。McClelland 與 Elman（1986）的 TRACE 模型用交互激活說明各層同時互相影響。
+
+口誤與舌尖現象是檢驗模型的窗口：錯誤多保留語法類別，顯示編碼分階段；舌尖時知道詞義與首音卻說不出全形，顯示語義與語音提取可分離。
+
+### 核心心智模型 4：理解是建構情境模型，不是錄音
+
+Walter Kintsch（1988，1998）的建構整合模型主張讀者先建構命題網絡，再整合為連貫表徵；Philip Johnson-Laird（1983）的心理模型理論強調理解是建構所描述情境的模型。記憶因此是重構性的，逐字表層消退最快，情境模型保留最久。
+
+花園路句顯示句法分析的承諾與修正成本；Glenberg 等人（1987）的研究顯示與情境一致的句子更易記住，支持具身模擬參與理解。歧義消解同時用詞頻、句法偏好、語義合理性與語篇語境。
+
+閱讀教學含義是教學生監控連貫性：讀不懂時回讀、提問、作圖表徵關係，而非只查生詞。理解失敗常是整合失敗，不是解碼失敗。
+
+### 核心心智模型 5：語言與思維：引導注意，而非決定概念
+
+Edward Sapir（1921）與 Benjamin Lee Whorf（1956）的語言相對論經歷強弱版本之爭。Winawer 等人（2007）發現俄語使用者因有兩個藍色詞而更快區分藍色深淺，顯示詞彙類別可引導知覺辨別；Lera Boroditsky（2011）報告語言隱喻影響時間與空間表徵。
+
+Paul Bloom 與 Frank Keil（2001）批評強決定論：沒有詞彙不代表沒有概念，嬰兒與動物在無語言下也能表徵數量與因果。Gleitman 與 Papafragou（2012）的綜述認為效應多屬注意力引導與任務策略，幅度有限且依情境而變。
+
+穩健結論是弱相對論：語言提供習慣性的分類與注意偏好，在線加工時影響表現，但不封閉概念可能性。翻譯困難多來自概念切分與語用慣例不同，而非不可言說。
+
+---
+
+## 量化工具 / Quantitative Tools
+
+以下公式不是裝飾，而是把口頭主張變成可檢驗預測的工具。使用時必須同時報告單位、樣本、信賴區間與適用範圍；只報顯著性而不報效應量，無法判斷教育或臨床意義。
+
+$$P(w\mid context)=\frac{P(context\mid w)P(w)}{P(context)}$$
+
+貝葉斯詞彙預測：語境線索與詞頻共同決定候選詞的後驗概率。
+
+$$RT=a+b\log(\text{frequency})$$
+
+詞頻效應的近似關係：頻率越高反應越快，呈對數遞減。
+
+$$H=-\sum_i p_i\log_2 p_i$$
+
+熵量化不確定性，可用於描述詞彙或句法預測難度。
+
+$$d' = Z(\text{hit})-Z(\text{false alarm})$$
+
+信號檢測敏感度可用於量度音素辨別能力，排除反應偏向。
+
+$$\text{Surprisal}(w)=-\log P(w\mid context)$$
+
+驚奇度模型預測閱讀時間：越不可預測的詞加工越慢。
+
+---
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：天賦論還是用法基礎論
+
+**甲方的最強論點**
+
+Chomsky 的刺激貧乏論證指出兒童聽到的輸入不足以歸納複雜語法卻能迅速習得，暗示先天約束；普遍語法試圖解釋跨語言共性與習得速度。
+
+**乙方的最強論點**
+
+Michael Tomasello（2003）與 Adele Goldberg（1995）的用法基礎觀主張語法由具體構式經統計學習與類推逐步抽象，兒童早期語言確實呈現條目式、動詞島式特徵。
+
+**裁決**
+
+裁決趨向交互：先天學習偏好與社會認知能力可能存在，但內容豐富的普遍語法證據受挑戰；統計學習與構式抽象能解釋越來越多現象。爭論焦點已從有無天賦轉為天賦的具體形式。
+
+### 根本分歧 2：模組論還是互動論
+
+**甲方的最強論點**
+
+Fodor（1983）主張早期語言加工封裝、快速、強制，花園路效應與斯特魯普式干擾支持自動化模組的存在。
+
+**乙方的最強論點**
+
+互動論以 TRACE 等模型與眼動證據顯示語義與語境很早影響句法與詞彙加工，封裝難以維持；腦網絡證據亦顯示廣泛互動。
+
+**裁決**
+
+裁決是程度問題：加工有相對專門化的成分與時間窗，但資訊流是雙向的。把模組理解為功能分工而非資訊孤島，較符合現有證據。
+
+### 根本分歧 3：語言決定認知還是認知普遍
+
+**甲方的最強論點**
+
+強相對論者引用顏色、空間、時間與數詞系統差異，認為語言類別塑造日常認知習慣，雙語者在不同語言下表現可切換。
+
+**乙方的最強論點**
+
+普遍論者指出核心概念跨文化穩定，語言效應在非語言任務與延遲測量中常減弱，任務要求本身可能誘發語言策略。
+
+**裁決**
+
+裁決支持弱相對論加任務敏感性：語言影響在線注意與編碼策略，不決定概念庫存。研究設計須用非語言任務與干擾條件分辨策略效應。
+
+---
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. 麥格克效應如何揭示語音知覺的建構性？
+2. 關鍵期與用法基礎論為何不必然互斥，如何設計分辨實驗？
+3. Levelt 模型如何解釋口誤的系統性？
+4. 花園路效應的機制是甚麼，哪些資訊能減少回溯成本？
+5. 中文與英文閱讀的眼動差異對閱讀障礙理論有何啟示？
+6. 刺激貧乏論證的邏輯與主要批評是甚麼？
+7. 早期與晚期雙語者的腦組織差異對教育政策有何含義？
+8. 情境模型與逐字記憶的區別如何用實驗證明？
+9. 翻譯的極限為何是概念與語用問題而非僅詞彙問題？
+10. 設計研究香港青少年粵英語碼轉換的方法組合並比較優劣。
+
+作答要求：每題先給結論，再給機制，再給一項支持證據與一項限制，最後說明若證據相反你會如何修正結論。這種寫法能區分真正理解與術語堆砌。
+
+---
+
+## Deep Dive 1：語音知覺與母語再調整
+
+Patricia Kuhl 等人（1992）發現嬰兒在六至十二個月間對母語音素敏感度上升、非母語下降，稱為知覺再調整；真人互動輸入比錄音更有效，顯示社會線索參與學習。
+
+成人仍可經訓練改善非母語對比，但需大量帶回饋練習且遷移有限；這與敏感期而非絕對關鍵期一致。
+
+## Deep Dive 2：詞彙提取與頻率
+
+詞頻、習得年齡與鄰居密度影響提取速度；高頻詞更快，早期習得詞更穩。眼動與腦電的時間進程顯示語境預測能預先激活候選詞。
+
+雙語者兩種語言詞彙常共同激活，抑制控制參與選擇，這解釋了語碼轉換成本與偶發的跨語言干擾。
+
+## Deep Dive 3：句法歧義與重分析
+
+歧義句的初步分析受句法偏好與詞彙偏好共同決定，重分析成本反映在閱讀時間與腦電成分上。語義合理性高時，錯誤分析甚至可能不被察覺，留下所謂夠好表徵。
+
+這提醒評估理解不能只問大意，細節問題才能暴露未修正的誤解。
+
+## Deep Dive 4：閱讀的雙通道
+
+Max Coltheart 等人（2001）的雙通道模型區分詞彙通道與拼讀通道；中文閱讀更依賴字形與形態意識，英文更依賴音素意識，閱讀障礙的表現因此具語言特異性。
+
+干預須按文字系統設計：中文加強形態與字形結構，英文加強音素與拼讀對應，不能直接移植。
+
+## Deep Dive 5：語用與社會認知
+
+理解含義、諷刺與間接請求需要推斷說者意圖，涉及心智理論。兒童語用發展晚於句法，雙語經驗可能促進視角轉換。
+
+臨床評估若只測句法詞彙，會漏掉社交溝通困難；需加入自然對話樣本。
+
+---
+
+## 研究設計工作坊 / Research Design Workshop
+
+把本章概念變成研究時，依序完成下表。順序不可顛倒：先界定構念才選測量，先定最小有意義效應才算樣本，先寫分析計劃才看數據。跳步是多數學生研究設計被退回的原因。
+
+| 步驟 | 要回答的問題 | 產出 | 常見錯誤 |
 |---|---|---|---|
-| Preverbal message | 前言語訊息 | 想表達的意圖 | Levelt 模型 |
-| Grammatical encoding | 語法編碼 | 選擇詞序和形態 | 舌頭打結 |
-| Phonological encoding | 語音編碼 | 選擇聲音形式 | Tip of tongue |
-| Articulation | 發音 | 運動執行 | 說出話語 |
-| Tip-of-tongue | 舌尖現象 | 知道詞存在但提取失敗 | 頻率效應 |
-| Speech error | 口誤 | 言語生成中的系統性錯誤 | 語法、語音錯誤 |
+| 界定問題 | 現象是甚麼，誰受影響 | 一句可檢驗的問題 | 題目大而空 |
+| 文獻地圖 | 已知甚麼，爭議在哪 | 理論與證據對照表 | 只引支持自己的研究 |
+| 構念定義 | 核心概念如何界定 | 定義加正反例 | 用同義詞循環定義 |
+| 操作化 | 用甚麼程序測量 | 工具與計分規則 | 測量與構念脫節 |
+| 假設 | 預測方向與機制 | 可證偽的預測 | 任何結果都能解釋 |
+| 設計選擇 | 實驗、相關或質性 | 設計與效度取捨說明 | 方法與問題不匹配 |
+| 抽樣 | 樣本代表誰 | 納入排除準則 | 方便樣本卻宣稱普遍 |
+| 功效 | 需要多少樣本 | 功效分析結果 | 先收數據再補理由 |
+| 倫理 | 風險與同意如何處理 | 倫理審查材料 | 忽略標籤與隱私風險 |
+| 預先登記 | 分析計劃是否公開 | 登記連結與時間戳 | 看完數據改假設 |
+| 數據收集 | 程序是否標準化 | 原始數據與日誌 | 條件間程序不一致 |
+| 分析 | 按計劃還是探索 | 主要與次要分析分開 | 只報顯著結果 |
+| 解釋 | 效應多大，邊界在哪 | 效應量與信賴區間 | 把相關說成因果 |
+| 開放分享 | 材料數據能否驗證 | 去識別數據與代碼 | 只分享結論不分享證據 |
 
-### 2.2 理論與實證
-- **主要理論**: Levelt (1989, 1999) 言語生成的三層模型（訊息層→語法層→語音層→發音層）
-- **關鍵研究**: Levelt et al. (1999) 的舌尖研究（tip-of-tongue）：當處於 TOT 狀態時，個體通常知道目標詞的語音特性（如首字母）和語法特性（如詞性）；這個發現證明了詞彙-語法信息和語音信息是分別存儲的
-- **重要數字**: 言語產生中，詞彙選擇約需要 150-200ms；語音編碼約 100-150ms；平均說話速度：150-200 words/min
+完成工作坊後，用一句話寫出你的研究若失敗會學到甚麼。答不出來，代表設計還不能區分競爭解釋，需要回到假設與測量步驟重做。
 
-### 2.3 批判性觀察
-Levelt 的模型是描述性的而非解釋性的——它告訴我們言語產生的階段，但不解釋為什麼這些階段存在。計算模型（交互激活模型）提供了更深層的解釋，但代價是增加了複雜性。
+## 評估量規 / Assessment Rubric
 
-### 2.4 Deep test question
-為什麼口誤（speech errors）往往是「語法錯誤」（將動詞和名詞交換）而非「語音錯誤」（隨機音素替換）？這個發現告訴我們言語產生模型的什麼結構？
-
-### 2.5 圖解
-```mermaid
-flowchart TD
-    A["Language Production Pipeline<br/>言語生成流程"]
-    A --> B["Preverbal Message<br/>前言語訊息<br/>What to say"]
-    B --> C["Grammatical Encoding<br/>語法編碼<br/>Select words, morphology"]
-    C --> D["Phonological Encoding<br/>語音編碼<br/>Phonemes, stress"]
-    D --> E["Articulation<br/>發音<br/>Motor execution"]
-    
-    F["Monitoring"] -.-> B
-    F["Monitoring"] -.-> C
-    F["Monitoring"] -.-> D
-    F["Self-monitoring<br/>自我監控"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-    style E fill:#fce4ec
-```
-
----
-
-## 3. 第一語言習得 — First Language Acquisition
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 關鍵年齡 |
+| 維度 | 優秀 | 合格 | 不足 |
 |---|---|---|---|
-| Cooing | 咕咕期 | 6-8周的喉嚨發聲 | 2 months |
-| Babbling | 牙牙學語期 | 6-10月的無意義音節 | 6-10 months |
-| Holophrase | 單詞期 | 一個詞表達完整句子 | 12-18 months |
-| Telegraphic speech | 電報式言語 | 省略功能詞的短語 | 18-24 months |
-| Overregularization | 過度規則化 | 過度應用習得的規則 | 2-4 years |
-| Critical period | 關鍵期 | 語言習得的生物窗口 | Before puberty |
+| 概念準確 | 定義精確並能舉反例 | 定義大致正確 | 混淆近義概念 |
+| 機制說明 | 因果鏈完整且有中介 | 有方向但缺步驟 | 只列術語 |
+| 證據使用 | 引對題研究並報效應 | 引研究但不判讀 | 只引學者名字 |
+| 批判思考 | 指邊界與競爭解釋 | 提限制但籠統 | 全盤接受或全盤否定 |
+| 應用遷移 | 用於新情境並預測 | 能舉課堂例子 | 只複述原文例子 |
+| 表達組織 | 結論先行層次分明 | 大致連貫 | 堆砌無主線 |
 
-### 3.2 理論與實證
-- **主要理論**: Chomsky (1965) LAD；Skinner (1957) 強化論（被批評）；Tomasello (2003) 使用論
-- **關鍵研究**: Brown & Hanlon (1970)：照顧者對兒童語法的「正確回應率」僅 30%——證明語法習得不能僅靠強化；Marcus (1993)：「消極證據」（negative evidence）的缺乏如何被其他機制補償
-- **重要數字**: 典型兒童在 18 個月時詞彙爆發（vocabulary spurt）；5 歲兒童掌握約 2,500-5,000 詞；英語兒童在 3-4 歲出現過度規則化（如 "goed" for "went"）
+自評時逐維度找證據句：找不到對應句子就不能給自己該等級。這種證據式自評本身就是元認知訓練，能減少流暢錯覺，即重讀時覺得懂、合上書卻寫不出的現象。
 
-### 3.3 批判性觀察
-過度規則化是語法習得最重要的證據之一：兒童不是「記住」動詞的過去式，而是「發現」了規則並系統性地應用——這個系統性錯誤證明了兒童在建構語法規則，而非簡單的模仿。
+## 常見誤解與糾正 / Common Misconceptions
 
-### 3.4 Deep test question
-為什麼兒童在習得母語時會出現「過度規則化」（如說「goed」而非「went」）？這個錯誤支持了哪種習得理論？它如何被用來反駱 Skinner 的強化論？
-
-### 3.5 圖解
-```mermaid
-flowchart TD
-    A["Language Acquisition Stages<br/>語言習得階段"]
-    A --> B["0-2 mo: Cooing<br/>咕咕期"]
-    A --> C["6-10 mo: Babbling<br/>牙牙學語"]
-    A --> D["12-18 mo: First words<br/>單詞期"]
-    A --> E["18-24 mo: Two-word<br/>雙詞期"]
-    A --> F["2-3 yr: Telegraphic<br/>電報式言語"]
-    A --> G["3-5 yr: Overregularization<br/>過度規則化"]
-    A --> H["5+ yr: Adult-like<br/>成人語法"]
-    
-    B -.->|"Input from caregivers<br/>照顧者輸入"| C
-    C -.->|"Self-monitoring<br/>自我監控"| D
-    D -.->|"Pattern detection<br/>模式偵測"| E
-    E -.->|"Rule formation<br/>規則形成"| F
-    F -.->|"Correction<br/>修正"| G
-    G -.->|"Integration<br/>整合"| H
-    
-    style D fill:#c8e6c9
-    style G fill:#fff3e0
-```
-
----
-
-## 4. 第二語言習得 — Second Language Acquisition
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 習得差異 |
-|---|---|---|---|
-| L1 transfer | 第一語言遷移 | 母語影響第二語言習得 | 語音、語法 |
-| Interlanguage | 過渡語言 | L2 習得者的中介語言系統 | 系統性但非目標語 |
-| Fossilization | 化石化 | L2 習得停在不完美狀態 | 晚期習得者常見 |
-| Age of acquisition | 習得年齡 | 接觸 L2 時的年齡 | 關鍵期效應 |
-| Input hypothesis | 輸入假說 | 可理解輸入決定習得 | Krashen |
-| Communicative competence | 交際能力 | 語言使用的整體能力 | 超越語法正確 |
-
-### 4.2 理論與實證
-- **主要理論**: Krashen (1985) 監控假說；Selinker (1972) 化石化；Long (1996) 互動假說
-- **關鍵研究**: Johnson (1992)：高難度 L2 語法結構在晚期習得者中（N=258）即使訓練 6 個月後仍有「不可消除」的錯誤——支持化石化現象；Hyltenstam & Abrahamsson (2003) 的回顧發現：成人 L2 習得者在最複雜的語法結構上從未達到母語者水平，即使接觸超過 10 年
-- **重要數字**: 成人 L2 習得者的語音系統約 70-80% 達到母語水平；句法系統僅 40-60% 達到母語水平
-
-### 4.3 批判性觀察
-第二語言習得研究的一個主要問題是：多數研究測量的是「接受性能力」而非「生成性能力」。說一口流利 L2 比理解 L2 難得多——這個區分解釋了很多看似矛盾的發現。
-
-### 4.4 Deep test question
-一個香港中學生在英語考試中語法分數很高（90%），但在口語考試中仍然有外國口音和偶發的語法錯誤。解釋這個現象，並說明語音習得和語法習得的差異。
-
-### 4.5 圖解
-```mermaid
-flowchart TD
-    A["Second Language Acquisition<br/>第二語言習得"]
-    A --> B["Age of Acquisition<br/>習得年齡"]
-    A --> C["Input Quality<br/>輸入質量"]
-    A --> D["Motivation<br/>動機"]
-    A --> E["Aptitude<br/>語言天賦"]
-    
-    B --> F["Early: Near-native<br/>早期：接近母語"]
-    B --> G["Late: Fossilization<br/>晚期：石化"]
-    C --> H["Comprehensible input<br/>可理解輸入"]
-    C --> I["Rich interaction<br/>豐富互動"]
-    
-    F -.-> J["Ultimate attainment<br/>最終水平"]
-    G -.-> J
-    I -.-> J
-    
-    style F fill:#c8e6c9
-    style G fill:#ffcdd2
-```
-
----
-
-## 5. 閱讀的認知過程 — Reading Processes
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 閱讀差異 |
-|---|---|---|---|
-| Dual route model | 雙通道模型 | 語音和視覺兩條閱讀通道 | 英語/漢語差異 |
-| Dyslexia | 閱讀障礙 | 閱讀習得的發展性障礙 | 音韻缺陷 |
-| Phonological recoding | 語音再編碼 | 將字母轉換為聲音 | 拼音文字 |
-| Orthographic processing | 正字法加工 | 直接從形態識別詞彙 | 高頻詞 |
-| Fixation | 注視 | 眼睛在文字上的停留 | 800ms avg |
-| Saccade | 跳視 | 眼睛在文字間的跳動 | 25-30ms |
-
-### 5.2 理論與實證
-- **主要理論**: Coltheart (1978, 2001) 雙通道閱讀模型；Perfetti (1985) 閱讀的資源理論；Tan & Perfetti (1999) 漢語閱讀的理論
-- **關鍵研究**: Tan et al. (2000)：漢字閱讀中，語義和語音信息同時激活；而拼音文字閱讀中，語音激活是串列的——這個發現對漢語閱讀障礙的理論有重要意義；Perfetti 的閱讀能力模型（Reading Adequacy）認為：閱讀能力取決於語音加工、口語詞彙和正字法知識的整合
-- **重要數字**: 熟練讀者的閱讀速度：250-300 wpm；每個注視平均覆蓋 7-9 個字母空間；漢字閱讀的注視次數比英語閱讀多 20-30%
-
-### 5.3 批判性觀察
-漢語閱讀障礙的診斷和治療落後於拼音文字系統，其中一個原因是雙通道模型主要基於拼音文字研究。在漢語中，語義激活和正字法加工的關係更緊密——這意味著漢語閱讀障礙可能有不同的認知機制。
-
-### 5.4 Deep test question
-為什麼英語的 dyslexia 兒童的閱讀障礙主要表現為「解碼困難」（decoding difficulty），而漢語的 dyslexia 研究顯示「語義加工缺陷」同樣重要？這個差異對教育干預有什麼意義？
-
-### 5.5 圖解
-```mermaid
-flowchart TD
-    A["Reading Process<br/>閱讀過程"]
-    A --> B["Visual Encoding<br/>視覺編碼"]
-    B --> C["Orthographic Processing<br/>正字法加工"]
-    B --> D["Phonological Recoding<br/>語音再編碼"]
-    
-    C --> E["Direct lexical access<br/>直接詞彙提取"]
-    D --> F["Sublexical assembly<br/>亞詞彙組裝"]
-    
-    E --> G["Semantic Access<br/>語義提取"]
-    F --> G
-    
-    G --> H["Sentence Integration<br/>句子整合"]
-    G --> I["Context Integration<br/>語境整合"]
-    
-    J["Dyslexia"] --> K["Phonological deficit<br/>語音缺陷"]
-    J --> L["Visual processing<br/>視覺加工缺陷"]
-    K --> M["Cannot decode<br/>無法解碼"]
-    L --> M
-    
-    style K fill:#ffcdd2
-    style M fill:#ffcdd2
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: McGurk 效應與語音知覺
-**問題**: McGurk 效應如何揭示語音知覺的建構性？
-
-**Answer**: McGurk 效應（McGurk & MacDonald, 1976）：當視覺輸入是 /ga/ 的口型但聽覺輸入是 /ba/ 時，受試者通常感知為 /da/。這是因為大腦整合了視覺和聽覺信息來「猜測」說話者實際說的音。這個效應揭示：（1）語音知覺不是純聽覺的；（2）大腦在建構語音知覺，而不是「解碼」物理聲學信號；（3）多感官整合在語音知覺中是無意識的、自動的。這個效應在安靜環境下更強，在噪聲環境下減弱——支持了「聽覺是主要通道」的結論。
-
-**心理學意義**: 這個發現對電話交談（沒有視覺信息）和視頻會議（有時延遲的視覺信息）有實際意義。
-
----
-
-## 詳解 2: 言語生成模型與口誤
-**問題**: Levelt 的言語生成模型如何解釋口誤的系統性？
-
-**Answer**: 口誤（speech errors）有幾種系統性類型：（1）語素交換（如 "kicking the bucket" → "bucking the ticket"）——發生在語法編碼層；（2）語音置換（如 "speak quietly" → "qupeak switly"）——發生在語音編碼層；（3）語義相關錯誤（如 "sweet potato" → "potato sweet"）——發生在語義編碼層。這些錯誤的規律性揭示了言語生成的離散階段結構。Dell (1986) 的交互激活模型能同時解釋這些錯誤：當某個節點被抑制時，相關節點可能被錯誤激活。
-
-**心理學意義**: 口誤不是隨機的噪音，而是語言生成過程的有規律產物——研究口誤是窺探正常言語生成過程的窗口。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 語言處理的認知架構
-```mermaid
-flowchart TD
-    A["Language Processing Architecture<br/>語言處理認知架構"]
-    A --> B["Speech Perception<br/>語音知覺"]
-    A --> C["Lexical Access<br/>詞彙提取"]
-    A --> D["Syntactic Processing<br/>句法處理"]
-    A --> E["Semantic Integration<br/>語義整合"]
-    A --> F["Pragmatic Inference<br/>語用推理"]
-    
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> B
-    
-    G["Broca's area<br/>布洛卡區"] --> D
-    H["Wernicke's area<br/>韋尼克區"] --> C
-    H --> E
-    G -.->|"Syntax → Phonology<br/>句法→語音"| B
-    
-    style D fill:#fff9c4
-    style E fill:#c8e6c9
-    style C fill:#e3f2fd
-```
-
-## 📊 Diagram 2: 語言習得的年齡效應
-```mermaid
-flowchart LR
-    A["Age of Language Acquisition<br/>語言習得年齡"]
-    A --> B["Before age 7<br/>7歲前"]
-    A --> C["Age 7-12<br/>7-12歲"]
-    A --> D["After age 12<br/>12歲後"]
-    
-    B --> E["Native-like phonology<br/>母語水平語音"]
-    B --> F["Near-native syntax<br/>接近母語句法"]
-    C --> G["Accented phonology<br/>外國口音"]
-    C --> H["High L2 proficiency<br/>高 L2 水平"]
-    D --> I["Persistent accent<br/>持久外國口音"]
-    D --> J["Variable syntax<br/>變異句法水平"]
-    
-    style B fill:#c8e6c9
-    style C fill:#fff9c4
-    style D fill:#ffcdd2
-```
-
-## 📊 Diagram 3: 雙語者語言系統
-```mermaid
-flowchart TD
-    A["Bilingual Language System<br/>雙語者語言系統"]
-    A --> B["Early Bilingual<br/>早期雙語者"]
-    A --> C["Late Bilingual<br/>晚期雙語者"]
-    
-    B --> B1["Shared L1/L2 neural network<br/>共用 L1/L2 神經網絡"]
-    B1 --> B2["Both languages in Broca's area<br/>兩種語言都在布洛卡區"]
-    
-    C --> C1["Separate L1/L2 networks<br/>分開的 L1/L2 網絡"]
-    C1 --> C2["L1 and L2 in different regions<br/>L1 和 L2 在不同區域"]
-    
-    D["Language Switching"] --> D1["Inhibition of non-target language<br/>抑制非目標語言"]
-    D1 --> D2["Increased cognitive load<br/>認知負荷增加"]
-    style D1 fill:#fff3e0
-```
-
-## 📊 Diagram 4: 心理語言學的理論光譜
-```mermaid
-flowchart TD
-    A["Psycholinguistics Theories<br/>心理語言學理論"]
-    A --> B["Nativist 天賦論"]
-    A --> C["Connectionist 連接主義"]
-    A --> D["Usage-based 使用論"]
-    
-    B --> B1["Chomsky: LAD"]
-    B1 --> B2["Pinker: Language Instinct"]
-    
-    C --> C1["McClelland & Elman: TRACE"]
-    C1 --> C2["Interactive activation<br/>互動激活"]
-    
-    D --> D1["Tomasello: Intentionality"]
-    D1 --> D2["Emergent grammar<br/>湧現語法"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 5: 閱讀的神經認知過程
-```mermaid
-flowchart LR
-    A["Reading Circuit<br/>閱讀神經回路"]
-    A --> B["Visual cortex<br/>視覺皮層"]
-    B --> C["VWFA<br/>視覺詞彙形成區"]
-    
-    C --> D["Phonological pathway<br/>語音通道"]
-    C --> E["Semantic pathway<br/>語義通道"]
-    
-    D --> F["Broca's area<br/>布洛卡區"]
-    E --> G["Wernicke's area<br/>韋尼克區"]
-    
-    F --> H["Articulation<br/>發音"]
-    G --> H
-    
-    style D fill:#e3f2fd
-    style E fill:#c8e6c9
-```
-
----
-
-## 總結
-1. **語言是認知科學的核心**: 語言結構揭示了認知結構；語言習得是認知發展的窗口
-2. **雙系統是語言處理的組織原則**: 語音/語法/語義/語用各有不同的認知機制和大腦基礎
-3. **關鍵期效應是真實的但有限**: 語音最敏感，語義次之，句法遷移性最強
-4. **閱讀不是自然的認知能力**: 人類進化未為閱讀設計——這使得閱讀障礙常見，也使得閱讀教學需要特別設計
-5. **語言是多模態的**: 語音知覺是多感官整合；語言處理涉及視覺、聽覺、運動和語義網絡
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 誤解 | 為何吸引人 | 糾正 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 顯著就是重要 | p 值看似客觀門檻 | 同時看效應量、成本與信賴區間 |
+| 相關就是因果 | 故事容易編 | 查時間順序、混淆與反向因果 |
+| 腦區亮就是機制 | 影像直觀 | 逆向推論需獨立證據 |
+| 樣本大就無偏 | 數字給人安全感 | 大樣本放大系統性偏倚 |
+| 理論新就更好 | 新鮮感 | 新理論要解釋舊證據並作新預測 |
+| 個人經驗勝統計 | 經驗生動可得 | 經驗無對照且記憶會重構 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+糾正誤解時不要只說錯，要給替代解釋：人腦偏好有故事的答案，拿走錯誤故事而不給新故事，舊信念很快會回來。這與概念改變教學的原理相同。
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+---
 
+## 圖解總覽 / Diagram Overview
 
+### 圖解（flowchart）
 
-## 中文總結 (Bilingual Summary)
+```mermaid
+flowchart TD
+    A["輸入 Input"] --> B["加工 Processing"]
+    B --> C{"判斷 Decision"}
+    C -->|"支持"| D["更新模型 Update"]
+    C -->|"衝突"| E["修正假設 Revise"]
+    E --> B
+    D --> F["輸出 Output"]
+```
 
-呢個 course 涵蓋咗以下核心概念：
+### 圖解（sequenceDiagram）
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+```mermaid
+sequenceDiagram
+    participant L as 學習者 Learner
+    participant T as 教師或刺激 Teacher/Stimulus
+    participant F as 反饋 Feedback
+    L->>T: 提出預測或反應
+    T->>F: 提供結果
+    F-->>L: 比較預期與實際
+    L->>L: 調整策略
+```
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+### 圖解（stateDiagram-v2）
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+```mermaid
+stateDiagram-v2
+    [*] --> 初始 Initial
+    初始 --> 探索 Exploring: 接觸新資訊
+    探索 --> 衝突 Conflict: 預測失敗
+    衝突 --> 重組 Reorganising: 獲得支架
+    重組 --> 穩定 Stable: 成功遷移
+    穩定 --> [*]
+```
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+### 圖解（mindmap）
 
-### Career Pathways
+```mermaid
+mindmap
+  root((核心概念 Core))
+    理論 Theory
+      機制 Mechanism
+      邊界條件 Boundary
+    證據 Evidence
+      實驗 Experiment
+      場域研究 Field
+    應用 Application
+      評估 Assessment
+      干預 Intervention
+```
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### 圖解（timeline）
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+```mermaid
+timeline
+    title 理論發展 Theory Development
+    早期 : 經典觀察與概念提出
+    中期 : 實驗範式與量化測量
+    近期 : 跨學科整合與大規模複製
+    現在 : 計算模型與個人化應用
+```
 
+### 圖解（pie）
 
+```mermaid
+pie title 證據來源 Evidence Sources
+    "實驗研究" : 40
+    "縱貫研究" : 25
+    "場域干預" : 20
+    "質性與個案" : 15
+```
 
-## Extended Notes (袁騰飛式)
+---
 
-### Historical Context
+## 詳解 / Solutions 1-10
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### 詳解 / Solutions 1
 
-### Modern Applications
+**問題**：麥格克效應
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**完整解答**：聽到一個音節同時看到不一致口型時，知覺融合為第三個音節，證明語音知覺整合視聽資訊且在意識前自動發生，不是單純聽覺記錄。
 
-### Experimental Methods
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
 
-### Computational Tools
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+### 詳解 / Solutions 2
 
-### Self-Study Path
+**問題**：關鍵期與用法
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**完整解答**：兩者可共存：生物敏感窗口決定學習效率，用法經驗提供內容。分辨實驗可控制輸入量比較不同習得年齡，並操弄輸入豐富度看交互作用。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 3
+
+**問題**：口誤系統性
+
+**完整解答**：錯誤多交換同類詞或保留音韻結構，顯示語法編碼先於語音編碼且各階段有獨立表徵，隨機噪聲無法解釋這種規律。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 4
+
+**問題**：花園路
+
+**完整解答**：分析器偏好簡單結構先行，後續輸入推翻時需重建結構，成本見於閱讀時間。動詞偏好、語義線索與標點能提前引導正確分析。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 5
+
+**問題**：中英閱讀眼動
+
+**完整解答**：中文信息密度高、詞界不標示，眼跳較短且依賴字形；英文依賴詞形與音韻。障礙干預須針對該文字系統的核心加工弱點。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 6
+
+**問題**：刺激貧乏
+
+**完整解答**：論證稱輸入不足以學得語法故需先天約束；批評指出輸入比假設豐富、統計學習能力被低估，且普遍語法預測難以證偽。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 7
+
+**問題**：雙語腦組織
+
+**完整解答**：早期雙語重疊較多、晚期分離較明顯，反映習得年齡與熟練度共同塑造網絡。政策上早期優質輸入有益，但成人學習仍有價值，不應宿命化。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 8
+
+**問題**：情境模型證據
+
+**完整解答**：逐字改變但意義相同時讀者常察覺不到，意義改變則易察覺；延遲後情境細節保留優於表層措辭，證明記憶以模型為主。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 9
+
+**問題**：翻譯極限
+
+**完整解答**：詞彙切分、隱喻、禮貌等級與文化腳本不同，逐字對譯會丟失語用效果；譯者要在形式與功能之間取捨並補償。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+### 詳解 / Solutions 10
+
+**問題**：語碼轉換研究
+
+**完整解答**：結合自然語料錄音、眼動或腦電實驗與社會語言訪談：語料保生態效度，實驗測加工成本，訪談揭示身份與規範動機，三者互補。
+
+**機制重述**：作答時把因果鏈逐環寫出，標明哪一環有直接證據、哪一環是推論。推論環節要提出可檢驗的替代解釋，避免把合理故事當成已證事實。
+
+**邊界與反例**：想一個結論不成立的情境，並說明該情境改變了哪個前提。能主動給反例的答案，通常比只舉支持例子的答案更可信，也更接近研究者的思考方式。
+
+**判分要點**：結論正確只佔一部分；還要看機制是否說清、證據是否對題、邊界條件是否交代。若只寫學者名字與年份而沒有推論鏈，不能視為深度理解。
+
+---
+
+## 一頁總結 / One-Page Summary
+
+- 語法與詞彙語義相對分離，但網絡互動而非孤島。
+- 習得有敏感窗口，經驗質量與社會互動同樣關鍵。
+- 加工分層級卻雙向互動，預測貫穿理解與產生。
+- 理解的產物是情境模型，記憶因此重構而非錄影。
+- 語言引導注意與分類，弱相對論證據較穩健。
+- 雙語研究要同時看習得年齡、熟練度與使用情境。
+
+複習方法：合上教材，用三分鐘口述五個心智模型之間的關係；再各舉一個反例，說明模型在何處失效。能說出失效條件，才算掌握模型而非口號。
+
+---
+
+## 延伸閱讀 / Further Reading
+
+- Chomsky, N.（1957）《Syntactic Structures》，生成語法起點。
+- Levelt, W. J. M.（1989）《Speaking》，言語產生模型。
+- Kintsch, W.（1998）《Comprehension》，建構整合模型。
+- Tomasello, M.（2003）《Constructing a Language》，用法基礎習得。
+- Pinker, S.（1994）《The Language Instinct》，天賦論普及著作。
+- Kuhl, P. K. 等（1992）嬰兒語音知覺再調整研究。
+- Winawer, J. 等（2007）俄語藍色詞與知覺辨別，刊於 PNAS。
+- Boroditsky, L.（2011）語言如何塑造思維綜述。
+
+閱讀順序建議：先讀綜述建立地圖，再讀經典原典理解問題意識，最後讀近年的複製與元分析校正效應量。不要只追最新論文而跳過基礎測量與設計，否則很容易把方法假象誤當理論突破。
+

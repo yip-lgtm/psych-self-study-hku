@@ -1,422 +1,498 @@
-# PSYC7305 — Developmental Psychology
-## Deep Understanding Q&A
+# PSYC7305 — Developmental Psychology 發展心理學
+
+## Deep Understanding Q&A 深度理解問答
+
+Developmental psychology explains how children change over time through interacting biological, cognitive, emotional, social and cultural processes, and why timing, context and cascades matter as much as endpoints.
+
+發展心理學解釋兒童如何隨時間改變，歷程涉及生物、認知、情緒、社會與文化因素的交互作用，並說明為何時機、脈絡與連鎖效應和最終結果同樣重要。
+本科的訓練是分辨年齡差異與發展改變、相關與因果、表型連續與歷程連續，並設計能追蹤個體軌跡的研究。
+讀完本章，你應能評估階段理論、敏感期、依附預測與早期介入宣稱的證據強度。
 
 ---
 
-## 1. 5 Core Mental Models Every Expert Shares
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 1. Development is Both Continuous and Discontinuous
-Experts reject a pure stage-or-no-stage dichotomy. They expect both gradual quantitative change and qualitative reorganizations, and they design methods capable of detecting both.
+| 中文術語 | English Term | 定義 Definition |
+|---|---|---|
+| 物體恆存 | object permanence | 理解物體在看不見時仍然存在的認知成就。 |
+| 依附 | attachment | 嬰兒與照顧者之間尋求親近與安全感的情感連結。 |
+| 敏感期 | sensitive period | 經驗影響特別大、但窗口外仍可改變的時期。 |
+| 關鍵期 | critical period | 經驗必須在此窗口出現的嚴格時期。 |
+| 基因環境相關 | gene-environment correlation | 遺傳傾向與所處環境非隨機配對的現象。 |
+| 基因環境交互作用 | gene-environment interaction | 環境效應因遺傳背景而異，或反之。 |
+| 發展連鎖 | developmental cascade | 早期改變經連鎖反應影響後來多個領域的歷程。 |
+| 心智理論 | theory of mind | 理解他人信念、慾望與意圖可不同於自己的能力。 |
+| 守恆 | conservation | 理解數量在外觀改變下保持不變的邏輯成就。 |
+| 自我調節 | self-regulation | 調控情緒、注意力與行為以達成目標的能力。 |
+| 縱貫研究 | longitudinal study | 對同一批個體重複測量以追蹤改變的研究設計。 |
+| 世代效應 | cohort effect | 出生年代差異冒充年齡效應的混淆因素。 |
+| 鷹架 | scaffolding | 成人依兒童當前能力提供恰到好處的支持。 |
+| 韌性 | resilience | 在逆境下仍維持或恢復良好適應的歷程。 |
 
-### 2. Nature and Nurture are Inseparable (Gene–Environment Interplay)
-Genes and environments co-act through gene–environment correlation and interaction. Experts no longer ask "how much is genetic vs. environmental" in the abstract; they ask "how do specific genetic and environmental factors jointly produce trajectories?"
-
-### 3. Timing Matters: Sensitive Periods and Cascades
-When an experience occurs can be as important as whether it occurs. Early differences can cascade into large later differences. Experts think in developmental pathways and cumulative risk/protection.
-
-### 4. The Child is an Active Agent
-Children are not passive recipients of genes or environment. They select, modify, and create experiences. Experts treat agency and self-organization as central, not peripheral.
-
-### 5. Development is Multilevel and Multidirectional
-Change occurs simultaneously at biological, cognitive, emotional, social, and cultural levels, and not always in the direction of "improvement." Experts expect gains, losses, and reorganization across the lifespan.
-
----
-
-## 2. 3 Places Where Experts Fundamentally Disagree
-
-### Disagreement 1: Stage Theories vs. Continuous / Dynamic Systems Views
-
-**Side A (Neo-Piagetian / stage-oriented)**  
-Strongest argument: There are genuine qualitative shifts in representational capacity and logical structure that cannot be reduced to gradual accumulation of knowledge. Stage models capture these reorganizations and generate strong predictions about what children can and cannot do at different ages.
-
-**Side B (Dynamic systems / continuous views)**  
-Strongest argument: Apparent stages are often artifacts of the tasks and measurement scales used. When finer-grained methods are applied, development looks continuous, context-sensitive, and soft-assembled rather than locked into rigid stages.
-
-### Disagreement 2: The Relative Power of Early Experience
-
-**Side A (Early-experience advocates)**  
-Strongest argument: Early adversity and early enrichment produce long-lasting effects on stress regulation, attachment, language, and cognitive architecture. Sensitive periods and cumulative cascades make the first years disproportionately important for intervention.
-
-**Side B (Lifespan / later-plasticity advocates)**  
-Strongest argument: While early experience matters, later interventions and adult experiences can substantially redirect trajectories. Over-emphasizing the first years risks fatalism and under-investment in adolescent and adult development.
-
-### Disagreement 3: Domain-General vs. Domain-Specific Developmental Mechanisms
-
-**Side A (Domain-general theorists)**  
-Strongest argument: Core cognitive processes (attention, working memory, inhibitory control, statistical learning) cut across domains and explain much of developmental change. Domain-specific accounts often reinvent general mechanisms under new names.
-
-**Side B (Domain-specific / modular theorists)**  
-Strongest argument: Language, theory of mind, number, and face processing show distinct developmental trajectories, neural substrates, and patterns of selective impairment. Domain-general resources are real but insufficient to explain the specificity of developmental outcomes.
+使用方法：先遮住英文欄自我測驗，再遮住定義欄用自己的話解釋。
+How to use: cover the English column and recall, then cover definitions and explain in your own words.
 
 ---
 
-## 3. 10 Questions That Expose Deep Understanding vs. Memorization
+## 核心心智模型 / 5 Core Mental Models
 
-1. Piaget claimed that infants fail object permanence tasks because they lack a permanent object concept. What later evidence forced a revision of this claim, and how do current theories reconcile early competence with later performance limitations?
+### 模型 1 Model 1 — 連續與不連續並存 Continuous and Discontinuous Change
 
-2. Explain the difference between a sensitive period and a critical period. Using language development as the example, what kind of evidence would convince an expert that a true critical period exists?
+Development shows gradual quantitative growth and qualitative reorganisation.
+Piaget (1952) described stages; later work found earlier competence with sensitive measures.
+Experts expect both patterns and choose methods able to detect each, rather than forcing data into one shape.
 
-3. A longitudinal study finds that early secure attachment predicts better social competence at age 10. An expert does not treat this as simple causal evidence for attachment security. What three alternative pathways must be considered?
+發展同時呈現漸進的量變與質性的重組。
+Piaget (1952) 描述階段，後續研究以敏感測量發現更早的能力。
+專家預期兩種型態並存，並選擇能偵測兩者的方法，而非把資料硬塞進單一形狀。
 
-4. Why is the heritability of a trait (e.g., intelligence) not a fixed number? Explain how gene–environment correlation and interaction make heritability estimates context-dependent.
+- 自我檢測 Self-check 1：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 1, stating what it predicts and what it does not predict.
 
-5. Design a study to test whether the "vocabulary explosion" in toddlerhood is a genuine qualitative shift or an artifact of measurement. What pattern of results would support each interpretation?
+### 模型 2 Model 2 — 天性與教養不可分 Gene-Environment Interplay
 
-6. Compare the predictions of a stage theory and a dynamic-systems theory for a child’s performance on a conservation task. How would each theory explain both success and failure on different versions of the task?
+Genes and environments co-act through correlation and interaction; children evoke and select environments matching their dispositions.
+Scarr and McCartney (1983) formalised passive, evocative and active correlation.
+The expert question is how specific factors jointly produce trajectories, not how much each contributes in the abstract.
 
-7. You want to intervene to improve self-regulation in children from high-stress environments. Using a developmental cascades framework, explain why targeting only the child (and not the caregiving environment) is likely to produce limited long-term gains.
+基因與環境經相關與交互作用共同作用；兒童會喚起並選擇符合其傾向的環境。
+Scarr and McCartney (1983) 形式化被動、喚起與主動三種相關。
+專家的問題是具體因素如何共同產生軌跡，而非抽象地問各佔多少。
 
-8. What is the difference between continuity of phenotype and continuity of process? Give a concrete developmental example in which the phenotype looks continuous but the underlying process has changed (or vice versa).
+- 自我檢測 Self-check 2：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 2, stating what it predicts and what it does not predict.
 
-9. A researcher claims that "screen time causes language delay." Using principles from developmental research design, list the methodological standards required before this causal claim can be taken seriously.
+### 模型 3 Model 3 — 時機重要 Timing, Sensitive Periods and Cascades
 
-10. Explain why cross-sectional age differences cannot be straightforwardly interpreted as developmental change. What confounds are present, and what design features reduce them?
+When experience occurs can matter as much as whether it occurs.
+Early differences cascade through schooling, peer relations and self-concept.
+Masten and Cicchetti (2010) showed cascades across competence domains, so intervention timing and sequencing are theoretical choices, not logistics.
+
+經驗發生的時機與是否發生同樣重要。
+早期差異經學校、同儕關係與自我概念連鎖擴大。
+Masten and Cicchetti (2010) 顯示能力領域之間的連鎖效應，因此介入的時機與次序是理論選擇，而非行政安排。
+
+- 自我檢測 Self-check 3：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 3, stating what it predicts and what it does not predict.
+
+### 模型 4 Model 4 — 兒童是主動行動者 The Child as Active Agent
+
+Children select, modify and create experiences; they are not passive recipients of genes or environment.
+Vygotsky (1978) placed social interaction and language at the centre, with children internalising cultural tools.
+Agency and self-organisation are central mechanisms, not noise.
+
+兒童選擇、修改並創造經驗，不是基因或環境的被動接受者。
+Vygotsky (1978) 把社會互動與語言置於中心，兒童內化文化工具。
+能動性與自我組織是核心機制，而非需要排除的噪音。
+
+- 自我檢測 Self-check 4：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 4, stating what it predicts and what it does not predict.
+
+### 模型 5 Model 5 — 多層次多方向 Multilevel and Multidirectional Development
+
+Change proceeds simultaneously at biological, cognitive, emotional, social and cultural levels, with gains, losses and reorganisation across the lifespan.
+Baltes (1987) framed lifespan development as multidirectionality and plasticity.
+Experts therefore avoid single-score summaries of a child.
+
+改變同時在生物、認知、情緒、社會與文化層次進行，終生都有獲得、喪失與重組。
+Baltes (1987) 把畢生發展框定為多方向性與可塑性。
+因此專家避免以單一分數總結一個兒童的發展。
+
+- 自我檢測 Self-check 5：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 5, stating what it predicts and what it does not predict.
 
 ---
 
+## 根本分歧 / 3 Fundamental Disagreements
 
+### 分歧 1 Disagreement 1 — 階段理論與動態系統 Stage versus Dynamic Systems Views
 
-## 📊 Diagrams
+**甲方最強論點 Side A — strongest argument**
 
-### Diagram 1: Course Concept Map
-```mermaid
-mindmap
-  root((Course))
-    Core
-      Concepts
-    Methods
-      Analytical
-      Numerical
-    Applications
-      Design
-      Analysis
-    Standards
-      SI units
-    Modern
-      ML
-      Open Science
-```
+Genuine qualitative shifts in representational capacity cannot be reduced to accumulated knowledge; stage models predict what children can and cannot do (Piaget, 1952; Case, 1985).
 
-### Diagram 2: Method Selection
+**乙方最強論點 Side B — strongest argument**
+
+Apparent stages are artefacts of tasks and scales; finer methods reveal continuous, context-sensitive, soft-assembled change (Thelen and Smith, 1994).
+
+**裁決 Adjudication**
+
+裁決：重組真實存在，但邊界比經典階段更模糊、更依任務而定。
+實務上以階段作地圖、以動態系統作機制，兩者互補。
+
+### 分歧 2 Disagreement 2 — 早期經驗的力量 Power of Early Experience
+
+**甲方最強論點 Side A — strongest argument**
+
+Early adversity and enrichment shape stress regulation, attachment and language architecture, making the first years disproportionately important (Shonkoff and Phillips, 2000).
+
+**乙方最強論點 Side B — strongest argument**
+
+Later intervention and adult experience redirect trajectories; over-emphasising early years breeds fatalism and under-investment in adolescents (Bruer, 1999).
+
+**裁決 Adjudication**
+
+裁決：早期重要但非決定命運。
+敏感期加連鎖效應使早期介入槓桿最高，同時後期可塑性要求持續投資，兩者不矛盾。
+
+### 分歧 3 Disagreement 3 — 領域一般與領域特殊機制 Domain-General versus Domain-Specific Mechanisms
+
+**甲方最強論點 Side A — strongest argument**
+
+Attention, working memory, inhibitory control and statistical learning cut across domains and explain much change parsimoniously.
+
+**乙方最強論點 Side B — strongest argument**
+
+Language, theory of mind, number and face processing show distinct trajectories and selective impairments that general resources cannot explain (Spelke, 2000).
+
+**裁決 Adjudication**
+
+裁決：核心知識系統與一般學習機制共同運作；問題是每個領域的混合比例，而非二選一。
+
+---
+
+## 深度理解問題 / 10 Deep Understanding Questions
+
+1. Piaget said infants lack object permanence. What evidence forced revision, and how do current theories reconcile early competence with later failure?
+
+2. Distinguish sensitive from critical periods using language; what evidence would convince an expert a true critical period exists?
+
+3. Early secure attachment predicts social competence at age ten. What three alternative pathways block a simple causal reading?
+
+4. Why is heritability not a fixed number? Show how gene-environment correlation and interaction make it context-dependent.
+
+5. Design a study testing whether the toddler vocabulary explosion is a qualitative shift or measurement artefact; state patterns supporting each view.
+
+6. Compare stage and dynamic-systems predictions on conservation, explaining success and failure across task versions.
+
+7. Using cascades, explain why child-only self-regulation intervention in high-stress contexts yields limited long-term gains.
+
+8. Distinguish continuity of phenotype from continuity of process with a concrete example of each combination.
+
+9. 'Screen time causes language delay.' What methodological standards must be met before this causal claim is credible?
+
+10. Why can cross-sectional age differences not be read as developmental change? Name confounds and design remedies.
+
+作答要求：先寫結論，再寫證據，最後寫限制；只背定義不算完成。
+Answering rule: conclusion first, evidence second, limitations last; definitions alone do not count.
+
+---
+
+## 形式模型與方程 / Formal Models and Equations
+
+$$Y_{it} = \beta_{0i} + \beta_{1i}\,\text{Age}_{it} + \varepsilon_{it}$$
+
+Growth-curve model: each child has an intercept and slope; development is variation in trajectories, not only mean age differences.
+
+中文解釋：成長曲線模型讓每個兒童有自己的起點與斜率。
+
+$$h^2 = \frac{V_G}{V_G + V_C + V_E}$$
+
+Twin decomposition into genetic, shared-environment and non-shared-environment variance.
+
+中文解釋：雙生子模型分解遺傳、共享環境與非共享環境變異。
+
+$$r_{MZ} = h^2 + c^2,\quad r_{DZ} = \tfrac{1}{2}h^2 + c^2$$
+
+Expected twin correlations under additive assumptions; the gap between identical and fraternal pairs estimates heritability.
+
+中文解釋：同卵與異卵相關的差距估計遺傳度。
+
+$$\text{Effect}(t) = \text{Effect}_0\, e^{-\lambda (t - t_0)}$$
+
+Fade-out model for intervention effects; cascades and sustaining environments reduce the decay rate lambda.
+
+中文解釋：介入效應隨時間衰減，支持性環境能減慢衰減。
+
+$$P(\text{outcome}) = f(\text{risk dose}, \text{timing}, \text{protection})$$
+
+Risk-protection function: outcomes depend jointly on cumulative risk, developmental timing and protective processes.
+
+中文解釋：結果由風險劑量、時機與保護歷程共同決定。
+
+---
+
+## 圖解 / Diagrams
+
+### Diagram 1 — flowchart TD
+
 ```mermaid
 flowchart TD
-    A[Problem] --> B{Complexity}
-    B -->|Low| C[Analytical]
-    B -->|Medium| D[Semi-analytical]
-    B -->|High| E[Numerical FEA]
-    C --> F[Verify: Newton 1687]
-    D --> F
-    E --> F
+    A[Genes] --> C[Child]
+    B[Environment] --> C
+    C --> D[Experience selection]
+    D --> B
+    C --> E[Outcome]
 ```
 
-### Diagram 3: Process Flow
+讀圖要點 1：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+### Diagram 2 — sequenceDiagram
+
 ```mermaid
-graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check: standards]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
+sequenceDiagram
+    participant C as Child
+    participant P as Caregiver
+    participant S as School
+    C->>P: signal distress
+    P-->>C: co regulation
+    C->>S: enter classroom
+    S-->>C: belonging feedback
 ```
 
-### Diagram 4: Quality Loop
+讀圖要點 2：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+### Diagram 3 — stateDiagram-v2
+
 ```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Pass]
-    D --> F
-    E --> F
+stateDiagram-v2
+    [*] --> Sensorimotor
+    Sensorimotor --> Preoperational: symbolic function
+    Preoperational --> Concrete: conservation
+    Concrete --> Formal: abstract reasoning
 ```
 
-### Diagram 5: Modern Tools
+讀圖要點 3：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+### Diagram 4 — mindmap
+
 ```mermaid
-graph TD
-    A[Tools] --> B[LaTeX/MathJax]
-    A --> C[Python: NumPy/SciPy]
-    A --> D[Git/GitHub]
-    A --> E[arXiv]
-    A --> F[Standards]
+mindmap
+    root((Development))
+  Biology
+  Cognition
+  Emotion
+  Social
+  Culture
 ```
 
+讀圖要點 4：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+### Diagram 5 — pie title Variance sources
 
-## Key References (袁騰飛式 Research-Based)
+```mermaid
+pie title Variance sources
+    "Genetic" : 40
+    "Shared environment" : 15
+    "Non shared environment" : 45
+```
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+讀圖要點 5：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+### Diagram 6 — gantt
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+```mermaid
+gantt
+    title Longitudinal study plan
+    dateFormat YYYY-MM-DD
+    section Wave one
+    Infant assessment :a1, 2026-01-01, 60d
+    section Wave two
+    Toddler followup :a2, after a1, 60d
+    section Wave three
+    School entry :a3, after a2, 60d
+```
 
+讀圖要點 6：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+### Diagram 7 — classDiagram
 
-## 中文總結 (Bilingual Summary)
+```mermaid
+classDiagram
+    class Child
+    class Family
+    class School
+    Family --> Child : socialises
+    School --> Child : educates
+```
 
-呢個 course 涵蓋咗以下核心概念：
+讀圖要點 7：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+---
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+## 深度專題 / Deep Dives
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+### Deep Dive 1 — 皮亞傑之後 After Piaget
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+Piaget (1952) gave development its enduring questions: how knowledge is constructed, why errors are systematic, and how logic emerges.
+Neo-Piagetians added processing capacity; information-processing accounts added strategy change (Siegler, 1996).
+The modern synthesis keeps constructivism and drops rigid stages.
 
-### Career Pathways
+Piaget (1952) 留下持久問題：知識如何建構、錯誤為何系統化、邏輯如何湧現。
+新皮亞傑學派加入處理容量，資訊處理觀點加入策略改變（Siegler, 1996）。
+現代綜合保留建構主義，捨棄僵硬階段。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### Deep Dive 2 — 依附的證據 Attachment Evidence
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+Bowlby (1969) proposed an evolved attachment system; Ainsworth et al.
+(1978) operationalised security in the Strange Situation.
+Meta-analyses show modest prediction to later outcomes, moderated by continuing environment.
+Attachment is best read as an early organiser of expectations, not a destiny stamp.
 
+Bowlby (1969) 提出演化的依附系統，Ainsworth et al. (1978) 以陌生情境操作化安全感。
+統合分析顯示對後來結果的預測力溫和，並受持續環境調節。
+依附最好理解為期望的早期組織者，而非命運印章。
 
+### Deep Dive 3 — 心智理論 Theory of Mind Development
 
-## Extended Notes (袁騰飛式)
+Wimmer and Perner (1983) false-belief tasks show most four-year-olds pass where three-year-olds fail.
+Earlier implicit measures spark debate about competence versus performance, mirroring object permanence.
+Language, executive function and sibling experience predict timing, implicating multiple ingredients.
 
-### Historical Context
+Wimmer and Perner (1983) 的錯誤信念任務顯示多數四歲兒童通過、三歲兒童失敗。
+更早的內隱測量引發能力與表現之爭，與物體恆存如出一轍。
+語言、執行功能與手足經驗預測時機，顯示多種成分共同參與。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### Deep Dive 4 — 逆境與韌性 Adversity and Resilience
 
-### Modern Applications
+Rutter (1987) reframed resilience as processes under risk, not a trait.
+Dose, timing, controllability and protective relationships determine outcomes; identical adversity diverges by context.
+Interventions therefore target mechanisms such as caregiver availability and school belonging, not resilience in the abstract.
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+Rutter (1987) 把韌性重新框定為風險下的歷程而非特質。
+劑量、時機、可控性與保護性關係決定結果，相同逆境因脈絡而分岔。
+介入因此針對照顧者可得性、學校歸屬等機制，而非抽象地訓練韌性。
 
-### Experimental Methods
+### Deep Dive 5 — 研究設計的階梯 Design Ladder in Development
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+Microgenetic designs capture change as it happens; longitudinal panels model trajectories; experiments and natural experiments test causation; cross-cultural work tests generality.
+Bronfenbrenner (1979) ecological systems remind us every design samples contexts, not just children.
 
-### Computational Tools
+微觀發生設計捕捉改變發生的當下，縱貫面板模型化軌跡，實驗與自然實驗檢驗因果，跨文化研究檢驗普遍性。
+Bronfenbrenner (1979) 的生態系統提醒我們：每個設計抽樣的都是脈絡中的兒童，而非孤立個體。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+---
 
-### Self-Study Path
+## 詳解 / Solutions
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+### 詳解 1 Solution 1
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+Baillargeon (1987) used violation-of-expectation looking to show young infants expect occluded objects to persist, contradicting Piaget's search-based timetable.
+Current accounts separate conceptual expectation from performance demands: means-end coordination, memory and inhibition gate search success.
 
+中文要點：注視時間測量顯示嬰兒早有物體預期，搜尋失敗源於表現需求而非概念缺失。
 
+- 評分要點 Marking point 1：結論明確、引用證據、承認限制，三者缺一扣分。
 
-## 深度解析 (Detailed Analysis 中文)
+### 詳解 2 Solution 2
 
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
+A critical period requires sharp onset and offset, irreversibility and necessity of specific input, as in Hubel and Wiesel (1970) visual deprivation.
+Language shows gradual age effects, recovery after late first-language exposure is partial, and adult learning continues, favouring sensitive periods.
 
-### 概念拆解
+中文要點：嚴格關鍵期需要銳利邊界與不可逆性，語言證據只支持敏感期。
 
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
+- 評分要點 Marking point 2：結論明確、引用證據、承認限制，三者缺一扣分。
 
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
+### 詳解 3 Solution 3
 
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
+Ainsworth et al.
+(1978) attachment predicts later competence, but alternatives include continuing caregiving quality, shared genetics and temperament, and transactional effects where competent children elicit better treatment.
+Sroufe (2005) treats attachment as a probabilistic pathway starter, not a sole cause.
 
-### 學習方法論
+中文要點：依附預測力可能來自持續的照顧品質、共同遺傳與雙向交易，而非早期經驗單獨造成。
 
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
+- 評分要點 Marking point 3：結論明確、引用證據、承認限制，三者缺一扣分。
 
-### 中英對照嘅重要性
+### 詳解 4 Solution 4
 
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
+Heritability is a variance ratio in a population; equalise environments and genetic share rises, diversify them and it falls.
+Gene-environment correlation means genetically influenced children receive different environments, and interaction means effects differ by context, as Turkheimer (2000) emphasised.
 
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
+中文要點：遺傳度隨環境分布改變，描述族群變異而非個人可改變程度。
 
+- 評分要點 Marking point 4：結論明確、引用證據、承認限制，三者缺一扣分。
 
+### 詳解 5 Solution 5
 
-## Equation Reference (S.I. units)
+Use dense longitudinal sampling of vocabulary with multiple measures, test for discontinuity in growth curves within children, and check whether acceleration survives scaling changes.
+A genuine shift predicts synchronised change across measures and new learning mechanisms such as fast mapping; artefact predicts smooth growth once measurement ceiling and sampling density are fixed.
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+中文要點：密集縱貫測量加多指標同步性，才能區分真實躍升與測量假象。
 
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
+- 評分要點 Marking point 5：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$p = mv \quad (\text{momentum, Newton 1687})$$
+### 詳解 6 Solution 6
 
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
+Stage theory predicts consistent failure before concrete operations and success after, across versions.
+Dynamic systems predict variability: reducing language demands or salience of transformation yields earlier success, and microgenetic observation shows oscillation before stability (Siegler, 1996).
 
-$$PE = mgh \quad (\text{gravitational PE})$$
+中文要點：階段論預測一致性，動態系統預測任務敏感的變異與震盪，微觀發生法可區分兩者。
 
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
+- 評分要點 Marking point 6：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
+### 詳解 7 Solution 7
 
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
+Self-regulation develops inside co-regulation: caregiver stress, routines and school climate continually reset the child's gains.
+Cascades mean untreated environmental drivers re-create dysregulation, so combined child-plus-caregiver intervention, as in Raver et al.
+(2011), outlasts child-only training.
 
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
+中文要點：自我調節在共同調節中發展，只訓練兒童而不改變環境，收益會被日常壓力侵蝕。
 
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
+- 評分要點 Marking point 7：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
+### 詳解 8 Solution 8
 
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
+Phenotype continuity with process change: early and later aggression look alike, but toddler aggression reflects language limits while adolescent aggression reflects status goals.
+Process continuity with phenotype change: secure-base behaviour becomes verbal help-seeking, same attachment process, new form.
 
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
+中文要點：外觀相同不代表機制相同，外觀改變也不代表歷程中斷，兩者必須分開追蹤。
 
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
+- 評分要點 Marking point 8：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
+### 詳解 9 Solution 9
 
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
+Require longitudinal measurement, control of family language environment and socioeconomic confounds, directionality tests (delayed children may be given more screens), dose and content specification, and ideally experimental reduction designs.
+Cross-sectional correlation cannot carry the causal claim.
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+中文要點：螢幕時間宣稱需要縱貫、控制家庭語言環境並檢驗反向因果，橫斷相關不足為憑。
 
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
+- 評分要點 Marking point 9：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$E = mc^2 \quad (\text{Einstein 1905})$$
+### 詳解 10 Solution 10
 
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
+Cross-sectional designs confound age with cohort, schooling history and selective attrition, and cannot show within-person change or its shape.
+Longitudinal and cohort-sequential designs separate age, cohort and time of measurement and reveal individual trajectories.
 
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
+中文要點：橫斷年齡差異混雜世代效應，無法顯示個體內改變的形狀，須以縱貫或世代序列設計補救。
 
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
+- 評分要點 Marking point 10：結論明確、引用證據、承認限制，三者缺一扣分。
 
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
+---
 
+## 一頁總結 / One-Page Summary
 
+Development is multilevel, timed and transactional: genes and environments co-act, early experience cascades without fixing destiny, and children actively construct their paths.
+Experts track trajectories, separate age from cohort, and grade causal claims by design.
 
-## Self-Test Solutions (Bilingual)
+一頁總結：發展是多層次、重時機且交易性的——基因與環境共同作用，早期經驗連鎖擴大卻不固定命運，兒童主動建構自己的道路。
+專家追蹤個體軌跡、分辨年齡與世代，並依研究設計評級因果宣稱。
+記住：預測不等於造成，連續外觀不等於連續機制，早期重要不等於後期無望。
 
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
+考前清單 Exam checklist:
 
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
+- [ ] 能用中英各一句話解釋模型 1，並舉一個例子。 Explain Model 1 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 2，並舉一個例子。 Explain Model 2 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 3，並舉一個例子。 Explain Model 3 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 4，並舉一個例子。 Explain Model 4 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 5，並舉一個例子。 Explain Model 5 in one sentence each language with an example.
+- [ ] 能陳述分歧 1 雙方最強論點與裁決理由。 State both sides and the adjudication for Disagreement 1.
+- [ ] 能陳述分歧 2 雙方最強論點與裁決理由。 State both sides and the adjudication for Disagreement 2.
+- [ ] 能陳述分歧 3 雙方最強論點與裁決理由。 State both sides and the adjudication for Disagreement 3.
+- [ ] 能寫出本章方程並解釋每個符號。 Write the chapter equations and define every symbol.
+- [ ] 能指出每種研究方法的限制。 State the limitation of each research method used.
 
+---
 
+## 延伸閱讀 / Further Reading
 
-## Additional Practice Problems
+- Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). Patterns of Attachment. Erlbaum.
+- Baillargeon, R. (1987). Object permanence in 3.5- and 4.5-month-old infants. Developmental Psychology, 23, 655-664.
+- Bowlby, J. (1969). Attachment and Loss: Vol. 1. Attachment. Basic Books.
+- Bronfenbrenner, U. (1979). The Ecology of Human Development. Harvard University Press.
+- Piaget, J. (1952). The Origins of Intelligence in Children. Norton.
+- Thelen, E., & Smith, L. B. (1994). A Dynamic Systems Approach to the Development of Cognition and Action. MIT Press.
+- Vygotsky, L. S. (1978). Mind in Society. Harvard University Press.
 
-### Set 1: Classical Mechanics
+閱讀次序建議：先讀綜述與教科書章節建立地圖，再讀原始研究檢驗主張，最後讀批判文章校準結論強度。
+Suggested order: reviews and textbook chapters for the map, primary studies to test claims, critiques to calibrate conclusion strength.
 
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*

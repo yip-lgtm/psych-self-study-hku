@@ -1,422 +1,493 @@
-# PSYC7304 — Cognitive Psychology
-## Deep Understanding Q&A
+# PSYC7304 — Cognitive Psychology 認知心理學
+
+## Deep Understanding Q&A 深度理解問答
+
+Cognitive psychology studies how people perceive, attend, remember, reason and use language, treating the mind as a limited-capacity information-processing system whose representations and bottlenecks can be measured.
+
+認知心理學研究人如何知覺、注意、記憶、推理與使用語言，把心智視為容量有限的資訊處理系統，其表徵形式與瓶頸皆可測量。
+本科的核心技能是：由反應時間與錯誤型態反推歷程，設計能區分競爭理論的實驗，並分辨一個現象究竟證明了架構主張，還是僅僅顯示某種策略。
+讀完本章，你應能解釋工作記憶、注意力選擇、語意組織與預測處理，並批判訓練遷移等常見宣稱。
 
 ---
 
-## 1. 5 Core Mental Models Every Expert Shares
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 1. Cognition as Information Processing Under Constraints
-The mind is not a free-floating reasoner; it is a limited-capacity system that selects, transforms, stores, and retrieves information under severe attentional, temporal, and energetic constraints. Experts always ask "what is the bottleneck here?"
+| 中文術語 | English Term | 定義 Definition |
+|---|---|---|
+| 工作記憶 | working memory | 短暫保持並操弄資訊以完成當前任務的系統。 |
+| 注意力 | attention | 選擇性優先處理部分資訊而抑制其他資訊的歷程。 |
+| 表徵 | representation | 資訊在心智中存在的形式，如符號、分散式或具身表徵。 |
+| 組塊 | chunking | 把多個項目組織成熟悉單位以突破容量限制的策略。 |
+| 啟動效應 | priming | 先前經驗使後續刺激處理變快或偏向的現象。 |
+| 提取 | retrieval | 從長期記憶中取回資訊的歷程，受線索與脈絡影響。 |
+| 編碼 | encoding | 把經驗轉化為可儲存表徵的歷程。 |
+| 認知負荷 | cognitive load | 任務對有限認知資源造成的總需求。 |
+| 自動化 | automaticity | 歷程經練習後變得快速、少耗資源且難以抑制。 |
+| 原型 | prototype | 類別的抽象平均表徵，用於典型性判斷。 |
+| 範例 | exemplar | 儲存的具體成員表徵，判斷時與新刺激比對相似度。 |
+| 預測誤差 | prediction error | 預測與實際輸入之間的差距，驅動學習與更新。 |
+| 執行控制 | executive control | 調節目標、抑制干擾與切換任務的高層控制歷程。 |
+| 遷移 | transfer | 一項訓練的收益推廣到未訓練任務的程度。 |
 
-### 2. Representation is the Core Theoretical Currency
-What form does information take in the mind (symbolic, distributed, embodied, predictive)? Different assumptions about representation generate entirely different experimental predictions and computational models.
-
-### 3. Top-Down and Bottom-Up Processes are Inseparable
-Perception, attention, and memory are never purely data-driven or purely knowledge-driven. Experts design experiments that can disentangle the relative contribution of each direction of influence under specific conditions.
-
-### 4. Cognitive Processes are Resource-Limited and Competitive
-Attention, working memory, and executive control compete for limited resources. Dual-task interference, capacity limits, and trade-offs are expected, not surprising. Experts treat cognitive architecture as a system of competing demands.
-
-### 5. The Mind is Predictive, Not Merely Reactive
-Modern cognitive science views the brain as generating predictions and updating them based on prediction error. Experts interpret many classic phenomena (priming, attention, memory biases) through a predictive-processing lens.
-
----
-
-## 2. 3 Places Where Experts Fundamentally Disagree
-
-### Disagreement 1: Symbolic vs. Connectionist / Distributed Representations
-
-**Side A (Symbolic / classical cognitive science)**  
-Strongest argument: Systematicity, compositionality, and productivity of thought are most naturally explained by structured symbolic representations and rule-governed operations. Purely distributed systems struggle to account for these properties without reintroducing symbolic machinery.
-
-**Side B (Connectionist / neural-network advocates)**  
-Strongest argument: Biological neural systems are massively parallel and distributed. Structured symbolic behavior can emerge from learned patterns of activation without explicit rules. The classical approach underestimates the power of graded, context-sensitive representations.
-
-### Disagreement 2: The Nature and Capacity of Working Memory
-
-**Side A (Discrete slot / limited-item models)**  
-Strongest argument: Behavioral and neuroimaging evidence supports a small number of discrete slots (roughly 3–4). Continuous resource models overfit noise and fail to explain sharp capacity limits and item-based interference patterns.
-
-**Side B (Continuous resource models)**  
-Strongest argument: Working memory precision declines smoothly with set size, consistent with a flexible resource rather than fixed slots. Slot models struggle to explain partial report advantages and the continuous nature of mnemonic fidelity.
-
-### Disagreement 3: How Embodied is Cognition?
-
-**Side A (Strong embodied cognition)**  
-Strongest argument: Sensorimotor systems are constitutively involved in conceptual processing. Abstract thought is grounded in bodily experience; amodal symbolic systems are neither necessary nor sufficient.
-
-**Side B (Moderate / disembodied views)**  
-Strongest argument: While sensorimotor systems can influence cognition, core conceptual and linguistic processes operate on amodal representations. Embodiment effects are often small, context-dependent, and do not demonstrate that the body is constitutive of thought.
+使用方法：先遮住英文欄自我測驗，再遮住定義欄用自己的話解釋。
+How to use: cover the English column and recall, then cover definitions and explain in your own words.
 
 ---
 
-## 3. 10 Questions That Expose Deep Understanding vs. Memorization
+## 核心心智模型 / 5 Core Mental Models
 
-1. A dual-task experiment shows that concurrent articulatory suppression impairs performance on a verbal memory task but not on a spatial memory task. What theoretical claim about working memory architecture does this support, and what alternative explanation would an expert still want to rule out?
+### 模型 1 Model 1 — 受約束的資訊處理 Information Processing Under Constraints
 
-2. Explain the difference between early-selection and late-selection theories of attention using a concrete experimental result that favors one over the other. Then describe a result that is problematic for both classical versions.
+Cognition selects, transforms, stores and retrieves information under severe attentional, temporal and energetic limits.
+Miller (1956) dramatised capacity limits; the expert habit is always to ask where the bottleneck lies and what trade-off it predicts.
 
-3. Why is the finding that people are faster to verify "a robin is a bird" than "a penguin is a bird" theoretically important? What does it tell us about the structure of semantic memory, and how would a pure classical prototype theory versus an exemplar theory explain it differently?
+認知在注意力、時間與能量嚴重受限下選擇、轉換、儲存與提取資訊。
+Miller (1956) 凸顯容量限制；專家的習慣是永遠追問瓶頸在哪裡、它預測甚麼取捨。
+任何不指出限制來源的認知理論，都還沒有真正解釋現象。
 
-4. You design a study on prospective memory in engineers under high cognitive load. Explain why a simple accuracy measure is insufficient and what process-level measures (e.g., cost to ongoing task, monitoring strategy) an expert would demand.
+- 自我檢測 Self-check 1：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 1, stating what it predicts and what it does not predict.
 
-5. The levels-of-processing framework claims that deeper processing leads to better memory. Why is this claim theoretically incomplete, and what alternative account (transfer-appropriate processing) was developed to address its weaknesses?
+### 模型 2 Model 2 — 表徵是理論貨幣 Representation as Theoretical Currency
 
-6. A patient with hippocampal damage can learn a new motor skill but cannot form episodic memories of the training sessions. How does this dissociation constrain theories of memory systems, and what would an expert predict about the patient’s performance on a contextual fear conditioning task?
+Whether information is symbolic, distributed, embodied or predictive determines experimental predictions.
+Fodor (1975) defended a language of thought; connectionists replied that graded patterns do the work.
+Experts state representational assumptions explicitly because identical behaviour can hide different formats.
 
-7. Explain the concept of "cognitive load" in a way that distinguishes intrinsic, extraneous, and germane load. Then show how a poorly designed instructional interface for surveyors could inflate extraneous load while leaving intrinsic load unchanged.
+資訊以符號、分散式、具身或預測形式存在，決定了實驗預測。
+Fodor (1975) 主張思維語言，連結主義者則認為漸進式模式已足夠。
+專家會明說表徵假設，因為相同行為背後可以藏著完全不同的格式。
 
-8. Why do experts treat the Stroop effect as more than a simple demonstration of automaticity? What does the pattern of interference and facilitation under different conditions reveal about the architecture of word reading and color naming?
+- 自我檢測 Self-check 2：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 2, stating what it predicts and what it does not predict.
 
-9. A computational model of visual search predicts that search time increases linearly with set size for a certain target. What theoretical claim about parallel versus serial processing is being tested, and what behavioral pattern would falsify a pure parallel unlimited-capacity model?
+### 模型 3 Model 3 — 由上而下與由下而上不可分 Top-Down and Bottom-Up Inseparability
 
-10. You read that "working memory training improves fluid intelligence." List the methodological and theoretical standards an expert would require before accepting this claim, including transfer criteria and control conditions.
+Perception and memory are never purely data-driven or purely knowledge-driven.
+Gregory (1970) stressed hypothesis-testing perception; experts design manipulations that vary stimulus quality and expectation independently to estimate each contribution.
+
+知覺與記憶從不純粹由資料驅動，也不純粹由知識驅動。
+Gregory (1970) 強調知覺的假設檢驗性質；專家會獨立操弄刺激品質與期望，以估計兩種影響各自的貢獻，而非爭論何者獨佔。
+
+- 自我檢測 Self-check 3：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 3, stating what it predicts and what it does not predict.
+
+### 模型 4 Model 4 — 資源有限且互相競爭 Resource-Limited Competition
+
+Attention, working memory and executive control compete for limited resources, so dual-task costs and trade-offs are expected.
+Kahneman (1973) formalised capacity allocation; the model predicts interference patterns, not just slower performance.
+
+注意力、工作記憶與執行控制競爭有限資源，雙任務代價與取捨是預期之內。
+Kahneman (1973) 把容量分配形式化；此模型預測的是干擾的型態，而不只是表現變慢。
+型態對了，理論才算通過檢驗。
+
+- 自我檢測 Self-check 4：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 4, stating what it predicts and what it does not predict.
+
+### 模型 5 Model 5 — 心智是預測性的 The Predictive Mind
+
+Modern theory casts the brain as generating predictions and updating on prediction error, reframing priming, attention and memory bias.
+Friston (2010) formalised free-energy minimisation; Clark (2013) gave the predictive-processing synthesis.
+Experts ask what prior and what precision weighting explain a result.
+
+現代理論把大腦視為產生預測並依預測誤差更新的系統，重新詮釋啟動、注意與記憶偏誤。
+Friston (2010) 形式化自由能最小化，Clark (2013) 綜合預測處理觀點。
+專家會追問：甚麼先驗與精確度權重能解釋這個結果。
+
+- 自我檢測 Self-check 5：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
+- Give a fresh example of Model 5, stating what it predicts and what it does not predict.
 
 ---
 
+## 根本分歧 / 3 Fundamental Disagreements
 
+### 分歧 1 Disagreement 1 — 符號式與連結主義表徵 Symbolic versus Connectionist Representation
 
-## 📊 Diagrams
+**甲方最強論點 Side A — strongest argument**
 
-### Diagram 1: Course Concept Map
-```mermaid
-mindmap
-  root((Course))
-    Core
-      Concepts
-    Methods
-      Analytical
-      Numerical
-    Applications
-      Design
-      Analysis
-    Standards
-      SI units
-    Modern
-      ML
-      Open Science
-```
+Systematicity and compositionality of thought are naturally explained by structured symbols and rules; distributed systems struggle without reintroducing symbolic machinery (Fodor and Pylyshyn, 1988).
 
-### Diagram 2: Method Selection
+**乙方最強論點 Side B — strongest argument**
+
+Neural systems are parallel and distributed; structured behaviour can emerge from learned activation patterns, and graded context-sensitive representations explain errors and generalisation better (Rumelhart and McClelland, 1986).
+
+**裁決 Adjudication**
+
+裁決：混合架構最符合證據——分散式學習系統之上可以湧現近似符號的結構，現代深度網絡的成功與失敗模式同時支持兩方的部分主張。
+爭論的焦點已由存廢轉為介面如何運作。
+
+### 分歧 2 Disagreement 2 — 工作記憶的容量本質 Nature of Working Memory Capacity
+
+**甲方最強論點 Side A — strongest argument**
+
+Behavioural and neural evidence supports roughly three to four discrete slots; Luck and Vogel (1997) showed change detection saturating near four items.
+
+**乙方最強論點 Side B — strongest argument**
+
+Precision declines smoothly with set size, favouring a flexible continuous resource; slot models mishandle partial-report and fidelity data (Ma, Husain and Bays, 2014).
+
+**裁決 Adjudication**
+
+裁決：兩種模型在不同任務與測量下各勝場次；容量既像項目數上限，也像可分配資源，取決於刺激與報告方式。
+專家應報告所用模型及其假設，而非宣稱容量是單一數字。
+
+### 分歧 3 Disagreement 3 — 認知的具身程度 How Embodied Is Cognition
+
+**甲方最強論點 Side A — strongest argument**
+
+Sensorimotor systems are constitutively involved in concepts; abstract thought is grounded in bodily experience and amodal symbols are unnecessary (Barsalou, 1999).
+
+**乙方最強論點 Side B — strongest argument**
+
+Sensorimotor influence is real but often small and context-dependent; core linguistic and conceptual processes operate on amodal representations, and constitution has not been demonstrated (Mahon and Caramazza, 2008).
+
+**裁決 Adjudication**
+
+裁決：弱具身（身體影響認知）證據堅實，強具身（身體構成認知）仍待關鍵檢驗。
+教學上應區分影響、參與與構成三個層次，避免把相關當構成。
+
+---
+
+## 深度理解問題 / 10 Deep Understanding Questions
+
+1. Articulatory suppression impairs verbal but not spatial memory. What architecture claim does this support, and what alternative must be ruled out?
+
+2. Explain early- versus late-selection attention with a result favouring one, then a result problematic for both classical versions.
+
+3. Why is faster verification of 'a robin is a bird' than 'a penguin is a bird' theoretically important? Compare prototype and exemplar explanations.
+
+4. Design a prospective-memory study in engineers under load; why is accuracy alone insufficient, and what process measures are needed?
+
+5. Why is levels-of-processing incomplete, and how does transfer-appropriate processing address its weaknesses?
+
+6. Hippocampal damage spares motor-skill learning but blocks episodic memory of training. How does this constrain memory theory, and what is predicted for contextual fear conditioning?
+
+7. Distinguish intrinsic, extraneous and germane cognitive load, and show how a poor interface inflates extraneous load only.
+
+8. Why is Stroop more than automaticity? What do interference and facilitation patterns reveal about reading and colour naming?
+
+9. A visual-search model predicts reaction time rising linearly with set size. What parallel-serial claim is tested, and what pattern falsifies unlimited parallel processing?
+
+10. 'Working-memory training improves fluid intelligence.' What methodological and theoretical standards, transfer criteria and controls are required?
+
+作答要求：先寫結論，再寫證據，最後寫限制；只背定義不算完成。
+Answering rule: conclusion first, evidence second, limitations last; definitions alone do not count.
+
+---
+
+## 形式模型與方程 / Formal Models and Equations
+
+$$RT = a + b\,N$$
+
+Visual-search slope: reaction time as intercept plus slope times set size.
+Near-zero slope implies parallel feature detection; steep slope implies serial or capacity-limited search.
+
+中文解釋：斜率大小區分平行與序列搜尋。
+
+$$d' = Z(H) - Z(F)$$
+
+Signal-detection sensitivity from hit and false-alarm rates, separating discriminability from response criterion.
+
+中文解釋：敏感度指標把辨別力與反應標準分開，避免把保守作答誤作知覺差。
+
+$$P(\text{recall}) = 1 - e^{-\lambda t}$$
+
+Simple exponential approach of recall with study time t and rate lambda; diminishing returns motivate spaced practice.
+
+中文解釋：記憶隨學習時間遞增但邊際收益遞減，支持分散練習。
+
+$$\text{PE} = \frac{\text{input} - \text{prediction}}{\sigma^2}$$
+
+Precision-weighted prediction error: surprising input updates beliefs more when sensory precision is high relative to prior precision.
+
+中文解釋：預測誤差以精確度加權，感官訊號越可靠，更新越大。
+
+$$K = N\,(H - F)$$
+
+Cowan capacity estimate from set size N, hit rate H and false-alarm rate F in change detection.
+
+中文解釋：由命中與誤報率估計工作記憶容量，約三至四個項目。
+
+---
+
+## 圖解 / Diagrams
+
+### Diagram 1 — flowchart TD
+
 ```mermaid
 flowchart TD
-    A[Problem] --> B{Complexity}
-    B -->|Low| C[Analytical]
-    B -->|Medium| D[Semi-analytical]
-    B -->|High| E[Numerical FEA]
-    C --> F[Verify: Newton 1687]
-    D --> F
-    E --> F
+    A[Input] --> B[Attention]
+    B --> C[Working memory]
+    C --> D[Long term memory]
+    D --> C
+    C --> E[Response]
 ```
 
-### Diagram 3: Process Flow
+讀圖要點 1：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+### Diagram 2 — sequenceDiagram
+
 ```mermaid
-graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check: standards]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
+sequenceDiagram
+    participant S as Stimulus
+    participant A as Attention
+    participant M as Memory
+    S->>A: salient feature
+    A->>M: encode selected item
+    M-->>A: retrieval cue
 ```
 
-### Diagram 4: Quality Loop
+讀圖要點 2：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+### Diagram 3 — stateDiagram-v2
+
 ```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Pass]
-    D --> F
-    E --> F
+stateDiagram-v2
+    [*] --> Perceiving
+    Perceiving --> Attending: target selected
+    Attending --> Remembering: encode
+    Remembering --> Perceiving: task complete
 ```
 
-### Diagram 5: Modern Tools
+讀圖要點 3：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+### Diagram 4 — mindmap
+
 ```mermaid
-graph TD
-    A[Tools] --> B[LaTeX/MathJax]
-    A --> C[Python: NumPy/SciPy]
-    A --> D[Git/GitHub]
-    A --> E[arXiv]
-    A --> F[Standards]
+mindmap
+    root((Cognition))
+  Perception
+  Attention
+  Memory
+  Language
+  Reasoning
 ```
 
+讀圖要點 4：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+### Diagram 5 — pie title Resource allocation
 
-## Key References (袁騰飛式 Research-Based)
+```mermaid
+pie title Resource allocation
+    "Attention" : 35
+    "Working memory" : 35
+    "Executive control" : 30
+```
 
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+讀圖要點 5：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+### Diagram 6 — gantt
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+```mermaid
+gantt
+    title Training study plan
+    dateFormat YYYY-MM-DD
+    section Baseline
+    Pre test :a1, 2026-01-01, 7d
+    section Training
+    Adaptive practice :a2, after a1, 28d
+    section Transfer
+    Far transfer test :a3, after a2, 7d
+```
 
+讀圖要點 6：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+### Diagram 7 — classDiagram
 
-## 中文總結 (Bilingual Summary)
+```mermaid
+classDiagram
+    class Representation
+    class Process
+    class Task
+    Process --> Representation : operates on
+    Task --> Process : demands
+```
 
-呢個 course 涵蓋咗以下核心概念：
+讀圖要點 7：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+---
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+## 深度專題 / Deep Dives
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+### Deep Dive 1 — 反應時間的邏輯 The Logic of Reaction Time
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+Donders (1868) subtracted reaction times to isolate mental stages; Sternberg (1969) refined this into additive-factors logic.
+The method assumes stages are discrete and selectively influenced, assumptions experts test rather than presume.
+Distribution analysis and error patterns now complement mean reaction time.
 
-### Career Pathways
+Donders (1868) 以反應時間相減分離心理階段，Sternberg (1969) 發展為相加因素邏輯。
+此法假設階段離散且可被選擇性影響，專家會檢驗而非預設這些假設。
+現代研究以分布分析與錯誤型態補充平均反應時間，避免單一數字掩蓋歷程差異。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+### Deep Dive 2 — 工作記憶架構 Working Memory Architecture
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+Baddeley (2000) added an episodic buffer to the phonological loop, visuospatial sketchpad and central executive.
+Cowan (2001) instead emphasised activated long-term memory with a focus of attention near four chunks.
+The debate matters because interventions differ: train subsystems, expand focus, or teach chunking strategies.
 
+Baddeley (2000) 在語音迴路、視空間畫板與中央執行器之外加入情節緩衝器。
+Cowan (2001) 則強調被啟動的長期記憶與約四個組塊的注意焦點。
+爭論有實務後果：介入應訓練子系統、擴大焦點，還是教授組塊策略，三者完全不同。
 
+### Deep Dive 3 — 記憶系統的匯聚證據 Converging Evidence for Memory Systems
 
-## Extended Notes (袁騰飛式)
+Amnesia dissociations, animal lesion work and neuroimaging converge on declarative, procedural, priming and conditioning systems with distinct substrates (Squire, 2004).
+No single dissociation is decisive; the case rests on double dissociations plus developmental and pharmacological patterns pointing the same way.
 
-### Historical Context
+失憶症分離、動物損傷研究與腦影像匯聚指向陳述性、程序性、啟動與制約等不同基質的記憶系統（Squire, 2004）。
+單一分離從不具決定性；論證建立在雙重分離加上發展與藥理型態的一致指向之上。
+這是認知神經科學證據標準的範例。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### Deep Dive 4 — 決策與捷思法 Heuristics and Biases
 
-### Modern Applications
+Tversky and Kahneman (1974) showed judgement uses heuristics that are usually adaptive and sometimes systematically biased.
+The expert question is not whether people are rational, but which algorithm, with which inputs, produces the observed pattern, and when the environment makes the heuristic ecological (Gigerenzer, 1991).
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+Tversky and Kahneman (1974) 顯示判斷使用通常適應、偶爾系統性偏誤的捷思法。
+專家的問題不是人是否理性，而是哪種演算法配上哪些輸入能產生所見型態，以及環境何時使捷思法成為生態理性的選擇（Gigerenzer, 1991）。
 
-### Experimental Methods
+### Deep Dive 5 — 預測處理的檢驗 Testing Predictive Processing
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+Predictive accounts must specify priors, precision and hierarchy level to be falsifiable; otherwise every result fits.
+Strong tests manipulate expectation independently of stimulus energy and measure neural prediction-error signals with timing.
+Experts welcome the framework while demanding risky predictions.
 
-### Computational Tools
+預測理論必須指明先驗、精確度與階層層次才可否證，否則任何結果都符合。
+強檢驗會獨立於刺激能量操弄期望，並測量神經預測誤差訊號的時序。
+專家歡迎此框架，同時要求它提出冒險的預測，而非事後重新描述。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+---
 
-### Self-Study Path
+## 詳解 / Solutions
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+### 詳解 1 Solution 1
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+Baddeley and Hitch (1974) proposed separable phonological and visuospatial subsystems; selective interference is classic double-dissociation logic.
+The alternative is general difficulty: suppression may simply be harder, so tasks must be matched for baseline difficulty and a reverse dissociation shown.
 
+中文要點：選擇性干擾支持子系統分離，但必須排除難度差異並取得雙重分離，推論才穩固。
 
+- 評分要點 Marking point 1：結論明確、引用證據、承認限制，三者缺一扣分。
 
-## 深度解析 (Detailed Analysis 中文)
+### 詳解 2 Solution 2
 
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
+Broadbent (1958) proposed early filtering; Treisman (1964) attenuation and Deutsch and Deutsch (1963) late selection predicted unattended meaning breaks through, as in hearing one's name.
+Load theory (Lavie, 1995) troubles both: selection locus shifts with perceptual load, so neither fixed early nor fixed late gate suffices.
 
-### 概念拆解
+中文要點：選擇位置隨知覺負荷移動，固定閘門理論無法解釋全部結果。
 
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
+- 評分要點 Marking point 2：結論明確、引用證據、承認限制，三者缺一扣分。
 
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
+### 詳解 3 Solution 3
 
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
+Rosch (1975) showed typicality gradients: robins verify faster than penguins, refuting all-or-none classical categories.
+Prototype theory compares the item with an abstract average; exemplar theory compares it with stored instances, predicting frequency and context effects prototypes miss.
 
-### 學習方法論
+中文要點：典型性效應推翻全有全無的類別觀；原型與範例理論的差別在於比對對象是抽象平均還是具體記憶。
 
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
+- 評分要點 Marking point 3：結論明確、引用證據、承認限制，三者缺一扣分。
 
-### 中英對照嘅重要性
+### 詳解 4 Solution 4
 
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
+Prospective memory requires remembering to act later while doing an ongoing task.
+Accuracy alone hides strategy: high accuracy bought by constant monitoring slows the ongoing task.
+Experts measure ongoing-task cost, checking behaviour and cue focality, following Einstein and McDaniel (1990).
 
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
+中文要點：只看正確率會漏掉監測成本；前瞻記憶的代價要從進行中任務的變慢來讀取。
 
+- 評分要點 Marking point 4：結論明確、引用證據、承認限制，三者缺一扣分。
 
+### 詳解 5 Solution 5
 
-## Equation Reference (S.I. units)
+Craik and Lockhart (1972) claimed deeper processing improves memory, but depth is circular if defined by memory itself, and shallow processing can win when the test matches it.
+Morris, Bransford and Franks (1977) proposed transfer-appropriate processing: memory depends on match between encoding and retrieval operations.
 
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
+中文要點：加工深度若以記憶表現定義便成循環論證；遷移適切性強調編碼與提取的匹配。
 
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
+- 評分要點 Marking point 5：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$p = mv \quad (\text{momentum, Newton 1687})$$
+### 詳解 6 Solution 6
 
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
+The dissociation, from H.M.
+onward (Scoville and Milner, 1957), forces multiple memory systems: declarative episodic memory depends on hippocampus, procedural learning on striatal and cerebellar circuits.
+Contextual fear conditioning, which binds context representations, should be impaired, while cued fear via amygdala may survive.
 
-$$PE = mgh \quad (\text{gravitational PE})$$
+中文要點：技能學習與情節記憶分離證明記憶系統多元；情境恐懼需要海馬迴整合脈絡，預期受損。
 
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
+- 評分要點 Marking point 6：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
+### 詳解 7 Solution 7
 
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
+Sweller (1988) distinguished intrinsic load from element interactivity, extraneous load from poor design, and germane load devoted to schema building.
+A surveyor interface scattering related values across screens forces search and split attention, raising extraneous load while the surveying problem itself is unchanged.
 
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
+中文要點：介面設計不良增加的是外在負荷，任務本身的內在複雜度並未改變，改善介面即可釋放資源。
 
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
+- 評分要點 Marking point 7：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
+### 詳解 8 Solution 8
 
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
+Stroop (1935) interference shows reading is automatic and competes for response selection; facilitation on congruent trials and its asymmetry reveal relative processing speed and pathway strength, as modelled by Cohen, Dunbar and McClelland (1990).
+The pattern tests architecture, not just automaticity.
 
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
+中文要點：干擾與促進的不對稱型態揭示兩條通路的相對強度，這是架構證據而非自動化的簡單示範。
 
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
+- 評分要點 Marking point 8：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
+### 詳解 9 Solution 9
 
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
+Treisman and Gelade (1980) feature-integration theory predicts parallel feature search (flat slope) and serial conjunction search (steep slope).
+A pure unlimited-capacity parallel model is falsified by set-size slopes, target-absent costs roughly double target-present, and capacity coefficients below one.
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
+中文要點：反應時間隨集合大小上升的斜率，是區分平行與序列處理的核心證據。
 
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
+- 評分要點 Marking point 9：結論明確、引用證據、承認限制，三者缺一扣分。
 
-$$E = mc^2 \quad (\text{Einstein 1905})$$
+### 詳解 10 Solution 10
 
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
+Require active controls, expectancy matching, pre-registration, blinded outcome assessment, far-transfer measures distinct from training tasks, and durability follow-up.
+Shipstead, Redick and Engle (2012) and later meta-analyses find near transfer with weak far transfer, so claims about fluid intelligence need extraordinary controls.
 
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
+中文要點：訓練遷移宣稱需要主動對照與遠遷移測量，近遷移不等於智力提升。
 
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
+- 評分要點 Marking point 10：結論明確、引用證據、承認限制，三者缺一扣分。
 
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
+---
 
+## 一頁總結 / One-Page Summary
 
+Cognition is constrained information processing: representations compete for limited attention and working memory, prediction shapes perception, and memory is multiple systems rather than one store.
+Experts infer process from converging reaction-time, error, lesion and modelling evidence.
 
-## Self-Test Solutions (Bilingual)
+一頁總結：認知是受約束的資訊處理——表徵競爭有限的注意力與工作記憶，預測塑造知覺，記憶是多個系統而非單一倉庫。
+專家由反應時間、錯誤型態、損傷證據與計算模型的匯聚來推論歷程。
+記住三個判斷：容量是瓶頸而非口號，遷移需要遠遷移證據，任何理論都要指出它預測的干擾型態。
 
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
+考前清單 Exam checklist:
 
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
+- [ ] 能用中英各一句話解釋模型 1，並舉一個例子。 Explain Model 1 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 2，並舉一個例子。 Explain Model 2 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 3，並舉一個例子。 Explain Model 3 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 4，並舉一個例子。 Explain Model 4 in one sentence each language with an example.
+- [ ] 能用中英各一句話解釋模型 5，並舉一個例子。 Explain Model 5 in one sentence each language with an example.
+- [ ] 能陳述分歧 1 雙方最強論點與裁決理由。 State both sides and the adjudication for Disagreement 1.
+- [ ] 能陳述分歧 2 雙方最強論點與裁決理由。 State both sides and the adjudication for Disagreement 2.
+- [ ] 能陳述分歧 3 雙方最強論點與裁決理由。 State both sides and the adjudication for Disagreement 3.
+- [ ] 能寫出本章方程並解釋每個符號。 Write the chapter equations and define every symbol.
+- [ ] 能指出每種研究方法的限制。 State the limitation of each research method used.
 
+---
 
+## 延伸閱讀 / Further Reading
 
-## Additional Practice Problems
+- Baddeley, A. D., & Hitch, G. (1974). Working memory. Psychology of Learning and Motivation, 8, 47-89.
+- Craik, F. I. M., & Lockhart, R. S. (1972). Levels of processing. Journal of Verbal Learning and Verbal Behavior, 11, 671-684.
+- Kahneman, D. (1973). Attention and Effort. Prentice-Hall.
+- Miller, G. A. (1956). The magical number seven, plus or minus two. Psychological Review, 63, 81-97.
+- Squire, L. R. (2004). Memory systems of the brain. Neurobiology of Learning and Memory, 82, 171-177.
+- Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty. Science, 185, 1124-1131.
+- Clark, A. (2013). Whatever next? Behavioral and Brain Sciences, 36, 181-204.
 
-### Set 1: Classical Mechanics
+閱讀次序建議：先讀綜述與教科書章節建立地圖，再讀原始研究檢驗主張，最後讀批判文章校準結論強度。
+Suggested order: reviews and textbook chapters for the map, primary studies to test claims, critiques to calibrate conclusion strength.
 
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*

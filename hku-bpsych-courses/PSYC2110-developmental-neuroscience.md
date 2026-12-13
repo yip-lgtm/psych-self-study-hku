@@ -1,453 +1,502 @@
-# PSYC2110 — Developmental Neuroscience
+# PSYC2110 — Developmental Neuroscience 發展神經科學
 
-/** HKU | BPSych | 6 credits | Prereq: PSYC2101 | Instructor: Dr. Fan Cao */
+> HKU BPSych，6 學分，先修 PSYC2101，授課 Dr. Fan Cao。本科追問大腦如何隨年齡與經驗改變，以及這種改變如何塑造認知、情緒與心理健康。
 
----
+## 課程導讀
 
-## 問題 1：5 個核心心智模型
+發展神經科學研究的核心悖論是：大腦既需要穩定，才能保存已學會的技能與記憶；又需要改變，才能適應新環境。嬰兒期神經元與突觸大量生成，之後經修剪保留常用迴路；青春期獎勵與情緒系統先行加速，前額葉控制系統較晚成熟；成年後可塑性雖下降，卻遠未消失。理解這條時間軸，才能理解為何同一個經驗在不同年齡造成完全不同的後果。
 
-### 1. Neuroplasticity Across the Lifespan — 經驗依賴可塑性
-**學者**: Michael Gazzaniga, others (developmental cognitive neuroscience field)
+本科另一主線是經驗的種類。經驗預期可塑性依賴物種典型輸入，例如雙眼視覺與母語語音；經驗依賴可塑性則由個人獨特學習塑造，例如樂器、閱讀與專業技能。前者錯過窗口代價較高，後者終身可累積。把兩者混為一談，會同時高估早期決定的不可逆性，又低估後期介入的價值。
 
-**研究**: Sydnor et al. (2023, Nature Neuroscience) found that plasticity in association areas — especially prefrontal cortex — continues to increase until **mid-adolescence (~age 15)**, while sensorimotor plasticity declines from childhood. Experience-dependent and experience-expectant plasticity both persist **beyond age 3**, even into old age.
+本教材的閱讀方法不是背誦名詞，而是追蹤三件事：第一，某個主張用甚麼機制解釋現象；第二，證據來自甚麼設計、效應有多大、能否複製；第三，結論的邊界在哪裡，甚麼情況下會失效。心理學與神經科學的許多爭議，表面上是理論之爭，實際上是測量層次之爭：基因、迴路、認知、行為與社會情境各自提供一部分真實圖像，任何單一層次都不足以壟斷解釋。讀者應把每個模型都當作可檢驗的地圖，而不是標籤；地圖有用，正因為它簡化，但簡化同時必然遺漏細節。
 
-**核心數字**: 
-- Synaptic pruning removes ~50% of cortical synapses during adolescence
-- Myelination continues until ~age 25
-- White matter development in reading tracts peaks in high-opportunity school environments (Roy et al., 2024)
+學習時建議先讀核心心智模型，建立骨架；再讀根本分歧，理解為何專家仍未達成共識；最後用深度問題自我測試，能否在不看詳解的情況下，說出機制、證據與反例。考試與研究設計同樣重視這種能力：給定一個新情境，能否預測結果、指出混淆變項，並提出可行的驗證方法。
 
-**理論**: Neuroplasticity = brain's capacity to rewire in response to experience. Hebb's postulate (1949): "neurons that fire together wire together." Development and learning exist on a continuum, not two separate constructs.
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
----
-
-### 2. The Social-Emotional Brain Hypothesis — 青春期前額葉最後成熟
-**學者**: B. J. Casey, Sara Jones, others (NIMH developmental neuroscience)
-
-**研究**: Functional MRI studies of 8–23 year olds reveal that brain regions supporting **executive, social, and emotional functions** remain malleable **longer** than sensory-motor regions. The PFC shows the latest developmental trajectory — still reorganizing into early adulthood.
-
-**核心數字**:
-- Amygdala-PFC connectivity matures over first 2 years (Nelson et al.)
-- Socioeconomic factors show strongest associations with prefrontal fluctuations at **age ~15**
-- Puberty drives heightened neuroplasticity via CRH and HPA axis changes
-
-**爭議**: Is delayed PFC maturation adaptive (allowing environmental calibration) or vulnerability window?
-
----
-
-### 3. Critical Periods vs. Sensitive Periods — 關鍵期與敏感期
-**學者**: Eric Kandel, David Hubel & Torsten Wiesel (Nobel Prize 1981)
-
-**研究**: Hubel & Wiesel's cat visual cortex experiments showed that **monocular deprivation during a critical period** (first 3-4 months post-eye-opening) permanently impairs vision. Experience-expectant plasticity peaks in early years; experience-dependent plasticity persists indefinitely.
-
-**核心數字**:
-- Critical period for binocular vision: ~3-6 months in humans
-- Sensitive period for language acquisition: birth to ~7 years
-- Neurofeedback + CBT combination may reopen sensitive windows in adolescence (Laube et al., 2020)
-
-**理論**: Sensitive periods = windows of heightened (not absolute) plasticity. The brain is modifiable throughout life.
-
----
-
-### 4. Brain-Behavior Co-Development — 腦與行為共同發育
-**學者**: Mark Johnson, Annette Karmiloff-Smith, Usha Goswami
-
-**研究**: Kolb & Whishaw's human neuropsychology framework shows that cognitive functions (attention, memory, language) have distinct neural substrates that mature at different rates. The "what" pathway (ventral temporal) matures before the "where/how" pathway (dorsal parietal).
-
-**核心數字**:
-- Temporal cortex for face recognition: adult-level by age 5-7
-- Prefrontal executive functions: mature by ~age 25
-- Hippocampal neurogenesis continues into adulthood at ~700 new neurons/day
-
----
-
-### 5. Developmental Psychopathology Model — 發展性病理學模型
-**學者**: Alan Sroufe, Michael Rutter, Ann Masten
-
-**研究**: The developmental cascade model shows how early adversity (neglect, chronic stress) disrupts **amygdala-PFC circuits** and HPA axis functioning, creating cascading effects on emotional regulation. Responsive caregiving promotes neural circuit growth; deprivation reduces cortical thickness.
-
-**核心數字**:
-- Elevated placental CRH = altered fetal brain development
-- Neglect in first 2 years: measurable reduction in hippocampal volume
-- Cumulative risk model: 3+ adverse childhood experiences (ACEs) → 3x risk of depression
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧
-
-### A. Nature vs. Nurture — 先天與後天之爭
-**立場 A (生物預設論)**: Evolutionary pressures shaped sensitive periods (language, attachment) as adaptive solutions. The brain comes with "prepared" neural circuitry for social cognition.
-
-**立場 B (經驗依賴論)**: Brain development is fundamentally incomplete at birth; experience sculpts every circuit. Econeurobiology research shows environmental enrichment directly alters BDNF expression and neurogenesis.
-
-> "The brain is not born; it is made." — Mark Johnson, Developmental Cognitive Neuroscience
-
-**整合觀點**: Gene-environment interaction (G×E). SNPs affecting BDNF (Val66Met) moderate experience-dependent plasticity. epigenetics bridges the gap.
-
----
-
-### B. Domain-General vs. Domain-Specific Learning — 通用與專門學習
-**立場 A (通用學習機制)**: Single learning mechanism (prediction error, Hebbian plasticity) applies across all domains. Domain differences emerge from different inputs, not different mechanisms.
-
-**立場 B (專門化機制)**: Face processing, language, and social cognition each have dedicated neural substrates with domain-specific critical periods (Kanwisher & colleagues' fusiform face area research).
-
-> Dehaene et al.: "Cultural recycling" — cultural inputs reshape pre-existing neural architecture, supporting domain-specific outcomes from domain-general mechanisms.
-
----
-
-### C. Deterministic Critical Periods vs. Gradual Sensitivity Windows
-**立場 A (確定性關鍵期)**: Sharp, irreversible windows exist for certain functions (binocular vision, basic sound discrimination). After closure, recovery is incomplete.
-
-**立場 B (漸進敏感期)**: All periods are gradual and to some extent reversible. Evidence for re-opening sensitive periods via neurofeedback, enrichment, or pharmacological intervention.
-
-> "Plasticity might not be infinite, but there is evidence of significant plasticity across the lifespan." — UNESCO IBESOL Portal
-
----
-
-## 問題 3：10 個深度問題
-
-1. **If adolescent neuroplasticity peaks at ~age 15, what educational interventions are most effective and why?**
-2. **How does socioeconomic status alter the trajectory of PFC development through childhood and adolescence?**
-3. **What is the neural mechanism by which responsive caregiving in the first 2 years shapes the amygdala-PFC circuit?**
-4. **Can we pharmacologically or behaviorally re-open critical periods for learning after they close?**
-5. **How do puberty's hormonal changes interact with the developing dopaminergic system to drive adolescent sensation-seeking?**
-6. **What explains individual differences in resilience to early adversity — is it genetic, epigenetic, or social?**
-7. **How does bilingualism affect the timing and extent of language-area cortical specialization?**
-8. **If development and learning share neural mechanisms, what does this imply for adult education?**
-9. **How do cultural factors (e.g., collectivist vs. individualist parenting) alter the developmental trajectory of self-referential processing brain regions?**
-10. **What are the long-term mental health consequences of atypical development in the first 3 years (e.g., ASD, ADHD neural markers)?**
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. Neuroplasticity — 1.1 經驗依賴可塑性 (Experience-Dependent Plasticity)
-
-Experience-dependent plasticity refers to brain changes resulting from **individual learning experiences** — each person's unique interactions with the environment sculpt their neural circuits. This contrasts with experience-expectant plasticity, which reflects changes common to all humans (e.g., binocular vision development). Evidence: musicians show larger Heschl's gyrus; London taxi drivers show enlarged posterior hippocampus.
-
-### 1.2 關鍵期生物學機制
-
-Critical periods are regulated by molecular "brakes" including perineuronal nets (PNNs) — chondroitin sulfate proteoglycan structures that enwrap inhibitory interneurons. Ocular dominance plasticity in cats is blocked when PNNs mature. Degrading PNNs with chondroitinase ABC reopens plasticity in adult visual cortex (Pizzorusso et al., 2002).
-
-### 1.3 青春期敏感期的神經機制
-
-Adolescent neuroplasticity is driven by: (1) surge in dopamine D2 receptor availability in striatum → reward sensitivity peaks; (2) NMDA receptor subunit composition shifts → enhanced LTP in PFC; (3) microglial pruning of synapses accelerates during puberty. The result: heightened sensitivity to social and emotional experience.
-
-### 1.4 神經影像學方法
-
-fMRI, diffusion tensor imaging (DTI), and voxel-based morphometry (VBM) allow longitudinal tracking of brain development. Key challenge: scan sedation effects in young children, motion artifacts, developmental changes in BOLD signal baseline.
-
-### 1.5 臨床應用：ASD 的神經發育基礎
-
-Autism Spectrum Disorder involves atypical development of mirror neuron systems, reduced long-range connectivity (underconnectivity theory, Courchesne), and social brain circuit dysfunction. Early intensive behavioral intervention (EIBI) can measurably alter cortical activation patterns, demonstrating experience-dependent plasticity even in neurodevelopmental conditions.
-
----
-
-## 2. The Social-Emotional Brain — 2.1 社會情緒腦
-
-The "social brain" network includes: medial PFC, temporoparietal junction (TPJ), superior temporal sulcus (STS), amygdala, and fusiform face area. These regions develop in coordination during adolescence, shaped by social experience. The "social reorientation" hypothesis: pubertal hormones shift attention toward social-emotional stimuli.
-
-### 2.2 前額葉執行功能的發育
-
-PFC shows prolonged development — synaptic density peaks in childhood (~age 7), then undergoes prolonged pruning through adolescence. Myelination of frontal connections continues into the mid-20s. This delayed maturation creates the "mismatch" between puberty's emotional activation and regulatory capacity.
-
-### 2.3 杏仁核-前額葉迴路
-
-Amygdala responses to emotional stimuli peak in early adolescence (tDCS studies show heightened reactivity to threatening faces). Top-down regulation from vlPFC to amygdala is still developing, explaining increased emotional intensity. Chronic stress accelerates amygdala development but slows PFC maturation.
-
-### 2.4 社會認知的文化差異
-
-East Asian cultures show culturally specific neural activation patterns: reduced self-referential processing in medial PFC when tasks involve interdependent self-construal. The "cultural plastic brain" — experience literally reshapes which regions activate during social cognition tasks.
-
-### 2.5 青少年冒險行為的神經生物學
-
-Dual-systems model: socioemotional system (striatum, amygdala) matures early, while cognitive control system (PFC, ACC) matures late → temporary period of vulnerability. Ventral striatum activation to rewards peaks at age ~15; individual differences predict sensation-seeking and risk-taking.
-
----
-
-## 3. Critical and Sensitive Periods — 3.1 語言關鍵期
-
-Eric Lenneberg (1967) proposed language acquisition has a biological critical period (birth to puberty). Neural evidence: Broca's area and Wernicke's area show experience-dependent refinement during early childhood. Statistical learning mechanisms ( Saffan & Seidenberg) are intact early but degrade with age.
-
-### 3.2 情感依戀的神經生物學
-
-John Bowlby's attachment theory meets modern neuroscience: secure attachment → balanced HPA axis + regulated amygdala reactivity; insecure attachment → dysregulated cortisol response + heightened threat sensitivity. Oxytocin receptor gene (OXTR) polymorphisms moderate caregiving effects.
-
-### 3.3 跨模態知覺發展
-
-Cross-modal plasticity: blind individuals show enhanced auditory and tactile processing in visual cortex. Deprivation of one sensory modality triggers compensatory reorganization. This is most pronounced when blindness occurs before age 5.
-
-### 3.4 運動技能發展
-
-Motor cortex shows experience-dependent plasticity: violinists' cortical representation of left-hand fingers is enlarged; ballet dancers show superior balance and spatial processing. The "use-dependent" model: neural territory expands for frequently used representations.
-
-### 3.5 關鍵期關閉的分子機制
-
-Key "brakes" on plasticity: myelin-associated inhibitors (Nogo-A, MAG), perineuronal nets, NMDA receptor composition shifts. Removing these brakes (anti-Nogo, chondroitinase ABC) can reopen plasticity in adult animals. Clinical applications in stroke recovery are in trials.
-
----
-
-## 4. Brain-Behavior Relationships — 4.1 執行功能發展
-
-Executive functions (working memory, inhibitory control, cognitive flexibility) depend on PFC and its connections to basal ganglia. Development follows: inhibitory control (age 3-5) → working memory (age 5-7) → complex planning (age 10-12). All mature by ~25. Neural basis: increasing PFC activation + decreasing recruitment of diffuse brain regions (neural efficiency).
-
-### 4.2 記憶系統的發育
-
-Hippocampal vs. neocortical memory: explicit/episodic memory depends on hippocampus (adult-level by ~age 4-5); procedural memory (skills, habits) develops earlier. Childhood amnesia: inability to form autobiographical memories before ~age 3-4 due to hippocampal immature CA3/DG region.
-
-### 4.3 語言發展的神經基礎
-
-Language acquisition activates Broca's area (syntax), Wernicke's area (semantics), and the arcuate fasciculus (connecting them). Bilingual children show increased gray matter density in IFG and ACC. The "dynamic restructuring" model: language networks reorganize throughout life with proficiency changes.
-
-### 4.4 面孔識別的發育
-
-Fusiform face area (FFA) is functionally specialized by age 5-7, but continues tuning through adolescence. Face recognition shows a distinct developmental trajectory from object recognition — domain specificity emerges early. Other-race effects: reduced FFA response to other-race faces if exposure limited before age ~10.
-
-### 4.5 注意力網絡的發育
-
-Three attention networks: alerting (locus coeruleus), orienting (parietal), executive control (ACC/dlPFC). Each has distinct developmental curves. ADHD involves dysfunction in all three networks, particularly executive control. Methylphenidate (Ritalin) increases dopamine in striatum, improving signal-to-noise ratio in attention circuits.
-
----
-
-## 5. Developmental Psychopathology — 5.1 發展性精神病病理學視角
-
-Developmental psychopathology (Cicchetti & Cohen) emphasizes: (1) **multifinality** — same early risk leads to different outcomes; (2) **equifinality** — different starting points converge on same disorder; (3) **cascading effects** — early disruption propagates through development.
-
-### 5.2 ASD 的神經發育模型
-
-Autism: theory of "local over-connectivity, long-range under-connectivity" (Courchesne); excess local short-range connections + reduced long-range synchronization. Early overgrowth of frontal lobes (2-3 years) followed by abnormal pruning. Mirror neuron system dysfunction → theory of mind deficits.
-
-### 5.3 ADHD 的神經發育模型
-
-ADHD: structural and functional abnormalities in fronto-striatal-cerebellar circuits. Reduced caudate and PFC volume; delayed PFC maturation by ~3 years; norepinephrine/dopamine dysregulation. Methylphenidate normalizes caudate activation during working memory tasks.
-
-### 5.4 早期逆境的神經生物學後果
-
-Adverse Childhood Experiences (ACEs): each additional ACE increases probability of mental and physical health problems. Mechanism: chronic stress → elevated cortisol → hippocampal damage + amygdala hypertrophy + reduced PFC volume. Telomere shortening at cellular level.
-
-### 5.5 恢復力與保護因素
-
-Resilience research (Masten): resilience is common, not rare — ordinary adaptational systems (relationships, self-regulation, motivation) protect against risk. Neurobiological correlates: stronger PFC connectivity, regulated HPA axis, rich social support network. Cognitive-behavioral therapy strengthens PFC regulation over amygdala.
-
----
-
-## 深度自測問題詳解
-
-**Q1: 為什麼青少年的大腦既是「高可塑性」又是「高風險」？**
-青少年時期，前額葉控制系統（執行功能、風險抑制）發育落後於情緒獎勵系統（紋狀體、杏仁核），導致「雙系統失衡」。這段發育不匹配期（~12-25歲）創造了獨特的窗口：此時大腦對社會情緒經驗高度敏感（可塑性），但又缺乏充分的認知控制（風險）。青春期多巴胺系統的爆發性重組進一步放大了這一效應。
-
-**Q2: 經驗依賴與經驗預期可塑性的根本區別是什麼？**
-經驗預期可塑性依賴於所有物種成員共同經歷的「典型」環境輸入來建立基本神經迴路（如雙眼視覺）；經驗依賴可塑性則由每個個體獨特的學習經驗塑造其神經迴路（如專業技能）。前者更像「預設軟體」，後者更像「用戶自定義內容」。
-
-**Q3: 如果ASD患者在2-3歲時出現大腦過度生長，這對早期診斷意味著什麼？**
-這意味著頭圍測量可作為早期篩查工具。MRI研究顯示前額葉過度生長先於典型症狀出現年齡。早期行為干預（如ABA）在神經可塑性高峰期（3-5歲）實施效果最佳——這正是為什麼「早發現早干預」的臨床建議有神經生物學依據。
-
-**Q4: 前額葉成熟延遲到25歲，這對青少年法律責任、駕駛執照政策有何啟示？**
-Neuroimaging evidence supports the "maturity gap" hypothesis: adolescent brains are structurally and functionally immature in regions responsible for impulse control and consequential thinking. This has informed legal reforms (Roper v. Simmons, 2005) and age-graded policies. However, individual differences in maturity are substantial — brain age can differ by 2-3 years from chronological age.
-
-**Q5: 為什麼說「發育和學習是連續體而非兩個獨立現象」？**
-Both development and learning involve: (1) progressive changes (growth, arborization); (2) regressive changes (pruning, synapse elimination); (3) use-dependent modification. The key distinction is their initial state: development starts from a more naive state; learning starts from an already-experienced brain. But the cellular mechanisms (LTP, structural plasticity, BDNF signaling) are shared.
-
-**Q6: 神經可塑性在老年期是否仍然顯著？**
-Yes. Elderly individuals show experience-dependent plasticity: London taxi drivers maintain enlarged hippocampi; musicians show preserved cortical specializations. However, the rate of plasticity decreases and the conditions facilitating it change (more effortful, requires more intensive training).
-
-**Q7: 什麼是神經順應（Neural Recycling）理論？**
-Dehaene & Cohen (2007): cultural acquisitions (reading, arithmetic, tools) recycle evolutionarily ancient brain circuits. Reading reuses the visual word form area (originally for object recognition) and left fusiform gyrus. This explains both universality (human brains share cortical organization) and cultural diversity (different cultural tools create different brain signatures).
-
-**Q8: 早期情感依戀如何永久性地塑造杏仁核-前額葉迴路？**
-Secure attachment → consistent caregiver responsiveness → oxytocin release → gradual strengthening of PFC inhibition over amygdala → lifelong stress regulation capacity. Insecure/neglectful attachment → HPA axis dysregulation → heightened amygdala reactivity → reduced PFC regulatory capacity → vulnerability to anxiety and mood disorders.
-
-**Q9: 為什麼閱讀障礙（發音缺陷）患者的大腦皮層重組异常？**
-Developmental dyslexia involves: (1) reduced activation in left temporoparietal region (angular gyrus, supramarginal gyrus) during reading; (2) disrupted connectivity between Wernicke's and Broca's areas via arcuate fasciculus; (3) compensatory overactivation of right hemisphere regions. Phonological awareness training can partially normalize this activation pattern.
-
-**Q10: 跨文化神經科學如何挑戰「大腦普遍論」？**
-Cultural neuroscientist (Han & Ma) demonstrate: East Asian vs. Western brains show different activation patterns during identical tasks. Self-referential processing: more medial PFC activation in Westerners; more IFG/dorsal ACC in East Asians. These differences are not innate — they emerge from culturally specific experience and can be reversed with cultural immersion.
-
----
-
-## 5 個 Mermaid 圖解
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E8F4FD', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#4A90D9'}}}%%
-graph TB
-    subgraph "Neuroplasticity Timeline 發育時間線"
-        A["Birth 出生<br/>~100 billion neurons"] --> B["Early Childhood<br/>幼兒期 0-3yr<br/>Synaptic overproduction"]
-        B --> C["Critical Periods<br/>關鍵期 Peak<br/>Vision: 3-6mo<br/>Language: 0-7yr"]
-        C --> D["Adolescence<br/>青春期 12-18yr<br/>Dopamine surge<br/>PFC pruning"]
-        D --> E["Adulthood<br/>成年期 25+<br/>Experience-dependent<br/>plasticity maintained"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#FFF3E0', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#FF9800'}}}%%
-graph LR
-    subgraph "Dual-Systems Model 雙系統模型"
-        A["Socioemotional System<br/>社會情緒系統<br/>Striatum/Amygdala<br/>⚡ Matures EARLY"] --> C["Risk-Taking<br/>冒險行為<br/>Adolescence"]
-        B["Cognitive Control<br/>認知控制系統<br/>PFC/ACC<br/>🐢 Matures LATE"] --> C
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E8F5E9', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#4CAF50'}}}%%
-graph TB
-    subgraph "Amygdala-PFC Emotion Regulation Circuit 情緒調節迴路"
-        A["Threat Stimulus<br/>威脅刺激"] --> B["Amygdala<br/>杏仁核<br/>⚡ Activates Fear Response"]
-        B --> C["vlPFC<br/>腹外側前額葉<br/>Top-Down Inhibition"]
-        C -->|"Regulates"| B
-        B --> D["HPA Axis<br/>壓力反應系統<br/>Cortisol Release"]
-        D --> E["Hippocampus<br/>海馬<br/>Memory Encoding"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#F3E5F5', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#9C27B0'}}}%%
-graph TB
-    subgraph "Developmental Cascade Model 發展性級聯模型"
-        A["Early Adversity<br/>早期逆境<br/>Neglect/Stress"] --> B["Neural Disruption<br/>神經發育干擾<br/>HPA dysregulation<br/>Amygdala ↑ PFC ↓"]
-        B --> C["Emotional Dysregulation<br/>情緒失調<br/>~Age 5-10"]
-        C --> D["Behavioral Problems<br/>行為問題<br/>Attention, Aggression"]
-        D --> E["Psychopathology<br/>精神病理學<br/>Depression, Anxiety<br/>~Adolescence"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E0F7FA', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#00BCD4'}}}%%
-graph TB
-    subgraph "Critical Period Regulation 關鍵期調控機制"
-        A["Experience-Expectant<br/>經驗預期可塑性<br/>Universal input"] --> B["PNN Formation<br/>Perineuronal Nets<br/>❗ Brakes on plasticity"]
-        A --> C["GABAergic<br/>Interneurons<br/>Maturation"]
-        B --> D["Critical Period<br/>關鍵期 CLOSURE"]
-        C --> D
-        E["Experience-Dependent<br/>經驗依賴可塑性<br/>Individual learning"] --> F["Chondroitinase ABC<br/>BDNF<br/>Nogo inhibition removal"]
-        F --> G["Re-Opening<br/>Sensitive Window"]
-    end
-```
-
----
-
-## 總結
-
-PSYC2110 **Developmental Neuroscience** 整合神經科學、認知科學與發展科學，探索大腦如何在生命週期中塑造社會、情感與認知功能。核心主題包括：
-
-1. **Neuroplasticity** — 經驗依賴性可塑性在大腦發育中的作用，從嬰兒期到老年持續存在
-2. **Adolescent brain** — 青春期獨特的「雙系統失衡」模型解釋冒險行為與社會情緒敏感性
-3. **Critical periods** — 語言、視覺、情感依戀各有其敏感窗口
-4. **Brain-behavior co-development** — 認知功能與其神經基礎共同發育
-5. **Developmental psychopathology** — 早期逆境如何通過級聯效應影響終生心理健康
-
-**關鍵參考文獻**:
-- Bear, Connors & Paradiso. *Neuroscience: Exploring the Brain* (4th ed.)
-- de Haan, Dumontheil & Johnson. *Developmental Cognitive Neuroscience* (5th ed.)
-- Kolb & Whishaw. *Fundamentals of Human Neuropsychology* (7th ed.)
-- Sydnor et al. (2023). *Nature Neuroscience* — developmental sequencing
-- Galván (2010). *Neuroscience* — adolescent neuroplasticity
-- Roy et al. (2024). White matter and educational opportunity
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 中文概念 | English | 一句話定義 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 神經可塑性 | neuroplasticity | 神經迴路因經驗而改變結構與功能的能力 |
+| 經驗預期可塑性 | experience-expectant plasticity | 依賴物種典型環境輸入建立基本迴路 |
+| 經驗依賴可塑性 | experience-dependent plasticity | 由個人獨特學習經驗塑造迴路 |
+| 突觸修剪 | synaptic pruning | 淘汰較少使用的突觸，提高迴路效率 |
+| 髓鞘化 | myelination | 軸突包覆髓鞘，加快訊號傳導 |
+| 關鍵期 | critical period | 特定輸入對正常發展近乎必需的窗口 |
+| 敏感期 | sensitive period | 學習效率特別高但非絕對封閉的窗口 |
+| 前額葉皮層 | prefrontal cortex | 負責執行功能與自上而下調節的額葉區域 |
+| 杏仁核 | amygdala | 偵測顯著性與威脅、參與情緒學習的核團 |
+| 雙系統模型 | dual-systems model | 獎勵系統與控制系統成熟速度不同造成失衡 |
+| 發展級聯 | developmental cascade | 早期擾動經連鎖反應影響後期多個領域 |
+| 韌性 | resilience | 逆境下仍維持適應功能的過程 |
+| 神經元周圍網 | perineuronal nets | 包覆抑制性神經元、限制可塑性的細胞外基質 |
+| 長時程增強 | long-term potentiation | 突觸因同步活動而長期增強 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 五個核心心智模型
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+以下五個模型構成全科骨架。每個模型都按同一邏輯展開：核心主張、運作機制、關鍵證據、應用含義與常見誤解。這種平行結構方便比較，也提醒讀者：模型的價值不在於名稱動聽，而在於它能否作出有風險的預測。
 
+### 1. 終身神經可塑性 — 經驗依賴的迴路重塑
 
+**代表學者與年份**：Donald Hebb（1949）；Eric Kandel（2001 年諾貝爾獎相關工作）；Valerie Sydnor 等（2023）
 
-## 中文總結 (Bilingual Summary)
+**核心主張**：發展與學習是同一連續體：兩者都涉及突觸生成、修剪與使用依賴的強化，只是起點成熟度不同。可塑性在感覺運動區較早下降，在前額葉等聯合區延續至青春期中段以後。
 
-呢個 course 涵蓋咗以下核心概念：
+**運作機制**：
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+- Hebb 原理指出同步放電的突觸連接會增強，長時程增強與長時程抑制是其細胞層次機制之一。
+- 突觸先過度生成再修剪：常用迴路保留，少用迴路淘汰，效率提升但靈活性逐步下降。
+- 髓鞘化持續至約二十五歲，加快長距離傳導，使分散腦區能同步協作。
+- 腦源性神經營養因子等分子調節突觸強度，運動、睡眠與學習都會影響其表達。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+**關鍵證據與數字**：
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+- Sydnor 等（2023，Nature Neuroscience）發現聯合區尤其前額葉的可塑性增至約十五歲，感覺運動區則較早下降。
+- 青春期約半數皮層突觸被修剪，這是效率而非衰退的證據。
+- Roy 等（2024）顯示閱讀相關白質通路的發展與學校機會環境有關，提示經驗塑造結構。
+- 倫敦計程車司機後海馬較大、音樂家聽覺皮層表徵擴大，顯示成人經驗依賴重塑。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+**應用含義**：教育介入應利用高可塑窗口，但不應把窗口誤讀為截止日期；成人學習需要更密集、更有回饋的練習，而非被判定為不可能。
 
-### Career Pathways
+**常見誤解**：「三歲定終身」把敏感期誤作封閉期。早期重要是因為級聯效應，不代表後期改變無效。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+**小結**：可塑性是資源配置問題：何時、何處、對何種輸入最敏感，決定介入時機。
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+### 2. 社會情緒腦與青春期雙系統失衡
 
+**代表學者與年份**：B. J. Casey 等（2008）；Laurence Steinberg（2008）；Adriana Galván（2010）
 
+**核心主張**：青春期冒險與情緒強度上升，不是品格缺陷，而是獎勵與社會情緒系統先成熟、認知控制系統後成熟的時間差。
 
-## Extended Notes (袁騰飛式)
+**運作機制**：
 
-### Historical Context
+- 腹側紋狀體對獎勵的反應在青春期中段達高峰，多巴胺系統重組放大新奇與同儕認可的價值。
+- 杏仁核對威脅與情緒面孔反應強，腹外側前額葉的自上而下抑制仍在發展。
+- 青春期荷爾蒙改變促腎上腺皮質激素釋放激素與下丘腦垂體腎上腺軸，放大社會刺激的顯著性。
+- 社會腦網絡包括內側前額葉、顳頂交界、上顳溝、杏仁核與梭狀回面孔區，青春期經社會經驗校準。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+**關鍵證據與數字**：
 
-### Modern Applications
+- 八至二十三歲功能磁振造影顯示執行、社會與情緒腦區的可塑期長於感覺運動區。
+- 社會經濟因素與前額葉波動的關聯在約十五歲最強，提示環境校準窗口。
+- 腹側紋狀體獎勵反應約十五歲達峰，個體差異可預測尋求刺激行為。
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**應用含義**：青少年政策與教育應減少高風險情境的即時誘因、增加延遲與同儕規範設計，而非只靠說教要求尚未成熟的控制系統硬撐。
 
-### Experimental Methods
+**常見誤解**：把冒險全歸因於荷爾蒙。情境、同儕在場與獎勵結構同樣關鍵，冷靜情境下青少年決策可接近成人。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**小結**：失衡是暫時的發展狀態，既是脆弱窗口，也是社會學習的高效窗口。
 
-### Computational Tools
+### 3. 關鍵期與敏感期 — 窗口的開關機制
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+**代表學者與年份**：David Hubel 與 Torsten Wiesel（1981 年諾貝爾獎）；Eric Lenneberg（1967）；Tommaso Pizzorusso 等（2002）
 
-### Self-Study Path
+**核心主張**：某些功能有嚴格關鍵期，更多功能只有漸進敏感期；窗口由抑制迴路成熟與分子制動器關閉，理論上可部分重開。
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**運作機制**：
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+- 單眼剝奪實驗顯示視覺皮層眼優勢柱在關鍵期內按輸入競爭重分配，錯過後恢復有限。
+- 神經元周圍網包覆抑制性中間神經元，穩定迴路同時限制重塑。
+- 髓鞘相關抑制因子與受體亞基組成改變，共同降低成年可塑性。
+- 語言敏感期由語音統計學習與突觸修剪共同塑造，年齡效應是漸進而非懸崖。
+
+**關鍵證據與數字**：
+
+- 人類雙眼視覺關鍵期約出生後三至六個月，語言敏感期約至七歲效率最高。
+- Pizzorusso 等（2002）以軟骨素酶降解神經元周圍網，重開成年視覺皮層可塑性。
+- Laube 等（2020）提示神經回饋結合認知行為治療或可重開青少年敏感窗口，證據仍屬初步。
+
+**應用含義**：弱視、語言剝奪與聽力損失須及早篩查介入；成年重開窗口的藥物與訓練研究須警惕同時重開不穩定迴路的風險。
+
+**常見誤解**：關鍵期不是所有學習的通用截止日。視覺的嚴格性不能外推到性格、數學或情緒調節。
+
+**小結**：先問功能屬於哪種窗口，再談介入時機與預期恢復程度。
+
+### 4. 腦與行為共同發展 — 不同系統不同時鐘
+
+**代表學者與年份**：Mark Johnson（2011）；Annette Karmiloff-Smith（1998）；Usha Goswami（2008）
+
+**核心主張**：認知功能不是同時上線：面孔、語言、記憶、注意力與執行功能各有神經基質與成熟曲線，行為表現須對照相應時鐘解讀。
+
+**運作機制**：
+
+- 腹側顳葉的「甚麼」通路較早成熟，背側頂葉的「在哪裡與如何」通路較晚。
+- 執行功能依序發展：抑制控制約三至五歲，工作記憶約五至七歲，複雜計劃約十至十二歲，約二十五歲成熟。
+- 海馬情景記憶約四至五歲達近成人水平，幼兒失憶與海馬齒狀回未成熟有關。
+- 注意力警覺、定向與執行控制三網絡分別依賴藍斑、頂葉與前扣帶及背外側前額葉。
+
+**關鍵證據與數字**：
+
+- 顳葉面孔識別約五至七歲達近成人水平，但梭狀回面孔區調諧延續至青春期。
+- 海馬神經發生在成年仍以約每日七百個新神經元的速度持續，惟估計隨年齡下降。
+- 雙語兒童額下回與前扣帶灰質密度較高，顯示語言經驗塑造控制網絡。
+
+**應用含義**：評估兒童時要用年齡常模與多領域剖面，單一任務失敗可能只是該系統尚未成熟，而非整體能力低下。
+
+**常見誤解**：大腦不是由下而上逐層完工的建築。皮層與皮層下迴路互相塑造，發展是互動而非單向指令。
+
+**小結**：發展的單位是迴路與功能的配對，不是整個大腦的單一年齡。
+
+### 5. 發展性病理學與級聯效應
+
+**代表學者與年份**：Alan Sroufe（1997）；Michael Rutter（1987）；Ann Masten（2001）；Dante Cicchetti（1984）
+
+**核心主張**：早期逆境的危害主要經級聯放大：壓力系統、情緒調節、學習機會與人際關係逐層受影響；韌性則來自普通適應系統的保護。
+
+**運作機制**：
+
+- 慢性壓力與忽視擾動杏仁核與前額葉迴路及壓力軸，改變威脅偵測與調節平衡。
+- 多重終局指同一風險導向不同結果，等終局指不同起點匯聚為同一障礙。
+- 反應性照顧提供外在調節，逐步內化為兒童自我調節的神經基礎。
+- 累積風險呈劑量反應：不良童年經驗越多，後期身心問題概率越高。
+
+**關鍵證據與數字**：
+
+- 出生後首兩年忽視與海馬體積減少及皮層厚度降低有關。
+- 三項或以上不良童年經驗與抑鬱風險約增至三倍有關，惟屬群體統計而非個人命運。
+- Masten（2001）指出韌性常見而非罕見，關係、自我調節與動機是核心保護系統。
+
+**應用含義**：介入應同時切斷級聯多個節點：穩定照顧、睡眠、學校歸屬與情緒技能，而非只處理表面症狀。
+
+**常見誤解**：早期逆境不等於不可逆損傷。風險是概率性的，後期關係與環境能改寫軌跡。
+
+**小結**：發展病理學問的是路徑如何分岔，而不是給兒童貼上固定標籤。
+
+## 量化表達：把主張寫成可檢驗的形式
+
+公式在心理學中的作用不是裝飾，而是迫使研究者交代變項關係、誤差來源與假設。以下表達均直接對應本科核心問題，讀者應能逐一說明每個符號的操作定義，以及公式成立所需的條件。
+
+$$\Delta w_{ij} = \eta \, x_i \, y_j$$
+
+其中 $\Delta w_{ij}$ 是突觸權重改變，$\eta$ 是學習率，$x_i$ 與 $y_j$ 分別是突觸前後活動。此式是 Hebb 原理的簡化，說明同步活動強化連接；真實突觸還受時序、抑制與神經調質影響。
+
+$$P(t) = P_0 \exp(-t/\tau) + P_{\infty}$$
+
+可塑性 $P(t)$ 隨年齡 $t$ 下降但趨向非零漸近值 $P_{\infty}$，時間常數 $\tau$ 因腦區而異。此式把「敏感期漸進關閉但不歸零」寫成可擬合的預測。
+
+$$R = \frac{S}{C + \epsilon}$$
+
+冒險傾向 $R$ 可概念化為獎勵與社會情緒驅力 $S$ 相對於控制能力 $C$ 的比值。青春期分子先升、分母後升，比值達峰，正是雙系統模型的量化骨架。
+
+$$\text{Risk} = \beta_0 + \beta_1 \text{ACE} + \beta_2 \text{Support} + \beta_3 (\text{ACE} \times \text{Support}) + \varepsilon$$
+
+不良童年經驗與支持的交互項 $\beta_3$ 檢驗緩衝假設：支持是否削弱逆境與後期風險的斜率，而非只看兩個主效應。
+
+$$d = \frac{\bar{X}_1 - \bar{X}_2}{s_p}$$
+
+效應量 $d$ 把組間差異除以合併標準差 $s_p$，使不同量尺的研究可比較。發展研究報告年齡差異時，必須同時給效應量與信賴區間。
+
+## 三個根本分歧
+
+根本分歧不是課堂辯論遊戲，而是證據尚未能裁決、且不同答案會導向不同研究與介入策略的問題。以下每一分歧都先給各方最強論點，再作裁決；裁決不是宣布勝負，而是說明目前證據把天平推向何處，以及甚麼新證據足以改變判斷。
+
+### 分歧 1：先天預設還是經驗塑造
+
+**立場甲的最強論點**：生物預設論的最強論點是物種典型能力出現得太早、太一致：新生兒偏好面孔樣刺激，語言敏感期跨文化存在，視覺迴路在經驗前已有粗略佈線。演化為重要功能預備了學習偏向，減少兒童需要從零搜尋的假設空間。
+
+**立場乙的最強論點**：經驗依賴論的最強論點是人類大腦出生時極不成熟，皮層擴張與長童年正是為了讓經驗校準迴路。豐富環境改變神經營養因子與神經發生，剝奪則造成可測的結構差異；文化工具如閱讀更會回收既有迴路。
+
+**雙方共享的前提**：
+
+- 基因與經驗都不可或缺
+- 早期迴路存在粗略偏向而非成品模組
+- 表觀遺傳提供經驗影響基因表達的路徑
+
+**裁決**：裁決傾向基因與環境交互：基因提供學習偏向與可塑窗口，經驗決定迴路的具體內容。神經營養因子基因變異調節經驗依賴可塑性，正是交互而非二選一的例證。
+
+**甚麼證據會改變裁決**：若能找到完全不受經驗影響的複雜認知迴路，或完全由經驗從零建立且無物種偏向的功能，裁決將需修正。
+
+### 分歧 2：通用學習機制還是領域專門機制
+
+**立場甲的最強論點**：通用論的最強論點是預測誤差與 Hebbian 可塑性可解釋多領域學習，領域差異來自輸入統計不同。神經回收理論顯示閱讀借用視覺物體區，說明新功能不必有專門器官。
+
+**立場乙的最強論點**：專門論的最強論點是面孔、語言與社會認知有相對專門的基質與不同敏感期，損傷可造成選擇性缺損而其他能力保留。梭狀回面孔區的選擇性反應難以用純通用機制解釋。
+
+**雙方共享的前提**：
+
+- 成熟大腦確有功能專門化
+- 專門化程度隨發展增加
+- 輸入經驗影響專門化方向
+
+**裁決**：裁決是發展中的專門化：起點是帶偏向的通用學習，終點是相對專門的迴路。Dehaene 與 Cohen（2007）的神經回收正好橋接兩方。
+
+**甚麼證據會改變裁決**：跨領域訓練遷移的嚴格實驗與嬰兒迴路的縱向追蹤，能分辨專門化是預設還是習得。
+
+### 分歧 3：關鍵期是確定封閉還是漸進敏感
+
+**立場甲的最強論點**：確定論的最強論點來自視覺剝奪：錯過窗口後即使恢復輸入，視力仍永久受損，動物實驗的因果證據清晰。臨床上這支持及早介入的緊迫性。
+
+**立場乙的最強論點**：漸進論的最強論點是多數人類功能呈連續年齡效應，且降解神經元周圍網、豐富環境與訓練能在成年部分重開可塑性。把所有窗口說成封閉會造成治療虛無主義。
+
+**雙方共享的前提**：
+
+- 早期輸入的影響大於晚期
+- 分子制動器隨年齡增加
+- 重開可塑性伴隨不穩定風險
+
+**裁決**：裁決按功能分級：低層感覺功能接近嚴格關鍵期，高層認知與情緒功能多為敏感期。政策上應及早介入，但不應放棄晚期介入。
+
+**甚麼證據會改變裁決**：成年重開窗口的人體隨機試驗若顯示持久功能恢復且安全，漸進論將大幅得分。
+
+## 十條深度理解問題
+
+先獨立作答，再對照後文詳解。好的答案必須包含機制、證據與邊界條件，單靠定義複述不足以得分。
+
+1. 若聯合區可塑性約十五歲達高峰，教育介入應如何設計才對準機制而非只追年齡？
+2. 社會經濟地位如何經壓力、語言輸入與學校機會改變前額葉發展軌跡？
+3. 首兩年反應性照顧塑造杏仁核與前額葉迴路的神經機制是甚麼？
+4. 藥物或行為方法重開關鍵期有甚麼證據與風險？
+5. 青春期荷爾蒙如何與多巴胺系統交互，推動尋求刺激行為？
+6. 早期逆境後韌性的個體差異來自基因、表觀遺傳還是社會關係？
+7. 雙語經驗如何改變語言區皮層專門化的時機與程度？
+8. 發展與學習共享機制，對成人教育有甚麼含義？
+9. 集體主義與個人主義教養如何塑造自我參照加工的腦區軌跡？
+10. 首三年非典型發展對自閉症與注意力不足過動症的長期含義是甚麼？
+
+## Deep Dive 1: 可塑性的分子制動器
+
+關鍵期關閉不是單一開關，而是抑制迴路成熟、神經元周圍網形成、髓鞘抑制因子增加與受體亞基轉換共同作用。制動的生理意義是保護已校準的迴路不被噪聲改寫；代價是成年學習更費力。理解制動，才能理解重開窗口為何同時帶來機會與風險：鬆開制動若無定向訓練，迴路可能被錯誤輸入重塑。
+
+動物研究中降解神經元周圍網可恢復眼優勢可塑性，但人體轉化須面對劑量、部位與長期安全問題。較溫和的路徑包括運動、睡眠優化、豐富環境與高強度知覺訓練，這些方法提升可塑性相關分子而不直接拆除結構。
+
+**要點拆解**：
+
+- 抑制性中間神經元成熟是多個感覺關鍵期的共同觸發
+- 神經元周圍網穩定突觸並限制重排
+- 髓鞘抑制因子限制軸突再生與迴路重組
+- 重開窗口必須配定向訓練，否則只是增加噪聲
+
+**研究設計提示**：比較重開加訓練、單獨訓練、單獨重開與對照四組，才能分辨交互效應而非把功勞全歸藥物。
+
+**與其他模型的連結**：此主題連接模型一的可塑性與模型三的窗口機制，是兩者的分子橋樑。
+
+## Deep Dive 2: 青春期社會腦與同儕影響
+
+青春期社會重定向假說認為荷爾蒙使社會刺激更顯著，同儕認可的獎勵價值上升。這在演化上幫助個體離開家庭、建立同儕聯盟，卻在現代環境中放大冒險與社交媒體比較的風險。實驗顯示同儕在場能增加青少年冒險與腹側紋狀體反應，成人受影響較小。
+
+介入含義是改變情境而非只改變個人：同儕規範、公開承諾與減少即時獎勵的設計，往往比知識講座更有效。學校歸屬感同時是保護因子，因為它把社會獎勵導向親社會行為。
+
+**要點拆解**：
+
+- 社會腦網絡在青春期經同儕經驗校準
+- 同儕在場放大獎勵反應與冒險
+- 歸屬感可把同一機制轉為保護
+- 情境設計比單純說教更對準機制
+
+**研究設計提示**：以同儕在場與獨自完成為受試者內操弄，量度行為與紋狀體反應的交互。
+
+**與其他模型的連結**：連接模型二雙系統與模型五級聯：社會情境決定失衡的表現方向。
+
+## Deep Dive 3: 語言敏感期與雙語發展
+
+Lenneberg（1967）提出語言關鍵期至青春期，後續證據顯示語音與文法學習效率隨年齡漸進下降，而詞彙學習終身較佳。統計學習能力早期強，使嬰兒能從語音流切分詞彙；年齡增長後既有語言迴路產生干擾，也是效率下降的原因之一。
+
+雙語兒童並非混淆兩套系統，而是發展出更強的控制與切換網絡。額下回與前扣帶的結構差異提示經驗依賴重塑；評估雙語兒童須計算雙語總詞彙，單語常模會系統性低估。
+
+**要點拆解**：
+
+- 語音與文法敏感性下降快於詞彙
+- 統計學習是早期語言切分的引擎
+- 雙語塑造控制網絡而非造成混淆
+- 評估工具必須適配雙語經驗
+
+**研究設計提示**：縱向追蹤移民年齡與語言成績，控制教育與使用量，檢驗年齡效應是懸崖還是斜坡。
+
+**與其他模型的連結**：連接模型三窗口與模型四不同系統不同時鐘。
+
+## Deep Dive 4: 早期逆境、壓力軸與表觀遺傳
+
+慢性壓力使皮質醇長期升高，影響海馬、杏仁核與前額葉的發育平衡。產前母體壓力與胎盤促腎上腺皮質激素釋放激素升高有關，出生後忽視則剝奪外在調節。表觀遺傳修飾提供經驗影響基因表達的路徑，但人體證據多為相關，須謹慎避免把甲基化標記說成命運。
+
+劑量反應與時機同等重要：同樣逆境在不同年齡影響不同迴路。領養研究顯示及早進入滋養環境的兒童恢復較佳，支持敏感期與可逆性並存。
+
+**要點拆解**：
+
+- 壓力軸失調是逆境進入大腦的主要通道
+- 時機決定受影響的迴路
+- 表觀遺傳證據須區分相關與因果
+- 及早改善環境的恢復證據最強
+
+**研究設計提示**：利用領養年齡的自然實驗，比較不同安置年齡的長期軌跡並控制產前風險。
+
+**與其他模型的連結**：連接模型五級聯與模型二情緒調節迴路。
+
+## Deep Dive 5: 自閉症與注意力不足過動症的神經發展模型
+
+自閉症模型強調早期大腦過度生長、局部過度連接與長距離連接不足，以及社會腦迴路的非典型校準；鏡像神經元說法證據較弱，不應誇大。早期行為介入在高可塑期實施效果較佳，支持早發現早介入，但目標應是功能與生活質素，而非把兒童變成另一種人。
+
+注意力不足過動症涉及額葉紋狀體小腦迴路與多巴胺及去甲腎上腺素調節，前額葉成熟約延遲三年。藥物改善訊噪比與症狀，但長期發展結果還取決於學校與家庭支持。兩者都顯示同一原則：發展軌跡的時機與連接模式，比單一腦區大小更重要。
+
+**要點拆解**：
+
+- 自閉症早期過度生長先於典型症狀高峰
+- 長距離連接與同步是關鍵而非單區大小
+- 注意力不足過動症是成熟延遲加迴路失調
+- 介入目標是功能而非消除差異本身
+
+**研究設計提示**：嬰兒高風險同胞縱向研究可在症狀前量度軌跡，分辨因果方向。
+
+**與其他模型的連結**：連接模型四共同發展與模型五病理級聯。
+
+## 圖解總覽
+
+以下六幅圖分別用流程、時序、狀態、分類、比例與心智圖呈現同一科的不同側面。圖是思考工具：箭頭代表假設的因果或時間關係，必須回到正文檢查證據，不能把圖本身當證據。
+
+### 發展時間軸
+
+```mermaid
+flowchart TD
+ A[出生 突觸過度生成] --> B[幼兒期 經驗預期校準]
+ B --> C[童年 修剪與髓鞘化]
+ C --> D[青春期 獎勵系統達峰]
+ D --> E[成年 前額葉成熟 可塑性保留]
+```
+
+### 照顧者調節時序
+
+```mermaid
+sequenceDiagram
+ participant C as 兒童
+ participant P as 照顧者
+ participant B as 壓力系統
+ C->>P: 發出 distress 訊號
+ P->>C: 即時反應與安撫
+ C->>B: 皮質醇回落
+ B->>C: 逐步內化自我調節
+```
+
+### 敏感期狀態
+
+```mermaid
+stateDiagram-v2
+ [*] --> 高可塑
+ 高可塑 --> 校準中: 典型輸入
+ 校準中 --> 穩定: 制動器形成
+ 穩定 --> 部分重開: 訓練或介入
+ 部分重開 --> 穩定: 重新校準
+```
+
+### 腦系統分類
+
+```mermaid
+classDiagram
+ class 發展系統
+ 發展系統 : 感覺運動區 較早成熟
+ 發展系統 : 社會情緒網絡 青春期校準
+ 發展系統 : 前額葉控制 約二十五歲成熟
+ 發展系統 : 海馬記憶 童年快速發展
+```
+
+### 突觸修剪比例示意
+
+```mermaid
+pie title 青春期皮層突觸去向示意
+ "保留並強化" : 50
+ "修剪淘汰" : 50
+```
+
+### 本科心智圖
+
+```mermaid
+mindmap
+ root((發展神經科學))
+  可塑性
+   經驗預期
+   經驗依賴
+  青春期
+   雙系統
+   社會腦
+  窗口
+   關鍵期
+   敏感期
+  病理與韌性
+   級聯
+   保護系統
+```
+
+## 詳解 / Solutions
+
+以下逐題完整解答深度理解問題。評分要點在於：先給結論，再給機制與證據，最後指出限制或替代解釋。
+
+### 1. 若聯合區可塑性約十五歲達高峰，教育介入應如何設計才對準機制而非只追年齡？
+
+結論是介入要對準正在校準的迴路，而非泛泛增加課時。十五歲前後聯合區與社會情緒網絡可塑性高，適合需要整合、觀點取替、自我調節與複雜回饋的學習，例如專題研習、辯論、同儕教學與情緒技能訓練。
+
+設計原則包括即時具體回饋、間隔重複、把社會獎勵綁定努力與策略而非天賦。由於控制系統未成熟，任務應外加結構：分段截止、檢查清單與減少干擾。效應評估須用延遲測驗與遷移任務，證明迴路改變而非短期表現。
+
+### 2. 社會經濟地位如何經壓力、語言輸入與學校機會改變前額葉發展軌跡？
+
+社會經濟地位不是單一變項，而是壓力暴露、語言輸入豐富度、營養睡眠、學校資源與社區安全的束。慢性壓力經皮質醇影響前額葉與海馬，語言輸入差異影響詞彙與閱讀通路，學校機會影響白質發展。
+
+約十五歲關聯最強提示青春期是環境校準窗口，但這不意味童年不重要，而是不同年齡的路徑不同。介入須多節點：家庭收入與穩定、早期語言環境、學校資源與青少年心理健康服務同時推進。
+
+### 3. 首兩年反應性照顧塑造杏仁核與前額葉迴路的神經機制是甚麼？
+
+嬰兒的壓力調節最初由照顧者外包：哭泣引發安撫，皮質醇回落，重複經驗使杏仁核威脅反應與前額葉抑制連接逐步校準。催產素系統參與信任與社會獎勵，照顧品質影響其調節。
+
+忽視或不可預測照顧使威脅系統長期警戒，前額葉調節發展受阻，後期表現為情緒失調與壓力反應異常。機制是經驗依賴的迴路校準，因此後期穩定關係仍能部分修復。
+
+### 4. 藥物或行為方法重開關鍵期有甚麼證據與風險？
+
+動物證據顯示降解神經元周圍網、阻斷髓鞘抑制與豐富環境可重開視覺可塑性；人體證據以初步訓練與神經回饋研究為主，藥物重開仍屬實驗階段。
+
+風險包括迴路不穩定、錯誤學習固化與副作用。合理策略是先用行為方法提升可塑性並配定向訓練，藥物方法只在嚴格試驗與明確功能缺損下考慮。
+
+### 5. 青春期荷爾蒙如何與多巴胺系統交互，推動尋求刺激行為？
+
+青春期性荷爾蒙與腎上腺荷爾蒙改變多巴胺受體密度與紋狀體反應，使新奇與同儕認可的獎勵價值上升；同時前額葉控制未成熟，延遲後果的權重較低。
+
+結果是熱情境下冒險增加，冷情境下決策可接近成人。介入應改變熱情境的獎勵結構與同儕規範，而非假設青少年不懂風險知識。
+
+### 6. 早期逆境後韌性的個體差異來自基因、表觀遺傳還是社會關係？
+
+三者交互。基因影響壓力敏感性與神經營養因子功能，表觀遺傳記錄經驗對表達的調節，社會關係提供外在調節與學習機會。Masten 的普通魔法觀點指出韌性多來自平凡系統而非特殊基因。
+
+研究上須用縱向設計分辨選擇效應：有韌性者也更容易吸引支持。實務上最可改變的是關係與環境，因此介入優先投向穩定成人、學校歸屬與技能。
+
+### 7. 雙語經驗如何改變語言區皮層專門化的時機與程度？
+
+雙語經驗使兩套語言共享並競爭迴路，控制網絡負擔增加，額下回與前扣帶結構與功能隨之調整。語音專門化時機可能略延後，因為輸入分佈於兩種語言，但這是適應而非缺陷。
+
+評估必須用雙語常模與總概念詞彙。長期看雙語與執行控制的優勢效應量有爭議，不應誇大，但雙語本身不造成語言混亂。
+
+### 8. 發展與學習共享機制，對成人教育有甚麼含義？
+
+成人學習使用同一套突觸可塑機制，只是學習率較低、既有迴路干擾較強。含義是成人教育需要更高練習密度、明確回饋、間隔重複與把新知識掛鈎舊知識，而非假設年齡決定上限。
+
+動機與睡眠的權重在成人更大，因為可塑性相關分子受生活方式影響。終身學習的證據支持投資成人再培訓，惟預期速度應現實。
+
+### 9. 集體主義與個人主義教養如何塑造自我參照加工的腦區軌跡？
+
+集體主義教養強調關係自我與角色責任，自我參照加工更常動員與社會評價相關的迴路；個人主義教養強調獨立自我，內側前額葉自我參照反應模式不同。文化神經科學顯示差異來自經驗校準，可隨文化沉浸改變。
+
+解讀時須避免把群體平均差異套到個人。教養方式、語言與學校制度共同作用，文化是分佈而非標籤。
+
+### 10. 首三年非典型發展對自閉症與注意力不足過動症的長期含義是甚麼？
+
+自閉症早期大腦過度生長與連接模式改變先於症狀穩定，提示嬰兒期軌跡監測的價值；注意力不足過動症則是前額葉成熟延遲與額葉紋狀體失調。兩者長期結果都受級聯影響：學習機會、同儕關係與自尊逐層放大或緩衝初始差異。
+
+含義是及早支援功能與環境適配，而非等待確診才行動。早期介入的證據最強，但晚期支援仍能改變軌跡。
+
+## 一頁總結 / One-Page Summary
+
+- 可塑性終身存在，腦區時鐘不同，聯合區延續至青春期以後
+- 經驗預期窗口錯過代價高，經驗依賴學習終身累積
+- 青春期雙系統失衡解釋冒險與社會敏感性
+- 關鍵期嚴格程度按功能分級，多數高層功能是敏感期
+- 腦與行為共同發展，評估須對照領域時鐘
+- 早期逆境經級聯放大，韌性來自普通適應系統
+- 介入原則：對準時機、改變情境、多節點切斷級聯
+
+一言蔽之，發展不是預設程序的播放，而是基因偏向、經驗輸入與社會情境在不同時間尺度上的共同校準。讀者若能對任何發展主張追問三句：哪個迴路、甚麼窗口、證據效應多大，便已掌握本科的核心思維。
+
+## 延伸閱讀 / Further Reading
+
+- de Haan, Dumontheil 與 Johnson，《Developmental Cognitive Neuroscience》第五版
+- Bear, Connors 與 Paradiso，《Neuroscience: Exploring the Brain》第四版
+- Kolb 與 Whishaw，《Fundamentals of Human Neuropsychology》第七版
+- Sydnor 等（2023），Nature Neuroscience，發展排序與可塑性
+- Galván（2010），Neuroscience，青少年可塑性綜述
+- Masten（2001），American Psychologist，普通魔法與韌性
+
+閱讀建議：先讀教科書章節建立詞彙，再讀原始論文的方法與結果部分，最後才讀討論。遇到驚人結論時，先檢查樣本、測量信度與效應量，再決定是否相信標題。把每篇文獻壓縮成一句問題、一句方法、一句結果、一句限制，長期累積便形成自己的證據地圖。
+

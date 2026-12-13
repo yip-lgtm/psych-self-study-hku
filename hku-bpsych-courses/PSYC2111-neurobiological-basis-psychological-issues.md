@@ -1,470 +1,509 @@
-# PSYC2111 — Neurobiological Basis of Psychological Issues
+# PSYC2111 — Neurobiological Basis of Psychological Issues 心理問題的神經生物學基礎
 
-/** HKU | BPSych | 6 credits | Prereq: PSYC1001 | Instructor: Prof. Robin Shao / Dr. Maria Teresa Wijaya */
+> HKU BPSych，6 學分，先修 PSYC1001，授課 Prof. Robin Shao 與 Dr. Maria Teresa Wijaya。本科以迴路與分子機制理解壓力、抑鬱、焦慮、成癮與炎症。
 
----
+## 課程導讀
 
-## 問題 1：5 個核心心智模型
+心理障礙的神經生物學最容易犯的錯誤，是把相關說成單一病因。血清素低、杏仁核過度活躍、皮質醇升高都曾被寫成頭條，但每項發現都只解釋一部分病人、一部分症狀與一部分時間。本科的訓練是同時握住多個層次：基因與早期經驗形成脆弱性，壓力觸發迴路失調，認知與行為又反過來維持失調，治療則可從任何節點切入。
 
-### 1. The HPA Axis and Stress Response System — 下丘腦-垂體-腎上腺軸
-**學者**: Bruce McEwen (Rockefeller University), Robert Sapolsky (Stanford)
+第二條主線是時間尺度。苯二氮䓬類數分鐘緩解焦慮，選擇性血清素再攝取抑制劑數週才見效，氯胺酮數小時改善抑鬱，認知行為治療數月帶來較持久改變。起效速度本身就是機制線索：快速效應指向受體與迴路興奮性，慢速效應指向可塑性與學習。
 
-**研究**: Sapolsky's baboon studies (1980s-2000s) demonstrated that chronic social stress → elevated cortisol → hippocampal CA3 neuron death → memory deficits. McEwen's "allostatic load" model: cumulative wear-and-tear from repeated stress responses damages brain structures.
+本教材的閱讀方法不是背誦名詞，而是追蹤三件事：第一，某個主張用甚麼機制解釋現象；第二，證據來自甚麼設計、效應有多大、能否複製；第三，結論的邊界在哪裡，甚麼情況下會失效。心理學與神經科學的許多爭議，表面上是理論之爭，實際上是測量層次之爭：基因、迴路、認知、行為與社會情境各自提供一部分真實圖像，任何單一層次都不足以壟斷解釋。讀者應把每個模型都當作可檢驗的地圖，而不是標籤；地圖有用，正因為它簡化，但簡化同時必然遺漏細節。
 
-**核心數字**:
-- Cortisol released within 20-30 minutes of stressor onset
-- Chronic stress → 20-30% reduction in hippocampal volume (MRI studies)
-- BDNF (Brain-Derived Neurotrophic Factor) drops 30-40% under chronic stress
-- Mindfulness meditation increases gray matter in hippocampus by 2-3%
+學習時建議先讀核心心智模型，建立骨架；再讀根本分歧，理解為何專家仍未達成共識；最後用深度問題自我測試，能否在不看詳解的情況下，說出機制、證據與反例。考試與研究設計同樣重視這種能力：給定一個新情境，能否預測結果、指出混淆變項，並提出可行的驗證方法。
 
-**機制**: HPA axis: hypothalamus → CRH → pituitary → ACTH → adrenal cortex → cortisol. Cortisol binds to glucocorticoid receptors (GR) in hippocampus and amygdala, creating negative feedback loop. Dysregulation → depression, PTSD, anxiety disorders.
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
----
-
-### 2. Monoamine Hypothesis of Depression — 單胺類抑鬱假說
-**學者**: Avid, Schildkraut, Bunney & Shaw (1960s); later refined by Nestler & Hyman (2010)
-
-**研究**: Reserpine (which depletes monoamines) was found to cause depression; iproniazid (MAO inhibitor, which increases monoamines) elevated mood. This launched the serotonin-dopamine-norepinephrine hypothesis. However, monoamine depletion studies in remitted patients showed surprisingly mixed results.
-
-**核心數字**:
-- SSRIs raise synaptic 5-HT within hours but clinical effects take 4-6 weeks
-- ~30-40% of depressed patients do not respond to first-line SSRIs
-- Ketamine (NMDA antagonist) produces rapid antidepressant effects within hours (Berman et al., 2000)
-- Only ~50% of drug response is attributable to genetic factors
-
-**爭議**: Monoamine hypothesis is necessary but not sufficient. Modern view: depression involves neuroplasticity deficits, neuroinflammation, circuit dysfunction.
-
----
-
-### 3. Neurotransmitter Circuit Dysregulation in Anxiety — 焦慮障礙的神經迴路失調
-**學者**: David Barlow (Brown University), Joseph LeDoux (NYU)
-
-**研究**: Barlow's triple vulnerability model: (1) generalized biological sensitivity; (2) partial autonomy of emotion; (3) self-protection processes. LeDoux's fear circuitry: sensory input → thalamus → amygdala (fast path) OR thalamus → sensory cortex → amygdala (slow path with cognitive appraisal).
-
-**核心數字**:
-- GAD patients show 20-30% reduced GABA-A receptor binding in insula
-- Benzodiazepines (GABA-A positive modulators) work within minutes; CBT takes 8-16 weeks but produces more durable results
-- Amygdala hyperactivity in anxiety: Hedges' g = 0.7 (Etkin & Wager, 2007 meta-analysis)
-- CBT normalizes amygdala hyperactivity in ~60% of anxiety patients (fMRI studies)
-
-**神經迴路**: amygdala → bed nucleus of stria terminalis (BNST) for sustained anxiety; hippocampus for context; mPFC for extinction recall; anterior cingulate for worry.
-
----
-
-### 4. The Mesolimbic Reward Pathway and Addiction — 中腦邊緣獎勵通路與成癮
-**學者**: Kent Berridge (University of Michigan), Terry Robinson, Barry Everitt
-
-**研究**: "Liking" (hedonia, nucleus accumbens shell) vs. "wanting" (incentive salience, VS core) are neurobiologically distinct. Robinson & Berridge's incentive sensitization theory: drugs cause neuroadaptations that make the reward system hypersensitive → "wanting" increases independently of "liking."
-
-**核心數字**:
-- Dopamine release in NAc: natural rewards → 50-100% above baseline; cocaine → 200-400%
-- Striatal D2 receptor availability is ~10-20% lower in addicted individuals
-- Incubation of craving: cue-induced responding increases over first 3-6 months of abstinence (in cocaine users)
-- Deep brain stimulation of NAc reduces craving in treatment-resistant cases
-
-**成癮迴路**: VTA → NAc (reward, "liking"), PFC (working memory, decision-making), amygdala (conditioned associations), hippocampus (contextual memory), habenula (aversive prediction error, activated during withdrawal).
-
----
-
-### 5. Neuroinflammation and Depression — 神經炎症與抑鬱
-**學者**: Robert Dantzer (MD Anderson), Nancy Ip (HKUST), for Chinese population work
-
-**研究**: Pro-inflammatory cytokines (IL-6, TNF-α, CRP) are consistently elevated in ~30-50% of depressed patients. Cytokines communicate with the brain via vagal afferents and circumventricular organs, activating the kynurenine pathway (TRY → KYN → QUIN) which produces neurotoxic metabolites.
-
-**核心數字**:
-- Elevated CRP (>3 mg/L): OR = 1.55 for depression (Osimo et al., 2019 meta-analysis)
-- IFN-α treatment causes depression in ~30-50% of patients
-- Anti-inflammatory agents (celecoxib, minocycline) show modest antidepressant effects in clinical trials
-- IL-6 gene polymorphism associated with treatment-resistant depression
-
-**整合模型**: Cytokine hypothesis + monoamine hypothesis + neuroplasticity hypothesis = diathesis-stress模型
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧
-
-### A. Biological Reductionism vs. Biopsychosocial Model — 生物還原論 vs. 生物心理社會模型
-**立場 A (生物還原論)**: Mental disorders are ultimately "brain disorders." All psychopathology can be explained by neurotransmitter imbalances, circuit dysfunctions, or structural abnormalities. The cure lies in neuroscience.
-
-**立場 B (生物心理社會模型)**: Engel (1977): psychological disorders arise from interaction of biological (genes, neurotransmitters), psychological (cognition, behavior), and social (culture, relationships) factors. Treatment must address all levels.
-
-> "The brain is the organ of the mind, but the mind is shaped by society." — George Engel
-
-**中間立場**: Research Domain Criteria (RDoC) framework: study disorders across multiple levels (genes → molecules → circuits → behavior → self-report), without privileging any single level.
-
----
-
-### B. DSM-5 Categorical vs. RDoC Dimensional Approach — 類別 vs. 維度
-**立場 A (類別模型 DSM-5)**: Mental disorders are distinct categories with clear boundaries. Diagnosis drives treatment and insurance reimbursement.
-
-**立場 B (維度模型 RDoC)**: Psychopathology exists on continuous dimensions (e.g., anxiety proneness, anhedonia severity). Individual patients are best characterized by profiles across multiple dimensions rather than single diagnoses.
-
-> "The current diagnostic categories are artifacts of our ignorance." — Thomas Insel, former NIMH director
-
-**整合**: DSM-5-TR includes dimensional measures (WHODAS, Cross-Cutting Symptom Measures) alongside categorical diagnoses.
-
----
-
-### C. Serotonin Hypothesis vs. Ketamine Revolution — 血清素假說 vs. 氯胺酮革命
-**立場 A (傳統單胺類)**: Depression = insufficient synaptic serotonin/norepinephrine/dopamine. Treatment = increase synaptic levels via SSRIs/SNRIs/NDRIs.
-
-**立場 B (穀氨酸系統/BDNF)**: Depression = dysregulation of glutamatergic system + deficits in neuroplasticity (BDNF, synaptic remodeling). Ketamine works by blocking NMDA receptors → disinhibition → increased BDNF → synaptogenesis within hours.
-
-> "Ketamine is the most important advance in psychiatry in 50 years." — John Krystal, Yale
-
----
-
-## 問題 3：10 個深度問題
-
-1. **If SSRIs raise 5-HT within hours but take 4-6 weeks to produce clinical effects, what neuroplasticity changes mediate the therapeutic delay?**
-2. **How does the habenula function as a 'anti-reward' center, and why is it implicated in depression and withdrawal states?**
-3. **Why does mindfulness meditation produce measurable changes in brain structure (hippocampal volume, amygdala density) within 8 weeks?**
-4. **What is the relationship between gut microbiota, the vagus nerve, and cytokine-mediated depression?**
-5. **How does chronic stress 'get under the skin' to produce allostatic load, and what reverses it?**
-6. **If addiction involves impaired top-down PFC control over bottom-up striatal wanting, what interventions strengthen PFC regulation?**
-7. **Why does ketamine produce rapid antidepressant effects, and what are the risks of its clinical use?**
-8. **How do genetic polymorphisms (5-HTTLPR, BDNF Val66Met) interact with childhood adversity to predict depression risk?**
-9. **What explains the high comorbidity between anxiety and depression at the neurobiological level?**
-10. **How do Eastern contexts (Hong Kong/China) shape the expression and neural correlates of psychological distress?**
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. Stress and the HPA Axis — 1.1 壓力反應系統
-
-The hypothalamic-pituitary-adrenal (HPA) axis coordinates the body's stress response. Acute stress → PVN releases CRH/AVP → pituitary releases ACTH → adrenal cortex releases cortisol. Cortisol normally feeds back to suppress its own release via glucocorticoid receptors (GR) in hippocampus and PVN. Chronic dysregulation → HPA axis flattening → cortisol suppression failure → depression.
-
-### 1.2 皮質醇對海馬的影響
-
-Glucocorticoid toxicity: chronically elevated cortisol binds to GR in hippocampal CA3 pyramidal cells, causing: (1) reduced dendritic branching; (2) suppressed neurogenesis in dentate gyrus; (3) impaired LTP. Result: declarative memory deficits observed in both animals and humans (postmenopausal women with high cortisol show hippocampal shrinkage comparable to 4 years of normal aging).
-
-### 1.3 腎上腺素與戰或逃反應
-
-The sympathetic-adrenal-medullary (SAM) system: acute stress → locus coeruleus (LC) releases norepinephrine throughout cortex → heightened vigilance. Epinephrine released by adrenal medulla acts on β-adrenergic receptors in amygdala → enhanced memory consolidation for emotional events (flashbulb memories). BUT chronic epinephrine → β-adrenergic receptor downregulation → blunted emotional reactivity.
-
-### 1.4 壓力與免疫：Psychoimmunology
-
-Cytokine communication: peripheral cytokines (IL-1β, TNF-α, IL-6) signal brain via: (1) vagal afferents → nucleus tractus solitarius; (2) circumventricular organs (lack BBB); (3) microglial activation in brain. Cytokines redirect tryptophan metabolism toward kynurenine (neurotoxic) rather than serotonin, providing a molecular link between inflammation and depression.
-
-### 1.5 適應性與恢復力
-
-Resilience: some individuals exposed to severe adversity maintain healthy functioning. Neurobiological profile of resilient individuals: (1) efficient prefrontal regulation of amygdala; (2) normalized HPA axis reactivity; (3) robust social attachment circuits (oxytocin, vasopressin); (4) high BDNF levels. Interventions that build resilience: cognitive-behavioral therapy, mindfulness, exercise, social support.
-
----
-
-## 2. Depression — 2.1 單胺類系統
-
-Major Depressive Disorder (MDD): DSM-5 criteria include ≥5 symptoms for ≥2 weeks, including depressed mood or anhedonia. Neurobiology: (1) reduced 5-HT1A receptor binding in raphe nuclei; (2) reduced serotonin transporter (SERT) binding in amygdala; (3) elevated cortisol → HPA axis dysregulation; (4) reduced BDNF in hippocampus; (5) elevated inflammatory markers.
-
-### 2.2 神經可塑性假說
-
-Holfter et al.: depression involves neuroplasticity deficits — reduced neurotrophic factor signaling (BDNF, NGF), impaired neurogenesis, atrophied dendrites. All effective antidepressants (SSRIs, ECT, ketamine) increase BDNF expression and promote neuroplasticity. Neurogenesis may be necessary for antidepressant efficacy (animal models).
-
-### 2.3 神經迴路模型
-
-Tripartite model: (1) hyperactive amygdala (bottom-up threat/sadness signals); (2) hypoactive mPFC (reduced top-down regulation); (3) impaired subgenual ACC (failure to generate adaptive coping signals). Deep brain stimulation to subgenual ACC shows promise in treatment-resistant cases (30-40% remission).
-
-### 2.4 電休克治療的神經生物學
-
-ECT: seizure-induced release of neurotrophic factors (BDNF, GDNF), enhanced neurogenesis, normalized HPA axis, increased serotonin and norepinephrine turnover. Effective in treatment-resistant depression (60-80% response rate), but memory side effects are significant (especially retrograde amnesia for events preceding treatment).
-
-### 2.5 氯胺酮的作用機制
-
-Ketamine: NMDA receptor antagonist → disinhibition of pyramidal neurons → burst of glutamate → activation of AMPA receptors → intracellular signaling cascade (mTORC1) → rapid synthesis of synaptic proteins → enhanced dendritic spine density within hours. The "dissociative anesthetic" produces rapid (within hours) but transient (3-7 days) antidepressant effects. Risks: dissociation, hypertension, abuse potential.
-
----
-
-## 3. Anxiety Disorders — 3.1 恐懼與焦慮的神經生物學
-
-Fear: phasic response to immediate threat (amygdala → BNST); Anxiety: sustained response to uncertain, potential threat (BNST extended amygdala → bed nucleus of stria terminalis). Specific anxiety disorders show distinct neural signatures: OCD → hyperactive OFC/caudate; Panic disorder → hyperactive insula/sympathetic activation; Social anxiety → hyperactive amygdala + reduced PFC regulation.
-
-### 3.2 GABAergic System and Benzodiazepines
-
-Benzodiazepines (diazepam, alprazolam) enhance GABA-A receptor function → increased Cl- influx → neuronal hyperpolarization → reduced anxiety. Long-term use: receptor downregulation → tolerance and dependence; withdrawal can be life-threatening. SSRIs and CBT produce more durable results by addressing underlying circuit dysfunction.
-
-### 3.3 血清素在焦慮中的作用
-
-5-HT has dual effects on anxiety: (1) high 5-HT in raphe → increased fear conditioning initially; (2) chronic 5-HT elevation → enhanced fear extinction. SSRIs cause initial anxiety worsening ("serotonin syndrome" in first 2 weeks) before therapeutic effects emerge (4-8 weeks).
-
-### 3.4 創傷後應激障礙的神經生物學
-
-PTSD: (1) hyperactive amygdala; (2) hypoactive mPFC (failed extinction); (3) heightened locus coeruleus (noradrenergic hyper-reactivity); (4) smaller hippocampal volume (acquired, not predisposing); (5) enhanced fear conditioning + impaired extinction. Propranolol (β-blocker) administered immediately after trauma may disrupt memory consolidation and prevent PTSD development.
-
-### 3.5 認知行為治療的神經可塑性效應
-
-CBT produces measureable brain changes: (1) normalized amygdala hyperactivity (60% of patients); (2) increased mPFC activation; (3) enhanced hippocampal-dependent memory reconsolidation; (4) reduced ACC error-monitoring activation. These changes are specific to CBT and not seen with pharmacotherapy alone, suggesting different neuroplasticity mechanisms.
-
----
-
-## 4. Addiction — 4.1 獎勵系統與多巴胺
-
-Berridge's "liking vs. wanting" distinction: mesolimbic dopamine encodes "wanting" (incentive salience), not pleasure. "Liking" is mediated by opioid/GABA systems in NAc shell. Addictive drugs hijack "wanting" systems: cocaine and amphetamines massively increase dopamine in NAc (>300% baseline); alcohol increases opioid release → "liking"; nicotine activates ACh receptors in VTA → dopamine release.
-
-### 4.2 前額葉控制受損
-
-Addiction as "hijacked" PFC: chronic substance use → reduced D2 receptor availability in striatum → impaired top-down control over impulsivity and craving. Reduced PFC gray matter volume observed in addicted individuals (15-20% reduction in dorsolateral PFC). Hypofrontality explains impaired decision-making, delayed gratification, and compulsive drug-seeking.
-
-### 4.3 戒斷與復發的神經生物學
-
-Withdrawal: reduced dopamine release + increased dynorphin (kappa opioid, "aversion") in NAc → anhedonia. Incubation of craving: cue-reactivity gradually increases over abstinence (3-6 months in cocaine users) due to progressive strengthening of glutamatergic projections from basolateral amygdala to NAc. Relapse triggers: stress (CRF in amygdala), drug cues (dopamine in VS), re-exposure.
-
-### 4.4 行為成癮
-
-Behavioral addictions (gaming, gambling, internet): overlap with substance addictions in brain mechanisms. fMRI shows: gaming disorder → hyperactive striatal response to gaming cues; internet gaming → reduced D2 receptor availability similar to substance addiction. Treatment: CBT, motivational interviewing, DBT skills.
-
-### 4.5 成癮的治療目標
-
-Harm reduction vs. abstinence: both valid goals. Pharmacotherapy: methadone (opioid agonist), buprenorphine (partial agonist), naltrexone (opioid antagonist); disulfiram (aldehyde dehydrogenase inhibitor for alcohol). Behavioral: CBT, contingency management (incentive-based), mindfulness-based relapse prevention.
-
----
-
-## 5. Comorbidity and Integration — 5.1 共病的神經生物學
-
-Depression and anxiety share: (1) HPA axis dysregulation; (2) amygdala hyperactivity; (3) reduced PFC regulation; (4) 5-HT system dysfunction. Differences: anxiety → high LC/NE activity; depression → HPA axis + anhedonia. ~60% of MDD patients meet criteria for an anxiety disorder. Shared neural circuits explain shared drug treatments (SSRIs effective for both).
-
-### 5.2 人格障礙的神經生物學
-
-Borderline PD: amygdala hyperreactivity + reduced PFC regulation → emotional dysregulation. Antisocial PD: reduced amygdala volume + impaired fear conditioning → reduced empathy, guilt. Both show disturbances in attachment circuits (oxytocin, vasopressin).
-
-### 5.3 精神分裂症的神經發育模型
-
-Neurodevelopmental model: prenatal (viral infection, maternal stress) + genetic risk (DISC1, NRG1, COMT) → subtle brain developmental abnormalities → synaptic pruning dysregulation (excess pruning in adolescence via microglia) → psychotic symptoms. Neurotransmitter: dopamine D2 receptor hyperactivity (positive symptoms), NMDA receptor hypofunction (cognitive symptoms).
-
-### 5.4 中國/香港文化語境下的心理健康
-
-Collectivist cultural context: Chinese populations show lower amygdala response to self-referential social evaluation. Somatic expression of distress (Chinese idiom of distress) rather than psychological expression. Stigma reduces treatment-seeking. Neurobiological correlates: culturally adapted CBT (CA-CBT) shows equivalent or superior efficacy to standard CBT in Chinese populations.
-
-### 5.5 從神經生物學到綜合治療
-
-Biopsychosocial treatment framework: (1) Biological: pharmacotherapy, ECT, TMS, exercise, sleep hygiene; (2) Psychological: CBT, ACT, DBT, mindfulness; (3) Social: family therapy, social skills training, housing/employment support. Personalized medicine: pharmacogenetics (CYP2D6, CYP2C19) guide drug metabolism; neuroimaging guides brain stimulation targets.
-
----
-
-## 深度自測問題詳解
-
-**Q1: 為什麼抗抑鬱藥需要4-6週才能發揮療效，而藥物作用在數小時內就開始？**
-抗抑鬱藥（SSRIs）立即增加5-HT，但治療效果依賴於下游級聯反應：5-HT1A自體受體脫敏 → 前額葉皮層和海馬的樹突重塑 → BDNF表達增加 → 神經發生增強 → 迴路重組。這是一個神經可塑性過程，而非簡單的神經傳導質補充。
-
-**Q2: habenula在抑鬱中扮演什麼角色？**
-外側韁核（lateral habenula）在負面獎勵預測錯誤時被激活（獎勵缺失或懲罰出現）。在抑鬱患者中，韁核過度激活，抑制VTA多巴胺神經元，導致快感缺失和厭世感。深部腦刺激外側韁核在難治性抑鬱中顯示療效。
-
-**Q3: 正念冥想如何在8週內改變大腦結構？**
-Mindfulness → reduced amygdala density (↓pro-inflammatory cytokine production) + increased hippocampal volume (↑BDNF, ↑neurogenesis) + enhanced mPFC thickness (↑top-down regulation). Neural changes correlate with clinical improvement in depression and anxiety.
-
-**Q4: 腸-腦軸如何與抑鬱相關？**
-Gut microbiota produce 90% of body's serotonin (enterochromaffin cells) and 50% of dopamine. Dysbiosis → reduced tryptophan → reduced 5-HT. Gut inflammation → cytokine release → kynurenine pathway activation → neurotoxic QUIN accumulation. Probiotics (psychobiotics) show modest antidepressant effects in clinical trials.
-
-**Q5: 為什麼說成癮是「前額葉功能減退」的表現？**
-前額葉（DLPFC、OFC）負責抑制衝動、延遲滿足、評估後果。成癮個體的前額葉D2受體可用性降低，灰質體積減少，導致抑制控制受損。這解釋了為什麼成癮個體明知後果卻仍強迫性使用藥物。
-
----
-
-## 5 個 Mermaid 圖解
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#FFEBEE', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#E53935'}}}%%
-graph TB
-    subgraph "HPA Axis Stress Response 壓力反應軸"
-        A["Stressor<br/>壓力源"] --> B["Hypothalamus<br/>視丘下部<br/>PVN<br/>CRH + AVP"]
-        B --> C["Pituitary<br/>腦下垂體<br/>ACTH"]
-        C --> D["Adrenal Cortex<br/>腎上腺皮層<br/>Cortisol ↑"]
-        D --> E["Hippocampus<br/>海馬<br/>GR receptors"]
-        E -->|Negative Feedback<br/>負反饋| B
-        D --> F["Amygdala<br/>杏仁核<br/>Fear ↑"]
-        F --> G["Depression/Anxiety<br/>抑鬱/焦慮"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E3F2FD', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#1565C0'}}}%%
-graph TB
-    subgraph "Depression Neurobiology 抑鬱神經生物學"
-        A["Reduced 5-HT<br/>5-HT下降"] --> B["5-HT1A Receptor<br/>Autoreceptor Desensitization<br/>脫敏"]
-        B --> C["Neuroplasticity Changes<br/>神經可塑性改變"]
-        C --> D["↑BDNF in Hippocampus<br/>海馬BDNF增加"]
-        D --> E["↑Neurogenesis<br/>神經發生增加"]
-        E --> F["Circuit Remodeling<br/>迴路重組<br/>Therapeutic Effect<br/>療效"]
-    end
-    G["↓Dopamine<br/>多巴胺下降"] --> H["Anhedonia<br/>快感缺失"]
-    G["↑Cortisol<br/>皮質醇升高"] --> I["↓Hippocampal Volume<br/>海馬萎縮"]
-    J["↑IL-6, TNF-α<br/>炎症細胞因子"] --> K["Kynurenine Pathway<br/>犬尿氨酸通路<br/>Neurotoxicity"]
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#FFF3E0', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#FF6D00'}}}%%
-graph TB
-    subgraph "Fear Circuitry 恐懼迴路"
-        A["Thalamus<br/>視丘"] -->|"Fast path<br/>快速通路| B["Amygdala<br/>杏仁核<br/>⚡ Immediate fear"]
-        A -->|"Slow path<br/>慢速通路| C["Sensory Cortex<br/>感覺皮層"]
-        C --> B
-        B --> D["Central Amygdala<br/>中央杏仁核<br/>Fear response"]
-        B --> E["BNST<br/>紋狀末端床核<br/>Sustained anxiety"]
-        D --> F["Hypothalamus<br/>戰或逃反應"]
-        G["mPFC<br/>前額葉皮層"] -->|"Top-Down<br/>抑制| B
-        H["Hippocampus<br/>海馬<br/>Context"] -->|Regulates| G
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#F1F8E9', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#689F38'}}}%%
-graph TB
-    subgraph "Addiction Neurobiology 成癮神經生物學"
-        A["VTA<br/>腹側被蓋區<br/>Dopamine ↑↑"] --> B["NAc<br/>伏隔核<br/>WANTING ↑↑<br/>LIKING ↑"]
-        A --> C["Striatum<br/>紋狀體"]
-        B --> D["Craving<br/>渴望"]
-        C --> E["PFC<br/>前額葉<br/>Decision Making<br/>IMPAIRED"]
-        E -->|Top-Down Control<br/>受損| D
-        F["Amygdala<br/>杏仁核<br/>Conditioned Cues"] --> D
-        G["Habenula<br/>韁核<br/>Withdrawal<br/>AVERSIVE"] --> H["Relapse<br/>復發"]
-    end
-```
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#F3E5F5', 'primaryTextColor': '#1a1a2e', 'primaryBorderColor': '#7B1FA2'}}}%%
-graph TB
-    subgraph "Gut-Brain Axis in Depression 腸腦軸與抑鬱"
-        A["Gut Dysbiosis<br/>腸道菌群失調"] --> B["↓5-HT Precursor<br/> tryptophan<br/>色氨酸減少"]
-        A --> C["↑Intestinal<br/>Permeability<br/>腸漏"]
-        C --> D["↑Pro-inflammatory<br/>Cytokines<br/>IL-6, TNF-α"]
-        D --> E["Vagus Nerve<br/>迷走神經<br/>信號傳導"]
-        D --> F["Circumventricular<br/>Organs<br/>腦室周器官"]
-        E --> G["Microglia<br/>Activation<br/>小膠質細胞激活"]
-        F --> G
-        G --> H["Kynurenine Pathway<br/>犬尿氨酸通路"]
-        H --> I["↑Neurotoxic QUIN<br/>神經毒性物質"]
-        I --> J["Neurotoxicity<br/>神經退化"]
-        B --> K["↓5-HT<br/>血清素減少"]
-        K --> L["Depression<br/>抑鬱症狀"]
-    end
-```
-
----
-
-## 總結
-
-PSYC2111 **Neurobiological Basis of Psychological Issues** 系統性地探索了大腦與心理健康的關係，從壓力反應系統到成癮的神經生物學。核心主題：
-
-1. **HPA Axis** — 壓力如何「進入大腦」並造成持久傷害
-2. **Depression models** — 從單胺假說到神經可塑性假說的演進
-3. **Anxiety circuits** — 杏仁核恐懼迴路的精確調控
-4. **Addiction** — 獎勵系統的劫持與前額葉控制的受損
-5. **Inflammation** — 腸腦軸與神經炎症的新興視角
-
-**關鍵參考文獻**:
-- Bear, Connors & Paradiso. *Neuroscience: Exploring the Brain*
-- Sapolsky, R. (2004). *Why Zebras Don't Get Ulcers* (3rd ed.)
-- McEwen, B.S. (2008). Central effects of stress hormones. *Nature Reviews Neuroscience*
--Nestler & Hyman (2010). *Nature Neuroscience* — depression neurobiology
-- Berman et al. (2000). Antidepressant effects of ketamine. *Biological Psychiatry*
-- Etkin & Wager (2007). fMRI meta-analysis of anxiety disorders
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 中文概念 | English | 一句話定義 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 下丘腦垂體腎上腺軸 | HPA axis | 協調壓力荷爾蒙皮質醇釋放的內分泌軸 |
+| 皮質醇 | cortisol | 腎上腺皮層分泌的壓力荷爾蒙 |
+| 異穩態負荷 | allostatic load | 反覆壓力反應造成的累積損耗 |
+| 單胺 | monoamines | 血清素、多巴胺與去甲腎上腺素等神經傳遞物質 |
+| 神經可塑性假說 | neuroplasticity hypothesis | 抑鬱源於突觸與神經營養支持不足 |
+| 杏仁核 | amygdala | 威脅偵測與恐懼學習的核心核團 |
+| 終紋床核 | bed nucleus of the stria terminalis | 維持持續性焦慮的擴展杏仁核結構 |
+| 腹側被蓋區 | ventral tegmental area | 中腦多巴胺獎勵通路的源頭 |
+| 伏隔核 | nucleus accumbens | 獎勵、動機與渴求的紋狀體節點 |
+| 想要與喜歡 | wanting versus liking | 誘因顯著性與享樂體驗可分離 |
+| 神經炎症 | neuroinflammation | 細胞因子與小膠質細胞參與的腦內免疫反應 |
+| 犬尿氨酸通路 | kynurenine pathway | 色氨酸被導向神經毒性代謝物的路徑 |
+| 谷氨酸 | glutamate | 腦內主要興奮性神經傳遞物質 |
+| 生物心理社會模型 | biopsychosocial model | 障礙源於生物心理社會因素交互 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 五個核心心智模型
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+以下五個模型構成全科骨架。每個模型都按同一邏輯展開：核心主張、運作機制、關鍵證據、應用含義與常見誤解。這種平行結構方便比較，也提醒讀者：模型的價值不在於名稱動聽，而在於它能否作出有風險的預測。
 
+### 1. 壓力軸與異穩態負荷
 
+**代表學者與年份**：Bruce McEwen（1998）；Robert Sapolsky（2004）；George Chrousos（1992）
 
-## 中文總結 (Bilingual Summary)
+**核心主張**：壓力系統本身是適應性的，傷害來自長期無法關閉：皮質醇反覆升高損傷海馬、放大杏仁核並削弱前額葉調節，形成異穩態負荷。
 
-呢個 course 涵蓋咗以下核心概念：
+**運作機制**：
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+- 下丘腦釋放促腎上腺皮質激素釋放激素，腦下垂體釋放促腎上腺皮質激素，腎上腺皮層釋放皮質醇。
+- 皮質醇經海馬與下丘腦的糖皮質激素受體負回饋，失調時回饋失效。
+- 交感腎上腺髓質系統同步釋放去甲腎上腺素與腎上腺素，提升警覺並強化情緒記憶鞏固。
+- 慢性皮質醇抑制海馬神經發生與樹突分支，降低神經營養因子。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+**關鍵證據與數字**：
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+- 皮質醇在壓力源出現後約二十至三十分鐘達高峰。
+- 慢性壓力與海馬體積減少約兩至三成有關，惟因果方向須謹慎。
+- 慢性壓力下神經營養因子下降約三至四成。
+- 正念訓練八週與海馬灰質增加約百分之二至三有關，效應需複製。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+**應用含義**：睡眠、運動、規律作息與壓力源管理不是生活建議的裝飾，而是直接降低異穩態負荷的生理介入。
 
-### Career Pathways
+**常見誤解**：皮質醇不是毒物。急性升高幫助動員能量，問題在慢性失調與回饋失效。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+**小結**：壓力病理學的核心詞是持續時間與關閉能力。
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+### 2. 抑鬱：從單胺假說到可塑性與谷氨酸
 
+**代表學者與年份**：Joseph Schildkraut（1965）；Eric Nestler 與 Steven Hyman（2010）；Robert Berman 等（2000）
 
+**核心主張**：單胺不足是抑鬱拼圖的一塊而非全圖；療效延遲與氯胺酮快速效應共同指向突觸可塑性修復才是關鍵下游機制。
 
-## Extended Notes (袁騰飛式)
+**運作機制**：
 
-### Historical Context
+- 利血平耗竭單胺可致抑鬱、單胺氧化酶抑制劑提升單胺可改善情緒，歷史上支持單胺假說。
+- 選擇性血清素再攝取抑制劑數小時提升突觸血清素，臨床效應卻需四至六週，提示受體脫敏與迴路重塑。
+- 氯胺酮阻斷麩胺酸受體，解除抑制、引發谷氨酸爆發，經哺乳動物雷帕黴素靶蛋白通路快速合成突觸蛋白。
+- 杏仁核過度活躍、前額葉調節不足與膝下前扣帶功能異常構成迴路模型。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+**關鍵證據與數字**：
 
-### Modern Applications
+- 約三至四成病人對首線藥物反應不足，顯示異質性。
+- Berman 等（2000）顯示氯胺酮數小時內產生抗抑鬱效應，維持數天。
+- 電休克治療對難治性抑鬱反應率約六至八成，伴神經營養因子上升。
+- 深部腦刺激膝下前扣帶的緩解率約三至四成，屬實驗性治療。
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+**應用含義**：治療選擇應按症狀剖面與既往反應分層，快速效應藥物須配合維持治療與心理治療，防復發。
 
-### Experimental Methods
+**常見誤解**：抑鬱等於血清素低是過度簡化。耗竭研究結果混雜，許多病人單胺指標正常。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+**小結**：單胺是入口，可塑性是共同下游，異質性是臨床現實。
 
-### Computational Tools
+### 3. 焦慮與恐懼迴路失調
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+**代表學者與年份**：Joseph LeDoux（1996）；David Barlow（2002）；Amit Etkin 與 Tor Wager（2007）
 
-### Self-Study Path
+**核心主張**：恐懼是對即時威脅的相位反應，焦慮是對不確定威脅的持續狀態；兩者迴路不同，治療靶點亦不同。
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+**運作機制**：
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+- 感覺輸入經丘腦快速直達杏仁核，同時經皮層慢速評估，兩路匯合決定反應強度。
+- 中央杏仁核驅動即時恐懼，終紋床核維持持續焦慮，海馬提供情境，內側前額葉負責消退回憶。
+- 伽馬氨基丁酸是主要抑制性傳遞物質，苯二氮䓬類增強其受體功能，數分鐘起效。
+- 三重脆弱模型結合生物敏感性、情緒不可控感與自我保護加工。
+
+**關鍵證據與數字**：
+
+- Etkin 與 Wager（2007）統合分析顯示焦慮症杏仁核過度活躍效應量約零點七。
+- 廣泛性焦慮病人腦島抑制受體結合減少約兩至三成。
+- 認知行為治療使約六成焦慮病人杏仁核過度活躍正常化。
+- 苯二氮䓬類起效以分鐘計但有耐受依賴，認知行為治療八至十六週而較持久。
+
+**應用含義**：暴露治療的原理是建立新的安全學習而非刪除恐懼記憶，情境多樣化可減少復發。
+
+**常見誤解**：焦慮不是膽小。威脅系統的增益設定與消退學習差異有可測的神經基礎。
+
+**小結**：分清恐懼與焦慮，才分得清藥物與心理治療的靶點。
+
+### 4. 中腦邊緣獎勵通路與成癮
+
+**代表學者與年份**：Kent Berridge 與 Terry Robinson（1998）；Barry Everitt（2008）；Nora Volkow（2004）
+
+**核心主張**：成癮的核心不是喜歡太多，而是想要被致敏：藥物劫持多巴胺誘因顯著性系統，同時削弱前額葉自上而下控制。
+
+**運作機制**：
+
+- 腹側被蓋區多巴胺投射至伏隔核，編碼想要與動機；喜歡主要由伏隔核殼部的鴉片與抑制系統介導。
+- 反覆用藥造成神經適應，線索觸發的渴求隨戒斷初期數月反而增強，稱為渴求孵化。
+- 紋狀體多巴胺受體可用性降低與前額葉灰質減少，削弱抑制與延遲滿足。
+- 韁核編碼厭惡預測誤差，戒斷時過度活躍推動負強化復發。
+
+**關鍵證據與數字**：
+
+- 自然獎勵使伏隔核多巴胺升約五成至一倍，可卡因可達兩至四倍。
+- 成癮者紋狀體受體可用性低約一至兩成。
+- 線索反應在戒斷首三至六個月增強，解釋早期復發高峰。
+- 行為成癮與物質成癮共享紋狀體線索反應模式。
+
+**應用含義**：治療同時處理渴求、控制與情境：藥物替代、認知行為治療、權變管理與復發預防缺一不可。
+
+**常見誤解**：成癮不是意志薄弱的同義詞。明知後果仍強迫使用，正是控制迴路受損的表現。
+
+**小結**：想要與喜歡分離，是理解成癮最有力的單一概念。
+
+### 5. 神經炎症與腸腦軸
+
+**代表學者與年份**：Robert Dantzer（2008）；Edward Bullmore（2018）；Golam Khandaker 等（2015）
+
+**核心主張**：約三至五成抑鬱病人伴炎症標記升高，細胞因子經迷走神經與犬尿氨酸通路影響情緒，構成抑鬱的免疫亞型。
+
+**運作機制**：
+
+- 周邊細胞因子經迷走傳入、腦室周器官與小膠質細胞活化傳入腦內。
+- 炎症把色氨酸導向犬尿氨酸通路，產生神經毒性喹啉酸，同時減少血清素原料。
+- 干擾素治療可誘發抑鬱，提供炎症致情緒症狀的因果線索。
+- 腸道菌群影響色氨酸代謝與腸道通透性，間接調節炎症水平。
+
+**關鍵證據與數字**：
+
+- C 反應蛋白高於每升三毫克與抑鬱勝算比約一點五五有關（Osimo 等，2019）。
+- 干擾素治療使約三至五成病人出現抑鬱症狀。
+- 抗炎藥的抗抑鬱效應溫和且集中於高炎症亞群。
+
+**應用含義**：炎症標記或可用於分層治療，但目前不應把抗炎藥當常規抗抑鬱藥，須等待靶向試驗。
+
+**常見誤解**：腸道產生身體大部分血清素，不等於腸道血清素直接進入腦部調節情緒；血腦屏障使兩者分開。
+
+**小結**：炎症是亞型機制而非萬能解釋，分層是下一步。
+
+## 量化表達：把主張寫成可檢驗的形式
+
+公式在心理學中的作用不是裝飾，而是迫使研究者交代變項關係、誤差來源與假設。以下表達均直接對應本科核心問題，讀者應能逐一說明每個符號的操作定義，以及公式成立所需的條件。
+
+$$\frac{dC}{dt} = k_1 S(t) - k_2 C(t) \cdot G$$
+
+皮質醇 $C$ 的變化由壓力輸入 $S(t)$ 驅動，並受糖皮質激素受體回饋增益 $G$ 制動。回饋增益下降時，同樣壓力造成更長更高的皮質醇暴露。
+
+$$\text{Load} = \int_0^T \max(0, C(t)-C^{*}) \, dt$$
+
+異穩態負荷可概念化為皮質醇超過適應閾值 $C^{*}$ 的累積暴露。峰值相同但持續更久，負荷更大。
+
+$$\delta = r + \gamma V(s') - V(s)$$
+
+獎勵預測誤差 $\delta$ 比較實際獎勵 $r$ 與預期價值 $V(s)$。多巴胺訊號近似此誤差，成癮藥物人為放大誤差，扭曲學習。
+
+$$\text{OR} = \frac{p_1/(1-p_1)}{p_0/(1-p_0)}$$
+
+勝算比比較兩組勝算。炎症與抑鬱的勝算比約一點五五表示關聯溫和，須同時看絕對風險與混淆控制。
+
+$$P(D\mid M) = \frac{P(M\mid D)P(D)}{P(M)}$$
+
+貝葉斯公式提醒：標記 $M$ 在病人中常見，不等於有標記者多半患病；基礎率 $P(D)$ 決定篩查的實際價值。
+
+## 三個根本分歧
+
+根本分歧不是課堂辯論遊戲，而是證據尚未能裁決、且不同答案會導向不同研究與介入策略的問題。以下每一分歧都先給各方最強論點，再作裁決；裁決不是宣布勝負，而是說明目前證據把天平推向何處，以及甚麼新證據足以改變判斷。
+
+### 分歧 1：生物還原論還是生物心理社會模型
+
+**立場甲的最強論點**：還原論的最強論點是每種心理現象都有神經實現，藥物、刺激與損傷能因果改變症狀，基因與迴路研究提供可干預靶點。沒有大腦改變，就沒有持久心理改變。
+
+**立場乙的最強論點**：生物心理社會模型的最強論點是同一迴路異常可由不同人生路徑造成，社會逆境、認知模式與文化表達塑造症狀與求助行為。只治迴路不處理維持因素，復發率高。
+
+**雙方共享的前提**：
+
+- 大腦是心理的器官
+- 社會經驗會改變大腦
+- 治療可從多個節點切入
+
+**裁決**：裁決採 Engel（1977）的多層次模型，並以研究領域標準框架跨層次測量。還原是方法，生物心理社會是臨床地圖，兩者不矛盾。
+
+**甚麼證據會改變裁決**：若單一生物標記能準確診斷並指導治療多數病人，還原論的臨床地位將大幅上升。
+
+### 分歧 2：類別診斷還是維度剖面
+
+**立場甲的最強論點**：類別模型的最強論點是臨床溝通、保險與治療指引需要明確門檻，診斷手冊提供共同語言與累積證據的錨點。
+
+**立場乙的最強論點**：維度模型的最強論點是共病普遍、邊界模糊、同一診斷內異質性大；焦慮傾向、快感缺失等維度更貼近迴路機制與治療反應。Insel 批評現行類別是無知的產物。
+
+**雙方共享的前提**：
+
+- 現行類別效度有限
+- 完全廢除類別會造成實務混亂
+- 維度測量可補充類別
+
+**裁決**：裁決是混合制：保留類別作溝通與服務入口，同時以維度剖面指導機制研究與個人化治療。
+
+**甚麼證據會改變裁決**：維度剖面若在前瞻試驗中穩定優於診斷預測治療反應，指南將加速轉向。
+
+### 分歧 3：血清素假說還是谷氨酸與可塑性革命
+
+**立場甲的最強論點**：單胺論的最強論點是多類有效藥物都提升單胺傳遞，色氨酸耗竭可使緩解者復發，血清素系統確實參與情緒調節。
+
+**立場乙的最強論點**：谷氨酸論的最強論點是起效時間：氯胺酮數小時見效，單胺藥物需數週；突觸生成速度與療效速度匹配，指向可塑性修復。
+
+**雙方共享的前提**：
+
+- 單胺參與但不充分
+- 所有有效治療最終改變迴路
+- 病人異質性要求多機制
+
+**裁決**：裁決是整合模型：單胺調節是入口之一，谷氨酸與神經營養通路是快速可塑性的關鍵，炎症與壓力軸決定亞型。
+
+**甚麼證據會改變裁決**：能預測誰對哪類機制反應的生物標記試驗，將把爭論轉化為分層醫學。
+
+## 十條深度理解問題
+
+先獨立作答，再對照後文詳解。好的答案必須包含機制、證據與邊界條件，單靠定義複述不足以得分。
+
+1. 藥物數小時提升血清素卻需四至六週見效，中間的可塑性級聯是甚麼？
+2. 韁核作為反獎勵中心如何參與抑鬱與戒斷？
+3. 正念八週為何能帶來可測的腦結構改變，應如何謹慎解讀？
+4. 腸道菌群、迷走神經與細胞因子如何共同影響抑鬱？
+5. 慢性壓力如何進入身體形成異穩態負荷，甚麼能逆轉？
+6. 成癮是前額葉控制不足時，哪些介入能強化自上而下調節？
+7. 氯胺酮快速抗抑鬱的機制與臨床風險是甚麼？
+8. 基因變異如何與童年逆境交互預測抑鬱風險？
+9. 焦慮與抑鬱高度共病的神經生物學基礎是甚麼？
+10. 香港與中國文化脈絡如何塑造心理困擾的表達與神經相關物？
+
+## Deep Dive 1: 壓力、免疫與情緒的三角
+
+壓力、炎症與情緒互相放大：皮質醇本應抑制炎症，慢性壓力下免疫細胞對皮質醇變得不敏感，炎症反而持續。細胞因子誘發疾病行為，包括疲倦、食慾下降與社交退縮，這在感染時是適應，在無感染時持續便近似抑鬱症狀。
+
+這條路徑解釋為何身體疾病與抑鬱雙向共病，也提示治療身體炎症與睡眠呼吸問題可能改善情緒。惟效應集中於亞群，普遍抗炎並非答案。
+
+**要點拆解**：
+
+- 皮質醇抵抗使炎症失去制動
+- 疾病行為與抑鬱症狀重疊
+- 身體與情緒共病是雙向的
+- 亞群分層決定治療價值
+
+**研究設計提示**：以炎症標記分層的隨機試驗檢驗抗炎輔助治療，只納入高炎症病人。
+
+**與其他模型的連結**：連接模型一壓力軸與模型五神經炎症。
+
+## Deep Dive 2: 恐懼消退與暴露治療的學習科學
+
+消退不是刪除原始恐懼記憶，而是建立新的抑制學習：線索不再預測危險。內側前額葉與海馬情境系統決定安全記憶能否在新情境提取，這解釋了恐懼的自發恢復與情境復發。
+
+暴露治療的現代優化包括多情境暴露、違反預期最大化與睡眠鞏固。藥物增強消退的研究顯示時機關鍵：增強劑在學習成功時幫助鞏固，學習失敗時可能鞏固恐懼。
+
+**要點拆解**：
+
+- 消退是新學習而非遺忘
+- 情境決定安全記憶提取
+- 違反預期是學習驅動力
+- 增強劑效應取決於學習成敗
+
+**研究設計提示**：比較單情境與多情境暴露的長期復發率，並量度消退回憶的神經指標。
+
+**與其他模型的連結**：連接模型三恐懼迴路與可塑性原理。
+
+## Deep Dive 3: 獎勵學習、預測誤差與渴求孵化
+
+多巴胺訊號編碼獎勵預測誤差，線索因預測藥物而獲得誘因顯著性。戒斷後渴求不降反升的孵化現象，與杏仁核至伏隔核谷氨酸投射逐步增強有關，解釋為何戒斷數月仍是高危期。
+
+治療含義是把復發預防的時間窗拉長，並在高危期加強支持與線索應對訓練。線索暴露若無替代獎勵與應對技能，效果有限。
+
+**要點拆解**：
+
+- 預測誤差驅動線索學習
+- 渴求孵化有谷氨酸機制
+- 高危期延續數月
+- 支持強度應匹配風險曲線
+
+**研究設計提示**：縱向追蹤戒斷者線索反應與復發，檢驗孵化曲線的個體差異。
+
+**與其他模型的連結**：連接模型四成癮與學習理論。
+
+## Deep Dive 4: 創傷後壓力與記憶鞏固
+
+創傷後壓力障礙結合杏仁核過度活躍、內側前額葉消退失敗、藍斑去甲腎上腺素過度反應與海馬情境加工不足。腎上腺素強化情緒記憶鞏固，使創傷記憶鮮明而碎片化。
+
+創傷後即時阻斷腎上腺素受體以防鞏固的想法具吸引力，但人體證據不一致，且干預時機與倫理複雜。證據較強的仍是創傷聚焦認知行為治療與眼動脫敏。
+
+**要點拆解**：
+
+- 恐懼學習強而消退弱
+- 情境加工不足使威脅泛化
+- 鞏固干預證據未定
+- 創傷聚焦治療證據較強
+
+**研究設計提示**：創傷後早期隨機試驗須量度長期症狀與記憶功能，防範損害適應性記憶。
+
+**與其他模型的連結**：連接模型三焦慮迴路與模型一壓力系統。
+
+## Deep Dive 5: 精神分裂症的神經發展模型
+
+精神分裂症結合產前風險、基因脆弱與青春期突觸修剪過度：小膠質細胞介導的修剪失調使皮層連接減少。多巴胺受體過度活躍解釋陽性症狀，谷氨酸受體功能不足解釋認知症狀，單一傳遞物質模型不足。
+
+此模型把本科多條主線匯合：發展時機、修剪、可塑性與傳遞物質。早期介入於前驅期的價值在於保護功能與教育軌跡，而非僅壓制症狀。
+
+**要點拆解**：
+
+- 修剪過度是青春期發病的線索
+- 多巴胺與谷氨酸各解釋一部分症狀
+- 認知症狀決定功能預後
+- 早期功能保護至關重要
+
+**研究設計提示**：高風險青少年縱向影像與認知追蹤，檢驗修剪指標預測轉化的能力。
+
+**與其他模型的連結**：連接發展、炎症與傳遞物質三個模型。
+
+## 圖解總覽
+
+以下六幅圖分別用流程、時序、狀態、分類、比例與心智圖呈現同一科的不同側面。圖是思考工具：箭頭代表假設的因果或時間關係，必須回到正文檢查證據，不能把圖本身當證據。
+
+### 壓力軸流程
+
+```mermaid
+flowchart TD
+ A[壓力源] --> B[下丘腦 釋放激素]
+ B --> C[腦下垂體 促腎上腺激素]
+ C --> D[腎上腺皮層 皮質醇]
+ D --> E[海馬 負回饋]
+ E --> B
+ D --> F[杏仁核 警戒上升]
+```
+
+### 治療起效時序
+
+```mermaid
+sequenceDiagram
+ participant P as 病人
+ participant D as 藥物
+ participant B as 迴路
+ P->>D: 開始用藥
+ D->>B: 數小時傳遞物質改變
+ B->>B: 數週受體脫敏與重塑
+ B->>P: 臨床改善
+```
+
+### 成癮狀態循環
+
+```mermaid
+stateDiagram-v2
+ [*] --> 渴求
+ 渴求 --> 使用: 線索或壓力
+ 使用 --> 戒斷: 藥效消退
+ 戒斷 --> 渴求: 負強化
+ 渴求 --> 復原: 支持與技能
+ 復原 --> 渴求: 高危情境
+```
+
+### 障礙機制分類
+
+```mermaid
+classDiagram
+ class 心理障礙機制
+ 心理障礙機制 : 壓力軸失調
+ 心理障礙機制 : 傳遞物質失衡
+ 心理障礙機制 : 迴路增益異常
+ 心理障礙機制 : 炎症亞型
+ 心理障礙機制 : 學習與維持因素
+```
+
+### 抑鬱亞型比例示意
+
+```mermaid
+pie title 抑鬱病人炎症標記示意
+ "炎症標記升高" : 40
+ "炎症標記未升高" : 60
+```
+
+### 本科心智圖
+
+```mermaid
+mindmap
+ root((神經生物學基礎))
+  壓力
+   壓力軸
+   異穩態負荷
+  情緒障礙
+   抑鬱
+   焦慮
+  成癮
+   想要
+   控制不足
+  炎症
+   細胞因子
+   腸腦軸
+```
+
+## 詳解 / Solutions
+
+以下逐題完整解答深度理解問題。評分要點在於：先給結論，再給機制與證據，最後指出限制或替代解釋。
+
+### 1. 藥物數小時提升血清素卻需四至六週見效，中間的可塑性級聯是甚麼？
+
+級聯包括血清素自受體脫敏、神經營養因子表達上升、海馬神經發生與樹突重塑、迴路連接重新校準。傳遞物質改變是扳機，可塑性改變才是療效的載體。
+
+這解釋了為何不同機制藥物共享延遲，也為何快速可塑性藥物能繞過延遲。評估新藥時應量度可塑性指標而非只看受體佔據。
+
+### 2. 韁核作為反獎勵中心如何參與抑鬱與戒斷？
+
+外側韁核在獎勵落空或懲罰出現時放電，抑制腹側被蓋區多巴胺與中縫血清素神經元，產生失望與厭惡學習。抑鬱與戒斷時韁核過度活躍，壓制獎勵系統造成快感缺失。
+
+深部腦刺激韁核的初步證據支持其因果角色，但屬侵入性實驗治療。概念上韁核是反獎勵的樞紐，補足獎勵中心模型。
+
+### 3. 正念八週為何能帶來可測的腦結構改變，應如何謹慎解讀？
+
+正念訓練減少反芻與壓力反應，降低炎症與皮質醇，間接支持海馬神經發生與前額葉調節；專注訓練本身也是經驗依賴可塑性。八週結構改變的報告存在，但樣本小、對照不足，效應量應謹慎。
+
+正確解讀是行為訓練能改變大腦，這是可塑性的常態而非奇蹟；臨床價值取決於症狀與功能改善是否持久。
+
+### 4. 腸道菌群、迷走神經與細胞因子如何共同影響抑鬱？
+
+菌群失調增加腸道通透性與細胞因子，經迷走神經與腦室周器官傳入腦，活化小膠質並導向犬尿氨酸通路；色氨酸原料減少同時影響血清素合成。
+
+益生菌試驗效應溫和且異質。腸道血清素不直接入腦，路徑是免疫與代謝而非直接補充。
+
+### 5. 慢性壓力如何進入身體形成異穩態負荷，甚麼能逆轉？
+
+反覆壓力使皮質醇暴露累積，免疫、代謝、心血管與腦共同承擔負荷，海馬與前額葉受損又削弱關閉壓力的能力，形成惡性循環。
+
+逆轉靠降低輸入與恢復調節：睡眠、運動、社會支持、治療抑鬱焦慮與減少慢性壓力源。負荷部分可逆，越早越好。
+
+### 6. 成癮是前額葉控制不足時，哪些介入能強化自上而下調節？
+
+認知行為治療與動機式訪談強化目標表徵與應對計劃，權變管理用即時替代獎勵對抗延遲折扣，正念復發預防削弱線索自動反應。藥物如納曲酮降低獎勵價值，替代治療穩定系統。
+
+神經刺激前額葉屬研究階段。最有效的組合通常同時處理渴求、控制與環境，而非單點。
+
+### 7. 氯胺酮快速抗抑鬱的機制與臨床風險是甚麼？
+
+氯胺酮阻斷抑制性中間神經元上的谷氨酸受體，解除對錐體細胞的抑制，谷氨酸爆發活化另一類受體，快速合成突觸蛋白並增加樹突棘，數小時改善症狀。
+
+風險包括解離、血壓上升、濫用潛力與長期膀胱及認知影響。臨床使用須篩選、監測並配維持治療，效應通常維持數天至數週。
+
+### 8. 基因變異如何與童年逆境交互預測抑鬱風險？
+
+血清素轉運體與神經營養因子等變異的效應小且依賴環境：童年逆境下風險上升，無逆境時差異微小。早期候選基因研究複製困難，現代觀點是多基因分數加環境暴露。
+
+實務含義是基因檢測目前不能指導個人預防，減少逆境與加強支持的證據遠強於基因篩查。
+
+### 9. 焦慮與抑鬱高度共病的神經生物學基礎是甚麼？
+
+兩者共享壓力軸失調、杏仁核過度活躍、前額葉調節不足與血清素系統異常；差異在焦慮的去甲腎上腺素警覺較高，抑鬱的快感缺失與炎症較突出。約六成抑鬱病人共病焦慮。
+
+共享機制解釋共享藥物，差異機制解釋症狀剖面。維度評估比單一診斷更能指導治療。
+
+### 10. 香港與中國文化脈絡如何塑造心理困擾的表達與神經相關物？
+
+集體主義脈絡下困擾較常以身體症狀表達，污名影響求助，家庭角色與面子塑造症狀敘事；自我參照社會評價的神經反應亦有文化差異。文化適配的認知行為治療效應不遜於標準版。
+
+解讀須避免刻板印象：文化影響表達與求助路徑，不改變痛苦的真實性。服務設計應提供低污名入口與家庭參與選項。
+
+## 一頁總結 / One-Page Summary
+
+- 壓力傷害來自無法關閉，異穩態負荷是累積概念
+- 抑鬱是多機制異質綜合徵，單胺只是入口
+- 恐懼與焦慮迴路不同，治療靶點隨之不同
+- 成癮是想要致敏加控制不足
+- 炎症構成抑鬱亞型，分層治療是方向
+- 起效速度揭示機制：受體快，可塑性慢
+- 多層次模型與維度剖面是臨床與研究的共同語言
+
+本科的最終訊息是謙遜與精確並存：每個機制都真實，但沒有一個機制能獨自解釋一個病人。好的臨床與研究判斷，是把病人放回迴路、人生與文化三張地圖的交點上。
+
+## 延伸閱讀 / Further Reading
+
+- Bear, Connors 與 Paradiso，《Neuroscience: Exploring the Brain》
+- Sapolsky（2004），《Why Zebras Don't Get Ulcers》第三版
+- McEwen（2008），Nature Reviews Neuroscience，壓力荷爾蒙綜述
+- Nestler 與 Hyman（2010），Nature Neuroscience，抑鬱神經生物學
+- Etkin 與 Wager（2007），American Journal of Psychiatry，焦慮影像統合分析
+- Bullmore（2018），《The Inflamed Mind》
+
+閱讀建議：先讀教科書章節建立詞彙，再讀原始論文的方法與結果部分，最後才讀討論。遇到驚人結論時，先檢查樣本、測量信度與效應量，再決定是否相信標題。把每篇文獻壓縮成一句問題、一句方法、一句結果、一句限制，長期累積便形成自己的證據地圖。
+

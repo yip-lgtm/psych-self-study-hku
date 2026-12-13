@@ -1,236 +1,430 @@
-# PSYC2102 — Seminar in Cognitive Neuroscience
+# PSYC2102 — Seminar in Cognitive Neuroscience 認知神經科學研討
 
-/** HKU | BPsych | 6 credits | Neuroscience Stream */
-**自學路徑**: BSc → MPhil → PhD / Cognitive Neuroscience Research
+**HKU | BPsych | 6 credits | Neuroscience Stream**
+**自學路徑：** BSc → MPhil → PhD / Cognitive Neuroscience Research
+**研討課的任務：** 不是背誦結論，而是學會審問證據——訊號從哪裡來、分析如何做、結論能走多遠、樣本代表誰、數據能否被他人重用。
 
----
+## 研討課如何工作
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
+每週圍繞一篇或一組論文，學生要完成四件事：
+- 重建研究問題：作者想區分哪兩個理論？
+- 檢查設計：對照條件是否只差關鍵變量？
+- 檢查分析：統計選擇會否製造或放大效應？
+- 檢查泛化：樣本、任務與場景能推廣到哪裡？
+Seminar 的核心技能是「善意而嚴格」：先給作者最強的版本，再找最脆弱的一環。
+本教材圍繞五個心智模型組織這種審問，並以 BOLD 訊號、解碼分析、腦網絡、樣本偏差與開放科學為主線。
 
-### 1. 神經影像技術的空間-時間分辨率权衡
-**專家如何思考**: fMRI、EEG、MEG、PET、tDCS 各有優缺點。專家知道：沒有完美的神經成像方法——每種都涉及空間分辨率和時間分辨率的权衡。
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 功能特化 vs 分布式加工
-**專家如何思考**: 認知功能既涉及專門腦區，也涉及大規模腦網絡。現代認知神經科學從「區域論」轉向「網絡論」。
-
-### 3. 解碼 vs 編碼模型
-**專家如何思考**: 神經影像研究有兩種主要方法——編碼模型（如何刺激信息在大腦中被表徵？）和解碼模型（大腦活動模式能否揭示當前認知內容？）。
-
-### 4. 種族代表性問題
-**專家如何思考**: 90%+ 的神經影像研究使用西方、富裕、受教育良好、大學年齡的樣本。這個樣本偏差限制了研究發現的普遍性。
-
-### 5. 開放科學與數據共享
-**專家如何思考**: 神經影像數據量巨大，分享困難但越來越重要。NeuroVault、OpenNeuro 等數據庫正在改變這個領域的透明度。
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：3 個根本分歧
-
-### 分歧 1: 本地編碼 vs 分布式編碼
-- 神經元群體的信息是分佈式存儲還是本地化存儲？
-
-### 分歧 2: 神經影像能否揭示意識的機制？
-- 神經成像能否幫助理解意識的神經基礎？或者意識是「困難問題」無法通過科學方法解決？
-
-### 分歧 3: 臨床轉化可行性
-- 神經成像研究能否轉化為臨床應用？目前的臨床應用是否過度承諾？
-
----
-
-## 問題 3：10 個深度問題
-1. 什麼是 BOLD 信號？它與神經活動的關係是什麼？為什麼 fMRI 不是直接測量神經活動？
-2. 什麼是「神經適配」（neural adaptation）？為什麼重複呈現同一刺激會導致 fMRI 信號降低？
-3. 什麼是「靜息態功能連接」（resting-state functional connectivity）？默認模式網絡（DMN）在認知中扮演什麼角色？
-4. 什麼是 MVPA（多變量模式分析）？它比單變量分析有什麼優勢？
-5. 什麼是「神經商」（neural商數）？它是有效的認知能力測量嗎？
-6. 什麼是「神經反饋」（neurofeedback）？它能否改善認知功能或治療心理疾病？
-7. 什麼是「跨顱磁刺激」（TMS）？為什麼它被認為是因果關係的測試而非僅僅相關？
-8. 什麼是「超掃描」（hyperscanning）？它如何研究社會認知的神經基礎？
-9. 什麼是「神經偏見」（neurobias）？為什麼神經影像研究結果容易被過度解釋？
-10. 如果你要用神經影像研究「道德判斷」的神經機制，你會使用哪種方法？如何設計實驗？
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 神經成像方法的光譜
-```mermaid
-flowchart LR
-    A["Neuroimaging Spectrum<br/>神經成像方法"]
-    A --> B["fMRI<br/>1-3mm / 1-2s"]
-    A --> C["EEG<br/><1ms / poor spatial"]
-    A --> D["MEG<br/><1ms / 2-3mm"]
-    A --> E["PET<br/>5mm / minutes"]
-    style A fill:#fff9c4
-```
-
-## 📊 Diagram 2: BOLD 信號生理學
-```mermaid
-flowchart LR
-    A["BOLD Signal"]
-    A --> B["Neural firing"]
-    B --> C["↑ O₂ consumption"]
-    C --> D["↑ Blood flow"]
-    D --> E["↓ DeoxyHb"]
-    E --> F["↑ MRI signal"]
-    style F fill:#c8e6c9
-```
-
-## 📊 Diagram 3: 主要腦網絡
-```mermaid
-flowchart TD
-    A["Brain Networks"]
-    A --> B["DMN"]
-    A --> C["FPN"]
-    A --> D["SN"]
-    B --> B1["Rest, self-reference"]
-    C --> C1["Executive control"]
-    D --> D1["Salience detection"]
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 4: 解碼 vs 編碼
-```mermaid
-flowchart LR
-    A["Encoding vs Decoding"]
-    A --> B["Encoding models"]
-    B --> B1["Stimulus → Brain"]
-    A --> C["Decoding models"]
-    C --> C1["Brain → Stimulus/content"]
-    style B fill:#e3f2fd
-    style C fill:#c8e6c9
-```
-
-## 📊 Diagram 5: 樣本偏差問題
-```mermaid
-flowchart TD
-    A["WEIRD Bias in Neuroscience"]
-    A --> B["Western samples"]
-    A --> C["Educated"]
-    A --> D["Industrialized"]
-    A --> E["Rich"]
-    A --> F["Democratic"]
-    B --> G["96% of neuroscience"]
-    style G fill:#ffcdd2
-```
-
----
-
-## 總結
-1. **沒有完美的神經成像方法**: 每種都有分辨率的权衡
-2. **從區域論轉向網絡論**: 大腦功能是分布式網絡的動力學
-3. **神經影像的臨床轉化仍處早期**: 需要更多基礎研究
-4. **開放科學是未來方向**: 數據共享和預註冊正在改變這個領域
-5. **跨文化代表性是緊迫問題**: WEIRD 樣本限制了發現的普遍性
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| 中文 | English | 一句定義 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 血氧水平依賴訊號 | BOLD signal | 血氧變化引起的磁共振訊號改變 |
+| 血流動力學反應 | Hemodynamic response | 神經活動後血流變化的時間曲線 |
+| 單變量分析 | Univariate analysis | 逐體素比較平均活動量 |
+| 多變量模式分析 | MVPA | 用空間模式分類認知狀態的方法 |
+| 編碼模型 | Encoding model | 由刺激預測腦活動的模型 |
+| 解碼模型 | Decoding model | 由腦活動預測刺激或狀態的模型 |
+| 表徵相似性分析 | Representational similarity analysis | 比較刺激間表徵幾何的方法 |
+| 靜息態功能連接 | Resting-state functional connectivity | 休息時腦區訊號的相關結構 |
+| 預設模式網絡 | Default mode network | 休息與自我參照相關的網絡 |
+| 神經適配 | Neural adaptation | 重複刺激使反應減弱的現象 |
+| 反向推論 | Reverse inference | 由腦區活躍推斷心理過程 |
+| 經顱磁刺激 | Transcranial magnetic stimulation, TMS | 磁脈衝暫時干擾皮層活動 |
+| 神經反饋 | Neurofeedback | 把腦訊號即時回饋給參與者學習調節 |
+| 超掃描 | Hyperscanning | 同時記錄兩人或多人腦活動 |
+| WEIRD 樣本 | WEIRD samples | 西方、受教育、工業化、富裕、民主樣本 |
+| 預註冊 | Preregistration | 事先公開假設與分析計劃 |
+| 開放數據 | Open data | 公開共享研究數據供重用 |
+| 多重比較問題 | Multiple comparisons problem | 大量檢驗時假陽性累積的問題 |
+| 效應量 | Effect size | 效應大小的標準化量度 |
+| 可重現性 | Reproducibility | 他人用相同或相近方法得到相近結果 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 5 個核心心智模型
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 心智模型 1：沒有完美方法，只有取捨光譜
+
+fMRI 空間分辨率約毫米級，時間受血流動力學限制約秒級。
+EEG 與 MEG 時間分辨率毫秒級，空間定位受逆問題限制。
+PET 可量度受體與代謝，但有輻射、時間慢、成本高。
+TMS 與經顱電刺激可作因果干擾，但深度與聚焦有限。
+顱內記錄精確，卻只能用於臨床病人且覆蓋稀疏。
+專家先問問題屬於「在哪裡」「何時」「是否必要」「機制如何」，再選方法；方法先行、問題遷就，是研討課要糾正的習慣。
+
+### 心智模型 2：從區域到網絡
+
+早期成像研究尋找「某功能的腦區」，現代觀點把功能放在大規模網絡動力學中。
+Menon（2011）提出三重網絡模型：預設模式網絡、突顯網絡與中央執行網絡的互動與多種精神疾病有關。
+網絡觀改變了提問方式：不只問哪區更活躍，還問連接如何隨任務重組、網絡間如何切換、個體差異如何預測行為。
+但網絡語言也有濫用風險：把相關矩陣命名為網絡，不等於理解機制；需要操縱、時序與行為匯聚。
+
+### 心智模型 3：編碼與解碼是兩個方向的推論
+
+編碼模型問：刺激特徵如何預測腦活動？它檢驗表徵假設。
+解碼模型問：腦活動模式能否預測刺激或心理狀態？它檢驗資訊是否存在。
+Haxby 等人（2001）顯示，腹側顳葉活動模式可區分物體類別，即使平均活動相近，開啟 MVPA 時代。
+Kamitani 與 Tong（2005）以模式分析解碼視覺朝向，顯示 fMRI 模式攜帶精細資訊。
+關鍵紀律：解碼成功證明資訊存在，不自動證明大腦「使用」該資訊作行為；需要與行為錯誤、干擾實驗連接。
+
+### 心智模型 4：樣本代表性決定結論邊界
+
+Henrich、Heine 與 Norenzayan（2010）指出，行為科學樣本高度集中於 WEIRD 人群，卻常被當成人類普遍心理。
+神經成像成本高，樣本更集中於大學城、年輕、健康、能靜躺掃描的人。
+文化、語言、教育、年齡、疾病與藥物都會改變腦功能組織；把大學二年級學生的網絡當成人類標準，是隱形假設。
+專家讀論文時先看樣本表，再看結論句是否超出樣本所能支持的範圍。
+
+### 心智模型 5：開放科學是品質控制，不只是美德
+
+神經成像分析管線長、選擇多：預處理、平滑、模型、閾值、校正，每步都影響結果。
+Button 等人（2013）指出低統計功效會降低發現為真的概率，並誇大效應量。
+預註冊、開放數據與代碼、報告效應量與不確定性，能讓他人檢查分叉路徑。
+OpenNeuro、NeuroVault 等平台使數據重用成為可能；二次分析亦要尊重同意範圍與私隱。
+研討課的態度：可重現不是羞辱原作者，而是讓結論站得穩。
+
+## 核心方程式
+
+BOLD 訊號可粗略看成神經活動與血流動力學反應函數的卷積：
+
+$$y(t)=\int_0^{\infty} x(\tau)\,h(t-\tau)\,d\tau+\varepsilon(t)$$
+
+一般線性模型是 fMRI 分析骨架，設計矩陣的每一列是一個條件：
+
+$$\mathbf{y}=\mathbf{X}\boldsymbol{\beta}+\boldsymbol{\varepsilon}$$
+
+功能連接以相關概括同步，但相關不蘊含因果：
+
+$$r_{xy}=\frac{\mathrm{cov}(x,y)}{\sigma_x\sigma_y}$$
+
+解碼準確率要與機會水平比較，並報告置信區間；二分類時機會水平為：
+
+$$p_{chance}=\frac{1}{2},\qquad \text{effect}=p_{accuracy}-p_{chance}$$
+
+多重比較的 Bonferroni 校正把顯著水準除以檢驗數目：
+
+$$\alpha_{corrected}=\frac{\alpha}{m}$$
+
+統計功效與樣本量、效應量、噪聲的關係提醒我們：小樣本研究即使顯著，效應量也常被高估，這是贏家詛咒。
+
+## 3 個根本分歧
+
+### 分歧 1：局部編碼 vs 分布式編碼
+
+**局部編碼的最強論點：** 祖母細胞式假設有直覺吸引力：某些神經元對特定面孔或概念高度選擇，損傷小區域可造成範疇特異缺陷，顯示局部表徵的必要性。
+**分布式編碼的最強論點：** 多數神經元參與多種表徵，群體模式攜帶的資訊遠多於單一細胞；MVPA 成功解碼正是利用分布式模式，局部損傷的效應也可由網絡斷連解釋。
+**裁決：** 表徵是稀疏分布式：少數神經元強反應、多數弱參與，資訊在群體幾何中。研討時要問證據支持的是選擇性、必要性，還是資訊量，三者不同。
+
+### 分歧 2：神經成像能否揭示意識機制
+
+**能的一方最強論點：** 對比有意識與無意識知覺、清醒與麻醉、植物狀態與最小意識狀態，已找出與意識相關的網絡與複雜度指標；Tononi 等人的整合資訊理論與全局神經工作空間理論都產生可檢驗預測，Dehaene 與 Changeux（2011）總結全局點燃等證據。
+**不能或未足的一方最強論點：** Chalmers（1995）提出困難問題：神經相關物不等於主觀經驗為何存在；成像相關無法單獨裁決理論，許多指標混淆意識與報告、注意或任務表現。
+**裁決：** 成像能約束意識理論、發展臨床評估指標，但不能單獨解決困難問題。成熟立場是區分「意識的神經相關物」「機制」與「現象經驗解釋」三個層次。
+
+### 分歧 3：臨床轉化是承諾還是過度宣傳
+
+**轉化樂觀派的最強論點：** 成像已用於術前功能定位、深部腦刺激靶點、藥物靶點參與驗證；生物標記若能分層病人，臨床試驗效率會大增。
+**懷疑派的最強論點：** 多數精神疾病成像發現是群體平均、小效應、異質性高，個人層面分類準確率不足以診斷；商業「腦掃描診斷」常超出證據。
+**裁決：** 轉化要逐項驗證：分析效度、臨床效度、臨床效用三關缺一不可。研討課應要求任何臨床宣稱提供個人層面準確率、對照人群與決策後果。
+
+## 圖解總覽
+
+```mermaid
+flowchart LR
+    A[研究問題] --> B{問甚麼}
+    B -->|在哪裡| C[fMRI]
+    B -->|何時| D[EEG 或 MEG]
+    B -->|是否必要| E[TMS 或損傷證據]
+    B -->|受體機制| F[PET]
+```
+
+```mermaid
+sequenceDiagram
+    participant N as 神經活動
+    participant V as 血管反應
+    participant S as 掃描儀
+    participant A as 分析
+    N->>V: 代謝需求上升
+    V->>V: 血流增加超過耗氧
+    V->>S: 脫氧血紅蛋白下降
+    S->>A: BOLD 訊號上升
+    A->>A: 一般線性模型估計
+```
+
+```mermaid
+stateDiagram-v2
+    [*] --> 設計
+    設計 --> 預註冊
+    預註冊 --> 收集數據
+    收集數據 --> 預處理
+    預處理 --> 統計分析
+    統計分析 --> 報告效應量
+    報告效應量 --> 共享數據與代碼
+    共享數據與代碼 --> [*]
+```
+
+```mermaid
+mindmap
+  root((腦網絡))
+    預設模式
+      自我參照
+      心智遊移
+    突顯網絡
+      顯著事件偵測
+      網絡切換
+    執行網絡
+      工作記憶
+      目標維持
+    感覺運動
+      知覺
+      行動
+```
+
+```mermaid
+timeline
+    title 認知神經科學方法里程碑
+    1990 : Ogawa 等人 BOLD 對比
+    2001 : Haxby 等人模式分析
+    2005 : Kamitani 與 Tong 解碼朝向
+    2010 : Henrich 等人 WEIRD 批評
+    2013 : Button 等人功效問題
+```
+
+```mermaid
+pie title 樣本來源的示意構成
+    "大學學生" : 55
+    "社區成人" : 25
+    "臨床病人" : 12
+    "兒童與長者" : 8
+```
+
+## 10 條深度理解問題
+
+1. BOLD 訊號的生理基礎是甚麼？為何 fMRI 不是直接量度神經放電？
+2. 神經適配是甚麼？重複抑制能與不能告訴我們甚麼？
+3. 靜息態功能連接如何量度？預設模式網絡的角色是甚麼？
+4. MVPA 比單變量分析多了甚麼？它的推論限制在哪裡？
+5. 所謂「神經商數」或腦力分數是有效量度嗎？效度證據要看甚麼？
+6. 神經反饋能否改善認知或治療疾病？安慰劑與練習效應如何控制？
+7. TMS 為何能提供因果證據？它的限制是甚麼？
+8. 超掃描如何研究社會認知？同步相關的解釋陷阱是甚麼？
+9. 神經偏見與過度解釋如何發生？媒體報道常見錯誤有哪些？
+10. 研究道德判斷的神經機制，應如何設計實驗與對照？
+
+## Deep Dive 1：BOLD 訊號逐步拆解
+
+Ogawa 等人（1990）發現脫氧血紅蛋白的順磁性可作內源對比劑。
+神經活動上升時，局部血流增加幅度超過耗氧增加，脫氧血紅蛋白濃度下降，磁共振訊號上升。
+訊號峰值約在刺激後五至六秒，之後回落甚至低於基線。
+因此 fMRI 的時間解析受血管反應限制，事件次序推論要非常小心。
+血管反應亦受年齡、藥物、咖啡因與疾病影響，組間比較可能混淆神經與血管差異。
+
+## Deep Dive 2：MVPA 的正確讀法
+
+MVPA 用多體素模式訓練分類器，再以交叉驗證測試未見數據。
+成功解碼表示模式攜帶可區分資訊，即使平均活動無差異。
+陷阱包括：數據洩漏、分類器利用頭動或眼動偽影、把解碼準確率誤讀為表徵強度、忽略類別基率。
+報告應包括交叉驗證方式、機會水平、置信區間、搜尋燈或全腦分析範圍。
+表徵相似性分析進一步比較模式幾何與行為或模型幾何，Kriegeskorte 等人（2008）奠定其框架。
+
+## Deep Dive 3：靜息態與網絡推論
+
+Biswal 等人（1995）發現休息時左右運動皮層訊號低頻波動相關，開啟靜息態研究。
+Raichle 等人（2001）提出預設模式概念。
+靜息態優勢是不需任務、適合臨床與兒童；弱點是心理狀態不受控，頭動與生理噪聲影響大。
+功能連接是統計依賴，不是解剖連接，也不是因果方向。
+把連接差異直接說成「迴路損壞」需要額外證據。
+
+## Deep Dive 4：功效、效應量與可重現性
+
+Button 等人（2013）綜合指出，神經科學研究中位功效偏低。
+低功效有三重後果：真效應易漏檢、顯著結果效應量被高估、發現為真概率下降。
+Open Science Collaboration（2015）在心理學重現研究中顯示，顯著結果重現率有限，效應量平均縮小。
+改進方法包括更大樣本、多中心合作、預註冊、報告所有條件、共享數據。
+研討時不要只問 p 值，要問效應多大、不確定性多寬、樣本是否足夠。
+
+## Deep Dive 5：從相關到因果的工具箱
+
+相關證據：fMRI、EEG、靜息態連接。
+干擾證據：TMS 暫時抑制或興奮皮層，觀察行為改變。
+損傷證據：中風或手術病人顯示某結構必要性，但有重組與斷連混淆。
+藥理證據：受體拮抗或激動改變表現，但全身效應需控制。
+最強結論來自匯聚：同一迴路在相關、干擾、損傷與行為層面一致。
+單一方法再精美，也只能回答它能回答的那部分問題。
+
+## 詳解 / Solutions
+
+### 詳解 1
+BOLD 基礎見 Deep Dive 1。它量度血氧與血流的血管反應，間接、延遲、受血管因素影響。神經放電可在毫秒尺度變化，BOLD 在秒尺度；興奮與抑制活動都可能增加代謝需求，訊號上升不自動等於興奮輸出增加。
+
+### 詳解 2
+神經適配指重複或持續刺激使神經反應減弱。fMRI 重複抑制常用來推斷神經元群體對某特徵的選擇性：若改變特徵後反應恢復，表示群體能區分兩者。限制是抑制也可能來自預期、注意或血管適應，需要控制刺激概率與任務。
+
+### 詳解 3
+靜息態功能連接通常計算腦區時間序列的相關，經頭動與生理噪聲處理後構建網絡。DMN 包括內側前額葉、後扣帶與頂下小葉等，與自我參照、回憶、未來想像與心智遊移相關，專注外在任務時多受抑。它不是「休息中心」，而是內在導向加工網絡。
+
+### 詳解 4
+MVPA 利用空間模式資訊，能偵測平均量相同但模式不同的表徵，適合研究內容表徵。限制：解碼成功不證明大腦使用該資訊；分類器可能利用偽影；準確率受信噪比與體素選擇影響，不能直接比較腦區重要性。需要交叉驗證與行為連接。
+
+### 詳解 5
+任何「神經商數」都要通過效度檢驗：量度是否可靠、是否預測真實認知與生活功能、是否超越廉價行為測驗、不同群體是否公平、商業宣稱是否有獨立驗證。腦訊號看起來客觀，不代表量度有效；這正是神經偏見的來源。
+
+### 詳解 6
+神經反饋讓參與者即時看見自身腦訊號並學習調節，理論上可訓練目標迴路。證據混合，許多研究樣本小、對照不足。嚴格設計需假反饋或 yoked 對照、雙盲、預先界定主要結果、檢查調節是否真的發生及能否遷移到行為。沒有這些，改善可能來自期望與練習。
+
+### 詳解 7
+TMS 以磁脈衝在皮層誘發電流，暫時干擾或調節活動；若干擾某區使特定行為變差，支持該區在該時間窗的必要性。限制包括深度有限、空間擴散、感覺副作用、個體差異與安全篩查。它提供因果線索，但不是完整機制證明。
+
+### 詳解 8
+超掃描同時記錄互動雙方腦活動，研究同步與社會互動。陷阱是共同刺激也會造成同步，不等於心靈感應或真互動機制。需要真互動與偽配對對照、行為同步量度、時間滯後分析，並區分感官共同輸入與社會耦合。
+
+### 詳解 9
+Weisberg 等人（2008）發現，加入無關神經科學解釋會提高人們對弱解釋的接受度。媒體常見錯誤包括把相關說成因果、把群體平均說成個人診斷、用腦圖代替效應量、忽略樣本限制。研討課要練習把標題改寫成證據能支持的版本。
+
+### 詳解 10
+道德判斷研究可用道德兩難、公平分配或傷害意圖判斷任務，對照非道德困難判斷，控制情緒喚起、閱讀難度與反應時間。fMRI 定位網絡，EEG 看時間進程，TMS 干擾候選區檢驗因果。結論要限於任務所操作化的道德面向，不能宣稱找到「道德中心」。
+
+## 補充筆記：研討論文審問清單
+
+### 問題與理論
+- 作者要區分的理論是甚麼？
+- 預測是否在數據前已清楚？
+- 結果有否同時支持多個理論？
+
+### 設計
+- 對照條件差在哪裡？
+- 任務難度、注意與動機是否匹配？
+- 刺激材料是否代表目標概念？
+
+### 樣本
+- 人數、年齡、性別、文化與健康狀況？
+- 排除標準是否製造偏差？
+- 結論句是否超出樣本？
+
+### 分析
+- 預處理與統計選擇是否報告完整？
+- 多重比較如何校正？
+- 效應量與置信區間是多少？
+- 有否數據洩漏或循環分析？
+
+### 解釋
+- 相關被說成因果了嗎？
+- 反向推論有行為證據嗎？
+- 替代解釋被排除還是被忽略？
+- 臨床或教育含義是否超出證據？
+
+## 補充筆記：方法速查表
+
+| 方法 | 訊號 | 空間 | 時間 | 因果力 |
+|---|---|---|---|---|
+| fMRI | 血氧 | 毫米級 | 秒級 | 弱 |
+| EEG | 電位 | 差 | 毫秒級 | 弱 |
+| MEG | 磁場 | 中等 | 毫秒級 | 弱 |
+| PET | 放射示蹤 | 毫米至厘米 | 分鐘級 | 弱 |
+| TMS | 干擾效應 | 厘米級 | 毫秒至分鐘 | 中等 |
+| 損傷研究 | 行為缺陷 | 依病灶 | 不適用 | 中等 |
+| 顱內記錄 | 局部電活動 | 精細但稀疏 | 毫秒級 | 中等 |
+
+## 常見誤解澄清
+
+- **誤解：** 腦圖彩色區域就是思想位置。
+  **澄清：** 彩色是統計閾值結果，取決於對照與校正。
+- **誤解：** 解碼成功等於讀心。
+  **澄清：** 解碼限於訓練過的類別與受控情境。
+- **誤解：** 靜息態就是腦在休息。
+  **澄清：** 休息時內在加工活躍，狀態亦不受控。
+- **誤解：** 樣本偏差只是政治正確議題。
+  **澄清：** 它直接決定結論能泛化到誰。
+- **誤解：** 預註冊會扼殺探索。
+  **澄清：** 探索仍可做，只是要標明探索性分析。
+- **誤解：** 顯著就等於重要。
+  **澄清：** 重要性看效應量、後果與可重現性。
+
+## 補充筆記：如何做研討報告
+
+一份好的研討報告有固定骨架，聽眾能在十分鐘內跟上推理。
+
+### 開場兩分鐘
+- 一句話說研究問題。
+- 一句話說為何重要。
+- 一句話說作者的主要發現。
+- 預告你將質疑哪一環。
+
+### 方法三分鐘
+- 參與者是誰、有多少。
+- 任務與對照條件。
+- 量度訊號與主要分析。
+- 用圖重畫設計，不要照讀投影片。
+
+### 結果兩分鐘
+- 先報效應量與不確定性，再報顯著性。
+- 指出哪個結果真正區分理論。
+- 指出哪個結果只是附帶或探索性。
+
+### 批評兩分鐘
+- 選最重要的一個弱點深入講。
+- 提出替代解釋與檢驗方法。
+- 說明若你重做研究會改甚麼。
+
+### 結尾一分鐘
+- 結論能走多遠、不能走多遠。
+- 對理論或臨床的實際含義。
+- 留一個可討論的問題給全班。
+
+## 補充筆記：統計詞彙速查
+
+- **體素：** 三維影像的最小單位，類似像素的立體版。
+- **閾值：** 判定顯著的門檻，影響腦圖大小。
+- **簇校正：** 以連續體素簇大小控制假陽性。
+- **感興趣區：** 事先界定的腦區，避免全腦多重比較。
+- **循環分析：** 用同一數據選區又檢驗，誇大效應。
+- **交叉驗證：** 訓練與測試數據分開，評估解碼泛化。
+- **置換檢驗：** 打亂標籤建立虛無分佈。
+- **貝葉斯因子：** 比較兩假設相對證據強度。
+- **功效分析：** 設計階段估計所需樣本量。
+- **效應量：** 差異大小的標準化量度。
+
+## 寫作練習：改寫過度宣稱
+
+練習把以下標題式宣稱改成證據能支持的版本：
+- 原宣稱：科學家找到愛情腦區。
+  改寫方向：某任務下，特定網絡活動與自報親密感相關，樣本為年輕情侶。
+- 原宣稱：腦掃描可診斷抑鬱。
+  改寫方向：群體平均差異存在，個人分類準確率尚未達臨床標準。
+- 原宣稱：訓練遊戲令大腦年輕十歲。
+  改寫方向：訓練改善任務表現，遷移到日常生活功能的證據有限。
+- 原宣稱：雙語者大腦更強。
+  改寫方向：特定控制任務表現與網絡招募有差異，取決於語言經驗。
+
+改寫原則：
+- 寫明樣本與任務。
+- 用相關語言描述相關證據。
+- 報效應大小，不只報顯著。
+- 說明未檢驗的範圍。
 
 
+## 一頁總結 / One-Page Summary
 
-## 中文總結 (Bilingual Summary)
+- 方法選擇由問題決定：位置、時序、因果、機制各有工具。
+- BOLD 是血管訊號，間接而延遲，不是放電本身。
+- 功能在網絡中實現，節點有偏好但不是中心。
+- 編碼與解碼方向不同；解碼成功證明資訊存在，不證明使用。
+- WEIRD 樣本限制泛化，Henrich 等人（2010）是必讀警告。
+- 低功效誇大效應，Button 等人（2013）說明其後果。
+- 預註冊、開放數據與效應量報告是品質控制。
+- 臨床轉化要過分析效度、臨床效度、臨床效用三關。
+- 神經解釋不自動更科學，Weisberg 等人（2008）證明偏見存在。
+- 研討技能：先給最強版本，再找最脆弱一環。
 
-呢個 course 涵蓋咗以下核心概念：
+## 延伸閱讀 / Further Reading
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+- Biswal, B., et al. (1995). Functional connectivity in the motor cortex. *Magnetic Resonance in Medicine, 34*, 537–541.
+- Button, K. S., et al. (2013). Power failure. *Nature Reviews Neuroscience, 14*, 365–376.
+- Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies, 2*, 200–219.
+- Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron, 70*, 200–227.
+- Haxby, J. V., et al. (2001). Distributed and overlapping representations. *Science, 293*, 2425–2430.
+- Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? *Behavioral and Brain Sciences, 33*, 61–83.
+- Kamitani, Y., & Tong, F. (2005). Decoding the visual and subjective contents. *Nature Neuroscience, 8*, 679–685.
+- Kriegeskorte, N., Mur, M., & Bandettini, P. (2008). Representational similarity analysis. *Frontiers in Systems Neuroscience, 2*, 4.
+- Menon, V. (2011). Large-scale brain networks. *Trends in Cognitive Sciences, 15*, 483–506.
+- Ogawa, S., et al. (1990). Oxygenation-sensitive contrast. *Magnetic Resonance in Medicine, 14*, 68–78.
+- Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. *Science, 349*, aac4716.
+- Raichle, M. E., et al. (2001). A default mode of brain function. *PNAS, 98*, 676–682.
+- Weisberg, D. S., et al. (2008). The seductive allure of neuroscience explanations. *Journal of Cognitive Neuroscience, 20*, 470–477.
