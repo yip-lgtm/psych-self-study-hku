@@ -1,422 +1,508 @@
-# PSYC7307 — Social Psychology
-## Deep Understanding Q&A
+# PSYC7307 社會心理學深問答 / Social Psychology Deep Q&A
 
----
+> HKU BPsych 自學教材：情境、詮釋、影響與群體 / Situation, construal, influence and groups
 
-## 1. 5 Core Mental Models Every Expert Shares
+社會心理學研究人的思想、情感與行為如何受到他人真實、想像或隱含存在的影響。核心張力是：人既是自主行動者，又嵌入規範、角色與群體認同。本章保留原文五個心智模型、三個分歧與十條問題，補上證據、邊界條件與干預設計，刪除與學科無關的填充內容。
 
-### 1. Behavior is a Function of the Person and the Situation (Lewin)
-B = f(P, E). Experts never explain behavior by personality alone or by situation alone. They look for the interaction and for the psychological situation as perceived by the actor.
+本教材採用中英對照寫法：先以中文建立直覺，再以英文術語對接國際文獻。This chapter is bilingual by design: Chinese prose builds intuition, while English terms connect the reader to the primary literature. 學習時請勿只背定義；每一個概念都要能回答三件事：它解釋甚麼現象、證據來自哪種設計、它在甚麼條件下會失效。
 
-### 2. Social Reality is Constructed
-People do not respond to objective situations; they respond to their construals of those situations. Experts treat interpretation, framing, and shared meaning as primary causal factors.
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 3. Dual-Process Architecture
-Much social thought and behavior runs on fast, automatic, associative processes and slower, controlled, reflective processes. Experts design studies that can separate the two and examine when each dominates.
+| 中文術語 | English Term | 定義要點 Definition | 典型例子 Example |
+|---|---|---|---|
+| 情境 | Situation | 行動者所處社會與物理環境 | 權威者在場 |
+| 詮釋 | Construal | 對情境的主觀理解 | 把沉默理解為反對 |
+| 歸因 | Attribution | 推論行為原因 | 歸因於性格或壓力 |
+| 基本歸因錯誤 | Fundamental attribution error | 高估性格低估情境 | 責怪遲到者懶惰 |
+| 從眾 | Conformity | 因群體壓力改變行為 | 跟隨多數答案 |
+| 服從 | Obedience | 服從權威指令 | 執行上級指示 |
+| 規範性影響 | Normative influence | 為被接納而順從 | 怕排斥而附和 |
+| 訊息性影響 | Informational influence | 相信他人更正確而順從 | 不確定時看專家 |
+| 認知失調 | Cognitive dissonance | 信念行為不一致的不適 | 吸煙者淡化風險 |
+| 刻板印象 | Stereotype | 對群體的概括信念 | 認為某群體不擅數學 |
+| 偏見 | Prejudice | 對群體的負面態度 | 不喜歡某群體 |
+| 歧視 | Discrimination | 不公平對待行為 | 拒絕聘用 |
+| 態度 | Attitude | 對對象的評價傾向 | 支持環保 |
+| 內隱偏見 | Implicit bias | 自動聯結影響判斷 | 反應時差異 |
+| 旁觀者效應 | Bystander effect | 人多時助人機率下降 | 責任分散 |
+| 社會認同 | Social identity | 群體身分構成自我 | 以校隊為榮 |
 
-### 4. Social Influence is Pervasive and Often Invisible
-Norms, conformity, obedience, persuasion, and group processes shape behavior even when people feel autonomous. Experts assume influence is the default and look for the conditions that reduce or amplify it.
+詞彙表的使用方法不是背誦，而是做辨析練習：遮住定義欄，只看中英文術語，嘗試說出它與相鄰概念的差別。把相近概念放在一起比較，往往比單獨背誦更能暴露理解盲點。考試與實務真正獎勵的，是能在新情境中選對概念的能力。
 
-### 5. Motivation and Cognition are Intertwined
-Goals, needs, and affective states shape attention, memory, judgment, and decision making. Experts reject a pure "cold" cognitive view of social perception and a pure "hot" motivational view; they study their interplay.
+## 5個核心心智模型 / Five Core Mental Models
 
----
+### 模型 1：行為是人與情境的函數 / Lewin
 
-## 2. 3 Places Where Experts Fundamentally Disagree
+Kurt Lewin (1936) 提出行為是人與環境的函數，重點在拒絕單因解釋：同一性格在不同情境表現迥異，同一情境對不同人意義也不同。專家先問行動者如何理解情境、哪些規範被激活、退出成本多高。
 
-### Disagreement 1: The Power of the Situation vs. the Power of the Person
+員工不報告安全隱患，可能不是膽小，而是報告被視為拖慢進度、主管曾責備吹哨者、匿名渠道形同虛設。歸因於性格，會錯過可改變的情境槓桿。
 
-**Side A (Strong situationism)**  
-Strongest argument: Classic studies (Milgram, Asch, Stanford Prison, bystander intervention) demonstrate that ordinary people can be led to extreme behavior by situational forces. Dispositional explanations often reflect the fundamental attribution error.
+**自我檢查 Self-check 1**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
 
-**Side B (Interactionist / person-centered)**  
-Strongest argument: Situations are not randomly assigned in real life; people select, create, and interpret situations. Personality and chronic goals reliably predict behavior across situations. Extreme experimental situations can overstate situational power relative to everyday life.
+### 模型 2：社會現實是建構的 / Constructed reality
 
-### Disagreement 2: How Automatic vs. Controlled is Social Cognition?
+人回應的不是客觀情境，而是詮釋後的情境。框架、標籤與共同意義決定事件被理解為挑戰、威脅還是侮辱。Solomon Asch (1951) 從眾實驗中，公開作答的社會意義遠大於線段本身。
 
-**Side A (Strong automaticity view)**  
-Strongest argument: Priming, implicit bias, and spontaneous trait inference research show that much social evaluation and judgment occurs without intention or awareness. Controlled processes often rationalize rather than generate judgments.
+干預常從重新框架入手：把安全檢查框架為專業自豪而非服從官僚，把求助框架為強者策略。框架選擇性凸顯真實面向，改變行動的社會成本。
 
-**Side B (Moderated / motivated cognition view)**  
-Strongest argument: Automatic effects are real but fragile, context-dependent, and often overridden by motivation and cognitive resources. Claims of pervasive unconscious influence have been overstated; many classic priming effects fail to replicate or depend on specific conditions.
+**自我檢查 Self-check 2**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
 
-### Disagreement 3: The Malleability and Measurement of Implicit Bias
+### 模型 3：雙歷程架構 / Dual process
 
-**Side A (Implicit-bias researchers)**  
-Strongest argument: Implicit measures capture associations that predict behavior above and beyond explicit attitudes, especially under time pressure or cognitive load. They reveal biases people cannot or will not report.
+快速自動歷程依賴聯結與捷徑，慢速控制歷程依賴規則與反思。Daniel Kahneman (2011) 的系統一與系統二總結這條脈絡。時間壓力、認知負荷與疲勞使自動歷程占上風。
 
-**Side B (Critics of implicit bias research)**  
-Strongest argument: Test–retest reliability of many implicit measures is modest, predictive validity for real-world behavior is often small, and the mapping from reaction-time differences to "unconscious prejudice" is theoretically under-specified. Policy claims have outrun the evidence.
+研究設計操縱負荷與動機才能分離兩者。實務上要人反思判斷，就要給時間、減干擾、提供檢查清單；只呼籲不要偏見並未改變歷程條件。
 
----
+**自我檢查 Self-check 3**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
 
-## 3. 10 Questions That Expose Deep Understanding vs. Memorization
+### 模型 4：社會影響無處不在 / Pervasive influence
 
-1. Explain the fundamental attribution error and the actor–observer difference. Then design a simple study that would demonstrate both in an engineering workplace context.
+規範、從眾、服從與說服塑造行為，即使當事人感到自主。Stanley Milgram (1963) 顯示普通人在權威指令下可施加自認為痛苦的電擊；Bibb Latané 與 John Darley (1968) 顯示旁觀者越多責任越分散。
 
-2. A manager says "our team failed because of low motivation." Using Lewin’s formula and the concept of construal, rewrite this explanation in a way an expert social psychologist would find more complete.
+不可見性源於歸因盲點：把自己順從解釋為理性，把他人順從解釋為軟弱。專家假設影響是預設值，再尋找削弱或放大它的條件，如異議者、匿名性與責任明確化。
 
-3. Why is the Milgram obedience research still theoretically important even though the original studies had ethical and methodological limitations? What core claim about the relationship between authority and individual agency does it still support?
+**自我檢查 Self-check 4**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
 
-4. Distinguish normative social influence from informational social influence. Give a concrete workplace example of each, and explain which is more likely under high versus low task uncertainty.
+### 模型 5：動機與認知交織 / Motivation and cognition
 
-5. You want to reduce conformity to unsafe work practices on a construction site. Using social psychological principles, propose two interventions that target different mechanisms (one normative, one informational or identity-based).
+目標、需求與情緒塑造注意、記憶與判斷。Leon Festinger (1957) 認知失調理論指出人追求一致與自尊，不只追求正確。動機性推理使人嚴審不利證據、寬容有利證據。
 
-6. Explain the concept of cognitive dissonance and why merely giving people information is often insufficient to change behavior. Design a dissonance-based intervention for improving safety compliance.
+冷認知與熱動機二分已過時。閉合需求高者更快形成印象、更抗拒修正；準確性動機高時投入更多控制加工。理解動機才能預測認知何時扭曲、何時校正。
 
-7. What is the difference between stereotyping, prejudice, and discrimination? Why can interventions that reduce one fail to reduce the others?
+**自我檢查 Self-check 5**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
 
-8. A study finds that people high in need for closure show stronger primacy effects in impression formation. Explain this finding using dual-process or motivated-cognition principles.
+## 3個根本分歧 / Three Fundamental Disagreements
 
-9. Why do experts treat self-report measures of attitudes with caution when predicting behavior? What conditions increase versus decrease the attitude–behavior relationship (Ajzen/Fishbein framework)?
+### 分歧 1：情境力量對個人力量
 
-10. You read that "group brainstorming produces more and better ideas than individuals working alone." What does the social psychology literature actually show, and what mechanisms explain the typical finding?
+**甲方最強論點 Side A — strongest case**
 
----
+強情境論指出 Milgram (1963)、Asch (1951) 與旁觀者研究顯示普通人可被情境推向極端，不必假設惡人也能產生有害行為，性格解釋常犯基本歸因錯誤。
 
+**乙方最強論點 Side B — strongest case**
 
+互動論指出真實生活中人選擇、創造與詮釋情境，性格與長期目標能跨情境預測行為，極端實驗可能高估情境力量。
 
-## 📊 Diagrams
+**裁決 Adjudication**
 
-### Diagram 1: Course Concept Map
+裁決：情境決定短期機會結構，人格與認同決定人進入哪些情境、如何詮釋。最佳模型是互動式，同時測量人、情境與交互作用。
+
+### 分歧 2：自動加工的程度
+
+**甲方最強論點 Side A — strongest case**
+
+強自動性觀點引述啟動、內隱偏見與自發特質推論，認為許多評價無意圖、無覺察地發生，控制歷程常是事後合理化。
+
+**乙方最強論點 Side B — strongest case**
+
+溫和觀點指出自動效應真實但脆弱、依賴脈絡，可被動機與資源覆蓋；部分經典啟動效應複製困難，早期宣稱過度。
+
+**裁決 Adjudication**
+
+裁決：自動聯結存在，但不等於不可控命運。效應大小與邊界須逐項評估，區分有自動成分與完全由無意識決定。
+
+### 分歧 3：內隱偏見測量與可塑性
+
+**甲方最強論點 Side A — strongest case**
+
+支持者認為內隱測量捕捉外顯態度以外的聯結，在時間壓力下增量預測行為。Anthony Greenwald 等人 (1998) 提出內隱聯結測驗。
+
+**乙方最強論點 Side B — strongest case**
+
+批評者指出重測信度中等、行為預測力常小，反應時到無意識偏見的映射不明確，政策宣稱跑在證據之前。
+
+**裁決 Adjudication**
+
+裁決：內隱測量是群體研究工具，不是個人診斷標籤。干預應聚焦可改變的程序與決策結構，而非只訓練態度。
+
+## 10條深度理解問題 / Ten Deep Understanding Questions
+
+1. 解釋基本歸因錯誤與行動者—觀察者差異，並設計工程職場研究同時演示兩者。
+2. 經理說團隊失敗因動機低。用 Lewin 公式與詮釋概念重寫成專家式解釋。
+3. Milgram 研究倫理與方法有局限，為何仍具理論重要性？支持關於權威與自主的甚麼主張？
+4. 區分規範性與訊息性影響，各舉職場例子，說明不確定性高低時何者更可能。
+5. 如何減少建築工地不安全從眾？提出兩個針對不同機制的干預。
+6. 解釋認知失調，為何只給資訊常不足以改變行為？設計失調式安全干預。
+7. 刻板印象、偏見、歧視有何不同？為何減少其一可能不減少其他？
+8. 閉合需求高者首因效應更強，用雙歷程或動機認知原理解釋。
+9. 為何謹慎看待態度自陳預測行為？Ajzen 框架下哪些條件增強或削弱關係？
+10. 群體腦力激盪優於個人獨自的說法，文獻實際顯示甚麼？機制為何？
+
+建議先合上詳解，逐題寫下答案提綱，再對照後文。深度問題的價值在於暴露推理鏈缺失的一環：是概念混淆、證據類型判斷錯誤，還是忽略邊界條件？
+
+## Deep Dive 專題深挖
+
+### Deep Dive 1：歸因
+
+Fritz Heider (1958) 奠定歸因理論；Harold Kelley (1967) 共變原則以一致性、區別性、共識性決定歸因。現實中人依賴捷徑，產生系統偏差。
+
+行動者看見環境，觀察者看見行動者，知覺焦點差異造成視角差異。改變攝影機角度即可改變歸因，證明不只是自利動機。
+
+### Deep Dive 2：從眾與服從邊界
+
+Asch (1951) 約三分之一試次從眾，一名異議盟友即可大幅降低。Milgram (1963) 中權威接近、受害者距離與責任轉移改變服從率。調節變量指出干預槓桿。
+
+現代倫理禁止原始程序，但概念複製與虛擬實境仍支持核心機制。閱讀經典要分開現象真實性、解釋正確性與程序倫理性。
+
+### Deep Dive 3：說服
+
+Richard Petty 與 John Cacioppo (1986) 精細加工可能性模型區分中央與周邊路徑：動機能力高時論證品質重要，低時來源線索重要。
+
+同一訊息對專家與新手效果不同。受眾無暇思考時，簡化步驟與可信來源勝於堆砌證據，但周邊路徑態度較不持久。
+
+### Deep Dive 4：群體歷程
+
+群體討論常使傾向極化。社會懈怠在貢獻不可辨識時最明顯。去個體化降低自我覺察，但效應依規範內容，匿名不必然反社會。
+
+對策是結構性的：明確個人責任、先獨立書寫再討論、指定魔鬼代言人，改變歷程條件而非呼籲更努力。
+
+### Deep Dive 5：偏見減少
+
+Gordon Allport (1954) 接觸假說提出平等地位、共同目標、制度支持與合作條件。統合分析顯示接觸整體有效，條件影響大小。
+
+只改態度不改招募晉升程序，歧視可能不變。穩健組合是結構化決策、公開規範、跨群體合作與監測結果。
+
+## 形式模型與方程 / Formal Models and Equations
+
+以下方程把文字理論壓縮成可檢驗關係。每條附符號說明與含義；讀者應能指出參數改變時預測如何改變，以及甚麼數據會推翻形式化。
+
+$$B = f(P, E)$$
+
+Lewin 公式：行為是人與環境的函數。只談性格或只談情境都不完整，研究應同時測量兩者及交互作用。
+
+$$A_{new} = A_{old} + \alpha(M - A_{old})$$
+
+態度更新：新態度向訊息移動，比例由學習率決定，受可信度、動機與能力影響。學習率近零時再多資訊也無效。
+
+$$BI = w_1 A + w_2 SN + w_3 PBC$$
+
+計劃行為理論 Icek Ajzen (1991)：意圖由態度、主觀規範與知覺控制加權組成，權重須實證估計。
+
+$$P(help) = \frac{1}{1 + \exp(-(\beta_0 + \beta_1 Clarity - \beta_2 Bystanders))}$$
+
+助人機率模型：情況越清晰助人越多，旁觀者越多助人越少，責任分散成為可估計參數。
+
+$$D = |C_1 - C_2| \times I$$
+
+失調強度近似不一致程度乘重要性。不重要議題的不一致幾乎不產生改變壓力。
+
+## 圖解總覽 / Visual Overview
+
+### 圖一 概念地圖 mindmap
+
 ```mermaid
 mindmap
-  root((Course))
-    Core
-      Concepts
-    Methods
-      Analytical
-      Numerical
-    Applications
-      Design
-      Analysis
-    Standards
-      SI units
-    Modern
-      ML
-      Open Science
+  root((社會心理學))
+    情境
+      規範
+      權威
+    詮釋
+      歸因
+      框架
+    群體
+      從眾
+      認同
+    態度
+      說服
+      失調
 ```
 
-### Diagram 2: Method Selection
+### 圖二 歸因流程 flowchart
+
 ```mermaid
 flowchart TD
-    A[Problem] --> B{Complexity}
-    B -->|Low| C[Analytical]
-    B -->|Medium| D[Semi-analytical]
-    B -->|High| E[Numerical FEA]
-    C --> F[Verify: Newton 1687]
-    D --> F
-    E --> F
+  A[觀察行為] --> B[注意情境線索]
+  B --> C{情境壓力強}
+  C -->|是| D[情境歸因]
+  C -->|否| E[性格歸因]
+  D --> F[判斷修正]
+  E --> F
 ```
 
-### Diagram 3: Process Flow
+### 圖三 服從情境 sequence
+
 ```mermaid
-graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check: standards]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
+sequenceDiagram
+  participant A as 權威者
+  participant B as 參與者
+  participant C as 受害者
+  A->>B: 下達指令
+  B->>C: 執行或猶豫
+  C-->>B: 表達痛苦
+  B->>A: 質疑指令
+  A-->>B: 堅持繼續
 ```
 
-### Diagram 4: Quality Loop
+### 圖四 態度改變 state
+
 ```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Pass]
-    D --> F
-    E --> F
+stateDiagram-v2
+  [*] --> 原有態度
+  原有態度 --> 接觸訊息
+  接觸訊息 --> 中央加工
+  接觸訊息 --> 周邊加工
+  中央加工 --> 持久改變
+  周邊加工 --> 短暫改變
+  持久改變 --> [*]
+  短暫改變 --> 原有態度
 ```
 
-### Diagram 5: Modern Tools
+### 圖五 影響來源 pie
+
 ```mermaid
-graph TD
-    A[Tools] --> B[LaTeX/MathJax]
-    A --> C[Python: NumPy/SciPy]
-    A --> D[Git/GitHub]
-    A --> E[arXiv]
-    A --> F[Standards]
+pie title 社會影響來源示意
+  "規範" : 35
+  "權威" : 25
+  "同儕" : 25
+  "媒體" : 15
 ```
 
+### 圖六 經典研究 timeline
+
+```mermaid
+timeline
+  title 社會心理學經典
+  1951 : Asch 從眾
+  1957 : Festinger 失調
+  1963 : Milgram 服從
+  1968 : 旁觀者效應
+  1991 : 計劃行為理論
+```
+
+## 詳解 / Solutions
+
+### 詳解 1 / Solution 1
+
+**題目回顧**：基本歸因錯誤
+
+基本歸因錯誤是高估性格低估情境；行動者—觀察者差異是解釋自己偏情境、解釋他人偏性格。前者是偏差方向，後者是視角對比。
+
+工程設計：隨機分配當事人或經理視角與情境資訊完整度，測量責任歸因。預測旁觀組更責怪性格，資訊越完整偏差越小，須預註冊並做操縱檢驗。
+
+### 詳解 2 / Solution 2
+
+**題目回顧**：Lewin 重寫
+
+團隊產出是技能目標、任務結構誘因及其詮釋的函數。截止反覆變更、標準不清、加班常態化，使努力被詮釋為無效。
+
+先診斷成員如何理解優先級、獎勵是否懲罰合作、知覺控制如何，再干預可改變的環境，評估個人因素的殘餘解釋。
+
+### 詳解 3 / Solution 3
+
+**題目回顧**：Milgram 重要性
+
+原始欺騙與壓力不符合今日倫理，樣本情境有局限。但它證明合法權威框架與責任轉移可使普通人執行違背價值的行為，不必假設施虐性格。
+
+權威離場、受害者接近、同儕反抗降低服從，支持機制。價值在揭示自主脆弱條件，而非宣稱人人是劊子手。
+
+### 詳解 4 / Solution 4
+
+**題目回顧**：兩種影響
+
+規範性為被接納而順從，私下信念可不變；訊息性因相信他人正確而改變信念。附和主管怕被標籤是不合群屬規範性，新手跟隨資深程序屬訊息性。
+
+不確定性高時訊息性增強，凝聚力高且公開作答時規範性增強。干預先診斷主導機制。
+
+### 詳解 5 / Solution 5
+
+**題目回顧**：減少不安全從眾
+
+規範性干預：表彰提出隱患者、主管示範停工權、把安全做成團隊身分，改變合群定義。
+
+訊息性干預：提供本地事故數據與同行案例，培訓意見領袖為安全盟友。評估實際報告率而非只測態度。
+
+### 詳解 6 / Solution 6
+
+**題目回顧**：認知失調
+
+Festinger (1957) 認為不一致產生不適，人以改變行為、信念或合理化恢復一致。只給資訊時可質疑來源、淡化風險，不必改變行為。
+
+干預先公開承諾安全價值，再反思違反例子產生不一致，隨即提供可行步驟。避免羞辱，否則引發防禦。
+
+### 詳解 7 / Solution 7
+
+**題目回顧**：三概念區分
+
+刻板印象是信念，偏見是態度，歧視是行為。可持有刻板印象卻抑制歧視，也可因制度程序產生歧視結果而無敵意。
+
+態度培訓可能不改招募結果，改程序可能不改私下態度。評估須分層測量。
+
+### 詳解 8 / Solution 8
+
+**題目回顧**：閉合需求
+
+閉合需求高者渴望確定，快速抓取早期資訊並凍結判斷，停止搜尋門檻較低。時間壓力下效應更強。
+
+對策是延遲判斷、列出反證、結構化評分，改變歷程條件。
+
+### 詳解 9 / Solution 9
+
+**題目回顧**：態度行為
+
+自陳受社會期許與措辭影響，一般態度預測特定行為較弱。Ajzen (1991) 指意圖由態度、規範與知覺控制決定，對應性越高預測越強。
+
+直接經驗態度更可提取，預測更高；強情境約束下態度預測下降。
+
+### 詳解 10 / Solution 10
+
+**題目回顧**：腦力激盪
+
+互動群體想法常不如同等人數個人彙總的名義群體。生產阻礙、評價恐懼與社會懈怠是機制。
+
+先獨立書寫再討論可緩解。群體價值在整合篩選與共識，而非原始產量。
+
+## 學習計劃與練習 / Study Plan and Practice
+
+以下計劃把本章轉化為四週可執行安排。重點是間隔提取練習，而非重讀劃線。
+
+### 第 1 週 Week 1
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 第 2 週 Week 2
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 第 3 週 Week 3
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 第 4 週 Week 4
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 練習原則 Practice principles
+
+- 先提取後對照，錯誤最有學習價值。
+- 例子要換情境，避免只記原例。
+- 每個主張標明證據類型。
+- 每個結論寫出邊界條件。
+- 定期回顧舊章節做間隔複習。
+- 把術語中英對照做成卡片。
+- 練習向外行解釋專業概念。
+- 考試前以限時提綱代替重讀。
+
+## 一頁總結 / One-Page Summary
+
+- 行為是人與情境的函數，詮釋是中介。
+- 從眾服從與旁觀者效應揭示機制邊界。
+- 動機塑造認知，失調與說服路徑解釋改變。
+- 信念態度行為須分層測量干預。
+- 好干預改變歷程條件與決策結構。
+
+一頁記住：先問情境與詮釋，再談性格；先診斷影響機制，再選干預；先分清信念、態度與行為，再評估成效。社會心理學的價值是把人為何這樣做轉化為改變甚麼條件行為會不同。
+
+## 延伸閱讀 / Further Reading
+
+- Lewin, K. (1936). Principles of Topological Psychology.
+- Asch, S. E. (1951). Effects of group pressure upon judgments.
+- Festinger, L. (1957). A Theory of Cognitive Dissonance.
+- Milgram, S. (1963). Behavioral study of obedience.
+- Allport, G. W. (1954). The Nature of Prejudice.
+- Ajzen, I. (1991). The theory of planned behavior.
+- Petty, R. E., & Cacioppo, J. T. (1986). Communication and Persuasion.
+
+閱讀建議：先讀教科書建立地圖，再讀經典原文感受研究者如何提出問題，最後讀當代評論或複製研究，觀察主張如何被修正。
 
 
-## Key References (袁騰飛式 Research-Based)
+---
 
-| Citation | Year | Contribution |
+## 補充專章：經典實驗數字、複製危機與應用演練
+
+### 一、實證錨點表：經典研究要記數字，也要記邊界
+
+| 經典研究 | 關鍵數字 | 機制 | 邊界與後續修正 |
+|---|---|---|---|
+| Sherif（1935）自主運動錯覺 | 個人判斷逐漸向群體規範靠攏 | 不確定時以他人為資訊來源（資訊性影響） | 情境高度模糊，現實中規範形成還受權力與身份影響 |
+| Asch（1951）線段判斷 | 約 75% 參與者至少從眾一次；從眾反應約佔關鍵試次三分之一 | 規範性影響：怕被排斥多於真的看錯 | 有一名盟友支持時從眾大幅下降；文化與時代會調節效應大小 |
+| Milgram（1963）服從實驗 | 65% 參與者施加至最高 450 伏特 | 權威正當性、責任轉移、逐步升級 | 改變距離、權威在場與否，服從率大幅變化；倫理爭議推動研究規範改革 |
+| Darley & Latané（1968）旁觀者效應 | 獨自一人時約 85% 報告癲癇發作；以為另有四名旁觀者時降至約 31% | 責任分散、多元無知、評價憂慮 | 後續元分析顯示真實危險情境中旁觀者有時反而有助，勿過度概括 |
+| Festinger & Carlsmith（1959） | 拿 1 美元說謊者比拿 20 美元者更認為任務有趣 | 認知失調：外在理由不足時改變態度 | 自我知覺理論（Bem, 1967）提供替代解釋，兩者適用條件不同 |
+| Jones & Harris（1967）卡斯特羅文章 | 即使知道作者立場是被指派的，仍推斷作者真心支持 | 對應偏誤／基本歸因錯誤 | 文化差異存在，東亞樣本較重視情境因素（Morris & Peng, 1994） |
+| Bandura, Ross & Ross（1961）波波娃娃 | 觀察攻擊性榜樣的兒童更常模仿攻擊行為 | 觀察學習、榜樣效應 | 實驗室模仿不等於長期暴力，媒體效應大小至今仍有爭論 |
+| Latané, Williams & Harkins（1979）社會懈怠 | 群體拍手喊叫時個人出力隨人數增加而下降 | 貢獻不可辨識、責任分散 | 任務有意義、貢獻可辨識時懈怠減弱甚至出現社會補償 |
+| Rosenthal & Jacobson（1968）皮格馬利翁 | 被標示為「將開竅」的學生一年後智力測驗進步較多 | 教師期望的自我實現預言 | 原研究方法受批評，效應量在後續研究中較小且有條件 |
+| Open Science Collaboration（2015） | 100 項心理學研究複製，約 36% 達顯著，效應量平均約為原研究一半 | 出版偏差、低檢定力、彈性分析 | 不是「社會心理學全假」，而是效應量要打折、方法要改革 |
+| Hagger 等（2016）自我耗竭多實驗室複製 | 效應接近零（d ≈ 0.04） | 原「意志力如肌肉」主張證據薄弱 | 提醒我們：教科書經典也要看複製狀態 |
+
+### 二、Worked Example：把從眾率換算成勝算比
+
+情境：無盟友時從眾率 37%，有一名盟友時降至約 5%（Asch 後續變式的大致量級）。問盟友的保護效應有多大？
+
+步驟一，算勝算（odds）：無盟友勝算 = .37 / .63 ≈ .587；有盟友勝算 = .05 / .95 ≈ .053。
+
+步驟二，勝算比（odds ratio, OR）= .053 / .587 ≈ .09。
+
+步驟三，解釋：有一名盟友，從眾的勝算約降至原來的九分之一，換句話說約減少九成。這比只說「由 37% 降到 5%」更能顯示干預槓桿：改變社會支持結構，往往比說服個人「勇敢一點」有效得多。考試提醒：OR 與風險比（risk ratio = .05/.37 ≈ .135）不是同一回事，事件常見時兩者差距明顯，寫答案要標明用的是哪一個。
+
+### 三、Worked Example：貝氏更新看刻板印象
+
+情境：某職位申請人中，真正合適者佔 20%（基礎率）。面試官憑「第一印象好」判斷，合適者有 80% 印象好，不合適者也有 40% 印象好。某申請人印象好，他真正合適的機率是多少？
+
+用自然頻率算最清楚：100 人中 20 人合適，其中 16 人印象好；80 人不合適，其中 32 人印象好。印象好者共 48 人，真正合適佔 16/48 ≈ 33%。
+
+教訓：直覺容易只看「合適者多數印象好」（80%），忽略基礎率與假陽性，結果高估到遠超 33%。這正是刻板印象與代表性捷思（Kahneman & Tversky, 1973）的數學面孔：忽略基礎率（base-rate neglect）。改善方法不是「不要有印象」，而是結構化面試、預設評分標準、獨立評分後再討論。
+
+### 四、雙語術語擴充
+
+| 中文 | English | 分辨要點 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| 規範性影響 | normative influence | 為被接納而從眾，內心未必同意 |
+| 資訊性影響 | informational influence | 為求正確而參考他人，內心真的改變 |
+| 多元無知 | pluralistic ignorance | 人人私下不安，卻以為只有自己不安 |
+| 責任分散 | diffusion of responsibility | 旁觀者越多，個人責任感越低 |
+| 基本歸因錯誤 | fundamental attribution error | 高估性格、低估情境（Ross, 1977） |
+| 行動者—觀察者差異 | actor–observer difference | 解釋自己重情境，解釋他人重性格 |
+| 自我服務偏差 | self-serving bias | 成功歸因於己，失敗歸因於外 |
+| 認知失調 | cognitive dissonance | 行為與態度不一致帶來不適，推動改變 |
+| 精細加工可能性模型 | ELM | 中央路徑重論據，周邊路徑重線索（Petty & Cacioppo, 1986） |
+| 計劃行為理論 | theory of planned behavior | 態度、主觀規範、知覺行為控制預測意向（Ajzen, 1991） |
+| 群體極化 | group polarization | 討論後群體立場比討論前更極端 |
+| 去個體化 | deindividuation | 匿名感降低自我覺察與責任感 |
+| 內群體偏私 | in-group favoritism | 最小群體範式下已出現（Tajfel 等, 1971） |
+| 接觸假說 | contact hypothesis | 平等地位、共同目標等條件下接觸可減偏見（Allport, 1954） |
+| 旁觀者干預模型 | bystander intervention model | 注意、詮釋、承擔責任、知道如何做、行動 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+### 五、常見誤解澄清
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+誤解一：「Milgram 證明人天生邪惡。」錯。實驗顯示的是情境設計——正當權威、逐步升級、責任轉移、受害者距離——如何令普通人做出傷害行為；改變這些條件，服從率大幅下降。教訓是設計制度時要保留異議渠道與個人責任，而不是給人性下判決。
 
+誤解二：「旁觀者效應即是人情冷漠。」錯。Darley 與 Latané 的機制是責任分散與詮釋模糊；當情境明確危險、需要多人合力時，旁觀者多反而有助。干預重點是令責任具體化：指名道姓請某人幫忙。
 
+誤解三：「態度改變了，行為自然跟上。」錯。LaPiere（1934）經典研究已顯示態度與行為可以脫節；Ajzen（1991）指出意向還受規範與知覺控制影響。減塑、捐血、投票等干預都要同時處理便利性與社會規範。
 
-## 中文總結 (Bilingual Summary)
+誤解四：「複製危機證明社會心理學不可信。」過度概括。OSC（2015）的教訓是效應量普遍被高估、方法需要預註冊與大樣本；Asch、Milgram 等核心現象在變式研究中仍可重現，只是大小與條件更清楚。成熟態度是分級信任，而非全信或全棄。
 
-呢個 course 涵蓋咗以下核心概念：
+### 六、考試式應用題連詳解
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+**題目一**：港鐵車廂有人暈倒，乘客眾多卻無人上前。用旁觀者干預模型逐步診斷，並設計干預。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+詳解：先分辨卡在哪一步——是沒注意（低頭看手機）、詮釋為「睡著了」、責任分散（「總有人會幫」）、不知如何做（怕做錯），還是評價憂慮（怕出醜）。每一步對應不同干預：廣播明確指出「有人需要醫療協助」解決詮釋；指名「穿藍衫的先生請按緊急掣」解決責任分散；車廂張貼簡單步驟解決能力問題。答案要點是機制對應干預，而非道德呼籲。
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+**題目二**：小組專題有人「搭便車」。用社會懈怠研究設計制度改善，並預測副作用。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+詳解：Latané 等（1979）顯示貢獻不可辨識是懈怠主因。制度上可分工留痕、同儕評分、里程碑匯報，令貢獻可辨識；同時保持任務意義感，因為有意義任務可引發社會補償。副作用包括：監控過度損害信任與內在動機；同儕評分可能被友誼污染。好答案會提出平衡：可辨識但低威脅，評分用於回饋多於懲罰。
 
-### Career Pathways
+**題目三**：政府想提高疫苗接種率。比較恐懼訴求、社會規範訊息與便利性干預的證據邏輯。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+詳解：恐懼訴求要配合效能感，否則引發防禦性迴避；描述性規範訊息（「多數同齡人已接種」）利用從眾，但若實際接種率低則會反效果；便利性（就近接種點、預約提醒）直接降低行為成本，常比說服更有效。依計劃行為理論，三者分別作用於態度、主觀規範與知覺行為控制，組合使用並以實際接種行為（非意向）為效標評估。
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+**題目四**：新聞標題「研究證實意志力用完就會失控」。用複製危機知識評價。
 
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+詳解：自我耗竭原效應在 Hagger 等（2016）多實驗室複製中接近零。評價要查：樣本量、是否預註冊、效應量與信賴區間、有無獨立複製、媒體是否把相關說成因果。結論應是「證據薄弱，暫不應據此設計政策」，而非斷言相反結論成立。能區分「證據不足」與「證明為假」是高分關鍵。

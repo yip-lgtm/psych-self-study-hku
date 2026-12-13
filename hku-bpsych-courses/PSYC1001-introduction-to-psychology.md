@@ -1,587 +1,489 @@
-# PSYC1001 — Introduction to Psychology
+# PSYC1001 心理學導論 / Introduction to Psychology
 
-/** HKU | BPsych | 6 credits | Core Introductory */
-**自學路徑**: BSc → MPhil → PhD / Clinical Practice
+> HKU BPsych 核心入門：科學方法與分析層次 / Science, methods and levels of analysis
 
----
+心理學是研究行為與心理歷程的科學。本章保留原文五個模型、三個分歧與十條問題，修正無關方程與參考資料，補上方法論與測量推理。入門目標不是背學派名稱，而是學會問主張證據、設計能否支持因果、結論能推廣到誰。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+本教材採用中英對照寫法：先以中文建立直覺，再以英文術語對接國際文獻。This chapter is bilingual by design: Chinese prose builds intuition, while English terms connect the reader to the primary literature. 學習時請勿只背定義；每一個概念都要能回答三件事：它解釋甚麼現象、證據來自哪種設計、它在甚麼條件下會失效。
 
-### 1. Nature vs. Nurture — 行為的雙源決定論
-**專家如何思考**: 任何人類行為都是基因(G)與環境(E)交互作用的產物，沒有純粹的「先天的」或「後天的」行為。psychology 的所有分支都在試圖解析這個交互作用的權重。
-**典型學者**: Francis Galton (1883) — 首次提出 nature vs. nurture；Plomin et al. (2021) — 基因發現 Twin Studies 顯示人格特質 heritability 約 40-60%
-**驗證案例**: Minnesota Twin Study (Bouchard, 1990): 同卵雙胞胎分開撫養，40歲時智商相關 r=0.78，證明基因對智力和人格有強大影響
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 科學方法論 — 可證偽性 (Falsifiability)
-**專家如何思考**: Karl Popper (1934) 的可證偽性原則：只有可以被證明為假的陳述才是科學的。心理學解釋必須产生可被觀察數據否定的預測。
-**典型學者**: David Hume (1748) — 歸納法的問題；Carl Hempel (1966) — 覆蓋律模型
-**驗證案例**: Freud 的精神分析無法被證偽 — 這正是它長期被批評為「偽科學」的核心原因；Skinner 的行為主義可被實驗否證，因此是真正的科學心理學
-
-### 3. 描述、解釋、預測、控制 — 心理學的四大目標
-**專家如何思考**: 心理學知識的層次：描述(what) → 解釋(why) → 預測(when) → 控制(how to change)。任何心理學理論都應該在這四個層次上有所貢獻。
-**典型學者**: John B. Watson (1913) — 心理學是純粹的行為預測和控制科學；Carl Rogers — 理解人類主觀體驗同樣重要
-**驗證案例**: 描述性統計告訴你什麼（mean, SD）；推論性統計告訴你為什麼（p-value, effect size）；臨床預測模型告訴你何時干預（ROC curve, AUC > 0.8）
-
-### 4. 心理學的多元方法論 — 內省法到神經影像
-**專家如何思考**: 不同研究方法（實驗法、相關法、橫截面 vs 縱向、個案研究、Meta-analysis）產生不同層次的證據，專家知道什麼問題該用什麼方法。
-**典型學者**: Wilhelm Wundt (1879) — 實驗內省法；B.F. Skinner (1938) — 操作性條件反射實驗法；fMRI 技術使神經心理學革命化 (Ogawa et al., 1990)
-**驗證案例**: 抑郁癥的單胺假說：血清素失調相關 r=0.34（相關研究）→ SSRI 療效（實驗研究）→ 前額葉活動降低（fMRI 研究）→ 三種方法共同支持
-
-### 5. 個體差異與常模 — 測量的相對性
-**專家如何思考**: 心理特質是連續分佈的，不是二元分類。人和人之間的差異是有意義的科學研究對象，而非「誤差」。
-**典型學者**: Francis Galton (1883) — 個人差異的量化研究；Charles Spearman (1904) — 因素分析；Louis Thurstone (1931) — 多因子理論
-**驗證案例**: Wechsler Adult Intelligence Scale (WAIS)：智商分數服從正態分佈，mean=100, SD=15；人格特質五因素模型（FFM） NEO-PI-R 在 50+ 國家驗證，r > 0.80
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 自由意志 vs 決定論 — 人的行為能被完全解釋嗎？
-- **A 方 (Hard Determinism)**: B.F. Skinner (1971, *Beyond Freedom and Dignity*) — 人類行為由環境刺激和強化歷史完全決定，「自由意志」是一種幻覺。所有行為都是可預測的。
-- **B 方 ( Libertarianism)**: Carl Rogers, Abraham Maslow — 人類有主觀能動性，意識不是副現象，人可以「選擇」成為誰。存在主義心理學。
-- **為何重要**: 刑事司法系統（責任問題）、臨床治療（改變的可能性）、AI 與人類尊嚴的根本爭論都依賴於這個答案
-
-### 分歧 2: 行為主義 vs 認知革命 — 內部心智狀態是合法的科學研究對象嗎？
-- **A 方 (Behaviorism)**: John B. Watson (1913), B.F. Skinner (1938) — 只有可觀察的行為是科學的，「心智」是 Black Box，不可研究。S-O-R 模型：刺激→有機體→反應
-- **B 方 (Cognitive Revolution)**: Noam Chomsky (1959) 批判 Skinner 的語言習得；Ulric Neisser (1967) 出版《認知心理學》— 內部認知過程（信念、欲望、意圖）是可以被科學研究的
-- **為何重要**: 這場 1960 年代的認知革命塑造了現代心理學的所有分支，從臨床治療到人工智能
-
-### 分歧 3: 跨文化普遍性 vs 文化相對性 — 心理學定律有普世性嗎？
-- **A 方 (Universalism)**: David Matsumoto (2001) — 面部表情的基本情緒（快樂、悲傷、憤怒、恐懼、驚訝、厭惡）在所有文化中相同，證明某些心理歷程是普遍性的
-- **B 方 (Relativism)**: Richard Shweder (1991) — 「 Thick Description」方法論，文化塑造了認知、情緒甚至自我概念的本質。HKU 學者更關注 Confucian 文化圈的心理學
-- **為何重要**: DSM-5 是否適用於亞洲人？EQAP 測驗能否跨文化使用？心理治療的效果是否文化特異？
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 如果所有行為都是基因和環境的產物，「責任」和「道德選擇」的概念還有意義嗎？這對刑事司法系統意味著什麼？
-2. Freud 的精神分析理論在 2020 年代被多數臨床心理學家邊緣化，但為什麼它在文化中仍然有巨大影響力？科學有效性 vs 文化影響力是什麼關係？
-3. 為什麼心理學的可重複性危機（Open Science Collaboration, 2015: 100 項研究只有 36% 可重複）不是科學的失敗，而是科學方法論自我糾正的證明？
-4. 內省法（introspection）曾經是心理學的核心方法，為什麼它被拋棄了？它有什麼根本性的方法論缺陷？
-5. 「相關不等於因果」是每個心理學學生都知道的口號，但在實際研究中如何區分相關和因果？哪種研究設計能做到？
-6. 現代神經科學技術（fMRI, EEG, TMS）是否為身心二元論提供了最終的反證？我們是否已經證明了「意識是大腦活動的副產品」？
-7. 為什麼安慰劑效應（placebo effect）實際上是一個好消息，代表了心理學干預的核心力量？
-8. 從 Wundt 的實驗室到今天的 computational psychiatry，心理学的方法論經歷了哪些革命？為什麼這些革命是必要的？
-9. 智商測驗（IQ test）自 1905 年以來一直是爭議的焦點。它的預測力（predictive validity）到底有多強？什麼是它無法預測的？
-10. 如果你是一個研究設計者，你想研究「香港青少年的自尊心」，你會選擇哪些方法？每種方法的優缺點是什麼？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. Nature vs. Nurture — 雙源決定論 (Dichotomy → Interactionism)
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 心理學應用 |
+| 中文術語 | English Term | 定義要點 Definition | 典型例子 Example |
 |---|---|---|---|
-| Heritability | 遺傳率 | 基因變異解釋表型變異的比例 | Twin & adoption studies |
-| Gene-environment interaction (GxE) | 基因-環境交互作用 | 基因型影響對環境刺激的反應 | Depression: 5-HTTLPR polymorphism |
-| Epigenetics | 表觀遺傳學 | 環境因素改變基因表達，不改變DNA序列 | Childhood trauma → DNA methylation |
-| Behavioral genetics | 行為遺傳學 | 研究基因對行為影響的學科 | Plomin et al. (2021) |
-| Phenotypic plasticity | 表型可塑性 | 單一基因型產生不同表型的能力 | 同卵雙胞胎不同命運 |
+| 行為 | Behaviour | 可觀察行動 | 反應時間 |
+| 心理歷程 | Mental process | 內在認知情感 | 記憶提取 |
+| 遺傳率 | Heritability | 群體變異遺傳比例 | 雙生子研究 |
+| 可證偽性 | Falsifiability | 主張可被推翻 | 預測失敗修正 |
+| 操作化 | Operationalisation | 構念轉可測指標 | 量表測自尊 |
+| 構念效度 | Construct validity | 是否測到目標 | 量表行為一致 |
+| 實驗 | Experiment | 操縱變量控混淆 | 隨機分組 |
+| 相關 | Correlation | 共同變化程度 | 睡眠成績相關 |
+| 隨機分配 | Random assignment | 隨機分派條件 | 抽籤分組 |
+| 常模 | Norm | 參照群體分佈 | 智商平均一百 |
+| 複製 | Replication | 重做檢驗結果 | 獨立重現 |
+| 安慰劑效應 | Placebo effect | 期望帶來改善 | 假藥緩痛 |
+| 內省 | Introspection | 報告意識經驗 | 描述感覺 |
+| 還原論 | Reductionism | 低層次解釋高層次 | 神經元解釋愛情 |
+| 生態效度 | Ecological validity | 貼近真實生活 | 課室觀察 |
+| 預註冊 | Preregistration | 事先登記假設 | 公開計劃 |
 
-### 1.2 理論與實證
-- **主要理論**: Charles Darwin (1859) — 演化論為 Nature 假說提供基礎；Francis Galton (1883) — 首次量化研究個人差異
-- **關鍵研究**: Bouchard & McGue (1981): Minnesota Twin Study, N=8000+ 對雙胞胎，發現人格 heritability = 40-60%；Plomin et al. (2013): GWAS 發現智力相關 SNP 有 100+ 個
-- **重要數字**: 智商的 heritability 在成人約 0.80；人格特質 heritability 約 0.40-0.60
+詞彙表的使用方法不是背誦，而是做辨析練習：遮住定義欄，只看中英文術語，嘗試說出它與相鄰概念的差別。把相近概念放在一起比較，往往比單獨背誦更能暴露理解盲點。考試與實務真正獎勵的，是能在新情境中選對概念的能力。
 
-### 1.3 批判性觀察
-Nature vs. Nurture 這個問題本身就是錯誤的框架。現代心理學共識是 **Transactional Model**（Sameroff, 1983）：基因和環境不斷交互作用，無法分開測量。問「哪個更重要」就像問「長度和寬度哪個更重要」—— 答案取決於你在測量什麼。用heritability index 來為社會政策背書是對統計數字的誤用。
+## 5個核心心智模型 / Five Core Mental Models
 
-### 1.4 Deep test question
-如果研究發現「攻擊性行為的 heritability 是 0.50」，這是否意味著暴力傾向是天生的，無法改變？請用表觀遺傳學和神經可塑性的證據來反駁這個結論。
+### 模型 1：先天後天交互 / Nature nurture
 
-### 1.5 圖解
+Francis Galton (1883) 提出先天後天之分，現代共識是交互作用。雙生子研究顯示人格智力中等至高遺傳率，但遺傳率是群體統計，不決定個人命運。
+
+表觀遺傳顯示環境改變基因表達。正確問題是哪種基因型在何種環境產生何種結果，干預能改變哪環節。
+
+**自我檢查 Self-check 1**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 2：可證偽性 / Falsifiability
+
+Karl Popper (1934) 主張科學須可被推翻。解釋必須產生可觀察、可失敗預測，否則只是事後故事。
+
+可證偽性是程度：預測越精確冒險，證據價值越高。研究者事先說明甚麼結果令自己放棄主張。
+
+**自我檢查 Self-check 2**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 3：四個目標 / Four goals
+
+描述、解釋、預測、控制。John B. Watson (1913) 強調預測控制，人本主義強調主觀體驗。
+
+四目標需不同證據：描述靠測量，解釋靠機制實驗，預測靠驗證，控制靠干預試驗。混淆會高估證據。
+
+**自我檢查 Self-check 3**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 4：多元方法 / Multiple methods
+
+Wilhelm Wundt (1879) 建立實驗室，行為主義認知革命神經影像擴展工具。實驗相關縱貫個案統合分析回答不同問題。
+
+依問題選方法，以多方法匯聚。單一方法無法同時解決因果推廣機制。
+
+**自我檢查 Self-check 4**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 5：個體差異 / Individual differences
+
+Charles Spearman (1904) 因素分析研究智力，特質呈連續分佈。差異是研究對象不是誤差。
+
+常模使分數有意義，智商一百是參照平均。解讀須報告測量誤差與參照群體。
+
+**自我檢查 Self-check 5**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+## 3個根本分歧 / Three Fundamental Disagreements
+
+### 分歧 1：自由意志決定論
+
+**甲方最強論點 Side A — strongest case**
+
+B. F. Skinner (1971) 認為行為由遺傳強化決定，自由意志是幻覺，應聚焦可操縱變量。
+
+**乙方最強論點 Side B — strongest case**
+
+Carl Rogers 強調能動性選擇，意識意義不可還原，治療擴大選擇空間。
+
+**裁決 Adjudication**
+
+裁決：實務採相容論工作假設，行為受約束但干預改變約束，責任在法律治療仍有功能。
+
+### 分歧 2：行為主義認知革命
+
+**甲方最強論點 Side A — strongest case**
+
+Watson (1913) 與 Skinner (1938) 主張只研究可觀察行為，心智是黑箱。
+
+**乙方最強論點 Side B — strongest case**
+
+Noam Chomsky (1959) 批評語言習得解釋，Ulric Neisser (1967) 標誌認知心理學，內在歷程可間接研究。
+
+**裁決 Adjudication**
+
+裁決：認知革命勝出但繼承方法嚴謹。現代同時測行為報告生理，以計算模型形式化歷程。
+
+### 分歧 3：普遍性文化相對性
+
+**甲方最強論點 Side A — strongest case**
+
+普遍論指基本情緒表情跨文化相似，機制人類共通。
+
+**乙方最強論點 Side B — strongest case**
+
+Richard Shweder (1991) 強調文化塑造自我情緒認知，西方結論不可直接推廣。
+
+**裁決 Adjudication**
+
+裁決：機制可能普遍，表現門檻受文化調節。須報告樣本文化並跨文化驗證。
+
+## 10條深度理解問題 / Ten Deep Understanding Questions
+
+1. 行為源於基因環境，責任道德選擇還有意義嗎？對司法意味甚麼？
+2. Freud 臨床被邊緣化為何文化影響仍大？效度與影響有何關係？
+3. 為何複製危機不是失敗而是自我修正證明？
+4. 內省法為何被拋棄？根本缺陷是甚麼？
+5. 如何區分相關與因果？哪種設計能做到？
+6. 神經科學是否證明意識只是大腦副產品？
+7. 為何安慰劑效應是好消息？
+8. 由 Wundt 到計算精神醫學方法經歷哪些革命？為何必要？
+9. 智商預測力多強？無法預測甚麼？
+10. 研究香港青少年自尊選哪些方法？優缺點如何？
+
+建議先合上詳解，逐題寫下答案提綱，再對照後文。深度問題的價值在於暴露推理鏈缺失的一環：是概念混淆、證據類型判斷錯誤，還是忽略邊界條件？
+
+## Deep Dive 專題深挖
+
+### Deep Dive 1：遺傳率解讀
+
+遺傳率描述特定群體環境下變異比例。環境越均一遺傳率越高，不意味不可改變。身高遺傳率高，營養仍使平均上升。
+
+用於個人預測或政策背書是誤用。干預問環境改變效應，而非變異分解。
+
+### Deep Dive 2：測量
+
+快樂自尊包含多成分，操作化決定結論。信度效度測量不變性是跨群比較前提。
+
+報告構念定義、題目來源、信效度與適用人群。分數沒有這些只是數字。
+
+### Deep Dive 3：因果階梯
+
+相關共變，時間順序排除部分反向因果，隨機實驗控制混淆，自然實驗利用外生變異。
+
+畫因果圖列混淆中介再選設計，指出哪個混淆威脅結論勝於口號。
+
+### Deep Dive 4：複製危機
+
+Open Science Collaboration (2015) 發現許多效應複製困難，源於力不足、發表偏誤與分析彈性。
+
+預註冊開放數據效應量複製是制度回應。危機迫使提高證據標準。
+
+### Deep Dive 5：分析層次
+
+生物個體關係社會層次各有解釋力。Urie Bronfenbrenner (1979) 生態系統提醒脈絡嵌套。
+
+還原危險是把抑鬱等同血清素。橋接層次需機制證據而非類比。
+
+## 形式模型與方程 / Formal Models and Equations
+
+以下方程把文字理論壓縮成可檢驗關係。每條附符號說明與含義；讀者應能指出參數改變時預測如何改變，以及甚麼數據會推翻形式化。
+
+$$h^2 = \frac{V_G}{V_P}$$
+
+遺傳率是遺傳變異除表型變異，是群體比例不是個人基因百分比。
+
+$$r = \frac{cov(X,Y)}{s_X s_Y}$$
+
+相關是共變異除標準差，範圍負一到正一，不告訴因果方向。
+
+$$z = \frac{X - \mu}{\sigma}$$
+
+標準分數表示距平均多少標準差，使不同量尺可比較。
+
+$$Observed = True + Error$$
+
+觀察分數等真分數加誤差，信度提高即誤差比例下降。
+
+$$d = \frac{\bar{X}_1 - \bar{X}_2}{s_p}$$
+
+效應量以合併標準差表示組差，提醒顯著不等重要。
+
+## 圖解總覽 / Visual Overview
+
+### 圖一 概念地圖 mindmap
+
 ```mermaid
-graph TD
-    A[Behavior 行為] --> B[Genes 基因 G]
-    A --> C[Environment 環境 E]
-    B --> D[Gene Expression<br/>基因表達]
-    C --> E[Experience<br/>經驗]
-    D --> F[GxE Interaction<br/>交互作用]
-    E --> F
-    F --> A
-    G[Heritability h²<br/>遺傳率] --> H[0.4-0.8<br/>Varies by trait]
-    style A fill:#e1f5fe
-    style F fill:#fff3e0
+mindmap
+  root((心理學))
+    生物
+      基因
+      大腦
+    認知
+      記憶
+      注意
+    社會
+      規範
+      文化
+    方法
+      實驗
+      測量
 ```
 
----
+### 圖二 科學流程 flowchart
 
-## 2. Falsifiability — 可證偽性 (科學分界線)
-
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 心理學應用 |
-|---|---|---|---|
-| Falsifiability | 可證偽性 | 理論必須能產生可被觀察否定的預測 | Popper, 1934 |
-| Operationalization | 操作化 | 將抽象構念轉化為可測量指標 | IQ, depression scale |
-| Construct validity | 建構效度 | 測量工具是否真的測量了目標構念 | DSM-5 criteria |
-| Confirmation bias | 確認偏誤 | 人傾向尋找支持自己觀點的證據 | Freud critics |
-| Pseudo-science | 偽科學 | 聲稱科學但無法被證偽的系統 | Phrenology, graphology |
-
-### 2.2 理論與實證
-- **主要理論**: Karl Popper (1934, *The Logic of Scientific Discovery*) — 科學的劃界標準不是可證實性，而是可證偽性
-- **關鍵研究**: Open Science Collaboration (2015): 100 項心理學研究，只有 36% 可在新的樣本中重複；Doyen et al. (2014): 演示「社會priming」實驗因具體實驗室條件而結果不穩定
-- **重要數字**: 心理學論文的重複率 36% vs 物理學 89%；預印本革命後，replication studies 增加 300%
-
-### 2.3 批判性觀察
-可證偽性是一個哲學原則，不是操作手冊。很多重要心理學理論（認知失調、歸因理論）在細節上無法被乾淨地證偽，但它們仍然是高度富有成效的科學。批評者如 Larry Laudan 指出：很多「不可證偽」的理論（如量子力學）在歷史上被證明是高度成功的。
-
-### 2.4 Deep test question
-Freud 的精神分析理論無法被乾淨地證偽，這是否足以否定它的科學地位？還是它可以作為一種「敘事框架」對臨床實踐仍有價值？
-
-### 2.5 圖解
-```mermaid
-graph LR
-    A[Theory 理論] --> B["Testable Prediction<br/>可測試預測"]
-    B --> C{Hypothesis Confirmed?}<br/>假設被確認？
-    C -- Yes --> D[Theory Supported<br/>理論獲支持]
-    C -- No --> E[Theory Falsified<br/>理論被否定]
-    D --> A
-    E --> F[Revise Theory<br/>修正理論]
-    F --> A
-    G[Falsifiable Theory<br/>可證偽理論]:::good
-    H[Unfalsifiable Theory<br/>不可證偽理論]:::bad
-    classDef good fill:#c8e6c9
-    classDef bad fill:#ffcdd2
-```
-
----
-
-## 3. Levels of Analysis — 分析層次
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 例子 |
-|---|---|---|---|
-| Biological level | 生物層次 | 神經系統、基因、荷爾蒙 | fMRI, twin studies |
-| Individual level | 個體層次 | 感覺、認知、情感、動機 | IQ test, personality |
-| Social level | 社會層次 | 人際互動、團體動力、文化 | Asch experiment |
-| Societal level | 社會層次 | 制度、規範、社會結構 | Social class, stigma |
-| Multi-level model | 多層次模型 | 同時考慮所有層次的交互作用 | Bronfenbrenner |
-
-### 3.2 理論與實證
-- **主要理論**: Bronfenbrenner (1979) 生態系統理論；整合的神經-社會-文化模型
-- **關鍵研究**: Caspi et al. (2002): MAOA 基因 × 童年虐待 → 暴力行為；證明只有結合生物和環境才能解釋結果
-- **重要數字**: 基因-環境交互作用解釋了額外 3-5% 的暴力行為變異；這個數字很小但統計上顯著
-
-### 3.3 批判性觀察
-層次化的危險是過度還原（reductionism）：把抑鬱症還原為血清素水平，把愛情還原為催產素分泌。Psychology 的任務不是消除高層次解釋，而是找到不同層次之間的橋樑。
-
-### 3.4 Deep test question
-為什麼神經科學的進步並沒有消除對心理學高層次解釋的需求？給出具體例子。
-
-### 3.5 圖解
-```mermaid
-graph TD
-    A["Bronfenbrenner's Ecological Systems<br/>Bronfenbrenner 生態系統理論"]
-    A --> B[Microsystem<br/>微觀系統<br/>Family, school]
-    A --> C[Mesosystem<br/>中觀系統<br/>家庭×學校]
-    A --> D[Exosystem<br/>外觀系統<br/>父母工作, 社區]
-    A --> E[Macrosystem<br/>宏觀系統<br/>文化, 法律]
-    A --> F[Chronosystem<br/>時序系統<br/>歷史變遷]
-    B --- G[Individual<br/>個體<br/>Genes, brain]
-    style A fill:#e1f5fe
-    style G fill:#fff3e0
-```
-
----
-
-## 4. Research Methods — 研究方法論
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 局限性 |
-|---|---|---|---|
-| Experimental design | 實驗設計 | 操縱自變量，控制混淆變量 | 道德限制 |
-| Correlation design | 相關設計 | 測量變量間的統計關聯 | 無法推論因果 |
-| Longitudinal design | 縱向設計 | 長時間追蹤同一群人 | 昂貴、流失率 |
-| Cross-sectional design | 橫截面設計 | 同時間比較不同群體 | 年齡效應混淆 |
-| Mixed methods | 混合方法 | 結合定量和定性研究 | 整合困難 |
-| Meta-analysis | 元分析 | 統合多項研究的統計方法 | 發表偏誤 |
-
-### 4.2 理論與實證
-- **主要理論**: Cohen (1994) 統計力學分析；Schmidt & Hunter (1997) 元分析方法論
-- **關鍵研究**: Rosenthal & Fode (1963): 實驗者期望效應——即使是老鼠實驗，期望高分的主試也獲得了更好的結果；證明研究中的主觀偏誤有多麼普遍
-- **重要數字**: 實驗者期望效應的效應量 d = 0.20-0.50；盲法設計可以將這種效應降低 80%
-
-### 4.3 批判性觀察
-「相關不等於因果」是正確的，但很多人不知道的是：並非所有實驗都能推論因果——只有操縱了自變量並控制了混淆變量時，因果推論才有效。很多「自然實驗」利用現實世界的變異進行因果推論，效果有時優於實驗室。
-
-### 4.4 Deep test question
-你想研究「使用社交媒體是否導致青少年抑郁」。請設計三種不同的研究，每種都能告訴你不同的東西，並說明每種方法的因果推論能力。
-
-### 4.5 圖解
-```mermaid
-graph LR
-    A[Research Design 研究設計] --> B["Correlation<br/>相關研究<br/>r = ?"]
-    A --> C["Experiment<br/>實驗研究<br/>IV → DV"]
-    A --> D["Longitudinal<br/>縱向研究<br/>Time → Change"]
-    A --> E["Case Study<br/>個案研究<br/>N=1 Deep"]
-    B --> F["Association, not causation<br/>只能說明關聯"]
-    C --> G["Causal inference possible<br/>可推論因果"]
-    D --> H["Change over time<br/>可追蹤變化"]
-    E --> I["Rich detail<br/>豐富細節"]
-    classDef corr fill:#fff9c4
-    classDef caus fill:#c8e6c9
-    classDef long fill:#e1f5fe
-    classDef case fill:#f3e5f5
-    classDef corr fill:#fff9c4
-```
-
----
-
-## 5. Individual Differences — 個體差異
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 測量工具 |
-|---|---|---|---|
-| Mean | 平均值 | 群體的平均水平 | Descriptive stats |
-| Standard deviation | 標準差 | 數據偏離平均值程度 | SD = √(Σ(x-x̄)²/N) |
-| Normal distribution | 常態分佈 | 鐘形曲線，大多是平均值 | Bell curve |
-| Central tendency | 中央趨勢 | 代表群體的單一數值 | Mean/Median/Mode |
-| Variability | 變異性 | 個體偏離平均的程度 | Range, SD, Variance |
-| Correlation coefficient | 相關係數 | 兩個變量共同變化的程度 | Pearson r |
-
-### 5.2 理論與實證
-- **主要理論**: Galton (1889) *Natural Inheritance*；Spearman (1904) 通用智力因素 g；Thurstone (1931) 多因子理論
-- **關鍵研究**: WAIS 智商測驗（Wechsler, 1955）在100+ 國家的標準化；MMPI-2 人格病理測驗在臨床中的广泛使用
-- **重要數字**: IQ 分數與學業成就的相關 r ≈ 0.50-0.60；IQ 與職業成就的相關 r ≈ 0.40-0.50；這些數字足夠顯著但從不是命運的決定
-
-### 5.3 批判性觀察
-測量個體差異的危險在於「本質化」：把連續分佈的特質當作固定的類別。內向/外向不是兩種人，而是人格維度上的不同位置。統計數字（mean, SD）掩蓋了個體的獨特性——臨床心理學家必須同時看見森林和樹木。
-
-### 5.4 Deep test question
-如果你發現自己的 IQ 測驗分數在兩年後提升了 15 分，你會如何解釋這個變化？這個發現對「智商是固定特質」這個假設意味著什麼？
-
-### 5.5 圖解
-```mermaid
-graph TD
-    A[Normal Distribution 常態分佈] --> B["Mean = 100<br/>平均值"]
-    A --> C["SD = 15<br/>標準差"]
-    B --> D["68% within ±1 SD<br/>68% 在 ±1 標準差內"]
-    C --> E["95% within ±2 SD<br/>95% 在 ±2 標準差內"]
-    D --> F["99.7% within ±3 SD<br/>99.7% 在 ±3 標準差內"]
-    G[Bell Curve]:::bell
-    H["IQ Distribution"]:::iq
-    classDef bell fill:#e3f2fd
-    classDef iq fill:#e8f5e9
-    style A fill:#fff9c4
-    style B fill:#c8e6c9
-    style C fill:#c8e6c9
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-## 詳解 1: 自由意志與決定論
-**問題**: 如果所有行為都是基因和環境的產物，「責任」和「道德選擇」的概念還有意義嗎？
-
-**Answer**: 這是一個哲學問題，但心理學提供了重要的洞察。B.F. Skinner 的回答是「沒有」——所謂的自由意志是環境強化的產物。但現代心理學的主流立場是 **Soft Determinism**：雖然我們的行為受到約束，但我們在這些約束內仍有真正的選擇空間。Michael Gazzaniga 的 Split Brain 研究證明大腦會為我們的行為創造敘事性解釋（「 Interpreter Module」），這意味著我們對自己行為的「理由」可能是事後建構的。
-
-**心理學意義**: 這個問題對臨床心理學特別重要：如果所有行為都是被決定的，那麼治療干預改變行為的可能性從何而來？答案是：即使在決定論框架下，「可能性」仍然是有意義的——改變環境變量就可以改變行為結果。
-
----
-
-## 詳解 2: 行為主義 vs 認知革命
-**問題**: 為什麼 1960 年代的「認知革命」實際上是一種「回到內部」的運動？
-
-**Answer**: 行為主義的成就在於建立了心理學的科學方法論（可觀察、可測量、可重複），但它的局限在於無法解釋複雜認知過程。Chomsky (1959) 對 Skinner 語言習得理論的毁灭性批評——兒童接觸到的語言輸入遠不足以解釋他們複雜的語法能力——是認知革命的觸發點。Neisser (1967) 的《認知心理學》標誌著「回到內部」的開始：記憶、注意力、語言、問題解決這些內部過程現在可以通過行為指標間接研究。
-
-**心理學意義**: 認知革命不是否定行為主義，而是補充它。現代認知心理學使用「資訊處理」框架，把心智比作計算機——這個比喻有局限（David Marr 的三層分析），但它是富有成效的科學框架。
-
----
-
-## 詳解 3: Nature vs. Nurture 的現代理解
-**問題**: 表觀遺傳學（Epigenetics）如何改變了我們對先天-後天爭論的理解？
-
-**Answer**: 表觀遺傳學的發現是革命性的：環境因素（包括營養、壓力、毒素）可以通過 DNA 甲基化等機制改變基因的表達，而不改變 DNA 序列本身。Meaney & Szyf (2000) 的经典研究：大鼠母親的舔舐行為（環境變量）改變了幼鼠糖皮質激素受體基因的甲基化程度，進而影響了成年後的壓力反應。更重要的是，這些表觀遺傳標記在某些情況下可以跨代遺傳。
-
-**心理學意義**: 這個發現把「基因」和「環境」的對立轉化為動態的、持續的交互過程。它也為創傷研究提供了生物學基礎（Yehuda et al., 2016：大屠殺幸存者後代的皮質醇水平異常）。
-
----
-
-## 詳解 4: 可證偽性的實際應用
-**問題**: 為什麼很多 Freud 的理論被認為是「不可證偽的」？
-
-**Answer**: Freud 的很多理論表述得太模糊，無法產生具體的可測試預測。例如，「每個神經症背後都有性慾望」——如果患者沒有明顯的性創傷，這可以被解釋為「被壓抑到無意識中」。這個理論結構使其幾乎不可能被否定。但現代精神分析學者（如 Westen, 1998）指出：Freud 的很多具體假設是可測試的，並且已被否定。問題在於他的理論系統太龐大，任何單一發現都難以摧毁它。
-
-**心理學意義**: 可證偽性不僅是評估理論的標準，也是設計研究的重要工具。好的研究設計要明確說明：什麼樣的結果會否定你的假設？
-
----
-
-## 詳解 5: 相關 vs 因果的複雜性
-**問題**: 為什麼「相關不等於因果」這個口號實際上是不完整的？
-
-**Answer**: 這個口號的問題在於它暗示相關研究是「較差」的。但實際上有三種方式可以加強相關研究的因果推論能力：（1）時間順序（X 在 Y 之前測量）；（2）操縱解釋混淆（statistical control）；（3）自然實驗（利用現實世界中 exogenously 變化的變量）。Angrist & Pischke (2009) 在 *Mostly Harmless Econometrics* 中指出，很多自然實驗的因果推論比 RCT 更可靠。
-
-**心理學意義**: 很多重要的心理學發現最初來自相關研究（例如：血清素與抑郁的關係），然後才通過實驗和神經科學方法加以驗證。否定相關研究的價值等於否定科學進步的漸進性質。
-
----
-
-## 詳解 6: 心理學的多元方法論
-**問題**: 個案研究（Case Study）在科學心理學中的地位是什麼？它有什麼獨特價值？
-
-**Answer**: 個案研究長期被批評為沒有推論效力（sample of 1, N=1），但它在三個方面有不可替代的價值：（1）發現新現象——如果沒有對 HM 病人的個案研究（Milner, 1960s），我們不會知道內側顳葉對陳述性記憶的必要性；（2）臨床啟示——單一案例可以揭示治療效果的微觀機制；（3）理論建構——個案可以幫助提出新的假設。
-
-**心理學意義**: 個案研究是科學循環的起點，不是終點。它的價值在於產生假說，而不是驗證假說。知道它的局限性是使用它的前提。
-
----
-
-## 詳解 7: 測量與操作化
-**問題**: 為什麼「快樂」是一個難以操作化的心理學構念？
-
-**Answer**: 快樂（Subjective Well-being）至少包含三個成分：（1）生活滿意度（全局評價）；（2）正向情感（頻繁的正向情緒）；（3）負向情感（稀少）。這三者之間的相關只有 r ≈ 0.40，意味着它們不是同一回事。操作化時，研究者必須在這三個成分之間做出選擇，並決定測量時間窗口（此刻？過去一個月？過去一年？）。Kahneman 的 Experience Sampling Method 通過在自然環境中反復取樣，提供了不同的測量方式。
-
-**心理學意義**: 測量快樂的方式不同，會得到不同的結論。這是心理學測量效度的核心問題——你的工具是否真的測量了你聲稱要測量的東西？
-
----
-
-## 詳解 8: 複製危機的深層意義
-**問題**: 心理學的複製危機（Replication Crisis）是否意味著心理學不是科學？
-
-**Answer**: 完全不是。複製危機恰恰證明心理學是真正的科學。物理學同樣經歷過危機（如對光速測量結果的不穩定），化學的 phlogiston 理論被燃燒理論取代。複製失敗的原因包括：Small N（統計力不足）、Publication bias（期刊偏好顯著結果）、Analytical flexibility（研究者的選擇自由度）、Limited theoretical specificity（理論太模糊）。
-
-**心理學意義**: 複製危機催生了 Open Science Movement（開放科學運動）：預註冊（pre-registration）、開放數據、效果量報告、複製研究。現在的心理學研究比 2010 年前嚴格得多。
-
----
-
-## 詳解 9: 內省法的歷史教訓
-**問題**: Wilhelm Wundt 的內省法為什麼最終被拋棄？
-
-**Answer**: 內省法的核心問題是「Private Event Problem」：無法獨立驗證內省報告的準確性。不同觀察者對同一心理過程的內省報告不一致；內省過程本身就改變了被試的意識狀態（「反應性」問題）。Titchener 的 Structuralism 最終被 Watson 的 Behaviorism 取代。但內省法並非完全死亡——內隱態度測量（Implicit Association Test, Greenwald et al., 1998）在某種意義上是現代版的內省法，試圖測量無法通過語言報告獲得的心理內容。
-
-**心理學意義**: 方法論的進步不是拋棄過去的所有東西，而是找到更好的測量工具來逼近同一個現象。
-
----
-
-## 詳解 10: 智商測驗的預測力
-**問題**: IQ 測驗的預測力邊界在哪裡？什麼是它無法預測的？
-
-**Answer**: IQ 預測：學業成就（r ≈ 0.50）、職業成就（r ≈ 0.40-0.50）、健康結果（r ≈ 0.30）、壽命（r ≈ 0.30-0.40）。IQ **不**預測：創造力（無顯著相關）、情緒智力（controversial）、道德判斷、藝術才能、實際生活滿意度（只有在低 IQ 時 IQ 才預測生活質量）。 Flynn Effect（Flynn, 1984）發現：過去 100 年 IQ 分數每十年增加 3 分——這不是基因變化的結果，而是營養、教育、認知刺激增加的結果，證明 IQ 也有很強的環境成分。
-
-**心理學意義**: IQ 是一個有價值的預測工具，但不是人格或能力的全部描述。用它來為社會不平等背書是對數據的意識形態滥用。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 心理學的科學方法論
 ```mermaid
 flowchart TD
-    A["觀察現象<br/>Observe Phenomena"] --> B["提出問題<br/>Ask Question"]
-    B --> C["形成假說<br/>Form Hypothesis"]
-    C --> D["設計研究<br/>Design Study"]
-    D --> E["收集數據<br/>Collect Data"]
-    E --> F["分析結果<br/>Analyze Results"]
-    F --> G{"結果顯著？<br/>Significant?"}
-    G -- Yes --> H["支持假說<br/>Support Hypothesis"]
-    G -- No --> I{"達到預設power？"}
-    I -- Yes --> J["否定假說<br/>Falsify Hypothesis"]
-    I -- No --> K["提升N/改進測量<br/>Increase Power"]
-    K --> D
-    H --> L["發表+同行評審<br/>Publish & Peer Review"]
-    J --> L
-    L --> M["其他實驗室複製<br/>Replicate"]
-    M --> H2["Confirmed Science<br/>確認的科學"]:::good
-    M --> N["Replication Failure<br/>複製失敗"]:::bad
-    classDef good fill:#c8e6c9
-    classDef bad fill:#ffcdd2
+  A[觀察] --> B[假設]
+  B --> C[設計研究]
+  C --> D[收集數據]
+  D --> E[分析]
+  E --> F{支持假設}
+  F -->|是| G[複製驗證]
+  F -->|否| B
 ```
 
-## 📊 Diagram 2: Nature vs. Nurture 交互模型
+### 圖三 實驗程序 sequence
+
 ```mermaid
-flowchart LR
-    A[基因 Genotype] --> C[GxE交互]
-    B[環境 Environment] --> C
-    C --> D[表型 Phenotype]
-    D --> E[選擇性表達<br/>Differential Expression]
-    E --> F["發育 Outcome"]
-    G[反饋<br/>Feedback] --> A
-    G --> B
-    H[經驗依賴<br/>Experience-Dependent]:::exp
-    I[經驗預期<br/>Experience-Expected]:::exp
-    classDef exp fill:#e1f5fe
-    style C fill:#fff3e0
+sequenceDiagram
+  participant R as 研究者
+  participant P as 參與者
+  R->>P: 知情同意
+  R->>P: 隨機分配
+  P-->>R: 完成任務
+  R->>P: 事後說明
 ```
 
-## 📊 Diagram 3: 心理學研究方法光譜
+### 圖四 學派演變 state
+
 ```mermaid
-flowchart TD
-    subgraph "個案深度 N=1"
-    A[Case Study<br/>個案研究]
-    end
-    subgraph "小樣本深度 N<30"
-    B[Ethnography<br/>民族誌]
-    C[Phenomenology<br/>現象學]
-    end
-    subgraph "中等樣本廣度 N=50-500"
-    D[Survey<br/>調查研究]
-    E[Experiment<br/>實驗]
-    F[Cohort Study<br/>隊列研究]
-    end
-    subgraph "大樣本統合 N=1000+"
-    G[Meta-analysis<br/>元分析]
-    H[Genome-wide<br/>基因組研究]
-    end
-    A --> B --> D --> G
-    C --> E --> F --> H
-    style A fill:#f3e5f5
-    style G fill:#e8f5e9
+stateDiagram-v2
+  [*] --> 結構主義
+  結構主義 --> 行為主義
+  行為主義 --> 認知革命
+  認知革命 --> 認知神經科學
+  認知神經科學 --> [*]
 ```
 
-## 📊 Diagram 4: 心理學的層次化理解
+### 圖五 方法 pie
+
 ```mermaid
-flowchart TD
-    A["心理學分析層次<br/>Levels of Analysis"] --> B["Social 文化/社會<br/>Culture, norms"]
-    A --> C["Relational 關係<br/>Family, peers"]
-    A --> D["Individual 個體<br/>Personality, cognition"]
-    A --> E["Biological 生物<br/>Brain, genes"]
-    B --> F["Macro-level research<br/>社會心理學"]
-    C --> G["Meso-level research<br/>發展/臨床"]
-    D --> H["Psychometric research<br/>人格/認知"]
-    E --> I["Neurobiological research<br/>生物心理學"]
-    style A fill:#fff9c4
-    style B fill:#e3f2fd
-    style C fill:#e8f5e9
-    style D fill:#fce4ec
-    style E fill:#f3e5f5
+pie title 研究方法示意
+  "實驗" : 40
+  "調查" : 30
+  "觀察" : 15
+  "個案" : 15
 ```
 
-## 📊 Diagram 5: 心理學理論的演進時間線
+### 圖六 心理學史 timeline
+
 ```mermaid
 timeline
-    title 心理學作為實驗科學的歷史
-    1879 : Wundt 實驗室<br/>內省法
-    1890s : William James<br/>功能主義
-    1900s : Freud 精神分析<br/>Spearman g factor
-    1913 : Watson 行為主義<br/>「The Behaviorist Manifesto」
-    1930s : Piaget 認知發展<br/>Skinner 操作性條件反射
-    1950s : Maslow 人本主義<br/>Chomsky 語言學批判
-    1967 : Neisser 認知心理學<br/>認知革命
-    1970s : Bandura 社會認知<br/>Eysenck 人格
-    1990s : Kahneman 雙歷程理論<br/>fMRI 時代開始
-    2000s : Positive Psychology<br/>認知神經科學
-    2015 : Replication Crisis<br/>Open Science
-    2020s : Computational Psychiatry<br/>AI in Psychology
+  title 里程碑
+  1879 : Wundt 實驗室
+  1913 : Watson 行為主義
+  1959 : Chomsky 批評
+  1967 : Neisser 認知心理學
+  2015 : 複製危機
 ```
 
----
+## 詳解 / Solutions
 
-## 總結
-1. **科學方法的勝利**: 心理學從哲學還原到實驗科學，是人類理解自身的最大進步之一
-2. **可證偽性是核心**: 任何好的心理學理論都必須產生可被觀察否定的預測
-3. **多層次整合是未來**: 沒有單一層次能完整解釋任何心理現象
-4. **複製危機是健康的**: 科學的自我糾正機制比永久的確定性更有價值
-5. **文化相對性不容忽視**: 西方心理學的結論需要跨文化驗證，特別是對於 Confucian 文化圈的應用
+### 詳解 1 / Solution 1
 
+**題目回顧**：責任決定論
 
+責任制度獎懲行為改變誘因表達規範。心理學評估能力受損，協助區分故意疏忽無能力。
 
-## Key References (袁騰飛式 Research-Based)
+決定論不取消責任，關鍵是理解控制行為的能力。
 
-| Citation | Year | Contribution |
+### 詳解 2 / Solution 2
+
+**題目回顧**：Freud 影響
+
+精神分析提供敘事語言，文學電影借用。文化影響來自詮釋豐富性，科學效度要求可證偽與受控證據。
+
+分開歷史影響、臨床啟發與實證支持。
+
+### 詳解 3 / Solution 3
+
+**題目回顧**：複製危機
+
+危機暴露力不足與發表偏誤，迫使預註冊開放科學。能修正錯誤是科學區別教條之處。
+
+提高標準降低對單一研究信心，而非全盤否定。
+
+### 詳解 4 / Solution 4
+
+**題目回顧**：內省缺陷
+
+報告無法獨立驗證、不一致，報告改變經驗，許多歷程無意識可及。
+
+現代以反應時眼動生理間接推論，自陳是數據之一非真理。
+
+### 詳解 5 / Solution 5
+
+**題目回顧**：相關因果
+
+隨機實驗操縱分配控制混淆最強。縱貫自然實驗工具變量加強推論但假設更多。
+
+列混淆清單問設計排除哪些，透明報告假設。
+
+### 詳解 6 / Solution 6
+
+**題目回顧**：意識大腦
+
+神經證據顯示意識依賴大腦，損傷刺激改變體驗。依賴不等哲學完全還原。
+
+方法論自然主義以機制解釋行為，承認體驗描述價值。
+
+### 詳解 7 / Solution 7
+
+**題目回顧**：安慰劑
+
+期望儀式關係改變症狀，尤其疼痛情緒，是可利用機制非純噪音。
+
+不能欺騙開假藥，可增強真治療期望溝通跟進。
+
+### 詳解 8 / Solution 8
+
+**題目回顧**：方法革命
+
+內省到行為認知神經影像計算建模，每次因舊方法無法回答新問題。
+
+工具不自動帶來理論，模型須可證偽並新數據驗證。
+
+### 詳解 9 / Solution 9
+
+**題目回顧**：智商
+
+與學業相關約零點五，職業中等。不充分預測創造力道德藝術滿意度。
+
+Flynn 效應顯示環境作用。智商是工具不是價值尺度。
+
+### 詳解 10 / Solution 10
+
+**題目回顧**：香港自尊研究
+
+量表調查、縱貫、訪談、學校層次分析結合，驗證中文信效度不變性。
+
+抽樣涵蓋學校類型地區，保護未成年，避免標籤學校。
+
+## 學習計劃與練習 / Study Plan and Practice
+
+以下計劃把本章轉化為四週可執行安排。重點是間隔提取練習，而非重讀劃線。
+
+### 第 1 週 Week 1
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 第 2 週 Week 2
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 第 3 週 Week 3
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 第 4 週 Week 4
+
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
+
+### 練習原則 Practice principles
+
+- 先提取後對照，錯誤最有學習價值。
+- 例子要換情境，避免只記原例。
+- 每個主張標明證據類型。
+- 每個結論寫出邊界條件。
+- 定期回顧舊章節做間隔複習。
+- 把術語中英對照做成卡片。
+- 練習向外行解釋專業概念。
+- 考試前以限時提綱代替重讀。
+
+## 實證錨點與方法判讀補充 / Empirical Anchors and Method Appraisal
+
+### 經典實驗錨點表：結論、數字與邊界
+
+心理學導論最容易學成「名人故事集」。更好的讀法是把每個經典放回它的設計：操縱了甚麼、量度了甚麼、樣本是誰、效應有多大、後來被怎樣修正。以下錨點橫跨感知、學習、記憶、發展、社會與判斷，正好示範同一門學科如何用不同方法逼近心智。
+
+| 研究 | 關鍵數字或程序 | 支持甚麼 | 邊界與修正 |
+|---|---|---|---|
+| Pavlov 的條件反射研究傳統（1900 年代起） | 中性刺激與食物反覆配對後，單獨呈現中性刺激亦能引發唾液分泌；消退後可出現自發恢復 | 聯結學習有可預測的獲得、消退與泛化規律 | 人類恐懼與期望受認知詮釋調節，不能把所有學習化約為唾液式聯結 |
+| Watson and Rayner (1920)「小 Albert」 | 11 個月大嬰兒在白鼠出現時伴隨巨響，之後對白鼠及相似毛茸物體表現恐懼 | 情緒反應可透過條件作用獲得並泛化 | 單一個案、無現代倫理批准、無系統去條件作用記錄；今天只作歷史與倫理教材，不可複製此程序 |
+| Bandura, Ross and Ross (1961) Bobo doll 研究 | 兒童觀看成人攻擊充氣玩偶後，模仿攻擊行為明顯多於觀看非攻擊成人或無模型組 | 觀察學習不需親身受強化，模型與替代強化影響行為表現 | 玩偶不是真人，實驗情境容許甚至暗示攻擊；長期真實暴力效應需縱貫與生態證據，不能一步推論 |
+| Harlow (1958) 恆河猴依附研究 | 幼猴在有奶的鐵絲「母親」與無奶的絨布「母親」之間，大部分時間依附絨布者，受驚時亦跑向絨布者 | 接觸安慰是依附的重要成分，餵食不是愛的全部 | 動物剝奪程序倫理代價高；人類依附還涉及回應敏感度、語言與文化照顧安排 |
+| Ainsworth et al. (1978) 陌生情境程序 | 以分離與重聚行為分類安全、迴避與抗拒依附；安全型嬰兒重聚時尋求安慰並能回到探索 | 依附是可觀察的關係模式，照顧者敏感度與安全依附相關 | 分類受文化、氣質與情境影響；一次實驗室程序不是給孩子貼終身標籤的工具 |
+| Miller (1956)「神奇數字七」 | 即時記憶廣度約七加減二個單位，組塊可把多個元素整合為一單位而擴大有效容量 | 心智有容量限制，表徵單位的組織方式決定表現 | Cowan (2001) 後來主張核心容量更接近四加減一；七不是魔法常數，而是任務與組塊策略的產物 |
+| Sperling (1960) 部分報告程序 | 字母陣列短暫呈現後，整體報告約四至五個字母；以音調提示其中一行時，該行回憶比例推算可保留約九個 | 感覺記憶容量大但衰減極快，注意提取是瓶頸 | 推算依賴提示時機與報告假設；感覺記憶不等於意識到全部內容 |
+| Loftus and Palmer (1974) 目擊記憶 | 問汽車「撞毀」時平均速度估計約 40.5 mph，問「接觸」時約 31.8 mph；一週後「撞毀」組更常誤報見到碎玻璃 | 提問措辭可污染回憶，記憶是重構而非錄影回放 | 實驗室影片與真實創傷事件不同；效應證明可塑性，不證明所有目擊證詞都不可靠 |
+| Asch (1951) 從眾研究 | 線段判斷任務中，面對一致錯誤的多數，參與者在關鍵試次約三分之一跟隨錯誤答案，約四分之三至少從眾一次 | 即使答案明顯，社會壓力仍能扭曲公開判斷 | 樣本以男性大學生為主，文化與年代影響從眾率；私下信念與公開服從要分開量度 |
+| Milgram (1963) 服從研究 | 40 名參與者中 26 人（65%）在權威指示下把電擊推至最高 450 伏標示，儘管學習者抗議 | 情境權威、漸進承諾與責任轉移可壓過個人道德直覺 | 參與者可能懷疑電擊真偽，程序造成壓力且事後解說充分性受爭議；不能簡化為「人人都是納粹」 |
+| Festinger (1957) 認知失調理論；Festinger and Carlsmith (1959) | 做完沉悶任務後，收 1 美元說謊稱任務有趣者，比收 20 美元者更傾向真的評價任務較有趣 | 行為與信念衝突且外在理由不足時，人會調整態度以減少失調 | 自我知覺理論提出替代解釋；效應依賴選擇感、後果與自我相關程度 |
+| Schachter and Singer (1962) 情緒二因素研究 | 注射腎上腺素後，參與者傾向按情境線索標籤自身喚起為欣喜或憤怒，尤其在不知藥物副作用時 | 情緒體驗包含生理喚起與認知標籤，同一喚起可被不同詮釋 | 後續複製與藥物效應解釋有爭議；核心情緒理論與評估理論各有證據，不能宣稱單一勝出 |
+| Tversky and Kahneman (1974) 捷思與偏誤 | 代表性、可得性與錨定捷思可系統性偏離概率規範，例如忽略基礎率 | 人類判斷快而省力，但在特定結構下可預測地出錯 | 捷思在自然環境常有效率；偏誤研究要同時問生態效度與規範標準是否合理 |
+| Open Science Collaboration (2015) | 嘗試複製 100 項心理學研究，原研究 97% 達顯著，複製研究只有約 36% 達顯著，效應量平均約減半 | 出版偏誤、樣本小與分析彈性會膨脹文獻效應 | 複製失敗不等於原效應必假，情境差異與複製力亦重要；結論是需要更大樣本與預先註冊 |
+
+### Worked example 一：相關、迴歸與「解釋了多少」
+
+假設複習時數與考試分數相關 $r=0.30$。決定係數 $R^2=0.09$，即線性模型解釋分數變異的 9%，其餘 91% 來自先備知識、睡眠、試題抽樣、測量誤差等因素。把 $r=0.30$ 說成「30% 由複習造成」犯了兩個錯：一是把相關當因果，二是把 $r$ 當百分比。若要預測：設複習時數平均 10 小時、標準差 5，分數平均 70、標準差 10，迴歸斜率 $b=r(S_y/S_x)=0.30\times(10/5)=0.6$ 分／小時，截距 $a=70-0.6\times10=64$。複習 15 小時者預測分數 $64+0.6\times15=73$ 分，只比平均高 3 分，反映向平均回歸。殘差標準差約 $10\sqrt{1-0.09}\approx9.54$，個人預測區間仍然很寬。導論課要養成的習慣是：任何相關都要同時報告方向、強度、散點圖形狀、異常值與第三變量候選。
+
+### Worked example 二：雙生子遺傳率的 Falconer 估計
+
+若某特質同卵雙生子相關 $r_{MZ}=0.55$、異卵 $r_{DZ}=0.35$，簡化 Falconer 公式估計遺傳率 $h^2=2(r_{MZ}-r_{DZ})=2(0.20)=0.40$。共享環境粗估 $c^2=2r_{DZ}-r_{MZ}=0.70-0.55=0.15$，非共享環境與誤差 $e^2=1-r_{MZ}=0.45$。判讀要點有三：第一，0.40 是該人口中個體差異的變異比例，不是個人特質的成分比例；第二，若環境變得更均等，遺傳率反而可上升，因為環境變異減少；第三，公式假設同卵與異卵共享環境相似、無基因—環境交互與相關，現代行為遺傳學會用更完整的模型檢驗這些假設。Plomin 等人的研究傳統提醒我們，遺傳影響隨年齡常增加，部分原因是人逐漸選擇與自身傾向相符的環境，即基因—環境相關。
+
+### Worked example 三：效應量把「顯著」翻譯成「多大」
+
+兩組各 100 人，實驗組平均 52、對照組 50，合併標準差 10。Cohen's $d=(52-50)/10=0.20$，屬小效應，兩組分佈重疊約九成；但因樣本大，差異仍可能統計顯著。反之，兩組各 8 人、平均差 8 分、標準差 10，$d=0.80$ 是大效應，卻可能因樣本太小而不顯著。顯著性回答「在虛無假設下資料有多意外」，效應量回答「差異有多大」，信賴區間回答「估計有多精確」。三者缺一，結論就不完整。Cohen (1988) 的 0.2、0.5、0.8 只是粗略慣例，臨床或教育重要性要按後果判斷：小效應若作用於全人口且成本低，可以很重要；大效應若只在實驗室短暫出現，未必值得推廣。
+
+### 雙語術語擴充：方法與心智用語
+
+| English | 中文 | 判讀要點 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| Operational definition | 操作型定義 | 把抽象概念轉成可觀察、可量度的程序 |
+| Independent variable | 自變量 | 研究者操縱或分類的因素 |
+| Dependent variable | 因變量 | 被量度的結果 |
+| Confound | 混淆變量 | 與自變量一同變化、提供替代解釋的因素 |
+| Random assignment | 隨機分派 | 使各組在期望上可比，支持因果推論 |
+| Random sampling | 隨機抽樣 | 使樣本代表母群，支持推廣 |
+| Construct validity | 構念效度 | 量度是否真的捕捉目標概念 |
+| Ecological validity | 生態效度 | 結果能否推廣到真實情境 |
+| Demand characteristics | 需求特徵 | 參與者猜測研究目的而改變行為 |
+| Double-blind | 雙盲 | 參與者與執行者都不知分組 |
+| Heritability | 遺傳率 | 人口變異中與遺傳差異相關的比例 |
+| Working memory | 工作記憶 | 短暫保存並操縱資訊的系統 |
+| Classical conditioning | 古典條件作用 | 刺激—刺激聯結學習 |
+| Operant conditioning | 操作條件作用 | 行為後果改變行為概率 |
+| Observational learning | 觀察學習 | 透過模型學習而不必親身試錯 |
+| Cognitive dissonance | 認知失調 | 信念與行為衝突帶來的不適與調整 |
+| Base rate neglect | 忽略基礎率 | 判斷時低估先驗概率 |
+| Preregistration | 預先註冊 | 事先登記假設與分析，減少事後挑選 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+### 誤解澄清
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+第一，「心理學只是常識」。常識常在結果公佈後覺得理所當然，事前卻能同時支持相反說法，例如「異性相吸」與「物以類聚」；科學的價值在事前預測與排除替代解釋。第二，「腦掃描亮起等於該腦區負責該功能」。影像多為相關，逆向推論常犯邏輯錯誤；需要損傷、刺激、時間進程與行為證據匯合。第三，「弗洛伊德已被完全推翻所以無價值」與「弗洛伊德解釋一切」同樣粗糙：無意識加工、早期經驗與防衛概念以不同形式進入現代研究，但許多原始主張缺乏可證偽證據。第四，「智力測驗量度天生固定能力」。測驗量度的是在特定文化與教育機會下發展出的表現，預測力不等於不可改變。第五，「複製危機證明心理學全是假的」。它證明的是激勵結構與方法需要改革；感知、學習與記憶的許多核心效應在大型複製中仍然穩健。
 
+### 應用題詳解
 
+**應用題一：** 學校宣稱新記憶法令學生成績提升，因為使用班平均 78 分，未使用班 72 分。請設計更可信的評估。**詳解：** 現有比較有選擇偏差：自願使用的班可能動機較高、教師不同、起點不同。改進方法是隨機分派班級或學生，預先註冊主要結果，兩組用同一試卷盲評，記錄出席與實際使用量，報告效應量與信賴區間，並追蹤延遲測驗看保留而非即時表現。若不能隨機，至少用前測作共變量、配對學校背景，並承認因果結論較弱。還要量度成本與副作用，例如擠佔其他學習時間。
 
-## 中文總結 (Bilingual Summary)
+**應用題二：** 一名學生說「我右腦型，所以不擅數學」。請用導論知識回應。**詳解：** 左右腦分工是相對專門化，不是人格類型；數學同時動員語言、空間、工作記憶與執行功能，胼胝體持續整合兩半球。學習風格匹配假說亦缺乏強證據。更有效的診斷是找出具體瓶頸：先備概念、工作記憶負荷、練習分佈、焦慮或回饋品質，再針對瓶頸介入。標籤若令學生停止練習，會成為自我實現預言。
 
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+**應用題三：** 新聞標題「研究證明玩暴力遊戲令人暴力」。請列出判讀清單。**詳解：** 先看設計是實驗、相關還是縱貫；實驗室攻擊量度如噪音懲罰與真實暴力距離多遠；效應量與信賴區間多大；樣本年齡與文化；有否預先註冊與獨立複製；第三變量如既有攻擊性、家庭環境與同儕選擇如何處理；結論是短期攻擊思維、攻擊行為還是犯罪。Bandura et al. (1961) 支持模仿機制存在，但由機制存在推到社會政策，需要劑量、持續時間與真實世界結果的證據鏈。
 
 
+## 一頁總結 / One-Page Summary
 
-## Extended Notes (袁騰飛式)
+- 基因環境交互作用。
+- 可證偽預測是科學門檻。
+- 方法依問題選，證據匯聚。
+- 特質連續，分數靠常模。
+- 複製開放科學提高標準。
 
-### Historical Context
+一頁記住：問證據、問設計、問推廣。能指出支持設計與推翻結果，就掌握入門核心思維。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+## 延伸閱讀 / Further Reading
 
-### Modern Applications
+- Wundt, W. (1879). Grundzuge der physiologischen Psychologie.
+- Watson, J. B. (1913). Psychology as the behaviorist views it.
+- Popper, K. (1934). The Logic of Scientific Discovery.
+- Chomsky, N. (1959). Review of Verbal Behavior.
+- Neisser, U. (1967). Cognitive Psychology.
+- Bronfenbrenner, U. (1979). The Ecology of Human Development.
+- Open Science Collaboration (2015). Estimating reproducibility. Science.
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+閱讀建議：先讀教科書建立地圖，再讀經典原文感受研究者如何提出問題，最後讀當代評論或複製研究，觀察主張如何被修正。
 
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。

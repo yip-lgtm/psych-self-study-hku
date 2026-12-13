@@ -1,555 +1,468 @@
-# PSYC2062 — Introduction to Psychopathology
+# PSYC2062 — Introduction to Psychopathology 精神病理學導論
 
-/** HKU | BPsych | 6 credits | Advanced */
-**自學路徑**: BSc → MSocSc ClinPsy → Clinical Psychologist
+**HKU BPsych | 6 credits | Clinical Foundations**
 
----
+本課介紹主要精神障礙的現象、分類、病因、維持機制與循證治療。專業判斷同時評估
+痛苦、功能、風險、發展背景、文化意義與可改變機制，並知道診斷標籤的用途與限制
+。原稿無關物理公式已移除。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+讀法：先用心智模型建立地圖，再用分歧檢驗證據強度，最後用深度問題與詳解把概念轉成可操作判斷。數字例子為教學演算；引用研究時須回查樣本、測量與不確定性，不可把相關直接讀成因果。
 
-### 1. 類別 vs 維度模型 (Categorical vs Dimensional Model)
-**專家如何思考**: DSM-5 使用類別診斷，但精神病理本質上是維度的。專家知道兩種模型各有價值，並能靈活切換。
-**典型學者**: Frances & Widiger (2012) — DSM-5 Alternatives; Kotov et al. (2017) — The Hierarchical Taxonomy of Psychopathology
-**驗證案例**: 人格病理研究顯示維度模型比類別模型更能解釋變異 (r² 增加 15-30%)
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 基因-環境交互模型 (Gene-Environment Interaction Model)
-**專家如何思考**: 精神病理不是「基因」或「環境」的問題，而是兩者的動態交互。基因差異影響環境敏感性，環境影響基因表達。
-**典型學者**: Caspi et al. (2003) — Influence of Life Stress on Depression; Belsky et al. (2009) — Vulnerability Genes
-**驗證案例**: 5-HTTLPR 基因與環境交互預測憂鬱症 (OR = 1.5-2.0; Karg et al., 2011)
-
-### 3. 神經生物學-心理社會整合模型 (Biopsychosocial Integration)
-**專家如何思考**: 任何精神病理都是神經、生物、心理、社會因素的多層次交互結果。專家能識別各層次的貢獻。
-**典型學者**: Engel (1977) — Biopsychosocial Model; Craske (2012) — Anxiety Disorders
-**驗證案例**: 創傷後壓力障礙 (PTSD) 的維持涉及神經回路（杏仁核-前額葉）、內分泌（皮質醇）、認知（侵入性記憶）多系統
-
-### 4. 維持因素分析 (Maintenance Factor Analysis)
-**專家如何思考**: 起源原因和維持原因可能不同。專家區分「為什麼開始」和「為什麼持續」，並針對維持因素設計干預。
-**典型學者**: Barlow (2000) — The Psychology of Mood; Mansell et al. (2012) — Core Maintenance Processes
-**驗證案例**: 恐慌症中，過度換氣和灾难化思維是維持因素，與初始觸發無關
-
-### 5. 跨診斷機制 (Transdiagnostic Mechanisms)
-**專家如何思考**: 不同診斷可能共享核心機制（如情緒調節缺陷、認知彈性不足）。專家不只看診斷標籤，更看機制層面。
-**典型學者**: Harvey et al. (2004) — Transdiagnostic Factors; Nolen-Hoeksema & Watkins (2011) — Heuristic for Transdiagnostic
-**驗證案例**: 情緒調節困難是憂鬱、焦慮、邊緣人格、飲食障礙的共同風險因素 (r = 0.30-0.50)
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: DSM 的科學地位
-- **支持派**: DSM 提供可靠的臨床溝通框架
-- **批評派**: DSM 是政治妥協產物，類別武斷
-
-### 分歧 2: 病因優先順序
-- **神經科學派**: 精神病理本質是腦功能障礙
-- **心理社會派**: 環境壓力和早期經驗是主因
-
-### 分歧 3: 治療的特異性
-- **特異性派**: 不同診斷需要不同治療
-- **跨診斷派**: 聚焦跨診斷機制更有效
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 比較 DSM-5 和 ICD-11 的精神病理分類邏輯差異。
-2. 解釋為什麼「憂鬱症」和「焦慮症」常常共病。
-3. 什麼是「層級精神病理學」(HiTOP) 模型？它如何改進 DSM？
-4. 描述精神分裂症的正性症狀和負性症狀的神經生物學基礎。
-5. 什麼是「邊緣人格障礙」的核心診斷標準？為什麼它有爭議？
-6. 解釋「解離」與創傷的關係。
-7. 比較「神經發育障礙」和「神經退化障礙」的病理機制。
-8. 什麼是「雙極光譜」概念？它與憂鬱症診斷的關係是什麼？
-9. 描述「飲食障礙」的跨文化變異及其原因。
-10. 設計一個整合生物-心理-社會視角的概念化，針對一個憂鬱症個案。
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 類別 vs 維度模型
-
-### 1.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Categorical model | 類別模型 |
-| Dimensional model | 維度模型 |
-| DSM-5 | 精神疾病診斷與統計手冊 |
-| HiTOP | 層級精神病理學 |
-| Spectrum | 光譜 |
-| Latent variable | 潛在變項 |
-
-### 1.2 理論與實證
-- **DSM-5 類別**: 有無診斷，類別邊界武斷
-- **HiTOP 維度**: 精神病理是連續光譜，診斷是臨床便利
-- **實證**: 維度測量在研究中有更好預測力
-
-### 1.3 批判性觀察
-維度模型在研究中有優勢，但臨床操作性和法律用途仍是挑戰。
-
-### 1.4 Deep test question
-比較「社交焦慮障礙」和「廣泛性焦慮障礙」的維度 vs 類別分類方式。
-
-### 1.5 圖解
-```mermaid
-flowchart LR
-    subgraph 類別模型
-        A[有/無] 
-        B[診斷A]
-        C[診斷B]
-    end
-    
-    subgraph 維度模型
-        D["焦慮 ←──────────────→ 抑制"]
-        E["社會回避 ────→"]
-        F["擔憂 ────→"]
-    end
-    
-    style B fill:#ffcccc
-    style C fill:#ffcccc
-    style D fill:#ccffcc
-```
-
----
-
-## 2. 壓力-易感模型
-
-### 2.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Diathesis-stress model | 易感-壓力模型 |
-| Gene-environment interaction | 基因-環境交互 |
-| Differential susceptibility | 差異敏感性 |
-| Vulnerability | 易感性 |
-| Resilience | 復原力 |
-| Cumulative risk | 累積風險 |
-
-### 2.2 理論與實證
-- **易感-壓力**: 遺傳易感 + 環境壓力 → 病理
-- **差異敏感性**: 某些基因使個體對環境更敏感（無論好壞）
-- **保護因子**: 修復易感效果
-
-### 2.3 批判性觀察
-G×E 研究結果不一致，許多「發現」無法複製。
-
-### 2.4 Deep test question
-設計一個研究檢驗「早期創傷」和「5-HTTLPR」對憂鬱症的交互作用。
-
-### 2.5 圖解
-```mermaid
-flowchart TD
-    subgraph 基因
-        A["AA/AG 型<br/>（短等位基因）"]
-        B["GG 型<br/>（長等位基因）"]
-    end
-    
-    subgraph 環境
-        C[高壓力]
-        D[低壓力]
-    end
-    
-    A -->|"×"| C --> E["高憂鬱風險"]
-    A -->|"×"| D --> F["低憂鬱風險"]
-    
-    B -->|"×"| C --> G["中等憂鬱風險"]
-    B -->|"×"| D --> H["中等憂鬱風險"]
-    
-    style E fill:#ffcccc
-    style H fill:#ccffcc
-```
-
----
-
-## 3. 主要診斷類別
-
-### 3.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Mood disorders | 情緒障礙 |
-| Anxiety disorders | 焦慮障礙 |
-| Psychotic disorders | 精神病性障礙 |
-| Personality disorders | 人格障礙 |
-| Neurodevelopmental disorders | 神經發育障礙 |
-| Trauma-related disorders | 創傷相關障礙 |
-
-### 3.2 理論與實證
-- **情緒障礙**: 憂鬱發作、雙極I/II、持續性憂鬱障礙
-- **焦慮障礙**: 恐慌、社交焦慮、特定恐懼、廣泛性焦慮
-- **精神病性障礙**: 思覺失調、分裂情感性障礙
-- **人格障礙**: A群（奇特）、B群（戲劇）、C群（恐懼）
-
-### 3.3 批判性觀察
-共病普遍——單一診斷很少見。
-
-### 3.4 Deep test question
-比較「重鬱症」和「雙極憂鬱」的臨床特徵差異及其治療含義。
-
-### 3.5 圖解
-```mermaid
-flowchart TD
-    subgraph 主要障礙群
-        A[情緒障礙]
-        B[焦慮障礙]
-        C[精神病性障礙]
-        D[人格障礙]
-        E[創傷相關障礙]
-    end
-    
-    A -.->|"高共病"| B
-    A -.->|"常見"| D
-    B -.->|"常見"| D
-    E -.->|"可觸發"| A
-    E -.->|"可觸發"| C
-```
-
----
-
-## 4. 跨診斷機制
-
-### 4.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Transdiagnostic | 跨診斷 |
-| Emotion dysregulation | 情緒調節障礙 |
-| Cognitive flexibility | 認知彈性 |
-| Rumination | 反芻思維 |
-| Avoidance | 迴避 |
-| Rumination | 反芻 |
-
-### 4.2 理論與實證
-- **情緒調節缺陷**: 跨情緒障礙的核心
-- **認知彈性不足**: 強迫、反芻、創傷後適應
-- **行為迴避**: 維持焦慮和恐懼
-
-### 4.3 批判性觀察
-跨診斷干預（如 DBT、CBCT）顯示良好效果，但需更多 RCT 支援。
-
-### 4.4 Deep test question
-如何從跨診斷視角概念化一個同時有憂鬱、焦慮、邊緣人格特質的個案？
-
-### 4.5 圖解
-```mermaid
-flowchart LR
-    subgraph 跨診斷機制
-        A[情緒調節障礙]
-        B[認知彈性不足]
-        C[行為迴避]
-        D[人際困難]
-    end
-    
-    A -->|"憂鬱"| E1[重鬱症]
-    A -->|"焦慮"| E2[恐慌症]
-    A -->|"衝動"| E3[邊緣人格]
-    
-    B -->|"強迫"| F1[強迫症]
-    B -->|"創傷"| F2[PTSD]
-    
-    style A fill:#ffcccc
-```
-
----
-
-## 5. 治療原理
-
-### 5.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Evidence-based treatment | 循證治療 |
-| Cognitive behavioral therapy | 認知行為治療 |
-| Psychodynamic therapy | 心理動力治療 |
-| Pharmacotherapy | 藥物治療 |
-| Integrative treatment | 整合治療 |
-| Case formulation | 個案概念化 |
-
-### 5.2 理論與實證
-- **CBT**: 認知重評、行為實驗、暴露
-- **藥物**: SSRIs、SNRIs、ATYPICAL antipsychotics
-- **整合**: 根據個案特性選擇
-
-### 5.3 批判性觀察
-藥物+心理治療的組合通常優於單一治療。
-
-### 5.4 Deep test question
-為什麼認知行為治療對廣泛性焦慮障礙有效？描述其作用機制。
-
-### 5.5 圖解
-```mermaid
-flowchart TD
-    A[GAD 治療目標] --> B[減少擔憂]
-    A --> C[改善情緒調節]
-    A --> D[減少迴避]
-    
-    B --> E["CBT 技術"]
-    C --> E
-    D --> E
-    
-    E --> F["認知重構<br/>對不確定性的容忍"]
-    E --> G["行為實驗<br/>面對不確定性"]
-    E --> H["放鬆訓練<br/>生理覺醒"]
-    
-    F --> I[減少焦慮症狀]
-    G --> I
-    H --> I
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-### Q1: 個案概念化練習
-**題目**: 一個 25 歲男性有反覆憂鬱發作史，近兩年出現社交焦慮，否認有物質濫用。你的整合概念化是什麼？
-**Solution/解答**:
-```
-整合概念化框架:
-
-生物因素:
-- 家族史：母親有憂鬱症
-- 可能的血清素功能異常
-- 睡眠障礙
-
-心理因素:
-- 早期負向經歷形成「我不夠好」的核心信念
-- 社交場合的灾难化思維
-- 反芻思維模式維持憂鬱
-
-社會因素:
-- 工作中的人際壓力
-- 缺乏親密關係
-- 文化期望（男性不應該「軟弱」）
-
-維持因素:
-- 迴避社交場合 → 避免失敗但也避免成功經驗
-- 反芻 → 情緒耗竭 → 更多負向思考
-- 睡眠剝奪 → 情緒調節惡化
-
-跨診斷核心:
-情緒調節障礙 + 認知彈性不足
-
-治療目標優先順序:
-1. 穩定情緒（睡眠、每日活動結構）
-2. 挑戰災難化思維
-3. 系統性社交暴露
-```
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖 1: 精神病理維度光譜
-```mermaid
-flowchart LR
-    subgraph 維度假設
-        A["正常"] 
-        B["亞臨床"]
-        C["輕度"]
-        D["中度"]
-        E["重度"]
-    end
-    
-    A -.->|"連續"| B
-    B -.->|"連續"| C
-    C -.->|"連續"| D
-    D -.->|"連續"| E
-```
-
-### 圖 2: G×E 交互模型
-```mermaid
-flowchart TD
-    subgraph 基因
-        A["高風險基因型"]
-        B["低風險基因型"]
-    end
-    
-    subgraph 環境
-        C["高壓力"]
-        D["低壓力"]
-    end
-    
-    A -->|"×"| C --> E["高發病風險"]
-    A -->|"×"| D --> F["低發病風險"]
-    B -->|"×"| C --> G["中等風險"]
-    B -->|"×"| D --> H["最低風險"]
-    
-    style E fill:#ff0000
-    style F fill:#ffcccc
-    style G fill:#ffffcc
-    style H fill:#ccffcc
-```
-
-### 圖 3: 治療反應光譜
-```mermaid
-flowchart LR
-    A["完全緩解"] 
-    B["部分緩解"]
-    C["部分有效"]
-    D["無效"]
-    
-    A -.-> B -.-> C -.-> D
-    
-    style A fill:#ccffcc
-    style D fill:#ffcccc
-```
-
-### 圖 4: 共病模式圖
-```mermaid
-flowchart LR
-    subgraph 高共病組合
-        A["憂鬱 + 焦慮"]
-        B["焦慮 + 物質"]
-        C["憂鬱 + 人格"]
-        D["PTSD + 憂鬱"]
-    end
-    
-    A -.- B -.- C -.- D
-```
-
-### 圖 5: 治療作用機制圖
-```mermaid
-flowchart TD
-    A[治療輸入] --> B{改變機制}
-    B --> C["認知改變"]
-    B --> D["行為改變"]
-    B --> E["情緒體驗改變"]
-    
-    C --> F[症狀減輕]
-    D --> F
-    E --> F
-    
-    F --> G["功能改善"]
-    G --> H["生活品質提升"]
-```
-
----
-
-## 總結
-
-PSYC2062 為你的臨床訓練奠定病理學基礎。核心心智模型：
-
-1. **類別-維度整合** — 診斷是便利，不是真理
-2. **G×E 交互** — 不是基因或環境，是兩者
-3. **多層次整合** — 生物-心理-社會永遠同時作用
-4. **維持因素分析** — 起源和維持可能不同
-5. **跨診斷視角** — 機制比分類更有治療價值
-
-**終極問題**: 當你面對一個複雜個案時，你如何決定哪個「診斷」最重要？
-
----
-
-## 附錄：HKU 官方描述
-
-**PSYC2062 – Introduction to psychopathology**
-- 6 credits, BPsych 高級
-- 精神病理學導論
-- DSM-5-TR 障礙分類
-- 先修: PSYC1001
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| English | 中文 | 定義與判讀要點 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| Psychopathology | 精神病理 | 臨床顯著困擾或功能損害 |
+| Categorical model | 類別模型 | 有或無診斷 |
+| Dimensional model | 維度模型 | 症狀沿連續程度分佈 |
+| HiTOP | 層級精神病理分類 | Kotov 等 (2017) 層級維度架構 |
+| Comorbidity | 共病 | 多於一個診斷或維度升高 |
+| Diathesis-stress | 易感—壓力模型 | 脆弱性與壓力交互 |
+| Differential susceptibility | 差異敏感性 | 對好壞環境都更敏感 |
+| Transdiagnostic mechanism | 跨診斷機制 | 多障礙共享維持過程 |
+| Rumination | 反芻 | 反覆聚焦負面情緒 |
+| Avoidance | 迴避 | 短期減壓長期維持恐懼 |
+| Positive symptoms | 正性症狀 | 幻覺、妄想等額外經驗 |
+| Negative symptoms | 負性症狀 | 動機、表達與愉悅減少 |
+| Case formulation | 個案概念化 | 整合易感、觸發、維持、保護 |
+| Diagnostic reliability | 診斷信度 | 評估者一致性 |
+| Sensitivity / specificity | 敏感度／特異度 | 真陽性率與真陰性率 |
+| Number needed to treat | 需治人數 | 多治療多少人才多一人獲益 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 5 個核心心智模型 / Five Core Mental Models
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 核心心智模型 1：類別與維度並用
+
+DSM-5-TR 提供共同語言與服務門檻，症狀與功能多為維度。Kotov 等
+(2017) 的 HiTOP 以層級維度組織內化、外化與思維障礙光譜。用類別
+溝通，用維度描述嚴重度與共病。
+$$\text{Decision}=f(\text{symptoms},\text{impairment},\text{risk},\text{context})$$
+
+### 核心心智模型 2：基因—環境交互
+
+Caspi 等 (2003) 曾報告 5-HTTLPR 與壓力交互預測抑鬱，
+後續大型複製不一致，提醒候選基因效應易誇大。Belsky 與 Pluess
+(2009) 提出差異敏感性。現代觀點重多基因風險、暴露與發展時機。
+$$\text{Risk}=f(G,E,G\times E,\text{timing})$$
+
+### 核心心智模型 3：生物—心理—社會整合
+
+Engel (1977) 反對單層還原。創傷後壓力涉及威脅迴路、睡眠、記憶、
+迴避、支持與文化詮釋。整合不是並列三類因素，而是寫出互相影響的機制鏈。
+
+### 核心心智模型 4：起源與維持分開
+
+Barlow (2000) 強調維持因素：恐慌由身體感覺災難化與安全行為維持
+，抑鬱由退縮、反芻與睡眠紊亂維持。治療優先可改變的維持環。
+$$\text{Trigger}\rightarrow\text{Interpretation}\rightarrow\text{Avoidance}\rightarrow\text{Relief}\rightarrow\text{Fear}$$
+
+### 核心心智模型 5：跨診斷機制
+
+Harvey 等 (2004) 及 Nolen-Hoeksema 與
+Watkins (2011) 指出情緒調節困難、反芻、迴避與人際問題跨診斷。
+跨診斷解釋共病並指導共同成分，但不抹去特定風險與技術。
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：DSM 科學地位
+
+**甲方最強論點：**
+DSM 提高溝通、抽樣與服務一致性，Frances 與 Widiger
+(2012) 承認臨床效用。
+
+**乙方最強論點：**
+邊界武斷、共病高、異質性大，共識不等於自然類別，標籤帶來污名。
+
+**裁決：**
+DSM 是實用工具非病因真理；記錄同時寫維度、功能、風險與概念化。
+
+### 根本分歧 2：病因優先腦還是環境
+
+**甲方最強論點：**
+遺傳、迴路與藥物反應顯示腦機制不可或缺，思覺失調與雙相尤其明顯。
+
+**乙方最強論點：**
+貧窮、創傷、歧視與學習歷史塑造症狀，腦差異可能是後果。
+
+**裁決：**
+按障礙與個案分層，標示證據與可介入性，藥物與心理社會治療互補。
+
+### 根本分歧 3：治療特異還是跨診斷
+
+**甲方最強論點：**
+暴露治恐懼、行為活化治抑鬱，技術需匹配機制。
+
+**乙方最強論點：**
+共病常見，共同機制更有效率，統一方案易推廣。
+
+**裁決：**
+以機制為橋：跨診斷概念化後選特異成分，以結果評估。
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. DSM-5-TR 與 ICD-11 分類邏輯有何異同？
+2. 抑鬱與焦慮為何常共病？
+3. HiTOP 如何改進類別診斷？實施障礙何在？
+4. 思覺失調正負性症狀機制有何不同？
+5. 邊緣型人格核心為何具爭議？
+6. 解離與創傷有哪些模型？
+7. 神經發展與神經退化障礙如何比較？
+8. 雙相光譜如何影響抑鬱治療？
+9. 飲食障礙跨文化變異說明甚麼？
+10. 寫抑鬱概念化並逐步計算治療指標。
+
+## Deep Dive 深度專題
+
+### Deep Dive 1：內化光譜與共病
+
+抑鬱、焦慮與創傷反應共享負性情緒、威脅敏感與迴避。共病可反映共享易感、症狀重
+疊、因果鏈或求醫選擇偏差。專家看功能、風險與維持環，不只數診斷。
+
+### Deep Dive 2：思覺失調分層
+
+正性症狀與多巴胺、顯著性歸因及來源監測有關；負性症狀與動機、獎賞及認知更密切
+。藥物對正性症狀較有效，復康對功能不可或缺。單一化學失衡敘事會誤導。
+
+### Deep Dive 3：人格病理維度化
+
+ICD-11 以嚴重度加特質領域減少類別重疊。邊緣型模式涉及情緒、關係、自我
+與衝動不穩，治療關係既是風險也是改變場域。描述行為與需要，避免標籤判決。
+
+### Deep Dive 4：創傷與解離
+
+解離包括去人格化、現實解體、失憶與身份不連續。創傷模型視為應對，社會認知模型
+強調暗示與文化腳本。謹慎評估，不以追憶製造確定性。
+
+### Deep Dive 5：治療共同與特異成分
+
+認知行為治療以暴露、行為實驗與技能改變維持環；藥物降低症狀令心理治療可行。聯
+盟與期望是共同因素，不能替代特異技術劑量。
+$$NNT=\frac{1}{p_{treatment}-p_{control}}$$
+
+## 詳解 / Solutions
+
+### 詳解 1 / Solution 1：DSM 與 ICD
+
+DSM-5-TR 詳列症狀準則，ICD-11 重全球效用、維度與文化，人格障
+礙改革明顯。交代版本、門檻與功能損害，不把編碼當病因。
+
+### 詳解 2 / Solution 2：抑鬱焦慮共病
+
+共享負性情緒、反芻、睡眠與迴避。逐步計算：焦慮者抑鬱率 .40、非焦慮
+.10，勝算 .667 與 .111，$$OR=.667/.111=6.0$$。關聯強度不是因果證明。
+
+### 詳解 3 / Solution 3：HiTOP
+
+由症狀至一般因素層級組織，減少共病假象並保留維度。障礙是時間、培訓與服務門檻
+仍以類別運作；評估表可先加維度分數。
+
+### 詳解 4 / Solution 4：正負性症狀
+
+正性是新增經驗，負性是功能減少。前者與威脅顯著性有關，後者與獎賞及努力成本有
+關。治療分別設定目標與量度。
+
+### 詳解 5 / Solution 5：邊緣型人格
+
+爭議來自邊界、創傷重疊、性別偏差與污名。單一行為無跨情境持續與功能損害不能診
+斷。治療以安全、驗證、技能與一致界線為本。
+
+### 詳解 6 / Solution 6：解離與創傷
+
+解離降低當下痛苦，卻阻礙記憶整合。區分吸收、去人格化與失憶，查睡眠、物質與神
+經科原因。不能由解離反推特定創傷。
+
+### 詳解 7 / Solution 7：發展與退化
+
+神經發展源於早期軌跡，重教育與環境調適；神經退化是後天進行性喪失，重病因、功
+能維持與照顧者支援。
+
+### 詳解 8 / Solution 8：雙相光譜
+
+曾有躁狂或輕躁狂改變治療路徑，單用抗抑鬱藥可能誘發轉相。問睡眠需要、目標活動
+、衝動與家族史；光譜警覺亦防過度診斷。
+
+### 詳解 9 / Solution 9：飲食障礙文化
+
+瘦身理想、食物、宗教與家庭規範塑造表達；不以怕胖為核心仍可有醫學風險。問行為
+、體重、身體檢查與文化意義。
+
+### 詳解 10 / Solution 10：概念化與指標
+
+寫易感、觸發、維持、保護與風險。逐步計算：反應率 .45 對 .30，絕對增
+益 .15，需治人數 $$1/.15=6.67$$，約 7 人多一人反應；同
+時報告不良反應與功能。
+
+## 案例演練與實務檢查 / Case Practice and Checklist
+
+### 案例一：抑鬱與社交焦慮共病
+個案退縮、反芻、害怕評價，睡眠紊亂。
+概念化把迴避列為共同維持環，
+治療先行為活化與睡眠規律，再分級社交暴露，
+同時監測自傷風險與功能恢復。
+診斷數目不是治療次序，風險與維持機制才是。
+
+### 案例二：幻聽與功能
+個案聽到批評聲音，仍能工作但社交退縮。
+評估聲音內容、信念、應對、物質使用與安全，
+藥物與心理治療並行，目標包括痛苦與參與，
+不只追求聲音完全消失。家屬教育減少高情緒表達。
+
+### 案例三：人格特質與危機
+個案關係衝突後衝動自傷，事後後悔。
+即時安全計劃、技能練習與一致界線優先，
+避免在危機中爭論標籤。長期工作處理情緒調節、
+人際效能與創傷背景，團隊溝通保持一致。
+
+### 實務檢查清單
+- 症狀、功能、風險是否分開記錄？
+- 醫學與物質原因是否排除？
+- 文化與發展背景如何影響表達？
+- 維持環與保護因素是否具體？
+- 治療證據、劑量與覆檢指標是否明確？
+- 標籤語言是否造成污名？
+- 危機與轉介路徑是否清楚？
+
+## 常見誤解與修正 / Common Misconceptions
+
+- 誤解：診斷標籤解釋症狀成因。
+  修正：標籤分類現象，概念化才提出機制。
+- 誤解：共病代表病人特別複雜罕見。
+  修正：共病是常態，反映共享機制與維度結構。
+- 誤解：藥物有效證明化學失衡是唯一病因。
+  修正：治療反應不能反推單一病因。
+- 誤解：人格障礙不可治療。
+  修正：結構化心理治療可改善功能與危機。
+- 誤解：解離證明特定創傷記憶準確。
+  修正：評估須謹慎，避免暗示與過度確定。
+- 誤解：症狀消失等於完全康復。
+  修正：功能、關係與生活品質同樣重要。
+
+## 學習目標與自我評估 / Learning Outcomes
+
+完成本課後，讀者應能：
+1. 比較類別與維度分類的用途。
+2. 以易感、觸發、維持、保護寫概念化。
+3. 區分正性、負性與認知症狀目標。
+4. 解讀共病、勝算比與需治人數。
+5. 按機制選擇心理與藥物治療成分。
+6. 以非污名語言溝通診斷與風險。
+自評方法：選一個案，寫出三個維持環與對應介入；
+若介入與維持環無連結，計劃需要重寫。
+
+## 報告範例 / Reporting Example
+
+個案摘要：二十八歲，抑鬱與社交焦慮共病，
+退縮、反芻、睡眠紊亂，否認自傷計劃。
+概念化：家族易感與完美主義為易感因素，
+失業為觸發，迴避與反芻為維持環，
+朋友支持與工作技能為保護因素。
+計劃：先睡眠規律與行為活化，
+再認知重評與分級社交暴露，
+每四週以症狀、功能與風險量表覆檢。
+報告句式：八週後抑鬱分數下降，
+到店購物與朋友聚會恢復，
+社交焦慮仍在但迴避次數減半。
+解讀：功能改善先於症狀完全消失，
+治療次序與維持環假設相符。
+限制：單一個案不能證明治療因果，
+須與循證方案與常規監測對照。
+
+## 覆檢問題 / Review Prompts
+
+- 本課哪個主張證據最強？樣本與測量是甚麼？
+- 哪個主張最易被媒體誇大？誇大在哪一步？
+- 若資源減半，應保留哪個機制或設計元素？
+- 若對象換成香港本地群體，甚麼假設要重驗？
+- 哪個數字必須同時報告基線或區間？
+- 下一步複製或覆檢應在何時、用何指標？
+答題時先寫證據等級，再寫結論，
+避免以熟悉感代替證據強度。
+
+## 實證錨點與臨床判讀補充 / Empirical Anchors and Clinical Reasoning
+
+### 經典研究錨點表：數字要連同設計一起讀
+
+下表不是要背誦的「名人錄」，而是訓練一種判讀習慣：任何精神病理主張，都要同時問樣本是誰、測量是甚麼、比較組是甚麼、效應有多大、後續複製如何。只記結論而不記設計，最容易把歷史上影響深遠但證據有限的研究，誤當成已確立的定律。
+
+| 研究 | 設計與關鍵數字 | 它真正支持甚麼 | 不能推出甚麼 |
+|---|---|---|---|
+| Rosenhan (1973)《On Being Sane in Insane Places》 | 8 名假病人到 12 間醫院求診，主要只報告聽到「空洞、砰、沉悶」等聲音；入院後表現正常，住院 7 至 52 天，平均約 19 天，多數出院診斷為思覺失調緩解中 | 診斷標籤會影響職員如何詮釋後續行為，情境與制度會放大標籤效應；提醒評估者主動尋找反證 | 不能證明所有診斷都是任意的，也不能證明真病人與假病人無法區分；研究本身的程序與記錄後來亦受質疑 |
+| Kessler et al. (2005) 美國 National Comorbidity Survey Replication | 全國代表性成人樣本以結構式訪談估計，任何 DSM-IV 障礙終生盛行率約 46.4%，焦慮障礙約 28.8%，情緒障礙約 20.8%，衝動控制約 24.8%，物質使用約 14.6% | 精神障礙並不罕見，共病是常態而非例外；服務規劃不能只按單一診斷估算需要 | 終生盛行率不等於此刻需要治療的人數；回溯報告、文化適用性與「臨床顯著」門檻都會影響估計 |
+| Sullivan, Neale and Kendler (2000) 重性抑鬱雙生子統合分析 | 綜合雙生子研究估計重性抑鬱遺傳率約 37%，女性高於男性的證據較明顯；共享環境貢獻較小，非共享環境與測量誤差佔重要部分 | 抑鬱風險有實質遺傳成分，但遠非基因決定；環境與個人經歷仍然重要 | 37% 不是說某位病人的抑鬱有 37% 由基因造成；遺傳率是特定人口與環境下變異比例，會隨環境改變 |
+| Gottesman (1991) 思覺失調家族與雙生子證據彙編 | 同卵雙生子一致率常引述約 48%，異卵約 17%，一般人口終生風險約 1%；父母一方患病時子女風險明顯上升但仍非必然 | 思覺失調有強遺傳易感性，同時保留大量非遺傳與發展因素；家族史是風險指標而非命運 | 一致率受診斷準則、年代與抽樣影響；即使同卵雙生子也有一半左右不一致，足以反駁簡單決定論 |
+| Caspi et al. (2003) Dunedin 出生隊列 | 847 名參與者追蹤至 26 歲，報告 5-HTTLPR 短等位基因與生活壓力交互作用預測抑鬱症狀與自殺意念 | 曾推動基因—環境交互研究，並提醒壓力效應可能因人而異 | 後續 Risch et al. (2009) 統合分析及更大規模研究未能穩定複製此候選基因交互；不可用單一基因向病人作個人預測 |
+| Clark (1986) 恐慌認知模型；Barlow and Craske 的恐慌控制治療研究傳統 | 模型提出身體感覺被災難化詮釋是恐慌核心，例如心跳加速被解讀為心臟病發；內感受暴露與認知重構成為治療成分 | 把「起源」與「維持」分開：第一次恐慌可由壓力、咖啡因或疾病觸發，之後的恐懼—迴避循環可獨立維持症狀 | 不表示所有恐慌都只是想錯了；甲狀腺、心肺疾病、物質與藥物因素仍須鑑別 |
+| Linehan et al. (1991) 辯證行為治療隨機試驗 | 44 名邊緣型人格障礙女性隨機分派至 DBT 或社區常規治療，一年內 DBT 組自傷／自殺企圖頻率與嚴重度較低，住院日數較少，治療保留率較高 | 對反覆自傷與情緒失調，結構化技能、驗證與改變並重、治療師諮詢團隊等成分可以系統化交付 | 樣本小、只限女性且對照不是最強主動治療；不能把 DBT 簡化為「學呼吸」或只抽取單一技能便宣稱等效 |
+| Trivedi et al. (2006) STAR*D 第一階段 | 2,876 名門診重性抑鬱病人接受 citalopram，約 28% 達到緩解，約 47% 達到反應；共病、慢性化與功能損害較多者結果較差 | 抗抑鬱藥對一部分人有效，但單一藥物第一步緩解率有限，臨床上需要量測為本的調整與心理社會治療整合 | 無安慰劑對照的實用性試驗不能單獨估計藥物相對安慰劑的因果效應；28% 也不是「藥物只對 28% 人有用」的完整說法 |
+| Foa and Rothbaum (1998) 及其後創傷聚焦治療研究 | 長時間暴露以想像暴露、現場暴露與情緒加工為核心，針對創傷後壓力障礙的迴避與威脅記憶 | 迴避短期降低痛苦，卻阻止威脅預期被新經驗修正；治療可透過安全條件下的新學習改變維持機制 | 暴露不是強迫重述創傷，也不是所有創傷倖存者的首選；安全、同意、節奏與共病處理不可省略 |
+| Fairburn, Cooper and Shafran (2003) 跨診斷飲食障礙模型 | 提出過度評價體形與體重、臨床完美主義、低自尊、情緒不耐受與人際困難共同維持多種飲食障礙 | 不同飲食診斷之間症狀遷移常見，共享維持機制可解釋共病與診斷轉換 | 跨診斷不代表醫學風險相同；神經性厭食的低體重、心電與電解質風險仍需專門監測 |
+
+### Worked example 一：篩查陽性不等於患病——盛行率如何改變判讀
+
+假設某社區以問卷篩查一種障礙，真實盛行率為 5%，問卷敏感度 90%、特異度 90%。直覺上很多人會說「陽性者有九成機會患病」，這是把敏感度誤讀為陽性預測值。正確計算要用貝葉斯定理。設患病為 D、陽性為 +：
+
+$$P(D|+)=\frac{P(+|D)P(D)}{P(+|D)P(D)+P(+|\neg D)P(\neg D)}=\frac{0.90\times0.05}{0.90\times0.05+0.10\times0.95}=\frac{0.045}{0.140}\approx0.321$$
+
+即陽性者只有約 32.1% 真正患病，因為未患病人口基數大，即使只有 10% 假陽性率，絕對人數仍多於真陽性。若同一問卷用於盛行率 30% 的專科門診，陽性預測值變為 $0.27/(0.27+0.07)\approx79.4\%$。同一工具、同一敏感度與特異度，臨床意義完全不同。這解釋了為何篩查必須接第二階段臨床訪談，也解釋了為何在低盛行率場景推廣「一測即診斷」會製造大量假陽性與標籤傷害。反過來，陰性預測值在低盛行率時通常很高，所以篩查較適合排除而非確診。
+
+### Worked example 二：需治人數與可靠改變指數
+
+治療效應要翻譯成臨床語言。假設某治療組緩解率 40%，對照組 25%，絕對風險差為 15 個百分點，需治人數 $NNT=1/0.15\approx6.7$，向上取整為 7，意思平均治療 7 人多一人緩解；相對風險則是 $0.40/0.25=1.6$，聽起來大得多。報告治療時應同時給絕對差、相對效應與信賴區間，避免只挑最震撼的數字。
+
+個人層面判斷「真的進步了還是測量噪音」，可用 Jacobson and Truax (1991) 的可靠改變指數。若量表標準差為 10、信度為 0.85，測量標準誤 $SE=10\sqrt{1-0.85}\approx3.87$，差異標準誤 $S_{diff}=\sqrt{2}\times3.87\approx5.48$，95% 可靠改變門檻約 $1.96\times5.48\approx10.7$ 分。病人由 28 分降至 20 分，改善 8 分，方向正確但未越過可靠改變門檻；降至 16 分則較有信心不是純噪音。可靠改變仍不等於臨床顯著改變，後者還要看分數是否進入功能人口範圍，以及工作、關係與自理是否實際恢復。
+
+### 雙語術語擴充：評估與機制用語
+
+| English | 中文 | 判讀要點 |
+|---|---|---|
+| Base rate | 基礎率 | 判讀陽性結果前先知道盛行率 |
+| Positive predictive value | 陽性預測值 | 陽性者中真正患病的比例 |
+| Differential diagnosis | 鑑別診斷 | 系統排除醫學、物質與其他精神障礙解釋 |
+| Formulation | 個案概念化 | 把易感、觸發、維持、保護寫成可檢驗假設 |
+| Maintaining factor | 維持因素 | 現在仍在運作、治療可改變的循環 |
+| Safety behaviour | 安全行為 | 短期安心、長期阻止新學習的行為 |
+| Interoceptive exposure | 內感受暴露 | 在安全條件下接觸心跳、暈眩等身體感覺 |
+| Anhedonia | 快感缺失 | 對獎勵的興趣或愉悅反應降低 |
+| Avolition | 意志減退 | 啟動與維持目標行為的動機下降 |
+| Thought disorder | 思維形式障礙 | 聯想鬆散、脫軌等表達組織問題 |
+| Prodrome | 前驅期 | 正式發病前的功能與症狀變化階段 |
+| Expressed emotion | 情感表達 | 家屬批評、敵意或過度介入的程度 |
+| Behavioural activation | 行為活化 | 以有價值與獎勵活動打破退縮循環 |
+| Emotion dysregulation | 情緒失調 | 情緒強度、持續時間或表達難以調節 |
+| Mentalization | 心智化 | 理解自己與他人行為背後心理狀態的能力 |
+| Stigma | 污名 | 標籤帶來的貶抑、歧視與自我污名 |
+
+### 誤解澄清：五個最常見的臨床推理錯誤
+
+第一，「有家族史等於會發病」。家族史提高先驗風險，但多數有家族史的人不會發展出該障礙；正確說法是風險上升，需要監測保護因素與早期徵兆，而非宿命預言。第二，「腦影像有差異等於病因在腦」。組別平均差異可能來自藥物、睡眠、慢性壓力、共病或疾病後果，且個體重疊通常很大，不能反推單一個案診斷。第三，「藥物有效證明化學失衡」。阿士匹靈緩解頭痛不證明頭痛由阿士匹靈缺乏造成；治療反應只能提示機制線索，不能單獨證明病因。第四，「共病代表病人有很多種獨立疾病」。共病可源於共享易感性、症狀重疊、診斷準則重疊、一種障礙引發另一種，或求醫樣本偏差，須逐項分辨。第五，「沒有自殺計劃等於沒有風險」。風險評估要看意念、意圖、計劃、手段可得性、既往企圖、物質使用、失眠、絕望、保護因素與近期變化，單一問題不能替代整體判斷；若有即時危險，應即時尋求專業與緊急支援。
+
+### 應用題詳解
+
+**應用題一：** 一名大學生考試前心跳加速、呼吸急促，堅信自己會暈倒，開始避開圖書館與地鐵，成績下滑。請區分觸發、詮釋、迴避與功能損害，並提出可檢驗的概念化。**詳解：** 觸發是考試壓力與身體喚起；詮釋是把心跳讀成即將暈倒或失控，符合 Clark (1986) 災難化模型；迴避與安全行為包括離開現場、只在家人陪同下出門、反覆量脈搏，短期降焦慮，長期阻止「心跳快但不會暈倒」的新學習；功能損害是缺課與成績下滑。可檢驗預測是：若在安全條件下做內感受暴露並減少安全行為，恐懼評分應先升後降，且迴避範圍縮小；若完全不變，便要重估醫學因素、社交焦慮或創傷線索。治療目標應寫成行為指標，例如兩週內獨自乘地鐵三次、缺課日數減少，而不是含糊的「不要緊張」。
+
+**應用題二：** 某廣告宣稱基因檢測可預測抑鬱，準確率九成。請用本課證據評估。**詳解：** 首先問九成是敏感度、特異度、曲線下面積還是陽性預測值；其次問驗證樣本的盛行率與族裔代表性；再看多基因風險分數目前對個體預測的解釋變異通常有限，且 Caspi et al. (2003) 的候選基因交互未能穩定複製，提示單基因敘事尤其不可靠。即使統計上顯著，若陽性預測值低、無有效預防介入、且帶來污名與保險歧視風險，臨床效用仍可為負。結論應是要求獨立驗證、校準曲線、決策曲線分析與倫理審查，而不是接受廣告數字。
+
+**應用題三：** 病人同時有抑鬱、失眠、反芻與社交迴避，團隊爭論先治哪個診斷。請用跨診斷與維持因素回答。**詳解：** 不必先選唯一標籤，應畫出循環：失眠降低情緒調節與獎勵敏感度，反芻延長負面情緒，退縮減少正增強，社交迴避維持威脅預期，抑鬱再惡化睡眠。介入可並行處理睡眠規律、行為活化、反芻的注意力轉移與漸進社交暴露，同時監測自殺風險、物質使用與醫學因素。每兩至四週以量表與功能指標覆檢，若睡眠改善但快感缺失不變，再調整重點。這正是 Harvey et al. (2004) 跨診斷取向的臨床價值：共享機制指導共同成分，特定風險決定監測優先次序。
 
 
+## 一頁總結 / One-Page Summary
 
-## 中文總結 (Bilingual Summary)
+把標籤還原為可檢驗概念化：維度、功能、風險、發展、文化、易感與維持同時入帳。
+類別方便溝通，維度貼近共病與嚴重度；基因、腦、心理與社會按個案組裝。治療以維
+持機制與證據為準，以功能與生活品質評估。遇數字先算基礎比率、絕對增益與不確定
+性。
 
-呢個 course 涵蓋咗以下核心概念：
+## 延伸閱讀 / Further Reading
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+- American Psychiatric Association. (2022). DSM-5-TR.
+- World Health Organization. (2019). ICD-11.
+- Engel, G. L. (1977). The need for a new medical model. Science.
+- Kotov, R., et al. (2017). Hierarchical Taxonomy of Psychopathology.
+- Harvey, A. G., et al. (2004). Cognitive Behavioural Processes across Disorders.
+- Barlow, D. H. (Ed.). (2014). Clinical Handbook of Psychological Disorders.
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+## 圖解 / Diagrams
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+### 流程圖 Flowchart
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+```mermaid
+flowchart TD
+ A["精神病理學：界定問題"] --> B["設計與測量"]
+ B --> C{"效度威脅可控？"}
+ C -->|是| D["分析"]
+ C -->|否| E["修訂設計"]
+ E --> B
+ D --> F["報告效應與不確定性"]
+```
 
-### Career Pathways
+### 時序圖 Sequence
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+```mermaid
+sequenceDiagram
+ participant R as 研究者
+ participant P as 參與者
+ participant D as 數據
+ R->>P: 知情同意
+ P->>D: 提供反應
+ R->>D: 檢查分佈
+ D-->>R: 估計與區間
+```
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+### 狀態圖 State
 
+```mermaid
+stateDiagram-v2
+ [*] --> 假設
+ 假設 --> 預註冊
+ 預註冊 --> 收集
+ 收集 --> 分析
+ 分析 --> 複製檢驗
+ 複製檢驗 --> 修訂理論
+ 修訂理論 --> 假設
+```
 
+### 類別圖 Class
 
-## Extended Notes (袁騰飛式)
+```mermaid
+classDiagram
+ class 構念 {
+  +定義
+  +操作化
+ }
+ class 測量 {
+  +信度
+  +效度
+ }
+ class 模型 {
+  +參數
+  +假設
+ }
+ 構念 --> 測量
+ 測量 --> 模型
+```
 
-### Historical Context
+### 關係圖 ER
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+```mermaid
+erDiagram
+ PARTICIPANT ||--o{ OBSERVATION : provides
+ CONTEXT ||--o{ OBSERVATION : shapes
+ MEASURE ||--o{ OBSERVATION : records
+ PARTICIPANT {
+  string id
+ }
+ OBSERVATION {
+  float score
+ }
+```
 
-### Modern Applications
+### 甘特圖 Gantt
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+```mermaid
+gantt
+ title 精神病理學 研習進度
+ dateFormat YYYY-MM-DD
+ section 基礎
+ 概念與測量 :a1, 2026-01-05, 14d
+ section 應用
+ 案例分析 :a2, after a1, 14d
+ section 檢驗
+ 自測 :a3, after a2, 10d
+```
 
-### Experimental Methods
+### 心智圖 Mindmap
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+```mermaid
+mindmap
+ root((精神病理學))
+  理論
+   機制
+   邊界條件
+  證據
+   效應量
+   複製
+  應用
+   倫理
+   文化公平
+```
 
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。

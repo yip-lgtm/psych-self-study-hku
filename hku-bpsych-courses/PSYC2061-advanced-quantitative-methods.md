@@ -1,432 +1,583 @@
-# PSYC2061 — Advanced Quantitative Methods in Psychology
+# PSYC2061 — Advanced Quantitative Methods in Psychology 高階量化方法
 
-/** HKU | BPsych | 6 credits | Methods Core */
-**自學路徑**: BSc → MPhil → PhD / Quantitative Psychology / Data Science
+**HKU BPsych | 6 credits | Methods Core**
 
----
+本課把 t 檢驗、ANOVA、迴歸、因素分析與多層次模型放回同一線性模型家族
+，訓練診斷假設、解讀交互作用、控制多重比較與處理嵌套數據。目標是知道每個參數
+回答甚麼問題。原稿無關物理公式已移除。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+讀法：先用心智模型建立地圖，再用分歧檢驗證據強度，最後用深度問題與詳解把概念轉成可操作判斷。數字例子為教學演算；引用研究時須回查樣本、測量與不確定性，不可把相關直接讀成因果。
 
-### 1. ANOVA 與迴歸的統一 — 一切都是線性模型
-**專家如何思考**: 所有常用的心理學統計方法——t 檢驗、ANOVA、ANCOVA、相關、簡單迴歸、多元迴歸——都是「一般線性模型」(GLM) 的特例。專家知道：理解 GLM 的底層結構，就能理解所有這些方法之間的聯繫和差異。
-**典型學者**: Cohen (1968) — ANOVA 與迴歸的統一；Box & Anderson (1954) — GLM 的基礎
-**驗效案例**: Cohen 的演示：當類別變量被編碼為虛擬變量（dummy variables）時，ANOVA 和多元迴歸給出完全相同的結果——這個認識簡化了對統計結果的解釋
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 效果量的報告 — 超越 p 值的二元思維
-**專家如何思考**: Cohen's d、Cohen's f、Hedges' g、r、η²、R² 等效果量指標告訴你「效果有多大」，而 p 值只告訴你「這個效果可能不是零」。沒有報告效果量的統計分析是不完整的。
-**典型學者**: Jacob Cohen (1990, 1994) — 統計力量分析和效果量標準；Kelley & Preacher (2012) — 效果量的現代處理
-**驗效案例**: Cohen (1994) 的元分析：心理學研究中的典型效果量是 d=0.2-0.5；報告了平均效果量，才能評估研究的實際意義
-
-### 3. 交互作用 — 調節變量的檢測和理解
-**專家如何思考**: 當 X 對 Y 的效果取決於 Z（水準）時，存在交互作用（interaction）。在 ANOVA 中，交互作用表現為簡單效果；在大數據中，交互作用可能被掩蓋。
-**典型學者**: Aiken & West (1991) — 交互作用的迴歸分析；Cronbach (1987) — 更廣義的交互作用概念
-**驗效案例**: 在流行病學中，吸煙（X）和石棉暴露（Z）的交互作用對肺癌風險（Y）的效應：單獨吸煙增加 10 倍風險，單獨接觸石棉增加 5 倍風險，但兩者同時存在時風險增加 50 倍——這是超額交互作用（synergistic interaction）
-
-### 4. 多元共線性與多重共線性 — 預測變量的獨立性問題
-**專家如何思考**: 當預測變量之間高度相關時，迴歸係數的估計會變得不穩定，解釋也會變得困難。VIF > 5 或 > 10 通常被認為是共線性問題的信號。
-**典型學者**: Marquardt (1980) — 多元共線性的診斷；Belsley et al. (1980) — 條件指數
-**驗效案例**: 當一個多元迴歸模型同時包含「教育年限」和「年收入」兩個預測變量時，兩者的高相關（r≈0.6）會導致每個變量的單獨迴歸係數不穩定；這時需要使用「相對重要性分析」或「主成分迴歸」
-
-### 5. 多層次模型 — 嵌套數據的正確分析
-**專家如何思考**: 當數據嵌套在群體中時（學生嵌套在學校中，測量嵌套在個人中），普通最小二乘法（OLS）會低估標準誤差，導致假陽性的增加。多層次/混合效應模型（HLM）是正確的分析方法。
-**典型學者**: Raudenbush & Bryk (2002) — 多層次線性模型；Snijders & Bosker (2012) — 學校效能研究中的應用
-**驗效案例**: 在教育研究中，如果我們想分析「學校特徵」（第二層）對「學生成就」（第一層）的影響，但錯誤地使用 OLS 迴歸，標準誤差會被低估 20-50%——這會導致過度自信的結論
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 頻率論 vs 貝葉斯方法 — 哪個是更好的推論框架？
-- **A 方 (Frequentist)**: 當前心理學研究的主流方法；p 值和信賴區間是標準報告；大多數統計軟體默認使用頻率論；心理學家最熟悉這個框架
-- **B 方 (Bayesian)**: Kruschke (2015), Wagenmakers (2007) — 貝葉斯方法在處理小型樣本、不確定性和先驗信息方面更靈活；貝葉斯因子（Bayes factor）可以量化「零假設對比替代假設」的相對支持度
-- **為何重要**: 貝葉斯方法在認知心理學和神經科學中越來越受歡迎；也解決了 NHST 的一些根本問題
-
-### 分歧 2: 顯著性閾值的標準化 — 0.05 是「魔術數字」嗎？
-- **A 方 (Traditional)**: 0.05 的閾值是歷史傳統（Fisher 的任意選擇），但它提供了明確的標準；研究社區需要某種閾值來維持一致性
-- **B 方 (Reformers)**: Benjamin et al. (2018) 建議將閾值改為 0.005（針對新發現）；也有學者呼籲完全放棄閾值，轉向連續報告效果量和信賴區間
-- **為何重要**: 直接影響研究發現的報告標準、解釋和可重複性
-
-### 分歧 3: 結構方程模型（SEM）的哲學 — 驗證性 vs 探索性
-- **A 方 (Confirmatory SEM)**: 理論驅動的假設檢驗；必須先有理論才能建模；模型評估基於理論預期的路徑
-- **B 方 (Exploratory SEM)**: 數據驅動的探索；允許數據發現新的結構關係；但過度探索性建模可能導致過擬合（overfitting）
-- **為何重要**: 對複雜心理病理模型（如內化/外化問題的維度結構）的正確建模
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 在 ANOVA 中，「主效應」和「簡單主效應」的區別是什麼？為什麼一個顯著的主效應並不意味著所有水準之間都有差異？
-2. 什麼是「非線性關係」的檢測？在什麼情況下你會使用多項式迴歸或平滑化（splines）來建模非線性？
-3. 什麼是「Bonferroni 校正」的邏輯？為什麼在大多數情況下它被認為是過度保守的？如何計算更準確的校正（如 FDR）？
-4. 什麼是「曲終非零」（non-zero intercept）的診斷意義？當截距在理論上應該是零時，拒絕截距為零意味著什麼？
-5. 什麼是「混合效應模型」(mixed effects model)？當你的數據有嵌套結構時，普通 OLS 迴歸的哪個假設會被違反？這個違反如何影響你的結論？
-6. 什麼是「功效分析」(power analysis)？如何計算檢測一個中等效果量（d=0.5）所需的最小樣本量？
-7. 在因素分析中，「陡坡圖」(scree plot) 和「平行分析」(parallel analysis) 如何幫助你決定保留多少因子？為什麼單純依靠 Kaiser-Guttman 準則（特徵值 >1）是不夠的？
-8. 什麼是「中介分析」(mediation) 的 Baron & Kenny 步驟法？為什麼這個方法在現代被批評為不足？如何用 Bootstrap 來改進中介分析？
-9. 什麼是「多變量離群值」(multivariate outliers)？為什麼在單變量層面看起來正常的數據點，在多變量層面可能是極端值？如何用 Mahalanobis 距離來識別它們？
-10. 如果你要分析一個「學校」（第二層）嵌套在「地區」（第三層）中的多層次數據，你會如何設計模型？ICC（組內相關）告訴你什麼？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. ANOVA 與 GLM 的統一 — The GLM Framework
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 實例 |
-|---|---|---|---|
-| GLM | 一般線性模型 | 所有常用統計方法的統一框架 | ANOVA, ANCOVA, 迴歸 |
-| SS (Sum of Squares) | 平方和 | 變異的量化 | 總 SS = 組間 SS + 組內 SS |
-| df (degrees of freedom) | 自由度 | 獨立信息的數量 | N-1, N-k |
-| F-ratio | F 比值 | 組間效應與組內效應之比 | F = MS_between / MS_within |
-| MS (Mean Square) | 均方 | 平方和除以自由度 | MS = SS/df |
-| Interaction | 交互作用 | 一個因素的效果依賴另一個因素 | 簡單主效應分析 |
-
-### 1.2 理論與實證
-- **主要理論**: Cohen (1968) 將所有類別分析方法統一為 GLM；Keppel & Wickens (2004) ANOVA 的現代處理
-- **關鍵研究**: Cohen 的「一切都是迴歸」框架被 SPSS 和 R 默認實現——當你選擇「ANOVA」或「GLM」時，背後使用的是相同的計算引擎
-- **重要數字**: 當違反 ANOVA 假設（常態性、方差齊性）時，Welch's ANOVA 是更穩健的替代方法；它的第一類錯誤率更接近標稱水平
-
-### 1.3 批判性觀察
-ANOVA 的「顯著 F 檢驗」只告訴你「至少有一對均值不同」——但不告訴你是哪一對。事後比較（post-hoc tests）是必要的，但它們本身會帶來多重比較的問題。
-
----
-
-## 2. 效果量 — Effect Size
-
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | Cohen 標準 |
-|---|---|---|---|
-| Cohen's d | Cohen's d | 兩個均值之差除以合併標準差 | 0.2 小, 0.5 中, 0.8 大 |
-| Cohen's f | Cohen's f | ANOVA 的效果量 | 0.10 小, 0.25 中, 0.40 大 |
-| η² (eta-squared) | η² | SS_effect / SS_total | 0.01 小, 0.06 中, 0.14 大 |
-| Partial η² | 偏 η² | SS_effect / (SS_effect + SS_error) | 調整 η² 的上偏 |
-| R² | R² | 迴歸解釋的變異比例 | 0.02 小, 0.13 中, 0.26 大 |
-| Odds ratio | 勝算比 | 兩組的勝算之比 | 1 無效 |
-
-### 2.2 理論與實證
-- **主要理論**: Cohen (1988, 1992) 效果量和統計力量；Kelley & Preacher (2012) 效果量的現代定義
-- **關鍵研究**: Klein (2014)：「看起來顯著」的結果有 30-50% 的機率效果量接近零；當樣本量趨向無窮大時，p 值趨向零，但效果量趨向真實值
-- **重要數字**: Cohen (1988) 建議報告 95% 信賴區間而非僅 p 值；信賴區間提供了效果量估計的不確定性信息
-
-### 2.3 批判性觀察
-η² 會隨著更多預測變量被加入模型而增加——即使它們是噪聲。這就是為什麼偏 η² 是更好的報告方式。
-
----
-
-## 3. 多元迴歸 — Multiple Regression
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 診斷 |
-|---|---|---|---|
-| Beta weight (β) | Beta 權重 | 標準化迴歸係數 | 比較相對重要性 |
-| Semi-partial r (sr²) | 半偏相關 | 每個預測變量單獨解釋的唯一變異 | 真正的貢獻 |
-| Multicollinearity | 多元共線性 | 預測變量之間的高度相關 | VIF > 5 |
-| Tolerance | 容差 | 1 - R² when X is predicted by others | < 0.1 問題 |
-| Suppression | 抑制效應 | 一個無關變量提升預測力 | 需解釋 |
-
-### 3.2 理論與實證
-- **主要理論**: Cohen et al. (2003) 多元迴歸的應用；Pedhazur (1997) 迴歸的理論和方法
-- **關鍵研究**: suppression 效應：當 X1 和 X2 都與 Y 相關，但 X1 和 X2 之間不相關時，每個變量的迴歸係數代表它們的唯一貢獻；當 X1 和 X2 高度相關但方向相反時，抑制效應會導致係數的符號和大小出人意料
-- **重要數字**: 當 VIF=10 時，標準誤差比無共線性時高約 3.16 倍（√10）；這會使 t 統計量降低相應倍數，導致假陰性增加
-
-### 3.3 批判性觀察
-多元迴歸係數的解釋有一個重要的微妙之處：「控制了其他變量後，X 對 Y 的效果」——但「控制了」的具體意義取決於其他變量的順序。層序迴歸（hierarchical regression）讓研究者控制這個順序。
-
----
-
-## 4. 因素分析 — Factor Analysis
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 應用 |
-|---|---|---|---|
-| Factor loading | 因素負荷 | 項目與因素的相關 | >0.40 理想 |
-| Eigenvalue | 特徵值 | 每個因素解釋的變異 | >1 准則 |
-| Communality | 共同性 | 每個項目被因素解釋的變異比例 | >0.3 |
-| Factor rotation | 因素旋轉 | 簡化因素結構的數學操作 | Varimax 最常用 |
-| Exploratory CFA | 探索性因素分析 | 探索數據中的潛在結構 | EFA |
-| Confirmatory CFA | 驗證性因素分析 | 測試理論驅動的結構 | CFA |
-
-### 4.2 理論與實證
-- **主要理論**: Thurstone (1947) 多因子理論；Spearman (1904) 通用智力因素 g
-- **關鍵研究**: Velicer & Jackson (1990)：探索性因素分析和主成分分析（PCA）在實踐中經常被混淆，但它們是不同的數學操作；當因素數量增加時，PCA 和 EFA 的差異變得更明顯
-- **重要數字**: Velicer MAP 檢驗和平行分析是決定因子數量的最準確方法；Monte Carlo 研究顯示平行分析的準確率達到 90%+
-
-### 4.3 批判性觀察
-因素分析的結果高度依賴於數據——不同的數據子樣本可能會得到不同的因素結構。這就是為什麼驗證性因素分析（CFA）和交叉驗證（cross-validation）是必要的。
-
----
-
-## 5. 多層次模型 — Multilevel/Hierarchical Models
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 計算 |
-|---|---|---|---|
-| ICC (Intraclass Correlation) | 組內相關 | 總變異中由組差異解釋的比例 | ICC = σ²_between / σ²_total |
-| Fixed effect | 固定效應 | 群體平均效果 | 與 OLS 相似 |
-| Random effect | 隨機效應 | 群體之間的變異 | 方差成分 |
-| Random intercept | 隨機截距 | 每個群體有不同的基線 | 組間效應 |
-| Random slope | 隨機斜率 | 每個群體有不同的效果大小 | 跨群體交互作用 |
-| Centering | 中心化 | 將變量重新尺度化 | Grand vs group mean |
-
-### 5.2 理論與實證
-- **主要理論**: Raudenbush & Bryk (2002)；Singer & Willett (2003) 縱向數據的多層次模型
-- **關鍵研究**: ICC = 0.05 在教育研究中通常被認為是「足夠的群體效應」——但這是一個經驗法則，不是硬性標準；當 ICC 接近零時，多層次模型與 OLS 給出相同結果
-- **重要數字**: 在學校效能研究中，典型的學校層面 ICC 約 0.10-0.20，意味著 10-20% 的學生成就差異來自學校差異；這是建立多層次模型的有力理由
-
-### 5.3 批判性觀察
-多層次模型的最常見錯誤之一是忘記中心化（centering）——當你在模型中同時包含固定效應和隨機效應時，如果變量沒有中心化，估計可能會不穩定。
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: GLM 的統一框架
-```mermaid
-flowchart TD
-    A["General Linear Model<br/>一般線性模型"]
-    A --> B["t-test = regression with dummy"]
-    A --> C["ANOVA = regression with dummy"]
-    A --> D["ANCOVA = ANOVA + covariates"]
-    A --> E["Correlation = regression (standardized)"]
-    
-    B --> F["All use: Y = β₀ + β₁X + ε"]
-    C --> F
-    D --> F
-    E --> F
-    
-    G["Assumptions shared by ALL"] --> G1["Linearity 線性"]
-    G1 --> G2["Normality 常態性"]
-    G2 --> G3["Homoscedasticity 方差齊性"]
-    G3 --> G4["Independence 獨立性"]
-    
-    style A fill:#fff9c4
-    style F fill:#c8e6c9
-```
-
-## 📊 Diagram 2: 效果量類型與解釋
-```mermaid
-flowchart LR
-    A["Effect Size Measures<br/>效果量指標"]
-    A --> B["d-family (standardized difference)<br/>d 族（標準化差異）"]
-    A --> C["r-family (correlation-based)<br/>r 族（相關類）"]
-    A --> D["R²-family (variance explained)<br/>R² 族（變異解釋）"]
-    
-    B --> B1["Cohen's d: two means"]
-    B1 --> B2["Cohen's f: ANOVA"]
-    B2 --> B3["Hedges' g: corrected d"]
-    
-    C --> C1["r: correlation"]
-    C1 --> C2["η²: ANOVA effect"]
-    C2 --> C3["Partial η²: unique contribution"]
-    
-    D --> D1["R²: total variance explained"]
-    D1 --> D2["Adjusted R²: penalty for complexity"]
-    D2 --> D3["ΔR²: model comparison"]
-    
-    style B fill:#e3f2fd
-    style C fill:#fff9c4
-    style D fill:#c8e6c9
-```
-
-## 📊 Diagram 3: 多元共線性的診斷
-```mermaid
-flowchart TD
-    A["Multicollinearity Diagnostics<br/>多元共線性診斷"]
-    
-    A --> B["Variance Inflation Factor (VIF)"]
-    B --> B1["VIF > 5: concerning"]
-    B1 --> B2["VIF > 10: serious problem"]
-    
-    A --> C["Tolerance"]
-    C --> C1["Tolerance < 0.1: problem"]
-    
-    A --> D["Condition Index"]
-    D --> D1["CI > 30: moderate collinearity"]
-    D1 --> D2["CI > 100: severe collinearity"]
-    
-    A --> E["Solutions"]
-    E --> E1["Remove one correlated variable"]
-    E1 --> E2["Combine variables (PCA)"]
-    E2 --> E3["Use ridge regression"]
-    E3 --> E4["Report variance inflation"]
-    
-    style E fill:#c8e6c9
-    style B2 fill:#ffcdd2
-```
-
-## 📊 Diagram 4: 多層次模型結構
-```mermaid
-flowchart TD
-    A["Multilevel Data Structure<br/>多層次數據結構"]
-    
-    A --> B["Level 3: Districts"]
-    B --> B1["District 1"]
-    B1 --> B2["District 2"]
-    B2 --> B3["District 3"]
-    
-    A --> C["Level 2: Schools"]
-    C --> C1["School 1.1<br/>Students: S1, S2, S3"]
-    C --> C2["School 1.2<br/>Students: S4, S5"]
-    C --> C3["School 2.1<br/>Students: S6, S7"]
-    
-    A --> D["Level 1: Students"]
-    D --> D1["Each student in ONE school"]
-    D1 --> D2["Nested, not crossed"]
-    
-    E["ICC Formula"] --> E1["ICC = σ²_between / σ²_total"]
-    E1 --> E2["ICC > 0.05: Use HLM<br/>ICC ≈ 0: OLS sufficient"]
-    
-    style B fill:#fce4ec
-    style C fill:#fff9c4
-    style D fill:#e3f2fd
-```
-
-## 📊 Diagram 5: 因素分析的決策流程
-```mermaid
-flowchart TD
-    A["Factor Analysis Decision Tree<br/>因素分析決策流程"]
-    
-    A --> B["Collect appropriate data<br/>收集數據 N > 200"]
-    B --> C["Calculate correlation matrix<br/>計算相關矩陣"]
-    C --> D["Is correlation matrix suitable?"}
-    D -->|"KMO > 0.6, Bartlett p < 0.05"| E["Proceed with EFA"]
-    D -->|"No"| F["Revise items or collect more data"]
-    
-    E --> G["Determine number of factors"]
-    G --> G1["Scree plot"]
-    G1 --> G2["Parallel analysis"]
-    G2 --> G3["Velicer MAP test"]
-    G3 --> G4["Theoretical justification"]
-    
-    G4 --> H["Rotate factors"]
-    H --> H1["Varimax: independent factors"]
-    H1 --> H2["Oblimin: correlated factors"]
-    
-    H2 --> I["Interpret loadings"]
-    I --> I1["≥ 0.40: substantive loading"]
-    I1 --> I2["Cross-loadings: investigate"]
-    
-    style E fill:#c8e6c9
-    style F fill:#ffcdd2
-```
-
----
-
-## 總結
-1. **GLM 是所有統計方法的統一框架**: 理解這個框架，你就理解了一切
-2. **效果量比 p 值更重要**: 「有多大」比「是不是零」更能回答實際問題
-3. **交互作用揭示複雜真相**: 當 X 對 Y 的效果依賴於 Z 時，不報告交互作用就是誤導讀者
-4. **多層次數據需要多層次分析**: 嵌套數據用 OLS 分析是方法論錯誤
-5. **貝葉斯方法正在改變遊戲規則**: 對小型樣本和複雜模型，貝葉斯方法往往更可靠
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| English | 中文 | 定義與判讀要點 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| General linear model | 一般線性模型 | 線性預測子與誤差結構統一多種方法 |
+| Dummy coding | 虛擬編碼 | 以 0／1 表示類別 |
+| Interaction | 交互作用 | 一效應隨另一變項改變 |
+| Simple effect | 簡單效應 | 調節變項特定水準下效應 |
+| Effect size | 效應量 | d、f、r 與 R 平方等 |
+| Multicollinearity | 多重共線性 | 預測變項高度相關令係數不穩 |
+| Variance inflation factor | 變異膨脹因子 | 共線性令變異增加倍數 |
+| Factor loading | 因素負荷 | 題目與潛在因素關係 |
+| Communality | 共同性 | 題目變異被共同因素解釋比例 |
+| Intraclass correlation | 組內相關 | 總變異中組間比例 |
+| Random intercept | 隨機截距 | 各組基線可不同 |
+| Random slope | 隨機斜率 | 各組效應可不同 |
+| Centering | 中心化 | 減平均改善截距解讀 |
+| Familywise error | 家族錯誤率 | 一組檢驗至少一次假陽性機率 |
+| False discovery rate | 錯誤發現率 | 拒絕中假陽性期望比例 |
+| Bootstrap | 自助法 | 重抽樣估計區間 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 5 個核心心智模型 / Five Core Mental Models
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 核心心智模型 1：一切常用方法皆屬線性模型
+
+Cohen (1968) 指出 ANOVA 可用虛擬變項迴歸表示；t 檢驗、
+ANCOVA、相關與多元迴歸共享最小二乘與誤差假設。理解設計矩陣便看穿方法名
+稱背後的比較。
+$$\mathbf{y}=\mathbf{X}\boldsymbol{\beta}+\boldsymbol{\varepsilon}$$
+
+### 核心心智模型 2：效應量與不確定性並報
+
+Cohen (1988, 1992) 提供 d、f 與檢定力框架，小中大門檻
+須按領域成本解讀。Kelley 與 Preacher (2012) 強調定義
+與設計匹配。
+$$d=\frac{\bar X_1-\bar X_2}{SD_{pooled}},\quad \eta^2=\frac{SS_{effect}}{SS_{total}}$$
+
+### 核心心智模型 3：交互作用先於主效應
+
+Aiken 與 West (1991) 系統化連續調節。交互作用存在時主效應
+只是平均，可能掩蓋相反簡單效應。畫圖、中心化、簡單斜率與
+Johnson-Neyman 區域缺一不可。
+$$Y=b_0+b_1X+b_2Z+b_3XZ+e$$
+
+### 核心心智模型 4：共線性是精確度問題
+
+Marquardt (1970) 與 Belsley、Kuh、Welsch
+(1980) 提供診斷。預測變項高度相關時整體預測可仍好，個別係數標準誤膨脹
+、符號易翻轉。
+$$VIF_j=\frac{1}{1-R_j^2}$$
+
+### 核心心智模型 5：嵌套數據需要多層次思維
+
+Raudenbush 與 Bryk (2002)、Snijders 與
+Bosker (2012) 展示學生嵌套學校、重複測量嵌套個人。忽略群集低估
+標準誤，混淆組內與組間效應。
+$$ICC=\frac{\sigma^2_{between}}{\sigma^2_{between}+\sigma^2_{within}}$$
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：頻率論與貝葉斯
+
+**甲方最強論點：**
+頻率論重視長期錯誤率與不依賴先驗，適合預註冊決策。
+
+**乙方最強論點：**
+Kruschke (2015) 等主張後驗直接回答不確定性，貝葉斯因子可量化
+支持零假設證據。
+
+**裁決：**
+框架不如模型品質重要。先驗透明並做敏感度分析；兩者都不能挽救偏差設計。
+
+### 根本分歧 2：門檻應否改為 .005
+
+**甲方最強論點：**
+.05 提供共同語言，改門檻降低發現率。
+
+**乙方最強論點：**
+Benjamin 等 (2018) 主張新發現用 .005 降低假陽性，尤其
+低先驗領域。
+
+**裁決：**
+門檻隨主張強度與錯誤成本調整；重大主張需更強證據與複製。
+
+### 根本分歧 3：SEM 驗證還是探索
+
+**甲方最強論點：**
+SEM 應由理論指定路徑，隨意加路徑是過度擬合。
+
+**乙方最強論點：**
+嚴格驗證忽略誤設，探索性 SEM 與交叉驗證有發現價值。
+
+**裁決：**
+同一數據不能同時充分探索又驗證；探索後在新樣本確認並報告修訂。
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. 主效應與簡單效應有何分別？顯著主效應為何不保證每對不同？
+2. 如何偵測非線性？多項式與樣條代價何在？
+3. Bonferroni 邏輯與保守性？錯誤發現率如何計算？
+4. 截距理論應為零時顯著截距提示甚麼？
+5. 混合效應處理甚麼結構？OLS 哪假設被違反？
+6. 逐步計算偵測 d=.50 所需樣本。
+7. 陡坡圖、平行分析與特徵值準則如何決定因素數？
+8. Baron 與 Kenny (1986) 中介步驟不足何在？自助法如何改善？
+9. 多變量離群值為何單變量看不出？Mahalanobis 如何判讀？
+10. 三層模型如何設定？組內相關告訴甚麼？
+
+## Deep Dive 深度專題
+
+### Deep Dive 1：ANOVA 分解
+
+總平方和分解效應與誤差，F 是效應均方除誤差均方。顯著 F 只說至少一對比非
+零。
+$$F=\frac{SS_{effect}/df_{effect}}{SS_{error}/df_{error}}$$
+
+### Deep Dive 2：調節與中心化
+
+中心化令低階係數在平均水準解讀，減少非本質共線性，不改變交互檢驗。簡單斜率選
+理論有意義水準，不機械用正負一標準差。
+
+### Deep Dive 3：因素分析與主成分
+
+Spearman (1904) 與 Thurstone (1947) 開創因
+素分析。主成分是觀察變項組合，因素分析模型化共同與獨特變異；把主成分叫潛在因
+素誇大理論含義。
+
+### Deep Dive 4：多重比較
+
+Bonferroni 控制家族錯誤率但保守；Benjamini 與
+Hochberg (1995) 控制錯誤發現率，適合大量探索。選擇取決錯誤成
+本。
+
+### Deep Dive 5：模型診斷
+
+殘差、影響力、異方差與非線性診斷比單一常態檢驗重要。大樣本微小偏離亦令常態檢
+驗顯著；穩健標準誤或廣義模型按生成過程選。
+
+## 詳解 / Solutions
+
+### 詳解 1 / Solution 1：主效應與簡單效應
+
+逐步例子：甲組低壓 10、高壓 6；乙組低壓 6、高壓 10。平均皆 8，主
+效應零，簡單效應相反。顯著主效應亦可能只由一對水準驅動，須計劃對比並校正。
+
+### 詳解 2 / Solution 2：非線性
+
+畫散佈與殘差圖，比較線性、二次與樣條交叉驗證誤差。R 平方由 .30 升
+.36，增量 .06；檢查區間與預測範圍避免外推。多項式邊緣搖擺，樣條參數更
+多。
+
+### 詳解 3 / Solution 3：多重校正
+
+逐步計算：20 次檢驗 Bonferroni 門檻 $$.05/20=.0025$$。錯誤發現率看排序 p 是否滿足 $$p_{(k)}\le(k/20)(.05)$$。Bonferroni 保守因檢驗相關且錯誤定義最嚴。
+
+### 詳解 4 / Solution 4：截距診斷
+
+截距是預測變項為零時期望。零點無意義或在範圍外，顯著無含義；理論預測過原點時
+，顯著提示遺漏變項或形式錯誤。中心化後截距為平均水準期望。
+
+### 詳解 5 / Solution 5：混合效應
+
+同班殘差相關違反獨立性，標準誤低估。隨機截距容許基線不同，隨機斜率容許效應不
+同。先估空模型組內相關，再加各層預測變項。
+
+### 詳解 6 / Solution 6：檢定力與樣本
+
+逐步計算：每組 $$n=2(1.96+0.84)^2/0.50^2=62.72$$，取 63 人，總 126。單尾、流失、群集與校正改變需求，收
+集前定明。
+
+### 詳解 7 / Solution 7：因素數目
+
+陡坡圖看拐點，平行分析比較真實與隨機特徵值，特徵值大於一常保留過多。生成隨機
+矩陣取第 95 百分位門檻，再以理論與負荷核對。
+
+### 詳解 8 / Solution 8：中介與自助法
+
+總效應不顯著仍可有間接效應，乘積分佈非常態。逐步例子 a=.40、b=.30
+，間接 $$ab=.12$$，自助區間 [.04,.21] 不含零支持間接效
+應；因果仍需時間順序與無混淆。
+
+### 詳解 9 / Solution 9：多變量離群值
+
+組合違反相關結構的點可極端。$$D^2=(x-\mu)'\Sigma^{-1}(x-\mu)$$。三變項 .001 門檻約 16.27；超過者查輸入與影
+響力，不自動刪除。
+
+### 詳解 10 / Solution 10：三層模型
+
+學生在學校、學校在地區，各層隨機截距。逐步計算：地區變異 5、學校 15、個
+人 80，地區組內相關 $$5/100=.05$$，累積 $$20/100=.20$$。數值顯示變異位置，不證明因果。
+
+## 案例演練與實務檢查 / Case Practice and Checklist
+
+### 案例一：交互作用解讀
+訓練對新手有效、對專家無效，平均主效應只呈小效應。
+正確報告是簡單效應與區間，並畫出原始均值，
+而非宣稱訓練整體無效。調節變項若連續，
+避免任意二分造成資訊損失與假門檻。
+
+### 案例二：共線預測變項
+教育年數與收入相關 .70，個別係數一正一負。
+先查變異膨脹因子、理論次序與測量重疊，
+再決定合併、保留其一或報告聯合檢驗。
+逐步迴歸自動選變項會令推論失真，不作預設方法。
+
+### 案例三：學校嵌套數據
+三千名學生來自三十所學校，有效資訊少於三千獨立觀察。
+空模型先分變異，學校層預測變項以學校數目決定精確度。
+把學生人數當學校效應證據強度是常見錯誤。
+
+### 實務檢查清單
+- 參數對應哪個實質比較？
+- 殘差與影響力診斷是否完成？
+- 交互作用是否畫圖並報簡單效應？
+- 多重比較家族如何界定？
+- 因素保留是否有平行分析支持？
+- 中介時間順序與混淆假設是否寫明？
+- 嵌套層級與中心化選擇是否交代？
+
+## 常見誤解與修正 / Common Misconceptions
+
+- 誤解：ANOVA 與迴歸是完全不同方法。
+  修正：兩者同屬一般線性模型。
+- 誤解：主效應顯著代表每組都不同。
+  修正：須看對比與簡單效應。
+- 誤解：共線性令整體模型無用。
+  修正：預測可仍好，個別係數不穩。
+- 誤解：特徵值大於一必保留因素。
+  修正：平行分析通常更可靠。
+- 誤解：中介顯著即證明因果機制。
+  修正：仍需時間順序與無混淆假設。
+- 誤解：樣本大可忽略嵌套結構。
+  修正：群集數目決定組層推論精確度。
+
+## 學習目標與自我評估 / Learning Outcomes
+
+完成本課後，讀者應能：
+1. 把常見檢驗寫成線性模型。
+2. 解讀交互作用與簡單斜率。
+3. 診斷共線性、殘差與影響力。
+4. 選擇多重比較校正方法。
+5. 決定因素數目並區分主成分。
+6. 設定多層次模型與中心化策略。
+自評方法：給定輸出表，先寫參數含義與假設，
+再看 p 值；順序倒轉通常代表理解未穩。
+
+## 報告範例 / Reporting Example
+
+研究問題：回饋訓練效應是否隨經驗改變？
+模型：結果迴歸於訓練、經驗與兩者交互，
+連續變項中心化，班級隨機截距處理嵌套。
+報告句式：交互係數 b=-0.42，
+95% 信賴區間 -0.68 至 -0.16；
+新手簡單效應 0.85 分，專家簡單效應 0.10 分。
+診斷：殘差無明顯漏斗形，最大影響力點
+刪除後結論不變，共線性指標在可接受範圍。
+多重比較：三個主要對比以錯誤發現率校正，
+探索性子組結果另行標示。
+解讀：訓練資源優先投向新手，
+專家需要進階內容而非重複基礎訓練。
+限制：經驗未隨機分配，調節是描述性，
+不能宣稱經驗本身造成效應差異。
+
+## 覆檢問題 / Review Prompts
+
+- 本課哪個主張證據最強？樣本與測量是甚麼？
+- 哪個主張最易被媒體誇大？誇大在哪一步？
+- 若資源減半，應保留哪個機制或設計元素？
+- 若對象換成香港本地群體，甚麼假設要重驗？
+- 哪個數字必須同時報告基線或區間？
+- 下一步複製或覆檢應在何時、用何指標？
+答題時先寫證據等級，再寫結論，
+避免以熟悉感代替證據強度。
+
+## 一頁總結 / One-Page Summary
+
+統一視角是線性模型加誤差結構。先界定比較與參數，再查線性、獨立性、方差與影響
+力；交互作用時解讀簡單效應；共線性影響係數精確度；嵌套數據分層變異。效應量、
+區間與診斷比星號重要。多重比較、因素保留與中介推論預先定規則並報告敏感度。
+
+## 延伸閱讀 / Further Reading
+
+- Cohen, J. (1968). Multiple regression as a general data-analytic system.
+- Cohen, J. (1988). Statistical Power Analysis.
+- Aiken, L. S., & West, S. G. (1991). Multiple Regression.
+- Raudenbush, S. W., & Bryk, A. S. (2002). Hierarchical Linear Models.
+- Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate.
+- Kruschke, J. K. (2015). Doing Bayesian Data Analysis.
+
+## 圖解 / Diagrams
+
+### 流程圖 Flowchart
+
+```mermaid
+flowchart TD
+ A["高階量化：界定問題"] --> B["設計與測量"]
+ B --> C{"效度威脅可控？"}
+ C -->|是| D["分析"]
+ C -->|否| E["修訂設計"]
+ E --> B
+ D --> F["報告效應與不確定性"]
+```
+
+### 時序圖 Sequence
+
+```mermaid
+sequenceDiagram
+ participant R as 研究者
+ participant P as 參與者
+ participant D as 數據
+ R->>P: 知情同意
+ P->>D: 提供反應
+ R->>D: 檢查分佈
+ D-->>R: 估計與區間
+```
+
+### 狀態圖 State
+
+```mermaid
+stateDiagram-v2
+ [*] --> 假設
+ 假設 --> 預註冊
+ 預註冊 --> 收集
+ 收集 --> 分析
+ 分析 --> 複製檢驗
+ 複製檢驗 --> 修訂理論
+ 修訂理論 --> 假設
+```
+
+### 類別圖 Class
+
+```mermaid
+classDiagram
+ class 構念 {
+  +定義
+  +操作化
+ }
+ class 測量 {
+  +信度
+  +效度
+ }
+ class 模型 {
+  +參數
+  +假設
+ }
+ 構念 --> 測量
+ 測量 --> 模型
+```
+
+### 關係圖 ER
+
+```mermaid
+erDiagram
+ PARTICIPANT ||--o{ OBSERVATION : provides
+ CONTEXT ||--o{ OBSERVATION : shapes
+ MEASURE ||--o{ OBSERVATION : records
+ PARTICIPANT {
+  string id
+ }
+ OBSERVATION {
+  float score
+ }
+```
+
+### 甘特圖 Gantt
+
+```mermaid
+gantt
+ title 高階量化 研習進度
+ dateFormat YYYY-MM-DD
+ section 基礎
+ 概念與測量 :a1, 2026-01-05, 14d
+ section 應用
+ 案例分析 :a2, after a1, 14d
+ section 檢驗
+ 自測 :a3, after a2, 10d
+```
+
+### 心智圖 Mindmap
+
+```mermaid
+mindmap
+ root((高階量化))
+  理論
+   機制
+   邊界條件
+  證據
+   效應量
+   複製
+  應用
+   倫理
+   文化公平
+```
 
 
+## 補厚擴充一：迴歸、中介、調節完整 worked examples
 
-## 中文總結 (Bilingual Summary)
+以下數字全屬教學演算（worked example），目的是把係數讀法練到不用查表。
+三個例子共用同一紀律：先寫模型方程，再逐個係數回答「其他變項固定時，
+這個變項增加一單位，預測值變多少」，最後才看顯著性。
 
-呢個 course 涵蓋咗以下核心概念：
+### 例一：簡單與多元迴歸係數怎樣讀
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+情境：溫習時數 X（SD = 4）預測考試分數 Y（SD = 12），兩者 r = .45。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+第一步，斜率不是 r 本身，要換回原始單位：
+$b=r(SD_Y/SD_X)=.45\times(12/4)=1.35$。即溫習多 1 小時，預測分數高 1.35 分。
+第二步，$R^2=.45^2\approx.20$，模型解釋約兩成分數變異；其餘八成是能力、試卷
+狀態、測量誤差等未入模因素，不代表模型「失敗」。第三步，若截距為 38，方程是
+$\hat Y=38+1.35X$；X = 10 時預測 51.5 分。截距是 X = 0 的預測值，若樣本無人
+溫習零小時，截距只是定位線條的數學錨點，不要賦予實質故事。
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+加入前測成績後，模型 R² 由 .30 升至 .36（n = 120、完整模型 3 個預測變項）。
+增量是否值得看 F 變化量：
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+$$F_{change}=\frac{(.36-.30)/1}{(1-.36)/(120-3-1)}=\frac{.06}{.00552}\approx10.87$$
 
-### Career Pathways
+p 約 .001，新增變項帶來統計上可辨的增量。調整後 R²
+$=1-(1-.36)(119/116)\approx.34$，比原始 .36 低，差距就是參數數目對樂觀偏差
+的懲罰；預測變項愈多、樣本愈小，兩者差距愈大。報告時三個數字分工明確：
+R² 說樣本內擬合，調整後 R² 說扣除參數後的擬合，交叉驗證誤差說對新樣本的預測。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+偏相關（partial correlation）示範「控制」到底做了甚麼：自尊與成就 r = .40，
+兩者與家庭資源的相關分別為 .50 與 .60，控制家庭資源後
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+$$r_{xy.z}=\frac{.40-(.50)(.60)}{\sqrt{(1-.25)(1-.36)}}=\frac{.10}{.693}\approx.14$$
 
+關聯由 .40 縮至 .14。這不自動證明家庭資源是混淆者——它也可以是中介或共同
+結果的代理變項；統計只負責把數字算出，因果圖才負責決定應否控制。
 
+### 例二：中介效應逐步拆解
 
-## Extended Notes (袁騰飛式)
+情境：介入 X 提升自我效能 M，自我效能再提升堅持行為 Y。路徑係數 a = .50
+（SE = .10），b = .40（SE = .08），直接效應 c′ = .10。
 
-### Historical Context
+第一步，間接效應（indirect effect）是兩段路徑相乘：$ab=.50\times.40=.20$。
+第二步，總效應 $c=c'+ab=.10+.20=.30$，間接部分佔總效應約三分之二。
+第三步，間接效應的抽樣分佈是兩個估計量乘積的分佈，通常偏斜；Sobel 近似
+標準誤 $\sqrt{b^2SE_a^2+a^2SE_b^2}=\sqrt{.16\times.01+.25\times.0064}
+=\sqrt{.0032}\approx.057$，z 約 3.54。但現代做法用自助法（bootstrap）重抽樣
+數千次，直接取 ab 分佈的百分位區間，不依賴常態假設。第四步，解讀邊界：
+即使區間不含零，也只證明數據與「經 M 傳遞」相容；若 M 與 Y 同日測量、且有
+未測變項同時影響兩者，機制結論仍然脆弱。最強的機制證據來自實驗操縱 M 本身，
+而非在觀察數據裏反覆跑中介模型。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+### 例三：調節效應與簡單斜率
 
-### Modern Applications
+情境：訓練 X（0 = 對照，1 = 訓練）對表現 Y 的效應隨經驗 Z（已中心化，
+單位為標準差）改變，模型為 $\hat Y=50+3X+2Z+1.5XZ$。
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+第一步，訓練效應是對 X 求差：$3+1.5Z$。第二步，代入三個經驗水準：
+Z = −1（新手）效應 1.5 分；Z = 0（平均）效應 3.0 分；Z = +1（資深）效應
+4.5 分。第三步，主效應係數 3 不是「訓練的整體效應」，只是 Z = 0 處的效應；
+因為 Z 已中心化，這個位置有意義，若未中心化且 Z 原始零點在數據範圍外，
+係數 3 就會變成外推。第四步，交互係數 1.5 的讀法是：經驗每高 1 SD，
+訓練效應增加 1.5 分。報告時必須附簡單斜率表或圖，只報「交互顯著」等於
+告訴讀者效應會變、卻不說變成怎樣。進階做法是 Johnson–Neyman 區域：
+找出 Z 超過哪個值後訓練效應的區間不再含零，把「對誰有效」變成可操作的界線，
+而不是機械地切高中低三組。
 
-### Experimental Methods
+## 補厚擴充二：模型比較表與診斷數字
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+### 同一數據、三個模型的比較（教學演算）
 
-### Computational Tools
+n = 200，三個巢套模型（nested models）的殘差平方和 RSS 與參數數 k 如下。
+AIC $=n\ln(RSS/n)+2k$，BIC $=n\ln(RSS/n)+k\ln n$，兩者都是愈小愈好，
+BIC 對參數的懲罰隨樣本增大而加重。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+| 模型 | k | RSS | AIC | BIC | 判讀 |
+|---|---|---|---|---|---|
+| M1 只有主效應 | 3 | 1800 | 445.4 | 455.3 | 擬合最差 |
+| M2 加交互作用 | 5 | 1650 | 432.0 | 448.5 | 兩準則都選它 |
+| M3 再加二次項 | 8 | 1620 | 434.4 | 460.8 | RSS 只降 30，不值 3 個參數 |
 
-### Self-Study Path
+讀表要點：M3 在樣本內必然擬合最好（RSS 最低），但資訊準則判定增益抵不過
+複雜度。AIC 與 BIC 不一致時，AIC 偏向預測、傾向保留較複雜模型，BIC 偏向
+找「真」模型、傾向簡約；選哪個應由研究目的決定並預先寫明，而不是兩個都算
+再挑對結論有利的一個。巢套模型亦可用似然比檢驗，但非巢套模型不能用該檢驗，
+只能靠資訊準則或交叉驗證。
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+### 共線性數字表
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+兩個預測變項相關 r 時，$VIF=1/(1-r^2)$，係數標準誤膨脹倍數為 $\sqrt{VIF}$：
+
+| 預測變項間 r | VIF | 標準誤膨脹 | 實務含義 |
+|---|---|---|---|
+| .50 | 1.33 | 1.15 倍 | 影響輕微 |
+| .70 | 1.96 | 1.40 倍 | 個別係數開始不穩 |
+| .90 | 5.26 | 2.29 倍 | 符號翻轉常見，宜合併或只報聯合效應 |
+
+注意 VIF 門檻（如 10）是經驗慣例不是自然定律；r = .70 時整體預測可以很好，
+只是「哪個變項的功勞」分不清。把兩個高度重疊的量表同時入模再逐個解讀係數，
+是把測量重疊誤讀成理論發現。
+
+### 邏輯迴歸係數換算
+
+二元結果（如是否達標）用邏輯迴歸，係數在對數勝算尺度。b = 0.69 時
+勝算比 $e^{0.69}\approx2.0$，即 X 增加一單位，達標勝算約變兩倍。若基線
+達標率 25%（勝算 1:3 ≈ .333），勝算加倍至 .667，換回機率
+$.667/1.667=.40$，即 40%——與 PSYC2060 列聯表例子同一組數字。永遠把勝算比
+翻譯回某個基線下的機率變化，否則讀者會把「勝算兩倍」誤聽成「機率兩倍」。
+
+### 診斷檢查對照表
+
+| 假設 | 檢查方法 | 違反圖案 | 對策 |
+|---|---|---|---|
+| 線性 | 殘差對擬合值圖 | 殘差呈 U 形 | 加二次項或樣條，核對理論形狀 |
+| 同方差 | 殘差散佈寬度 | 漏斗形張開 | 穩健標準誤或變換結果變項 |
+| 獨立性 | 設計結構、ICC | 同班學生殘差相關 | 多層次模型或群集穩健標準誤 |
+| 影響力 | Cook's D、槓桿值 | 個別點拉動斜率 | 查輸入錯誤，做含／不含敏感度分析 |
+| 殘差常態 | Q–Q 圖 | 尾部偏離 | 大樣本影響小；小樣本考慮自助區間 |
+| 共線性 | VIF、相關矩陣 | 係數符號反理論 | 合併量表、報告聯合檢驗 |
+
+診斷的次序也有講究：先看設計結構（獨立性）與函數形式（線性），再看方差與
+影響力，最後才看常態。許多人一開軟件就跑常態檢驗，卻對嵌套結構視而不見，
+是把最不重要的假設檢查得最認真。
+
+## 補厚擴充三：雙語術語深化與誤解澄清
+
+### 術語深化表（進階）
+
+| English | 中文 | 一句判讀 |
+|---|---|---|
+| Partial regression coefficient | 偏迴歸係數 | 其他變項固定時的邊際效應，「固定」是統計操作非實驗控制 |
+| Standardised coefficient (β) | 標準化係數 | 以標準差為單位，方便比較但受樣本變異影響 |
+| Suppression | 抑制效應 | 控制第三變項後效應反而變大或翻號，需理論解釋 |
+| Overfitting | 過度擬合 | 模型記住樣本噪音，樣本外表現崩落 |
+| Cross-validation | 交叉驗證 | 輪流留出數據估計樣本外誤差 |
+| Regularisation (ridge/lasso) | 正則化 | 以偏差換方差，收縮係數改善預測 |
+| Fixed vs random effects | 固定與隨機效應 | 效應是逐組估計，還是假設來自某分佈 |
+| Shrinkage / partial pooling | 收縮／部分匯聚 | 小組估計被拉向整體平均，借力於大組 |
+| Measurement invariance | 測量等值 | 量表在不同組別是否量度同一構念、同一尺度 |
+| Latent variable | 潛在變項 | 由多個指標共同定義，誤差被模型化分離 |
+| Model identification | 模型識別 | 參數數目不超過數據提供的資訊，否則無唯一解 |
+| Sensitivity to unmeasured confounding | 未測混淆敏感度 | 多強的隱藏混淆才足以推翻結論 |
+
+### 誤解澄清（進階六則）
+
+**誤解：R² 高代表模型正確。** 修正：R² 只量度樣本內擬合；把結果變項的
+近義量表放進預測變項，R² 可以很高卻毫無理論內容。正確性來自設計、測量與
+樣本外表現。
+
+**誤解：逐步迴歸自動選出的變項就是重要變項。** 修正：自動選模利用樣本噪音，
+選出的集合不穩定、p 值失效、係數膨脹。變項選擇應由理論與預註冊決定，
+探索性選模的結果要在新樣本確認。
+
+**誤解：標準化係數大，變項就更重要。** 修正：β 受該變項在樣本中的變異影響；
+在同質樣本裏關鍵變項的 β 可以很小。重要性要結合原始單位、成本與可操縱性判斷。
+
+**誤解：交互作用不顯著，所以效應對所有人相同。** 修正：交互檢驗通常檢定力
+很低，不顯著多半是證據不足。主張效應一致同樣需要區間窄到排除有意義差異。
+
+**誤解：因素負荷高，因素就是真實存在的心理實體。** 修正：因素是共變結構的
+摘要；同一共變可由不同生成機制產生。把因素命名（如「意志力」）不等于證明
+腦內有對應模組。
+
+**誤解：貝葉斯分析不需要假設。** 修正：先驗就是假設，而且似然部分同樣依賴
+模型形式。貝葉斯的優勢是把假設寫明並可做敏感度分析，不是免除假設。
+
+### 方法選擇決策表
+
+| 數據結構 | 合適模型 | 關鍵參數 | 最易犯錯 |
+|---|---|---|---|
+| 連續結果、獨立觀察 | 多元迴歸 | 偏係數與區間 | 亂加協變項、自動選模 |
+| 二元結果 | 邏輯迴歸 | 勝算比加基線機率 | 把勝算比讀成風險比 |
+| 學生嵌套班級 | 多層次模型 | ICC、隨機斜率變異 | 用學生 n 冒充班級證據 |
+| 重複測量 | 混合效應模型 | 個體內變化斜率 | 當獨立觀察跑 t 檢驗 |
+| 多題量表 | 因素分析／SEM | 負荷、測量等值 | 主成分冒充潛在因素 |
+| 機制問題 | 中介加實驗操縱 | 間接效應區間 | 同日測量宣稱因果機制 |
+| 效應因人而異 | 調節模型 | 簡單斜率、JN 區域 | 把連續調節變項任意二分 |
+
+用表原則與基礎課一致：先認數據生成結構，再選模型。軟件選單的順序不是
+方法論的順序；每個參數都要能用一句話說出它回答甚麼比較，說不出就不要報告。

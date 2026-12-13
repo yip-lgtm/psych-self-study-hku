@@ -1,613 +1,494 @@
-# PSYC1004 — Introduction to Quantitative Methods in Psychology
+# PSYC1004 心理學量化方法導論 / Introduction to Quantitative Methods in Psychology
 
-/** HKU | BPsych | 6 credits | Core Introductory */
-**自學路徑**: BSc → MPhil → PhD / Clinical Practice
+> 抽樣推論效應量與設計 / Sampling, inference, effect sizes and design
 
----
+量化方法是把觀察轉為證據的語言。本章保留原文五個模型、三個分歧與十條問題，修正無關方程，補上計算例子與報告標準。目標不是按軟件按鈕，而是理解數字回答甚麼問題、依賴甚麼假設、會如何誤導。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+本教材採用中英對照寫法：先以中文建立直覺，再以英文術語對接國際文獻。This chapter is bilingual by design: Chinese prose builds intuition, while English terms connect the reader to the primary literature. 學習時請勿只背定義；每一個概念都要能回答三件事：它解釋甚麼現象、證據來自哪種設計、它在甚麼條件下會失效。
 
-### 1. 抽樣與推論 — 從樣本到總體
-**專家如何思考**: 統計推論的核心邏輯是：通過有代表性的隨機樣本，可以估計總體參數。研究者必須時刻牢記：結論的可推廣性（generalizability）取決於樣本的代表性，而非樣本大小。
-**典型學者**: Ronald Fisher (1925) — *Statistical Methods for Research Workers*；Jerzy Neyman & Egon Pearson (1933) — 假設檢定理論
-**驗證案例**: Gallup Poll 2016：樣本 N=1,000 的全國民調，margin of error = ±3%，足以預測各州的投票結果；這是隨機抽樣力量的最好例證
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 概率思維 — 不確定性的量化
-**專家如何思考**: 專家把任何研究結果都理解為「概率性」的，而非「確定性」的。p < 0.05 意味著：如果零假設為真，觀察到這個結果（或更極端結果）的概率 < 5%。
-**典型學者**: Jacob Cohen (1994) — 統計力學和效果量；Jacob Cohen 對心理學的貢獻被總結在 *Things I Have Learned* (1990)
-**驗證案例**: 醫學篩查測驗——即使準確率 99%，在罕見疾病中（患病率 0.1%），陽性結果的實際準確率只有 9%；這是 base rate fallacy 的經典應用
-
-### 3. 變量的操作化與測量層次
-**專家如何思考**: 研究者必須清楚：你的自變量（IV）和因變量（DV）是如何操作化的？它們的測量層次（名目、順序、等距、等比）決定了你能用什麼統計方法。
-**典型學者**: Stanley Stevens (1946) — 測量層次理論（Nominal/Ordinal/Interval/Ratio）
-**驗證案例**: 溫度（等距）可以加減但不能乘除——今天 20°C，明天 25°C，不能說「明天是今天的 1.25 倍熱」；但金錢（等比）可以——HK$200 是 HK$100 的 2 倍
-
-### 4. 內在效度與外在效度 — 研究的效度層次
-**專家如何思考**: 專家區分兩種效度：內在效度（研究本身是否有效？）vs 外在效度（結果能否推廣？）。很多糟糕的研究有高內在效度但低外在效度，反之亦然。
-**典型學者**: Donald Campbell & Julian Stanley (1963) — *Experimental and Quasi-Experimental Designs*；Cook & Campbell (1979) — 效度四分法
-**驗證案例**: 實驗室情境下大學生的「服從實驗」（Milgram, 1963）有高內在效度但低外在效度——它在實驗室告訴我們服從的機制，但不能直接推論現實工作場所的服從
-
-### 5. 效果量與統計顯著性的區分
-**專家如何思考**: 統計顯著性（p-value）不等於實際重要性。效果量（Cohen's d, r, η²）告訴你效應的真實大小，而p-value 只告訴你這個效應是否可能是偶然的。
-**典型學者**: Jacob Cohen (1988) — 效果量的標準化框架；Nicholas J. Cox (2011) — 統計假設檢定的哲學批評
-**驗證案例**: 大樣本（N=10,000）時，即使效果量極小（d=0.05），p-value 也會是高度顯著；但這個「顯著」結果可能對實際決策毫無意義
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 頻率派 vs 貝葉斯推斷 — 什麼是概率？
-- **A 方 (Frequentist)**: Ronald Fisher, Neyman-Pearson — 概率是長期頻率的客觀屬性。參數是固定（但未知）的，真實存在。95% CI 的意思是：如果你重複抽樣 100 次，95 次的置信區間會包含真實參數。
-- **B 方 (Bayesian)**: Thomas Bayes (1763), Pierre-Simon Laplace — 概率是主觀信念的程度。參數本身有概率分佈，可以根據新數據更新。允許incorporate 先驗知識（prior knowledge）。
-- **為何重要**: 臨床試驗（FDA 現在接受貝葉斯分析作為補充證據）、機器學習、認知建模都大量使用貝葉斯方法；兩派的哲學差異直接影響結論的解讀
-
-### 分歧 2: Null Hypothesis Significance Testing (NHST) 的價值
-- **A 方 (支持者)**: Fisher 的原始 NHST 框架是探索性工具，配合 Effect Size 報告可以使用；它在歷史上有巨大貢獻，不應完全否定
-- **B 方 (批評者)**: Gigerenzer et al. (2004) — NHST 造成「p-hacking」和「cherry-picking」的系統性偏誤；Cohen (1994) — 「宇宙中最重要的數字是 0.05」的荒謬；建議完全拋棄或重新定義
-- **為何重要**: 心理學複製危機的直接根源之一；直接影響研究者的研究設計和論文發表
-
-### 分歧 3: 顯著性 vs 臨床/實踐意義
-- **A 方**: 統計顯著性是科學交流的通用語——它告訴我們結果是否可能是真實的；p < 0.05 是研究發現的「通行證」
-- **B 方**: 實際決策需要的是臨床顯著性（clinical significance）——效應是否大到值得付諸行動？ Jacobson & Truax (1991) 的臨床顯著性評估：康復概率 vs 測量工具的可靠變化
-- **為何重要**: 藥物批准、臨床干預、政策決定都需要區分統計顯著和臨床顯著
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 一個研究報告「p = 0.049」。如果這是 0.051，你會對結論做出不同的解讀嗎？這個差異實際上意味著什麼（給出具體的概率計算）？
-2. 為什麼「增加樣本大小」可以提升統計力（statistical power），但不會改變效果量（effect size）？這對研究設計意味著什麼？
-3. 你正在分析數據，發現反常結果：一個相關是 r = 0.10 (p = 0.04) 而另一個相關是 r = 0.60 (p = 0.12)。你會如何向非統計學家解釋這個矛盾？
-4. 什麼是 Type I Error 和 Type II Error 的權衡（trade-off）？為什麼在犯罪審判中我們更不能容忍 Type I Error（錯判無辜者有罪）？這對心理學研究的默認設置意味著什麼？
-5. 置信區間（Confidence Interval）和可信區間（Credible Interval）的核心區別是什麼？用一個具體例子說明。
-6. ANOVA 的邏輯是什麼？它和 t-test 的關係是什麼？為什麼不能用一連串 t-tests 來比較多組？
-7. 迴歸分析（Regression Analysis）的幾何解釋是什麼？β係數（beta coefficient）在視覺上對應於什麼？為什麼標準化迴歸係數（standardized coefficients）有時比未標準化的更有解釋力？
-8. 什麼是中介效應（mediation）和調節效應（moderation）？它們在概念上和統計上如何區分？用 Baron & Kenny (1986) 的經典方法和 modern bootstrap 方法比較兩種分析策略。
-9. 給你一份數據集，你會從哪些診斷步驟開始？為什麼在正式分析之前必須先進行「探索性數據分析」（EDA）？
-10. 如果你是一個期刊編輯，你會要求作者提供哪些統計信息才能接受一篇研究論文？這個「最低統計報告標準」背後的邏輯是什麼？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 抽樣與推論 — Sample and Inference
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 心理學應用 |
+| 中文術語 | English Term | 定義要點 Definition | 典型例子 Example |
 |---|---|---|---|
-| Population | 總體 | 研究興趣的完整群體 | 香港所有大學生 |
-| Sample | 樣本 | 從總體中選出的子集 | 500 名 HKU 學生 |
-| Random sampling | 隨機抽樣 | 每個總體成員有相等被選機會 | 保證代表性 |
-| Sampling bias | 抽樣偏誤 | 樣本系統性地偏離總體 |志願者偏誤志願者偏誤 |
-| Sampling distribution | 抽樣分佈 | 樣本統計量的分佈 | CLT 定理的基礎 |
-| Central Limit Theorem | 中央極限定理 | 大樣本時抽樣分佈趨近正態 | 推論統計的基礎 |
+| 總體 | Population | 完整群體 | 香港大學生 |
+| 樣本 | Sample | 選出的子集 | 五百學生 |
+| 隨機抽樣 | Random sampling | 被選機率已知 | 隨機抽選 |
+| 抽樣分佈 | Sampling distribution | 統計量重複抽樣分佈 | 平均分佈 |
+| 標準誤 | Standard error | 估計不確定程度 | 平均標準誤 |
+| 零假設 | Null hypothesis | 無效應基準 | 兩組無差異 |
+| 顯著性 | Statistical significance | 與零假設不相容程度 | 顯著檢定 |
+| 效應量 | Effect size | 效應大小指標 | 組差大小 |
+| 統計力 | Statistical power | 偵測真效應機率 | 設計計算 |
+| 置信區間 | Confidence interval | 相容參數範圍 | 平均差區間 |
+| 相關係數 | Correlation coefficient | 線性關聯強度 | 睡眠成績 |
+| 迴歸 | Regression | 預測變量估計結果 | 動機預測成績 |
+| 中介 | Mediation | 效應機制變量 | 壓力經失眠 |
+| 調節 | Moderation | 效應依條件而異 | 支持緩衝壓力 |
+| 內在效度 | Internal validity | 因果可信程度 | 控制混淆 |
+| 外在效度 | External validity | 推廣程度 | 其他人群 |
 
-### 1.2 理論與實證
-- **主要理論**: Fisher (1925) 隨機化實驗設計；Neyman & Pearson (1933) 假設檢定理論
-- **關鍵研究**: Gallup Poll 的歷史（1936：Landmark 成功預測 Roosevelt 當選）；現代認知心理學對志願者偏誤的研究（Rosenthal & Rosnow, 1969）
-- **重要數字**: N > 30 通常被視為 CLT 適用的「大樣本」；但這取決於底層分佈——如果是二項分佈，N > 30 仍然可能不足
+詞彙表的使用方法不是背誦，而是做辨析練習：遮住定義欄，只看中英文術語，嘗試說出它與相鄰概念的差別。把相近概念放在一起比較，往往比單獨背誦更能暴露理解盲點。考試與實務真正獎勵的，是能在新情境中選對概念的能力。
 
-### 1.3 批判性觀察
-「隨機抽樣」在心理學研究中幾乎是不可能的。大學生志願者（方便抽樣）不是隨機抽樣，這意味著幾乎所有心理學研究的外部效度都有問題。這不是研究者懶惰，而是現實約束。理解這個局限比假裝它不存在更有價值。
+## 5個核心心智模型 / Five Core Mental Models
 
-### 1.4 Deep test question
-如果一個研究使用 Amazon Mechanical Turk (MTurk) 的受試者（N=500），討論這個樣本在種族、年齡、收入、教育程度方面與「一般人口」的差異，以及這些差異如何影響結論的推廣性。
+### 模型 1：抽樣推論 / Sampling
 
-### 1.5 圖解
+Ronald Fisher (1925) 建立實驗設計推論。推廣取決代表性非僅大小，大而偏樣本精確地錯。
+
+隨機抽樣支持推廣，隨機分配支持因果，不可混淆。方便樣本須限定結論。
+
+**自我檢查 Self-check 1**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 2：概率思維 / Probability
+
+顯著性問若零假設為真數據多不尋常，不是零假設為真機率。Jacob Cohen (1994) 批評把顯著當開關。
+
+基率重要：罕見事件陽性篩查多假陽性，忽略基率是常見錯誤。
+
+**自我檢查 Self-check 2**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 3：測量層次 / Measurement
+
+Stanley Stevens (1946) 區分名目順序等距等比，決定可用運算。溫度可加減不可言倍數，金額可。
+
+構念效度更重要：數字精確不代表測到目標。先問操作化與信度。
+
+**自我檢查 Self-check 3**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 4：效度 / Validity
+
+Donald Campbell 與 Julian Stanley (1963) 系統化效度威脅。實驗室提高內在效度可能降低外在效度。
+
+好設計取捨並明示，推廣需理論說明機制適用人群情境。
+
+**自我檢查 Self-check 4**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+### 模型 5：效應量 / Effect size
+
+Cohen (1988) 效應量框架。大樣本微小效應顯著，小樣本大效應不顯著。報告效應量區間精確顯著性。
+
+實踐重要依脈絡：全人口小效應可能重要，昂貴治療小效應可能不值得。
+
+**自我檢查 Self-check 5**：能否不用術語、用日常語言解釋這個模型？能否舉出支持與挑戰它的例子？若只能複述定義，理解仍停留在記憶層次。
+
+## 3個根本分歧 / Three Fundamental Disagreements
+
+### 分歧 1：頻率貝葉斯
+
+**甲方最強論點 Side A — strongest case**
+
+頻率派參數固定數據隨機，區間是長期覆蓋率。Jerzy Neyman 與 Egon Pearson (1933) 建立檢定理論。
+
+**乙方最強論點 Side B — strongest case**
+
+貝葉斯參數有分佈，結合先驗數據得後驗，Thomas Bayes (1763) 定理核心，可信區間可直接解讀。
+
+**裁決 Adjudication**
+
+裁決：回答不同問題。明示假設而非門派忠誠，決策與先驗重要時貝葉斯更自然。
+
+### 分歧 2：顯著檢定價值
+
+**甲方最強論點 Side A — strongest case**
+
+支持者認為檢定是探索工具，配合效應量仍有用。
+
+**乙方最強論點 Side B — strongest case**
+
+Cohen (1994) 指二分思維分析彈性發表偏誤使檢定被濫用。
+
+**裁決 Adjudication**
+
+裁決：保留但降格為證據一環，預註冊報告效應區間做複製。問題在激勵制度。
+
+### 分歧 3：統計實踐意義
+
+**甲方最強論點 Side A — strongest case**
+
+顯著提供共同語言篩選效應。
+
+**乙方最強論點 Side B — strongest case**
+
+實踐意義問是否值得行動，Jacobson 與 Truax (1991) 評估回到正常功能。
+
+**裁決 Adjudication**
+
+裁決：先確認可信，再以成本收益價值判斷行動。只報顯著不完整。
+
+## 10條深度理解問題 / Ten Deep Understanding Questions
+
+1. 顯著性剛低於與高於門檻解讀應否不同？
+2. 為何增大樣本提高力不改變效應量？
+3. 小相關顯著大相關不顯著如何解釋？
+4. 兩類錯誤如何權衡？為何審判更不能容忍第一類？
+5. 置信與可信區間區別？舉例。
+6. 方差分析邏輯與檢定關係？為何不能連續兩組檢定？
+7. 迴歸幾何解釋？標準化係數何時更有力？
+8. 中介調節如何區分？比較經典與自助法。
+9. 數據診斷從何開始？為何先探索分析？
+10. 編輯要求哪些統計資訊？邏輯是甚麼？
+
+建議先合上詳解，逐題寫下答案提綱，再對照後文。深度問題的價值在於暴露推理鏈缺失的一環：是概念混淆、證據類型判斷錯誤，還是忽略邊界條件？
+
+## Deep Dive 專題深挖
+
+### Deep Dive 1：中央極限
+
+平均抽樣分佈隨樣本趨常態，標準誤隨平方根下降。樣本四倍標準誤才減半，精確度收益遞減。
+
+定理不修復抽樣偏誤，偏誤被更精確估計。
+
+### Deep Dive 2：統計力
+
+力取決效應樣本水準設計。事前分析定樣本，事後以觀察效應算力是循環。
+
+低力漏真效應且顯著結果誇大效應。設計投資勝事後解釋。
+
+### Deep Dive 3：多重比較
+
+比較越多假陽性越高。方差分析整體檢定再校正事後比較。
+
+探索可多重比較但標明探索，以新數據驗證。
+
+### Deep Dive 4：迴歸診斷
+
+線性獨立等方差殘差假設影響推論。殘差影響點共線性診斷是分析部分。
+
+變量多不必然好，過度擬合新數據崩潰，交叉驗證評估推廣。
+
+### Deep Dive 5：缺失異常
+
+缺失機制決定處理，刪除可能偏誤，多重插補假設下穩健。
+
+異常先查輸入錯誤，刪除規則預先訂明做敏感度分析。
+
+## 形式模型與方程 / Formal Models and Equations
+
+以下方程把文字理論壓縮成可檢驗關係。每條附符號說明與含義；讀者應能指出參數改變時預測如何改變，以及甚麼數據會推翻形式化。
+
+$$SE = \frac{s}{\sqrt{n}}$$
+
+標準誤是標準差除樣本平方根，樣本越大越精確但收益遞減。
+
+$$t = \frac{\bar{X}_1 - \bar{X}_2}{SE_{diff}}$$
+
+檢定統計量是平均差除差標準誤，訊號對噪音比。
+
+$$d = \frac{\bar{X}_1 - \bar{X}_2}{s_p}$$
+
+效應量標準化差異，參考值須依領域解讀。
+
+$$\hat{Y} = b_0 + b_1 X_1 + b_2 X_2$$
+
+多元迴歸係數是控制其他變量時增加一單位預期變化。
+
+$$P(H \mid D) = \frac{P(D \mid H) P(H)}{P(D)}$$
+
+貝葉斯後驗與似然乘先驗成正比，先驗是明示既有證據。
+
+$$F = \frac{MS_{between}}{MS_{within}}$$
+
+方差分析比較組間組內變異，比值大表示差異超隨機波動。
+
+## 圖解總覽 / Visual Overview
+
+### 圖一 概念地圖 mindmap
+
+```mermaid
+mindmap
+  root((量化方法))
+    抽樣
+      代表性
+      隨機化
+    推論
+      檢定
+      區間
+    效應
+      大小
+      精確度
+    設計
+      效度
+      統計力
+```
+
+### 圖二 分析流程 flowchart
+
 ```mermaid
 flowchart TD
-    A["Population 總體<br/>N = 8,000,000 (香港成年人)"] --> B["Frame 抽樣框<br/>有電話/上網的人"]
-    B --> C["Sample 樣本<br/>N = 500 (隨機抽取)"]
-    C --> D["Data Collection 數據收集"]
-    D --> E["Sample Statistics<br/>樣本統計量"]
-    E --> F["Statistical Inference<br/>統計推論"]
-    F --> G["Population Parameter<br/>總體參數估計"]
-    G --> H["95% CI: [48.2, 51.8]<br/>置信區間"]
-    A2["Sampling Error<br/>抽樣誤差"] -.-> C
-    style A fill:#e3f2fd
-    style C fill:#e8f5e9
-    style G fill:#fff3e0
+  A[研究問題] --> B[設計抽樣]
+  B --> C[收集數據]
+  C --> D[探索診斷]
+  D --> E[正式分析]
+  E --> F[報告效應區間]
 ```
 
----
+### 圖三 實驗程序 sequence
 
-## 2. 假設檢定邏輯 — Hypothesis Testing
-
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 公式/數值 |
-|---|---|---|---|
-| Null hypothesis (H₀) | 零假設 | 沒有效應/沒有差異 | μ₁ = μ₂ |
-| Alternative hypothesis (H₁) | 替代假設 | 有效應/有差異 | μ₁ ≠ μ₂ |
-| p-value | p值 | 在H₀為真時觀察到此結果的概率 | p < 0.05 |
-| Type I error | 第一類錯誤 | 錯誤地拒絕真的H₀（假陽性） | α = 0.05 |
-| Type II error | 第二類錯誤 | 錯誤地接受假的H₀（假陰性） | β = 0.20 |
-| Statistical power | 統計力 | 正確地拒絕假的H₀的能力 | 1 - β = 0.80 |
-| Effect size | 效果量 | 效應的真實大小 | d, r, η² |
-
-### 2.2 理論與實證
-- **主要理論**: Fisher (1925) 顯著性檢定；Neyman-Pearson (1933) 假設檢定——兩者是不同的框架，不應混淆
-- **關鍵研究**: Cohen (1990) — *Things I Have Learned*: 心理學家平均只報告效果量的 30%；打開了現代「報告效果量」的運動
-- **重要數字**: 心理學研究中統計力的平均約 0.21（低於 0.80 的理想值）；這意味著大多數「不顯著」的結果可能是假陰性
-
-### 2.3 批判性觀察
-p < 0.05 不是魔術數字。這個閾值是 Ronald Fisher 任意選擇的（"it is convenient to take this point as a limit in judging whether a deviation is to be considered significant"）。把 0.049 和 0.051 視為有或沒有「科學意義」的區別，是對統計的迷信誤解。
-
-### 2.4 Deep test question
-如果你的研究結果是 p = 0.06，但效果量是 d = 0.80（非常大）。你會如何向臨床決策者報告這個結果？統計不顯著是否意味著這個大效應「不重要」？
-
-### 2.5 圖解
 ```mermaid
-flowchart LR
-    subgraph "決策 Truth"
-        A["H₀ True 零假設為真"] --> B{Decision 決策}
-        A2["H₀ False 零假設為假"] --> B
-        B -->|"Reject H₀<br/>拒絕H₀"| C["Type I Error<br/>α = 0.05<br/>假陽性"]:::bad
-        B -->|"Fail to reject<br/>不拒絕H₀"| D["Correct Decision<br/>正確接受"]
-        B -->|"Reject H₀<br/>拒絕H₀"| E["Correct Decision<br/>正確拒絕<br/>Power = 1-β"]:::good
-        B -->|"Fail to reject<br/>不拒絕H₀"| F["Type II Error<br/>β<br/>假陰性"]:::bad
-    end
-    classDef bad fill:#ffcdd2
-    classDef good fill:#c8e6c9
+sequenceDiagram
+  participant R as 研究者
+  participant P as 參與者
+  R->>P: 隨機分配
+  P-->>R: 完成測量
+  R->>R: 分析數據
+  R-->>P: 說明結果
 ```
 
----
+### 圖四 假設 state
 
-## 3. 變量關係 — Variable Relationships
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 例子 |
-|---|---|---|---|
-| Correlation | 相關 | 兩個變量共同變化的程度 | r = 0.65 |
-| Simple linear regression | 簡單線性迴歸 | 用一個變量預測另一個 | Ŷ = a + bX |
-| Multiple regression | 多元迴歸 | 用多個變量預測一個 | Ŷ = b₀ + b₁X₁ + b₂X₂ |
-| Mediation | 中介 | X→M→Y (M解釋X→Y的路徑) | 壓力→失眠→抑郁 |
-| Moderation | 調節 | Z改變X→Y關係的強度 | 社會支持×壓力→心理健康 |
-| Confounding variable | 混淆變量 | 同時影響X和Y的第三變量 | 年齡混淆了教育和記憶關係 |
-
-### 3.2 理論與實證
-- **主要理論**: Francis Galton (1885) 迴歸概念；Karl Pearson (1900) 積差相關係數
-- **關鍵研究**: Baron & Kenny (1986) 的中介檢驗程序在心理學文獻中被引用 90,000+ 次；Preacher & Hayes (2004) 的Bootstrap方法改進了它
-- **重要數字**: |r| > 0.10 = 小效應；|r| > 0.30 = 中效應；|r| > 0.50 = 大效應；Cohen's d: 0.20 = 小, 0.50 = 中, 0.80 = 大
-
-### 3.3 批判性觀察
-迴歸分析的幾何解釋是「在 N 維空間中找一條線使得所有數據點到線的距離平方和最小」——即 Ordinary Least Squares (OLS)。當研究者忽視假設（常態性、獨立性、均一變異）時，OLS 的估計會失效。診斷圖（residual plots）是每個研究者必須看的。
-
-### 3.4 Deep test question
-「自我效能感預測學業表現，r = 0.45」。請設計一個研究來區分三種可能的解釋：（1）自我效能導致更好的學業表現（因果方向）；（2）學業表現提升自我效能（反向因果）；（3）第三變量（如智商）解釋了這個關聯（混淆）
-
-### 3.5 圖解
 ```mermaid
-flowchart LR
-    subgraph "Correlation vs Causation"
-        A[X 變量] --> B{r = ?}
-        C[Y 變量] --> B
-        B --> D["Correlation<br/>相關：方向未知"]
-    end
-    
-    subgraph "Mediation 中介"
-        E[X] --> F[M]
-        F --> G[Y]
-        E -.->|"c' direct<br/>直接效應"| G
-        F -->|"a × b indirect<br/>間接效應"| G
-    end
-    
-    subgraph "Moderation 調節"
-        H[X] --> I{Y存在?}
-        J[Z 調節變量] --> I
-        I --> K[Y]
-    end
-    
-    style D fill:#fff9c4
-    style F fill:#e1f5fe
-    style I fill:#fce4ec
+stateDiagram-v2
+  [*] --> 零假設
+  零假設 --> 拒絕零假設
+  零假設 --> 未拒絕零假設
+  拒絕零假設 --> 複製驗證
+  未拒絕零假設 --> 檢視統計力
 ```
 
----
+### 圖五 變異 pie
 
-## 4. 實驗設計原理 — Experimental Design
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 效度威脅 |
-|---|---|---|---|
-| Independent variable (IV) | 自變量 | 實驗者操縱的變量 | 操縱有效性 |
-| Dependent variable (DV) | 因變量 | 被測量的結果 | 測量有效性 |
-| Control group | 控制組 | 不接受處理的對照組 | History threat |
-| Experimental group | 實驗組 | 接受處理的組 | Maturation threat |
-| Random assignment | 隨機分配 | 將參與者隨機分配到組 | Selection bias |
-| Confound | 混淆變量 | 與IV共變的非目標變量 | Internal validity |
-| Between-subjects | 組間設計 | 不同參與者在不同條件下 | Order effects |
-| Within-subjects | 組內設計 | 同一參與者在所有條件下 | Carry-over effects |
-
-### 4.2 理論與實證
-- **主要理論**: Campbell & Stanley (1963) 的效度威脅分類；Shadish et al. (2002) 的因果推論框架
-- **關鍵研究**: Rosenth & Fode (1963): 實驗者期望效應（Experimenter Expectancy Effect）：告訴主試哪些老鼠是「迷宫快速學習者」（實際隨機分配），那些組別的老鼠表現更好——證明主試的期望可以影響數據
-- **重要數字**: 雙盲設計（double-blind）可以消除約 80% 的期望效應；隨機分配在 N > 30 時開始有效控制混淆
-
-### 4.3 批判性觀察
-真正的「雙盲」在心理學研究中比在醫學中更難實現，因為研究者幾乎總是知道誰在接受什麼處理。安慰劑控制組在藥物研究中可行，但在心理干預（認知行為治療 vs 心理動力治療）中極難實現。
-
-### 4.4 Deep test question
-一個研究報告：「認知行為療法（CBT）在治療社交焦慮障礙方面比支持性療法更有效（d=0.65, p<0.01）。」請識別這個研究可能有的內在效度威脅，並說明研究者如何控制它們。
-
-### 4.5 圖解
 ```mermaid
-flowchart TD
-    A["Random Assignment<br/>隨機分配"] --> B["Experimental Group<br/>實驗組"]
-    A --> C["Control Group<br/>控制組"]
-    B --> D["Pre-test 前測"]
-    C --> E["Pre-test 前測"]
-    D --> F["Treatment X 處理"]
-    E --> G["No Treatment 或 Placebo"]
-    F --> H["Post-test 後測"]
-    G --> I["Post-test 後測"]
-    H --> J["ANOVA / t-test"]
-    I --> J
-    J --> K["Effect Size d"]
-    style A fill:#e3f2fd
-    style J fill:#c8e6c9
+pie title 變異來源示意
+  "組間" : 30
+  "組內" : 55
+  "測量誤差" : 15
 ```
 
----
+### 圖六 統計史 timeline
 
-## 5. 推論統計的哲學基礎 — Philosophy of Inference
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 批評 |
-|---|---|---|---|
-| Confidence Interval | 置信區間 | 區間覆蓋真實參數的概率 | 常被誤解 |
-| Bayesian Credible Interval | 可信區間 | 參數在區間內的後驗概率 | 需要先驗分佈 |
-| Likelihood | 似然 | 給定參數下觀察數據的概率 | 不是概率 |
-| Bayesian updating | 貝葉斯更新 | 用新數據更新先驗概率 | 計算複雜 |
-| AIC/BIC | 赤池/貝葉斯信息準則 | 模型比較標準 | 模型複雜度vs擬合 |
-| Bayesian vs Frequentist | 貝葉斯 vs 頻率派 | 概率的兩種解釋 | 持續的哲學爭論 |
-
-### 5.2 理論與實證
-- **主要理論**: Thomas Bayes (1763) 貝葉斯定理；Pierre-Simon Laplace (1812) 拉普拉斯繼續發展
-- **關鍵研究**: Wagenmakers (2007): 貝葉斯因子（Bayes Factor）作為 p-value 的替代；Kruschke (2011): *Doing Bayesian Data Analysis*
-- **重要數字**: 貝葉斯因子 BF₁₀ > 10 = 強證據支持 H₁；BF₁₀ < 0.1 = 強證據支持 H₀；0.1 < BF₁₀ < 10 = 數據不足以下結論
-
-### 5.3 批判性觀察
-95% 置信區間最常見的誤解是：「有 95% 的概率真實參數在這個區間內。」這是錯誤的。正確解讀是：「如果我們重複這個研究 100 次，95 個置信區間會包含真實參數。」但這種重複抽樣的頻率解讀對單一研究的解讀幫助有限。
-
-### 5.4 Deep test question
-用貝葉斯定理計算：如果一種測驗對抑鬱症篩查的敏感度（sensitivity）是 85%，特異度（specificity）是 80%，而在一般人群中抑鬱症的患病率（prevalence）是 10%，那麼一個陽性結果（positive test）的實際患病概率是多少？（後驗概率 = 31.5%）
-
-### 5.5 圖解
 ```mermaid
-flowchart TD
-    A[Bayes Theorem 貝葉斯定理] --> B["P(θ|data) ∝ P(data|θ) × P(θ)<br/>後驗 ∝ 似然 × 先驗"]
-    A --> C["Prior Distribution<br/>先驗分佈"]
-    A --> D["Likelihood Function<br/>似然函數"]
-    C --> E["Posterior Distribution<br/>後驗分佈"]
-    D --> E
-    E --> F["更新後的信念<br/>Updated Belief"]
-    F --> G["成為下一次研究<br/>的新先驗"]
-    G --> C
-    C2["Flat Prior<br/>無信息先驗"]:::flat
-    C3["Informed Prior<br/>信息先驗"]:::inf
-    classDef flat fill:#e3f2fd
-    classDef inf fill:#fff9c4
-    style E fill:#c8e6c9
+timeline
+  title 里程碑
+  1763 : Bayes 定理
+  1925 : Fisher 設計
+  1933 : Neyman Pearson
+  1946 : Stevens 測量
+  1988 : Cohen 效應量
 ```
 
----
+## 詳解 / Solutions
 
-## 深度自測問題詳解（中英對照）
+### 詳解 1 / Solution 1
 
-## 詳解 1: p = 0.049 vs p = 0.051
-**問題**: 為什麼 0.049 和 0.051 的差異不意味著「有效應」和「無效應」之間的質量差異？
+**題目回顧**：門檻解讀
 
-**Answer**: p-value 是連續函數，不是二元開關。p = 0.049 的意思是「如果零假設為真，有 4.9% 的概率觀察到這個數據」；p = 0.051 的意思是「有 5.1% 的概率」。兩者之間的實際差異是 0.2 個百分點——幾乎可以忽略不計。研究者應該報告精確的 p-value（p = 0.0493），而不是簡單地說「p < 0.05」。更好的做法是報告效果量和置信區間。
+門檻兩側證據幾乎相同，二分是慣例非斷裂。報告精確值效應區間，以複製累積。
 
-**心理學意義**: ASA (American Statistical Association) 2016 年的聲明明確指出：不應該把 p-value 閾值當作科學結論或商業決策的判斷標準。
+剛過稱發現剛不過稱無效應製造文獻扭曲。
 
----
+### 詳解 2 / Solution 2
 
-## 詳解 2: 效果量與樣本大小的關係
-**問題**: 為什麼增加樣本大小不能「拯救」一個小的效果量？
+**題目回顧**：樣本效應
 
-**Answer**: 效果量（effect size）是總體參數，與樣本大小無關。Cohen's d = (μ₁ - μ₂) / σpooled——這個比值不包含 N。樣本大小影響的是 p-value（通過標準誤：SE = σ/√N）。當 N 增加時，標準誤變小，p-value 變小，但效果量本身不變。一個 d = 0.10 的效應在臨床上可能沒有價值，無論 N 有多大。
+效應量是總體參數不含樣本，增大樣本降低標準誤提高偵測。先定最小有意義效應再算樣本。
 
-**心理學意義**: 這個原則是反對「N越大越好」的關鍵論點。大樣本研究如果報告的是小效果量，那麼即使 p < 0.001，也應該在討論部分誠實地說「這個效應太小，實際意義有限」。
+盲目增大使無意義效應顯著浪費資源。
 
----
+### 詳解 3 / Solution 3
 
-## 詳解 3: ANOVA 的邏輯
-**問題**: 為什麼不能用一系列 t-tests 比較多組？
+**題目回顧**：相關顯著
 
-**Answer**: 如果你用 t-test 比較 5 組的所有配對（共 10 個比較），在 α = 0.05 時，即使所有組別來自同一總體（無真實差異），你也預期有 10 × 0.05 = 0.5 個「顯著」結果。這是 Familywise Error Rate (FWER) 的膨脹。ANOVA 通過比較「組間變異」和「組內變異」的比例來控制這個問題：F = MSbetween / MSwithin。F 檢定告訴你「至少有一對組別有差異」，然後事後比較（post-hoc tests）告訴你哪幾對。
+顯著受效應與樣本影響，大樣本小相關顯著，小樣本大相關區間寬。
 
-**心理學意義**: 這就是為什麼讀文獻時要區分「 omnibus test」（ANOVA 整體顯著）和「pairwise comparisons」（具體配對）。很多「顯著」的配對比較實際上是假陽性。
+報告相關樣本區間，不只顯著與否。
 
----
+### 詳解 4 / Solution 4
 
-## 詳解 4: 迴歸的幾何解釋
-**問題**: 迴歸線在幾何上代表什麼？β係數的直覺解釋是什麼？
+**題目回顧**：錯誤權衡
 
-**Answer**: 迴歸線是「使得所有數據點到線的垂直距離平方和最小」的那條線。β₁ 告訴你：當 X 增加一個標準差單位時，Y 預期增加 β₁ 個標準差單位（在標準化迴歸中）。標準化迴歸讓你可以比較不同度量單位的變量的相對影響——例如，在預測學術成就時，標準化 β (智商) = 0.45 > β (動機) = 0.30，說明智力的相對影響更大。
+降第一類通常升第二類，除非增大樣本改善測量。審判寧縱勿枉是價值判斷，篩查寧假陽性不漏診。
 
-**心理學意義**: R² = 0.45 告訴你「這個迴歸模型解釋了 45% 的 Y 變異」——但也意味著有 55% 的變異是未解釋的。在預測人類行為時，55% 的未解釋變異是巨大的。
+權衡依後果明示非自動慣例。
 
----
+### 詳解 5 / Solution 5
 
-## 詳解 5: 中介與調節的區別
-**問題**: 「社會支持」是調節變量（moderator）還是中介變量（mediator）？
+**題目回顧**：兩區間
 
-**Answer**: 取決於研究問題。如果你想知道「為什麼」社會支持改善心理健康（X=社會支持，M=自尊，Y=心理健康），那麼社會支持是 X。如果你想知道「什麼條件下」社會支持更有效（X=社會支持，Z=壓力水平，Y=心理健康），那麼社會支持是自變量，而壓力水平是調節變量。統計上的區別：中介路徑是連續的（路徑分析），調節效應通常通過交互項（X×Z）建模。
+置信區間是程序覆蓋率，單一區間無參數機率。可信區間在先驗模型下是後驗機率。
 
-**心理學意義**: 混淆中介和調節在文獻中非常普遍，但概念上它們回答的是完全不同的問題：「為什麼」vs「什麼條件下」。
+數值可近含義不同，註明方法先驗。
 
----
+### 詳解 6 / Solution 6
 
-## 詳解 6: 臨床顯著性 vs 統計顯著性
-**問題**: 一個減肥藥物的隨機對照試驗顯示：治療組和控制組的體重差異是 2.3 kg（p < 0.001）。這個結果在臨床上有意義嗎？
+**題目回顧**：方差分析
 
-**Answer**: 這取決於 context。對於大多數健康成年人，2.3 kg 的體重差異在臨床上可能不重要。但如果這是針對病態肥胖患者的手術前減肥目標，或者這個數字是累積的（每年 2.3 kg × 5 年 = 11.5 kg），臨床意義就不同了。Jacobson & Truax (1991) 提出的臨床顯著性標準：康復概率 vs 正常功能範圍。
+比較組間組內變異整體控制多重錯誤，兩組時與檢定等價。連續檢定膨脹假陽性。
 
-**心理學意義**: 這就是為什麼 FDA 批准新藥需要的不僅是統計顯著性，還需要臨床顯著性（clinical significance）。統計學家 Blanton & Jaccard 呼籲在報告中直接報告原始分數的差異，而不是只報告標準化效果量。
+整體顯著後校正事後比較報告效應。
 
----
+### 詳解 7 / Solution 7
 
-## 詳解 7: 多重共線性診斷
-**問題**: 在迴歸分析中，如果 VIF > 10，意味著什麼？如何處理？
+**題目回顧**：迴歸幾何
 
-**Answer**: VIF (Variance Inflation Factor) > 10 意味著某個自變量可以被其他自變量高度預測（r > 0.90），造成 β 估計的不穩定（標準誤膨脹）。診斷方法：計算每個自變量的 VIF；如果 VIF > 5，擔心；VIF > 10，確實有問題。處理方法：（1）移除冗餘變量；（2）合併變量；（3）使用 Ridge Regression（正則化）；（4）使用主成分分析（PCA）降維。
+迴歸線使殘差平方和最小。標準化以標準差為單位便於比較不同量尺。
 
-**心理學意義**: 在心理學研究中，多重共線性經常出現——例如，自尊、自我效能、自我價值感往往高度相關（r > 0.70），直接全部放進迴歸模型會造成估計不穩定。
+標準化依樣本變異跨研究謹慎，原始單位貼近決策。
 
----
+### 詳解 8 / Solution 8
 
-## 詳解 8: Type I / II Error 的權衡
-**問題**: 為什麼在犯罪審判中我們更不能容忍 Type I Error（錯判無辜者有罪）？這與心理學研究的權衡有何相似之處？
+**題目回顧**：中介調節
 
-**Answer**: 在刑事司法中：Type I Error = 錯誤地惩罚無辜者（false positive）；Type II Error = 錯誤地释放有罪者（false negative）。我們設計司法系統時，寧可放过壞人也不能冤枉好人——這是「疑點利益歸於被告」的原則。在心理學研究中：當研究影響公共政策（如心理健康篩查）時，Type I Error 意味著浪費資源在無效干預上，Type II Error 意味著忽視了有效的干預。權衡取決於決策後果。
+中介回答機制經何傳遞，調節回答條件何時更強以交互表示。
 
-**心理學意義**: 這個類比說明：沒有 universally correct 的 α 閾值。研究者必須根據研究的實際後果來選擇 α 水準。
+自助法估間接效應區間優逐步法，但因果需時間順序混淆控制。
 
----
+### 詳解 9 / Solution 9
 
-## 詳解 9: 探索性數據分析（EDA）
-**問題**: 在正式假設檢定之前，應該做哪些數據診斷？
+**題目回顧**：探索分析
 
-**Answer**: （1）檢查缺失數據模式（MCAR/MAR/MNAR）；（2）繪製分佈圖（histogram, boxplot）檢查常態性；（3）繪製散點圖檢查線性假設；（4）繪製殘差圖檢查均一變異假設；（5）檢查異常值（outliers）；（6）計算描述統計量並與文獻比較；（7）檢查數據輸入錯誤（impossible values）。Tukey (1977) 的 EDA 哲學：讓數據說話，再問統計問題。
+查缺失輸入分佈異常線性殘差再正式檢定，發現問題模式。
 
-**心理學意義**: 很多研究者在看到數據之前就已經決定了要做的統計檢定——這是 confirmation bias 的統計版本。EDA 強迫你先理解數據，再建模。
+探索假設標明探索，以新數據驗證避免雙重使用。
 
----
+### 詳解 10 / Solution 10
 
-## 詳解 10: 現代報告標準
-**問題**: APA 7th edition 的統計報告標準有哪些重要變化？
+**題目回顧**：報告標準
 
-**Answer**: 主要變化包括：（1）報告精確 p-value（如 p = .003 而非 p < .01）；（2）必須報告效果量和置信區間；（3）標準化迴歸係數應報告非標準化和標準化兩種；（4）報告效用值（power analysis）的計算；（5）明確說明數據排除標準（exclusion criteria）；（6）使用 BEES 語法（effect size + CI）而不是僅報告 p-value；（7）二維度效應量（區分估計和精度）。
+精確顯著效應區間樣本排除信度力依據數據可得性，讓讀者評估並複製。
 
-**心理學意義**: 這些標準的改變是心理學界對複製危機的直接回應。過去「只報告 p < 0.05」的慣例掩蓋了大量不穩定的發現。
+透明把信任轉到可檢查證據。
 
----
+## 學習計劃與練習 / Study Plan and Practice
 
-## 5 個 Mermaid 圖解
+以下計劃把本章轉化為四週可執行安排。重點是間隔提取練習，而非重讀劃線。
 
-## 📊 Diagram 1: 假設檢定的決策框架
-```mermaid
-flowchart TD
-    A["Research Question<br/>研究問題"] --> B["Formulate H₀ and H₁<br/>建立假設"]
-    B --> C["Set α = 0.05<br/>設定顯著性水準"]
-    C --> D["Design Study<br/>設計研究"]
-    D --> E["Collect Data<br/>收集數據"]
-    E --> F["Calculate Test Statistic<br/>計算檢定統計量"]
-    F --> G{p < 0.05?}
-    G -->|"Yes<br/>顯著"| H["Reject H₀<br/>拒絕零假設"]
-    G -->|"No<br/>不顯著"| I["Fail to Reject H₀<br/>不拒絕零假設"]
-    H --> J["Report: d, 95% CI<br/>報告效果量和置信區間"]
-    I --> J
-    K["Effect Size<br/>效果量"] --> J
-    J --> L["Interpretation<br/>結論解讀"]
-    L --> M["Does result matter<br/>in practice?<br/>臨床意義?"]
-    M -->|"Yes<br/>有意義"| N["Significant & Meaningful<br/>顯著且有意義"]:::good
-    M -->|"No<br/>無意義"| O["Significant but Trivial<br/>顯著但瑣碎"]:::warn
-    classDef good fill:#c8e6c9
-    classDef warn fill:#fff9c4
-```
+### 第 1 週 Week 1
 
-## 📊 Diagram 2: ANOVA 邏輯
-```mermaid
-flowchart TD
-    A[Total Variation<br/>總變異 SST] --> B[SSbetween<br/>組間變異]
-    A --> C[SSwithin<br/>組內變異]
-    B --> D["Between-Group Variance<br/>MSbetween = SSbetween / df₁"]
-    C --> E["Within-Group Variance<br/>MSwithin = SSwithin / df₂"]
-    D --> F["F = MSbetween / MSwithin"]
-    E --> F
-    F --> G{F > Fcrit?}
-    G -->|"Yes<br/>p<0.05"| H["At least one group differs<br/>至少一組有差異"]:::good
-    G -->|"No<br/>p>0.05"| I["No significant difference<br/>無顯著差異"]:::bad
-    H --> J["Post-hoc Tests<br/>事後比較<br/>Tukey / Bonferroni"]
-    classDef good fill:#c8e6c9
-    classDef bad fill:#ffcdd2
-```
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
 
-## 📊 Diagram 3: 迴歸分析模型光譜
-```mermaid
-flowchart LR
-    A[Simple Regression<br/>簡單迴歸] --> B["Y = β₀ + β₁X₁<br/>1 IV → 1 DV"]
-    A --> C[Multiple Regression<br/>多元迴歸]
-    C --> D["Y = β₀ + β₁X₁ + β₂X₂ + ...<br/>Multiple IV → 1 DV"]
-    C --> E[Hierarchical Regression<br/>層次迴歸]
-    E --> F["Block 1: Demographics<br/>Block 2: Personality<br/>Block 3: Interaction"]
-    D --> G[Logistic Regression<br/>邏輯迴歸]
-    G --> H["Y = binary (0/1)<br/>DV是二元分類"]
-    H --> I[Mediation Analysis<br/>中介分析]
-    H --> J[Moderation Analysis<br/>調節分析]
-    style A fill:#e3f2fd
-    style D fill:#e8f5e9
-    style G fill:#fce4ec
-```
+### 第 2 週 Week 2
 
-## 📊 Diagram 4: 統計方法的選擇決策樹
-```mermaid
-flowchart TD
-    A["How many IVs?<br/>有多少自變量？"] --> B{1個?}
-    A --> C{2+個?}
-    B -->|"1"| D["DV類型?"]
-    B -->|"2+"| E["相關or獨立?"]
-    C -->|"獨立組別"| F["One-way ANOVA"]
-    C -->|"混合"| G["Mixed ANOVA"]
-    D -->|"連續"| H["Correlation /<br/>Simple Regression"]
-    D -->|"二元分類"| I["Chi-square /<br/>Logistic Regression"]
-    E -->|"共享IV"| J["Repeated Measures<br/>ANOVA"]
-    E -->|"獨立IV"| K["Factorial ANOVA"]
-    J --> L["Post-hoc Tests"]
-    K --> L
-    F --> M["Effect Size η²"]
-    G --> M
-    style D fill:#fff9c4
-    style F fill:#c8e6c9
-    style H fill:#e1f5fe
-```
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
 
-## 📊 Diagram 5: 貝葉斯 vs 頻率派推論比較
-```mermaid
-flowchart TD
-    subgraph "Frequentist 頻率派"
-        A["Parameter θ is FIXED<br/>參數是固定的"]
-        A --> B["Data D is RANDOM<br/>數據是隨機的"]
-        B --> C["P(D|θ) = Likelihood<br/>似然函數"]
-        C --> D["Maximum Likelihood<br/>最大似然估計"]
-        D --> E["95% CI: coverage probability<br/>置信區間"]
-    end
-    
-    subgraph "Bayesian 貝葉斯派"
-        F["Parameter θ is RANDOM<br/>參數是隨機的"]
-        F --> G["Data D is FIXED<br/>數據是固定的"]
-        G --> H["P(θ|D) ∝ P(D|θ) × P(θ)<br/>後驗 ∝ 似然 × 先驗"]
-        H --> I["Posterior Distribution<br/>後驗分佈"]
-        I --> J["Posterior Mean/Median<br/>後驗均值/中位數"]
-        J --> K["Credible Interval<br/>可信區間"]
-    end
-    
-    L["Bayes Factor BF₁₀<br/>比較H₀和H₁的相對證據"]:::bf
-    I --> L
-    D -.->|"不同的哲學"| L
-    classDef bf fill:#fff3e0
-    style F fill:#e3f2fd
-    style A fill:#e8f5e9
-```
+### 第 3 週 Week 3
 
----
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
 
-## 總結
-1. **抽樣是推論的起點**: 隨機抽樣的代表性決定了結論的可推廣性
-2. **p-value 不是魔法閾值**: 0.049 和 0.051 的實際差異可以忽略不計
-3. **效果量是靈魂**: 統計顯著性 + 大效果量 = 有價值的發現
-4. **貝葉斯思維是未來**: 結合先驗知識和數據更新信念的框架日益重要
-5. **統計素養是批判性思維的基礎**: 理解數字的局限比會計算更重要
+### 第 4 週 Week 4
 
+- 閱讀核心模型並合上教材默寫要點。
+- 完成兩條深度問題的提綱。
+- 整理錯題與概念混淆清單。
+- 用新例子檢驗每個模型。
+- 與同儕互相提問並記錄分歧。
 
+### 練習原則 Practice principles
 
-## Key References (袁騰飛式 Research-Based)
+- 先提取後對照，錯誤最有學習價值。
+- 例子要換情境，避免只記原例。
+- 每個主張標明證據類型。
+- 每個結論寫出邊界條件。
+- 定期回顧舊章節做間隔複習。
+- 把術語中英對照做成卡片。
+- 練習向外行解釋專業概念。
+- 考試前以限時提綱代替重讀。
 
-| Citation | Year | Contribution |
+## 統計計算實作與實證錨點補充 / Worked Calculations and Empirical Anchors
+
+### 先分清四種問題：描述、推論、預測、因果
+
+量化方法最常見的錯誤不是算錯，而是用錯工具回答問題。描述統計回答「這批資料長甚麼樣」；推論統計回答「由樣本能對母群說甚麼」；預測模型回答「給新個案一個估計有多準」；因果推論回答「若介入改變，結果會否改變」。同一迴歸係數可以服務預測，卻不自動服務因果，因為混淆、反向因果與選擇偏差不會被顯著性消除。Fisher (1925) 建立顯著檢定與實驗設計傳統，Neyman and Pearson (1933) 補上兩類錯誤與檢定力框架，Cohen (1988) 把效應量與統計力帶入心理學日常；三者合起來才是完整判讀：證據強度、錯誤風險、效應大小缺一不可。
+
+### Worked example 一：平均、標準差與標準誤不要混淆
+
+五名學生反應時間增益分數為 12、14、15、13、16。平均 $\bar{x}=(12+14+15+13+16)/5=70/5=14$。離均差為 -2、0、1、-1、2，平方和 $4+0+1+1+4=10$。樣本變異數除以 $n-1$ 而非 $n$，因為用樣本平均估計母群平均損失一個自由度：$s^2=10/4=2.5$，標準差 $s=\sqrt{2.5}\approx1.58$，描述個體之間散佈。平均數標準誤 $SE=s/\sqrt{n}=1.58/\sqrt{5}\approx0.71$，描述樣本平均作為母群估計的不確定性。報告時把 SD 與 SE 混用會嚴重誤導：圖中誤差棒若是 SE，看起來比個體散佈窄得多。寫作規範是圖註明誤差棒定義，正文同時給平均、標準差、樣本量與信賴區間。
+
+### Worked example 二：獨立樣本 t 檢定全流程
+
+假設新記憶訓練組 $n_1=20$、平均 52、標準差 8；對照組 $n_2=20$、平均 46、標準差 10。第一步算合併變異數：$s_p^2=[19(8^2)+19(10^2)]/38=(1216+1900)/38=82$，$s_p\approx9.06$。第二步算平均差標準誤：$SE_{diff}=9.06\sqrt{1/20+1/20}=9.06\times0.316\approx2.86$。第三步 $t=(52-46)/2.86\approx2.10$，自由度 38，雙尾 $p\approx0.043$。第四步效應量 $d=6/9.06\approx0.66$，屬中至大。第五步 95% 信賴區間：臨界值約 2.024，區間 $6\pm2.024\times2.86=6\pm5.80$，即約 $[0.20,11.80]$。完整結論不是「訓練有效，p 小於 .05」，而是「平均高 6 分，d 約 0.66，但區間下限接近零，估計仍不精確，需要更大樣本複製」。若兩組變異明顯不等或樣本量不等，應改用 Welch t 檢定；若分佈嚴重偏斜或有極端異常值，要檢查資料生成過程，考慮穩健方法而非機械刪除不順眼的數據。
+
+### Worked example 三：相關、迴歸與殘差
+
+設焦慮分數 $x$ 與表現 $y$ 相關 $r=0.60$，$SD_x=5$、$SD_y=10$、平均分別為 50 與 70。斜率 $b=r(SD_y/SD_x)=0.60\times2=1.2$，即 $x$ 每高 1 分，預測 $y$ 高 1.2 分；截距 $a=70-1.2\times50=10$，方程 $\hat{y}=10+1.2x$。當 $x=55$，$\hat{y}=76$。$R^2=0.36$ 表示模型解釋 36% 變異，殘差標準差 $10\sqrt{1-0.36}=8$，所以個人預測仍有約正負 16 分的 95% 粗略範圍。判讀陷阱有三：相關對異常值敏感，要看散點圖；關係可能非線性，例如焦慮與表現常呈倒 U 形，線性 $r$ 接近零不代表無關係；迴歸預測不證明焦慮造成表現改變，可能有睡眠、能力與考試難度等第三變量。報告迴歸時要給斜率單位、信賴區間、$R^2$、殘差診斷與預測範圍，而不是只給 p 值。
+
+### Worked example 四：卡方檢定、勝算比與效應量
+
+隨機試驗中治療組 50 人有 30 人改善，對照組 50 人有 20 人改善。總改善 50 人、未改善 50 人，每組期望次數都是 25。卡方 $\chi^2=\sum (O-E)^2/E$，四格各貢獻 $(5^2)/25=1$，總計 $\chi^2=4.00$，自由度 1，$p\approx0.046$。效應量 $\phi=\sqrt{\chi^2/N}=\sqrt{4/100}=0.20$。勝算比 $OR=(30/20)/(20/30)=2.25$，但風險比只是 $(30/50)/(20/50)=1.50$，絕對差是 20 個百分點，需治人數 $1/0.20=5$。同一結果用勝算比說「機會高 2.25 倍」容易誇大，因為勝算不等於概率。臨床與政策溝通應優先給絕對差與需治人數，再補相對指標與信賴區間。若期望次數太小，卡方近似不可靠，應考慮 Fisher 精確檢定或精確方法。
+
+### Worked example 五：多重比較與統計力
+
+若做 20 次獨立檢定、每次顯著水準 0.05，即使所有虛無假設都真，至少一次假陽性的概率是 $1-0.95^{20}\approx1-0.358=0.642$，即約 64%。這就是 Simmons, Nelson and Simonsohn (2011) 指出研究者自由度危險的原因：多個因變量、多次窺看數據、選擇性報告條件，都會膨脹假陽性。修正方法包括預先指定主要結果、Bonferroni 或 false discovery rate 控制、以及把探索性分析明確標籤。統計力方面，雙組比較要偵測 $d=0.50$、顯著水準 0.05、力 0.80，每組約需 64 人；若每組只有 20 人，力約三成多，陰性結果幾乎不能排除中效應。Cohen (1988) 的核心警告正是心理學長期樣本太小，令文獻充滿不穩定估計。設計研究時應先定最小有意義效應，再算樣本量，而不是做完才用觀察效應做事後力分析。
+
+### 實證錨點表：方法史上的關鍵教訓
+
+| 文獻 | 教訓 | 對日常分析的要求 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| Meehl (1967) | 大樣本下幾乎任何虛無假設都會被拒絕，因為真實世界效應很少恰好為零 | 問效應是否大到有理論或實務意義，而非只問是否顯著 |
+| Cohen (1988) | 效應量與統計力是設計語言，不是事後裝飾 | 報告 d、r、勝算比等並解釋情境意義 |
+| Ioannidis (2005) | 低先驗概率、小樣本、多重檢定與發表偏誤下，已發表顯著結果多數可為假 | 對驚人新發現要求獨立複製與預先註冊 |
+| Simmons, Nelson and Simonsohn (2011) | 研究者自由度可把假陽性率推高至遠超 5% | 預先登記樣本量、排除準則與主要分析 |
+| Open Science Collaboration (2015) | 100 項研究複製中約 36% 達顯著，效應平均減半 | 用統合分析與多實驗室複製估計真實效應 |
+| Gelman and Loken (2014) | 即使無刻意 p-hacking，依資料選擇分析路徑也會造成分岔路徑花園問題 | 區分探索與驗證，報告分析選擇敏感度 |
+| Lakens (2017) 等價檢定傳統 | 不顯著不等於證明無效應 | 要主張「無有意義差異」，用等價界限做 TOST 檢定 |
+| APA Task Force on Statistical Inference (1999) | 顯著檢定只是工具箱一員 | 給效應量、信賴區間、圖形與假設檢查 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+### 雙語術語擴充
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+| English | 中文 | 判讀要點 |
+|---|---|---|
+| Sampling distribution | 抽樣分佈 | 重覆抽樣時統計量的分佈，推論的基礎 |
+| Standard error | 標準誤 | 估計量的抽樣不確定性，不同於標準差 |
+| Confidence interval | 信賴區間 | 與資料相容的參數值範圍，程序覆蓋率為 95% |
+| Type I error | 第一類錯誤 | 虛無為真時誤拒 |
+| Type II error | 第二類錯誤 | 真有效應時未能偵測 |
+| Statistical power | 統計力 | 真有效應時正確偵測的概率 |
+| Effect size | 效應量 | 差異或關係大小的標準化或原始單位度量 |
+| P-hacking | p 值操弄 | 利用分析彈性追逐顯著 |
+| Preregistration | 預先註冊 | 事先鎖定假設與主要分析 |
+| Multiple comparisons | 多重比較 | 多次檢定膨脹家族錯誤率 |
+| Regression to the mean | 向平均回歸 | 極端分數下次傾向較不極端 |
+| Heteroscedasticity | 異質變異 | 殘差散佈隨預測值改變 |
+| Multicollinearity | 多重共線性 | 預測變量高度相關令係數不穩定 |
+| Missing at random | 隨機缺失 | 缺失可由已觀察變量解釋的假設 |
+| Sensitivity analysis | 敏感度分析 | 換假設或方法看結論是否穩健 |
+| Equivalence testing | 等價檢定 | 主動檢驗效應是否小於有意義界限 |
 
+### 誤解澄清
 
+第一，p 值不是虛無假設為真的概率，也不是效應為真的概率；它是假設虛無與模型正確時，得到至少同樣極端資料的概率。第二，95% 信賴區間不是「真值有 95% 概率在此區間」的頻率學派說法，正確理解是程序長期覆蓋率，實務上可讀作相容值範圍。第三，不顯著不等於無效應，可能只是力不足；要看區間是否排除有意義效應。第四，控制變量越多越好是錯的：控制中介變量會消去真效應，控制碰撞變量會製造假關聯，因果圖應先於迴歸。第五，異常值不可因「影響顯著」而刪除；先查記錄錯誤，再預先定穩健方法並報告含與不含異常值的結果。第六，量表分數是序數還是等距要論證，不能因軟件能算平均便假設間距相等；但亦不需教條，重點是結論對測量假設是否穩健。
 
-## 中文總結 (Bilingual Summary)
+### 應用題詳解
 
-呢個 course 涵蓋咗以下核心概念：
+**應用題一：** 研究報告「介入組進步顯著，p=.04；對照組進步不顯著，p=.20，所以介入優於對照」。錯在哪？**詳解：** 顯著與不顯著之差本身未必顯著。正確做法是直接檢定組別乘時間交互作用或平均差，給差異估計與信賴區間。兩組 p 值受各自樣本量與變異影響，不能用來比較效應大小。這是心理學文獻最常見的推論錯誤之一。
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+**應用題二：** 問卷信度 Cronbach's alpha 為 0.95，作者宣稱效度極佳。請評估。**詳解：** Alpha 只反映題目內部一致，題目高度重覆亦可推高 alpha；效度需要內容、因素結構、與外在準則關係、區辨效度與測量恆等性證據。信度是效度的上限條件之一，不是效度本身。若量表量錯構念，量得再一致也只是精確地量錯。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+**應用題三：** 學生用 30 個預測變量迴歸 60 名參與者的幸福感，$R^2=0.70$，宣稱模型極準。請評估。**詳解：** 預測變量相對樣本太多，模型會過擬合噪音，樣本內 $R^2$ 膨脹。應報告調整 $R^2$，更重要是交叉驗證或獨立測試集表現、預測變量預先選擇理據、多重共線性與殘差診斷。若交叉驗證 $R^2$ 跌至 0.10，結論應以泛化表現為準。預測與解釋也要分開：預測準不代表每個係數是因果效應。
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
+**應用題四：** 兩組平均差 2 分，95% 信賴區間為 [-1, 5]，最小有意義差異定為 4 分。結論是甚麼？**詳解：** 區間包含零，也包含 4 至 5 分的有意義效應，所以既不能宣稱有效，也不能宣稱無效；結論是證據不足、估計不精確，需要更大樣本。若區間為 [-1, 2] 且等價界限為正負 4，則可支持無有意義差異。這示範信賴區間比二分顯著判斷提供更多資訊。
 
 
-## Extended Notes (袁騰飛式)
+## 一頁總結 / One-Page Summary
 
-### Historical Context
+- 代表性決定推廣，隨機分配支持因果。
+- 顯著不是效應大小也不是假設機率。
+- 效應量區間是報告核心。
+- 先定有意義效應與力。
+- 診斷透明不可省略。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+一頁記住：每個數字問估計甚麼、不確定多少、假設甚麼。能回答才算讀懂量化結果。
 
-### Modern Applications
+## 延伸閱讀 / Further Reading
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+- Fisher, R. A. (1925). Statistical Methods for Research Workers.
+- Neyman, J., & Pearson, E. S. (1933). Efficient tests of hypotheses.
+- Stevens, S. S. (1946). On the theory of scales of measurement.
+- Campbell, D. T., & Stanley, J. C. (1963). Experimental and Quasi-Experimental Designs.
+- Cohen, J. (1988). Statistical Power Analysis.
+- Cohen, J. (1994). The earth is round. American Psychologist.
+- Baron, R. M., & Kenny, D. A. (1986). Moderator-mediator distinction.
 
-### Experimental Methods
+閱讀建議：先讀教科書建立地圖，再讀經典原文感受研究者如何提出問題，最後讀當代評論或複製研究，觀察主張如何被修正。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。

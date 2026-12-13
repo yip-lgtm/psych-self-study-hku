@@ -1,421 +1,581 @@
-# PSYC2060 — Research and Quantitative Methods in Psychology
+# PSYC2060 — Research and Quantitative Methods in Psychology 研究與量化方法
 
-/** HKU | BPsych | 6 credits | Methods Core */
-**自學路徑**: BSc → MPhil → PhD / Research Methods / Statistics
+**HKU BPsych | 6 credits | Methods Core**
 
----
+本課訓練把心理學問題轉成可檢驗設計：界定構念、選擇比較、控制混淆、估計效應與
+不確定性，並誠實報告研究自由度。統計不是讀星號，而是設計邏輯的延伸。原稿無關
+物理公式已移除。
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
+讀法：先用心智模型建立地圖，再用分歧檢驗證據強度，最後用深度問題與詳解把概念轉成可操作判斷。數字例子為教學演算；引用研究時須回查樣本、測量與不確定性，不可把相關直接讀成因果。
 
-### 1. 隨機分配與隨機抽樣 — 實驗有效性的兩個支柱
-**專家如何思考**: 隨機分配(random assignment)和隨機抽樣(random sampling)是兩個不同的概念——前者是內部效度的保障，後者是外部效度的保障。專家知道：在大多數心理學研究中，我們使用便利樣本（convenience sampling）而非隨機抽樣，但必須使用隨機分配來建立因果推論。
-**典型學者**: Fisher (1926) — 隨機化實驗設計的創始人；Cochran (1977) — 抽樣方法論
-**驗證案例**: Fisher 的「女士品茶」實驗（1935）：首次系統化了隨機分配的重要性；在這之前，農業實驗往往沒有控制混淆變量；隨機分配使得實驗組和對照組在所有已知和未知變量上可比較
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-### 2. 因果推論的邏輯 — 内部效度的核心要求
-**專家如何思考**: 只有滿足三個條件才能推論因果：（1）變量間有共變（covariation）；（2）時間順序（X 先於 Y）；（3）排除混淆變量（spuriousness）。實驗是建立因果推論的最強方法，但不是唯一方法。
-**典型學者**: Cook & Campbell (1979) — 准實驗設計；Shadish et al. (2002) — 因果推論框架
-**驗證案例**: Angrist & Pischke (2009) 的「設計下的因果推論」(design-based causal inference)顯示：在很多現實條件下，自然實驗（natural experiments）和工具變量（instrumental variables）可以比實驗更可靠地建立因果關係
-
-### 3. 統計推論的邏輯 — 假設檢驗的哲學
-**專家如何思考**: 統計顯著性(p<0.05)不是「有效果」的證明，而是「在零假設下，觀察到這個結果的概率小於5%」。專家知道：樣本大小影響 p 值，因此效果量(effect size)和信賴區間(confidence interval)比 p 值更重要。
-**典型學者**: Fisher (1925) — 顯著性檢驗；Neyman & Pearson (1933) — 假設檢驗理論；Cohen (1994) — 效果量
-**驗效案例**: Cohen (1994)：心理學研究中，多數發現的「典型」效果量是 d=0.2-0.3（小效果量）；p<0.05 在大樣本中很容易達到，但不一定有實際意義
-
-### 4. 測量的效度與信度 — 心理學構念的測量挑戰
-**專家如何思考**: 心理學的測量對象（焦慮、自我效能感、創傷後成長）都是潛在構念(latent constructs)——無法直接觀察，只能通過可觀察指標推斷。專家知道：信度(reliability)是效度(validity)的必要非充分條件。
-**典型學者**: Cronbach & Meehl (1955) — 建構效度；Nunnally (1978) — 心理測量理論
-**驗證案例**: 一個測量工具可以高度可信（每次測量結果一致）但無效（測量的不是你聲稱要測量的東西）——例如，一把尺子可以精確測量長度，但如果你用它測量重量，它仍然不可用
-
-### 5. 實驗者期望效應與盲法 — 偏誤的控制
-**專家如何思考**: 研究者對結果的期望會通過微妙的、非語言的途徑影響參與者的行為——這個「Rosenthal 效應」在動物和人類研究中都有記錄。控制這個效應的唯一可靠方法是盲法（blinding）和預註冊（pre-registration）。
-**典型學者**: Rosenthal & Fode (1963) — 實驗者期望效應；Holmes (1976) — 期望效應的神經內分泌基礎
-**驗證案例**: Rosenthal & Fode 的經典實驗：告知兩組大學生他們分到的老鼠是「high maze-learning ability」或「low maze-learning ability」（實際都是同一品系）——結果「高能力」組的老鼠在迷宮學習任務上表現顯著更好——這個差異只能來自於主試對老鼠的期望通過對待方式的差異傳遞
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 個最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: 零假設顯著性檢驗（NHST）的價值 — 這個標準方法論足夠好嗎？
-- **A 方 (Defenders)**: Cohen (1994), Cumming (2012) — NHST 是有用的工具，問題不是方法本身，而是被濫用；統計學家和心理學家普遍使用 NHST，Cohen 等人呼籲的不是廢除，而是更謹慎使用
-- **B 方 (Critics)**: Wasserstein & Lazar (2016, ASA 聲明) — 「不說 'p<0.05' 就證明了假設」；效應量、信賴區間和統計力量都需要報告；更多人呼籲用「估計思維」(estimation thinking) 替代「假設檢驗思維」(significance testing thinking)
-- **為何重要**: 這個爭論直接影響心理學研究論文的統計報告方式；APA 在 2020 年更新了統計報告指南
-
-### 分歧 2: 可重複性危機 — 心理學是科學嗎？
-- **A 方 (Optimists)**: 複製危機是科學自我糾正的健康信號；預註冊、開放數據和開放科學運動正在改變遊戲規則；心理學正在變得更加嚴格
-- **B 方 (Skeptics)**: 36% 的複製率揭示了系統性問題；發表偏誤、分析自由度（researcher degrees of freedom）和低統計力量是結構性問題；需要大規模的制度改革
-- **為何重要**: 直接影響公眾對心理學的信任、政策制定和資金分配
-
-### 分歧 3: 實驗室 vs 生態效度 — 心理學發現能推論現實世界嗎？
-- **A 方 (Ecological validity)**: Winker et al. 的主張：實驗室研究的外部效度有嚴重問題；志願者偏差、大學生偏差(WEIRD samples)和情境人為性限制了推論
-- **B 方 (Internal validity)**: 內部效度是外部效度的前提；沒有控制的實驗室研究無法建立因果關係，更不用說外部推論
-- **為何重要**: 對研究設計的選擇、臨床干預的推論和公共政策的影響
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 什麼是「實驗者自由度」(researcher degrees of freedom)？Simmons et al. (2011) 的演示中，這些自由度如何讓研究者「幾乎總是」得到 p<0.05？這個發現對統計實踐有什麼具體改變？
-2. 為什麼相關研究不能建立因果關係，但很多重要的心理學發現最初是通過相關研究發現的？這個張力如何解決？
-3. 什麼是「准實驗設計」(quasi-experimental design)？它與真實實驗的區別是什麼？在什麼倫理條件下准實驗是必要的？
-4. 什麼是「中介分析」(mediation analysis) 和「調節分析」(moderation analysis)？它們回答的不同類型的問題是什麼？這兩個分析經常被混淆。
-5. 為什麼「樣本量越大，p 值越小，但效應量可能不變」？這個現象在實際研究中如何影響我們對結果的解釋？
-6. 什麼是「基礎比率忽略」(base rate neglect) 在診斷測驗中的意義？如何計算一個測驗的「正面預測值」(positive predictive value)？
-7. 什麼是「統計力量」(statistical power)？為什麼低統計力量不僅意味著更難發現真實效果，還意味著「發現」的更可能是假陽性？
-8. 什麼是「多層次模型」(multilevel/hierarchical models)？什麼數據結構需要使用多層次分析？線性迴歸在這種情況下會產生什麼問題？
-9. 為什麼「混合設計」(mixed designs) 比純粹的被試間設計或純粹的被試內設計更難分析？在這種設計中，什麼混淆變量是最危險的？
-10. 如果你要研究「香港中學生的自尊與學業成就之間的關係」，你會如何設計這個研究？每種設計（相關、准實驗、實驗）告訴你什麼不同的東西？
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 實驗設計類型 — Experimental Design Types
-
-### 1.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 優缺點 |
-|---|---|---|---|
-| Between-subjects | 被試間設計 | 不同參與者分在不同條件 | 避免順序效應 |
-| Within-subjects | 被試內設計 | 所有參與者經歷所有條件 | 需要控制順序效應 |
-| Mixed design | 混合設計 | 結合被試間和被試內 | 複雜但全面 |
-| Random assignment | 隨機分配 | 將參與者隨機分配到條件 | 確保組間可比 |
-| Counterbalancing | 平衡順序 | 所有條件順序被均等使用 | 控制順序效應 |
-| Matching | 匹配設計 | 按關鍵變量匹配分組 | 控制但不隨機 |
-
-### 1.2 理論與實證
-- **主要理論**: Fisher (1926) 實驗設計的三大原則（隨機化、重複、控制）；Cox (1958) 實驗設計理論
-- **關鍵研究**: 被試內設計的順序效應研究：carryover effect（前一次處理影響後續處理）和 fatigue effect（表現隨時間下降）是兩種主要的順序效應
-- **重要數字**: 當有 4 個處理條件時，完全平衡（拉丁方）需要 4×4=16 個序列；平衡可以消除順序效應的系統性影響，但個體差異仍然需要控制
-
-### 1.3 批判性觀察
-被試內設計有更高的統計力量（因為個體差異被控制），但代價是順序效應。研究者需要權衡：當處理數量多、順序效應風險高時，被試間設計可能更安全。
-
----
-
-## 2. 統計推論 — Statistical Inference
-
-### 2.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 批評 |
-|---|---|---|---|
-| Null hypothesis | 零假設 | 沒有效果的假設 | 經常被誤解 |
-| p-value | p值 | 零假設下觀察到此結果的機率 | 被過度依賴 |
-| Effect size | 效果量 | 效果的真實大小 | 經常被忽視 |
-| Confidence interval | 信賴區間 | 參數的可能範圍 | 應比 p 值更重要 |
-| Statistical power | 統計力量 | 正確拒絕零假設的機率 | 經常太低 |
-| Type I error | 第一類錯誤 | 錯誤拒絕零假設 | α 水平 |
-| Type II error | 第二類錯誤 | 錯誤保留零假設 | β 水平 |
-
-### 2.2 理論與實證
-- **主要理論**: Neyman & Pearson (1933) 假設檢驗理論；Cohen (1988) 統計力量分析
-- **關鍵研究**: Sedlmeier & Gigerenzer (1989)：即使在顯著結果後，p 值也經常被誤解為「零假設為真的概率」——這是完全不同的東西
-- **重要數字**: 心理學研究的平均統計力量只有 0.20-0.30（遠低於建議的 0.80）；這意味著大多數研究發現都是 under-powered，結果不可靠
-
-### 2.3 批判性觀察
-Cumming (2012) 的「擲硬幣」演示：在 p<0.05 的「顯著」結果中，超過 30% 的真實效果量接近零或為負——這個發現是低統計力量和發表偏誤共同作用的結果。
-
----
-
-## 3. 效度類型 — Types of Validity
-
-### 3.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 威脅 |
-|---|---|---|---|
-| Internal validity | 內部效度 | 觀察到的效果是否真是由處理引起的 | 混淆變量 |
-| External validity | 外部效度 | 結果能推論到其他群體/情境的程度 | 樣本偏差 |
-| Construct validity | 建構效度 | 測量工具是否測量了聲稱要測量的構念 | 操作化不當 |
-| Statistical conclusion validity | 統計結論效度 | 統計推論是否正確 | 低力量 |
-| Face validity | 表面效度 | 測量是否「看起來」測量了目標構念 | 非必要 |
-
-### 3.2 理論與實證
-- **主要理論**: Campbell & Stanley (1963) 內外部效度的類型；Shadish et al. (2002) 實驗和准實驗的效度威脅
-- **關鍵研究**: 內部效度的 8 大威脅：歷史效應、成熟效應、測驗效應、工具效應、統計迴歸、選擇偏差、實驗流失、擴散和模仿
-- **重要數字**: 外部效度的 WEIRD 問題：96% 的心理學實驗用西方、大學生、受教育良好、工業化、富有、民主的樣本——這個樣本代表全人類不到 12%
-
----
-
-## 4. 測量與心理測量 — Measurement and Psychometrics
-
-### 4.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 標準 |
-|---|---|---|---|
-| Reliability | 信度 | 測量結果的一致性 | Cronbach's α >0.70 |
-| Validity | 效度 | 測量工具測量了目標構念 | 多證據來源 |
-| Internal consistency | 內部一致性 | 項目之間的相關 | α 係數 |
-| Test-retest reliability | 重測信度 | 跨時間的一致性 | r > 0.70 |
-| Content validity | 內容效度 | 測量覆蓋了構念的相關範圍 | 專家評判 |
-| Criterion validity | 校標效度 | 與外部標準的相關 | Concurrent/predictive |
-| Convergent validity | 聚合效度 | 與類似構念測量的相關 | r > 0.50 |
-| Discriminant validity | 區分效度 | 與不同構念測量的區分 | r < 0.30 |
-
-### 4.2 理論與實證
-- **主要理論**: Spearman (1904) 因素分析；Cronbach & Meehl (1955) 建構效度
-- **關鍵研究**: 一個廣泛使用的量表可能在某個群體中信效度良好，但在另一個群體中效度不佳——這個發現導致了對跨文化測量公平性的關注
-- **重要數字**: Cronbach's α 的經驗標準：>0.9（項目可能冗餘）；0.7-0.9（良好）；0.6-0.7（可接受）；<0.6（需要修訂）
-
----
-
-## 5. 複製研究 — Replication Research
-
-### 5.1 Bilingual 概念對照
-| English | 中英對照 | 定義 | 數據 |
-|---|---|---|---|
-| Direct replication | 直接複製 | 盡可能精確複製原研究 | 基礎 |
-| Conceptual replication | 概念複製 | 用不同方法測試同一理論 | 互補 |
-| Registered report | 預註冊報告 | 先提交方法再收集數據 | 減少 p-hacking |
-| Open science | 開放科學 | 開放數據、代碼和材料 | 提高透明度 |
-| p-hacking | p 值操控 | 在看到數據後選擇分析 | 不當做法 |
-
-### 5.2 理論與實證
-- **主要理論**: Open Science Collaboration (2015) 複製研究；Simmons et al. (2011) 研究自由度
-- **關鍵研究**: OSC (2015)：100 項《Science》和《Nature》上的心理學研究，僅 36% 在直接複製中達到顯著；即使在複製成功的案例中，效果量也平均下降了 50%
-- **重要數字**: 36% 的複製率 vs 物理學的 ~90%；預註冊制度的引入使 p-hacking 的動機降低了 75%（Errington et al., 2021, eLife)
-
----
-
-## 5 個 Mermaid 圖解
-
-## 📊 Diagram 1: 實驗設計的因果推論邏輯
-```mermaid
-flowchart TD
-    A["Causal Inference Requirements<br/>因果推論要求"]
-    
-    A --> B["1. Covariation 共變<br/>X 與 Y 共同變化"]
-    A --> C["2. Temporal precedence<br/>時間順序：X 先於 Y"]
-    A --> D["3. No spuriousness<br/>排除混淆變量"]
-    
-    B --> E["Observed correlation<br/>觀察到的相關"]
-    C --> E
-    D --> E
-    
-    F["Design Strength"] --> G["Experimental design<br/>實驗設計"]
-    G --> G1["Random assignment<br/>隨機分配"]
-    G1 --> G2["Control of confounds<br/>混淆變量控制"]
-    G2 --> G3["High internal validity<br/>高內部效度"]
-    
-    H["Observational design<br/>觀察設計"] --> H1["No manipulation<br/>無法操縱"]
-    H1 --> H2["Quasi-experiments<br/>准實驗設計"]
-    H2 --> H3["Natural experiments<br/>自然實驗"]
-    
-    style G2 fill:#c8e6c9
-    style H2 fill:#fff9c4
-```
-
-## 📊 Diagram 2: 統計假設檢驗的邏輯
-```mermaid
-flowchart LR
-    A["NHST Logic<br/>假設檢驗邏輯"]
-    A --> B["State hypotheses<br/>陳述假設"]
-    B --> C["Set α level (0.05)<br/>設定顯著性水平"]
-    C --> D["Calculate test statistic<br/>計算檢驗統計量"]
-    D --> E{"p < α?"}
-    E -->|"Yes"| F["Reject H₀<br/>拒絕零假設"]
-    E -->|"No"| G["Fail to reject H₀<br/>保留零假設"]
-    
-    H["p-value misconception"] --> H1["p = 0.03 does NOT mean"]
-    H1 --> H2["'3% chance H₀ is true'"]
-    H2 --> H3["'Result has 97% probability of being real'"]
-    H3 --> H4["'H₀ is probably false'"]
-    
-    style F fill:#c8e6c9
-    style G fill:#fff9c4
-    style H2 fill:#ffcdd2
-```
-
-## 📊 Diagram 3: 效度類型與威脅
-```mermaid
-flowchart TD
-    A["Validity Types<br/>效度類型"]
-    A --> B["Internal Validity<br/>內部效度"]
-    A --> C["External Validity<br/>外部效度"]
-    A --> D["Construct Validity<br/>建構效度"]
-    
-    B --> B1["Threats:"]
-    B1 --> B2["History 歷史效應"]
-    B2 --> B3["Maturation 成熟效應"]
-    B2 --> B4["Selection 選擇偏差"]
-    
-    C --> C1["Threats:"]
-    C1 --> C2["WEIRD samples<br/>大學生偏差"]
-    C2 --> C3["Ecological validity<br/>生態效度"]
-    
-    D --> D1["Threats:"]
-    D1 --> D2["Construct underrepresentation<br/>構念代表性不足"]
-    D2 --> D3["Construct contamination<br/>構念汙染"]
-    
-    style B fill:#ffcdd2
-    style C fill:#fff9c4
-    style D fill:#e3f2fd
-```
-
-## 📊 Diagram 4: 複製研究的層次
-```mermaid
-flowchart TD
-    A["Replication Landscape<br/>複製研究全景"]
-    
-    A --> B["Direct Replication<br/>直接複製"]
-    B --> B1["Exact same method<br/>完全相同方法"]
-    B1 --> B2["Tests reliability<br/>測試可靠性"]
-    B2 --> B3["36% success rate<br/>OSC 2015"]
-    
-    A --> C["Conceptual Replication<br/>概念複製"]
-    C --> C1["Different method<br/>不同方法"]
-    C1 --> C2["Tests construct validity<br/>測試建構效度"]
-    C2 --> C3["Higher value<br/>更高價值"]
-    
-    A --> D["Registered Reports<br/>預註冊報告"]
-    D --> D1["Peer review before data<br/>數據前同行評審"]
-    D1 --> D2["Reduces p-hacking<br/>減少 p 值操控"]
-    D2 --> D3["Now 250+ journals<br/>250+ 期刊採用"]
-    
-    style B fill:#ffcdd2
-    style C fill:#c8e6c9
-    style D fill:#fff9c4
-```
-
-## 📊 Diagram 5: 研究設計光譜
-```mermaid
-flowchart LR
-    A["Research Design Spectrum<br/>研究設計光譜"]
-    
-    A --> B["Case Study<br/>個案研究"]
-    A --> C["Correlational<br/>相關研究"]
-    A --> D["Quasi-experimental<br/>准實驗"]
-    A --> E["True Experiment<br/>真實實驗"]
-    
-    B --> B1["N=1, rich detail"]
-    B1 --> B2["No causal inference<br/>無法因果推論"]
-    
-    C --> C1["Natural variation<br/>自然變異"]
-    C1 --> C2["Association only<br/>只能發現關聯"]
-    
-    D --> D1["No random assignment<br/>非隨機分配"]
-    D1 --> D2["Limited inference<br/>推論有限"]
-    
-    E --> E1["Random assignment<br/>隨機分配"]
-    E1 --> E2["Causal inference<br/>可推論因果"]
-    
-    style B fill:#f3e5f5
-    style C fill:#fff9c4
-    style D fill:#e3f2fd
-    style E fill:#c8e6c9
-```
-
----
-
-## 總結
-1. **隨機分配是因果推論的核心**: 沒有隨機分配，就沒有可靠的因果推論
-2. **p<0.05 不是「有效果」的證明**: 效果量、信賴區間和統計力量比 p 值更重要
-3. **信度是效度的必要非充分條件**: 一致的測量不一定是有效的測量
-4. **複製危機揭示了系統性問題**: 預註冊和開放科學是解決方案的核心
-5. **研究設計的選擇決定你能回答的問題**: 沒有任何單一設計能回答所有類型的問題
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| English | 中文 | 定義與判讀要點 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| Random assignment | 隨機分配 | 隨機分到條件，支持因果比較 |
+| Random sampling | 隨機抽樣 | 從母群選樣，支持推廣 |
+| Internal validity | 內部效度 | 效果可否歸因處理而非混淆 |
+| External validity | 外部效度 | 可推廣至哪些人與情境 |
+| Construct validity | 建構效度 | 操作化是否代表目標構念 |
+| Confound | 混淆變項 | 與處理及結果同時相關的替代解釋 |
+| Reliability | 信度 | 測量一致性與誤差大小 |
+| Effect size | 效應量 | 效果大小估計 |
+| Confidence interval | 信賴區間 | 與數據相容的參數範圍 |
+| Statistical power | 統計檢定力 | 真效應存在時正確拒絕零假設機率 |
+| Researcher degrees of freedom | 研究者自由度 | 分析選擇空間可膨脹假陽性 |
+| Preregistration | 預註冊 | 看結果前鎖定假設與分析 |
+| Mediation | 中介 | 處理經機制影響結果 |
+| Moderation | 調節 | 效應隨第三變項改變 |
+| Quasi-experiment | 準實驗 | 無隨機分配但有比較結構 |
+| Base rate | 基礎比率 | 目標狀況盛行率 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 5 個核心心智模型 / Five Core Mental Models
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 核心心智模型 1：隨機分配與隨機抽樣分工
+
+Fisher (1935) 系統化隨機化實驗。隨機分配平衡已知與未知混淆，支
+撐因果；隨機抽樣支撐推廣。便利樣本加隨機分配可估計樣本內因果，不能自動推廣全
+港學生。
+$$E[\bar X_1-\bar X_0]=\text{Average treatment effect}$$
+
+### 核心心智模型 2：因果推論三條件
+
+Cook 與 Campbell (1979)、Shadish、Cook 與
+Campbell (2002) 強調共變、時間先後與排除替代解釋。專家先畫因
+果圖，標示混淆、中介與碰撞變項；控制中介遮蔽總效應，控制碰撞打開虛假路徑。
+
+### 核心心智模型 3：估計優先於顯著性
+
+Fisher (1925) 與 Neyman、Pearson (1933)
+傳統被混合成日常 NHST。p 值是零假設與模型下得到至少同樣極端結果的機率
+，不是零假設為真機率。Cohen (1994) 批評把 p 當效應大小。
+$$p=P(\text{extreme data}\mid H_0,\text{model})$$
+報告原始效應、標準化效應、區間、樣本與精確 p。
+
+### 核心心智模型 4：潛在構念與測量誤差
+
+Cronbach 與 Meehl (1955) 提出建構效度，
+Nunnally (1978) 系統化心理測量。信度高只代表一致，不保證測到
+目標。
+$$X=T+E,\quad \text{Reliability}=\frac{\sigma_T^2}{\sigma_X^2}$$
+誤差衰減相關，效度不足令精確估計精確地答錯問題。
+
+### 核心心智模型 5：期望效應與盲法
+
+Rosenthal 與 Fode (1963) 顯示主試期望可影響學習結果。
+控制包括雙盲、標準化、自動化施測、盲評與預註冊。不能盲法時測量期望，而非假裝
+不存在。
+
+## 3 個根本分歧 / Three Fundamental Disagreements
+
+### 根本分歧 1：NHST 應否保留
+
+**甲方最強論點：**
+共同閾值方便決策，問題在誤用而非工具，配合效應量與檢定力仍可篩選訊號。
+
+**乙方最強論點：**
+Wasserstein 與 Lazar (2016) 指出 p 常被誤讀，二
+分思維誇大跨門檻的微小差異。
+
+**裁決：**
+保留 p 作相容性指標，取消星號崇拜；結論以效應、區間、設計與複製為準。
+
+### 根本分歧 2：可重複性危機診斷
+
+**甲方最強論點：**
+Open Science Collaboration (2015) 低複製率
+是科學自我修正，預註冊與開放數據改善誘因。
+
+**乙方最強論點：**
+低檢定力、發表偏差與分析自由度是結構問題，36% 顯著複製率揭示文獻膨脹。
+
+**裁決：**
+危機由方法與誘因共同造成，改革須提高樣本、透明度、複製獎勵與審查標準。
+
+### 根本分歧 3：實驗室控制與生態效度
+
+**甲方最強論點：**
+沒有內部效度，推廣只是推廣偏差；實驗室可隔離機制。
+
+**乙方最強論點：**
+WEIRD 樣本與人為任務限制適用，Henrich、Heine 與
+Norenzayan (2010) 顯示樣本不代表人類。
+
+**裁決：**
+機制問題重控制，政策問題重代表性；以實驗室、現場與觀察證據三角驗證。
+
+## 10 條深度理解問題 / Ten Deep Understanding Questions
+
+1. 研究者自由度如何令假陽性遠超名義水平？預註冊鎖定甚麼？
+2. 相關為何不能單獨證明因果，卻仍重要？
+3. 準實驗與真實驗差異何在？何時只能用準實驗？
+4. 中介與調節回答甚麼不同問題？
+5. 樣本增大時 p 與效應量為何走勢不同？逐步計算。
+6. 基礎比率如何影響陽性預測值？逐步計算。
+7. 低檢定力為何增加假陰性與效應誇大？
+8. 嵌套數據為何需要多層次模型？
+9. 混合設計的順序與攜帶混淆如何控制？
+10. 設計香港中學生自尊與成就研究，比較三種設計推論。
+
+## Deep Dive 深度專題
+
+### Deep Dive 1：假陽性心理學
+
+Simmons、Nelson 與 Simonsohn (2011) 演示可選
+停止、選結果、選協變項與選子組如何推高假陽性。未披露選擇令名義 p 失真。預
+註冊與註冊報告把探索與驗證分開。
+
+### Deep Dive 2：效度威脅
+
+Campbell 與 Stanley (1963) 及 Shadish 等
+(2002) 分統計結論、內部、建構與外部效度。歷史、成熟、測驗、迴歸均值、
+流失與選擇偏差都可模仿處理效應。設計時問：處理無效時甚麼能產生同樣圖案？
+
+### Deep Dive 3：測量衰減
+
+兩變項信度皆 .64、真相關 .50，觀察相關約 .32。改善題目與潛在變項
+模型可減少誤差，不能修復構念定義錯誤。
+$$r_{obs}=r_{true}\sqrt{r_{xx}r_{yy}}$$
+
+### Deep Dive 4：檢定力與贏家詛咒
+
+低檢定力研究只有估計偶然偏大才顯著，文獻效應系統誇大。以誇大效應規劃複製會再
+次樣本不足。應以最小有意義效應規劃。
+
+### Deep Dive 5：開放科學
+
+開放材料、數據與程式碼令選擇可審計。透明不等於正確，錯誤構念公開後仍錯誤；價
+值在可複製與可累積。
+
+## 詳解 / Solutions
+
+### 詳解 1 / Solution 1：研究者自由度
+
+逐步計算：單一檢驗假陽性 .05，獨立嘗試 20 次只報顯著，至少一次假陽性
+$$1-(.95)^{20}=.642$$。預註冊鎖定主要結果、排除、模型與
+停止規則，偏離須披露。
+
+### 詳解 2 / Solution 2：相關與因果
+
+相關顯示共變與預測，適合不可操縱變項。自尊與成績可互為因果，亦受家庭資源影響
+。靠縱貫、因果圖、自然實驗與干預逐步排除替代解釋。
+
+### 詳解 3 / Solution 3：準實驗
+
+無隨機分配，如比較已實施新課程學校。不能隨機分配虐待或政策時可用。前測、配對
+、傾向分數、差異中的差異與斷點迴歸可加強，但依賴假設。
+
+### 詳解 4 / Solution 4：中介與調節
+
+中介問如何發生，調節問對誰較強。
+$$M=aX+e_M,\quad Y=c'X+bM+e_Y,\quad \text{Indirect}=ab$$
+調節含 $$X\times Z$$ 交互項，兩者不可互換。
+
+### 詳解 5 / Solution 5：p 與效應量
+
+逐步計算：均值差 2、標準差 10、d=.20。每組 25 人標準誤 $$10\sqrt{2/25}=2.83$$，t=.71；每組 400 人標準誤
+.71，t=2.83。效應不變，精確度上升，p 下降。
+
+### 詳解 6 / Solution 6：陽性預測值
+
+逐步計算：敏感度 .90、特異度 .95、盛行率 .01。真陽性 $$.90\times.01=.009$$，假陽性 $$.05\times.99=.0495$$，陽性預測值 $$.009/.0585=.154$$。低盛行率
+下多數陽性是假陽性。
+
+### 詳解 7 / Solution 7：低檢定力
+
+低檢定力增加假陰性；只有被高估結果易顯著，令文獻膨脹。先定最小有意義效應再算
+樣本，不用觀察檢定力辯護。
+
+### 詳解 8 / Solution 8：多層次數據
+
+逐步計算：每校 30 人、組內相關 .10，設計效應 $$1+(30-1)(.10)=3.9$$，有效樣本約名義除以 3.9，忽略群集把標
+準誤低估約 $$\sqrt{3.9}=1.97$$ 倍。
+
+### 詳解 9 / Solution 9：混合設計
+
+危險混淆包括順序、練習、疲勞、攜帶與基線差異。平衡順序、洗脫期、隨機分配並把
+順序納入模型；攜帶不可逆時改組間設計。
+
+### 詳解 10 / Solution 10：自尊與成就設計
+
+相關估計關聯，準實驗比較課程學校，實驗隨機分配班級介入。逐步規劃：d=.30
+、檢定力 .80，每組 $$2(1.96+.84)^2/.09=174.2$$，取 175 人，未計群集與流失。
+
+## 案例演練與實務檢查 / Case Practice and Checklist
+
+### 案例一：手機使用與焦慮
+橫斷相關 r=.28 不能證明手機造成焦慮。
+焦慮者可能以手機迴避社交，睡眠不足亦可同時推高兩者。
+改進設計包括縱貫測量、睡眠中介、校內手機政策自然實驗，
+以及隨機鼓勵減少睡前使用的介入試驗。
+每種設計回答不同因果問題，結論等級須分開寫。
+
+### 案例二：新教學法評估
+兩班前測差異大，後測直接比較會混淆基線。
+應報告前測、流失、實施忠誠度與班級群集，
+以協方差或多層次模型估計，並做未測混淆敏感度分析。
+若只報告 p 值而無效應量，校方無法判斷成本效益。
+
+### 案例三：量表信度高但效度低
+自尊量表內部一致性 .92，卻主要測社會讚許。
+提高題數只會更精確測錯構念。
+須做內容審查、與行為效標相關、區分效度與測量等值，
+必要時重寫題目並在新樣本驗證。
+
+### 實務檢查清單
+- 主要結果與分析是否預先定明？
+- 隨機分配與抽樣是否分開報告？
+- 效應量、區間與原始單位是否齊全？
+- 缺失、流失與排除是否透明？
+- 測量信效度是否適合本樣本？
+- 多重比較與子組分析是否披露？
+- 結論是否超出設計可支持範圍？
+
+## 常見誤解與修正 / Common Misconceptions
+
+- 誤解：p 小於 .05 證明假設為真。
+  修正：p 是零模型下數據極端程度。
+- 誤解：隨機分配保證樣本代表母群。
+  修正：分配支撐因果，抽樣支撐推廣。
+- 誤解：信度高即效度高。
+  修正：一致地測錯構念仍是無效。
+- 誤解：相關弱即無因果效應。
+  修正：測量誤差、範圍限制與非線性可掩蓋效應。
+- 誤解：控制愈多變項愈嚴謹。
+  修正：控制中介或碰撞變項可製造偏差。
+- 誤解：預註冊禁止探索。
+  修正：探索可做，但須與驗證結論分開標示。
+
+## 學習目標與自我評估 / Learning Outcomes
+
+完成本課後，讀者應能：
+1. 為問題選擇相關、準實驗或實驗設計。
+2. 畫因果圖並識別混淆、中介與碰撞。
+3. 報告效應量、區間與精確 p 值。
+4. 以基礎比率解讀篩查結果。
+5. 估計檢定力與群集設計效應。
+6. 寫出可審計的預註冊與分析日誌。
+自評方法：拿一篇論文，逐項標示構念、比較、
+效度威脅與結論等級；標不出者即閱讀缺口。
+
+## 報告範例 / Reporting Example
+
+研究問題：睡前減少手機使用能否改善青少年睡眠？
+設計：班級隨機分配，介入組兩週睡前一小時停用，
+對照組維持日常；主要結果為睡眠時長與入睡潛伏期。
+測量：腕動儀加睡眠日記，避免只靠回憶。
+分析：預註冊主要模型、缺失處理與群集校正。
+報告句式：介入組平均多睡 24 分鐘，
+95% 信賴區間 8 至 40 分鐘，標準化效應 d=0.36。
+解讀：效應具實務意義但區間寬，
+且班級數目有限，推廣至全港需現場複製。
+限制：參與者知悉分組，期望效應不能完全排除；
+依從性以裝置紀錄核對，並報告意向治療分析。
+倫理：不沒收手機，不以睡眠數據懲罰學生，
+家長同意與學生 assent 分開取得。
+
+## 覆檢問題 / Review Prompts
+
+- 本課哪個主張證據最強？樣本與測量是甚麼？
+- 哪個主張最易被媒體誇大？誇大在哪一步？
+- 若資源減半，應保留哪個機制或設計元素？
+- 若對象換成香港本地群體，甚麼假設要重驗？
+- 哪個數字必須同時報告基線或區間？
+- 下一步複製或覆檢應在何時、用何指標？
+答題時先寫證據等級，再寫結論，
+避免以熟悉感代替證據強度。
+
+## 一頁總結 / One-Page Summary
+
+研究品質由問題、設計、測量與推論共同決定。隨機分配支撐因果，隨機抽樣支撐推廣
+；p 只量度與零模型相容程度，效應量與區間回答大小與精確度。信度是效度前提非
+保證，低檢定力與未披露自由度令文獻誇大。報告交代操作化、效度威脅、樣本、預註
+冊偏離、缺失處理與複製可能性。
+
+## 延伸閱讀 / Further Reading
+
+- Fisher, R. A. (1935). The Design of Experiments.
+- Cronbach, L. J., & Meehl, P. E. (1955). Construct validity.
+- Cohen, J. (1994). The earth is round (p < .05).
+- Shadish, W. R., et al. (2002). Experimental and Quasi-Experimental Designs.
+- Simmons, J. P., et al. (2011). False-positive psychology.
+- Open Science Collaboration. (2015). Reproducibility of psychological science. Science.
+
+## 圖解 / Diagrams
+
+### 流程圖 Flowchart
+
+```mermaid
+flowchart TD
+ A["研究方法：界定問題"] --> B["設計與測量"]
+ B --> C{"效度威脅可控？"}
+ C -->|是| D["分析"]
+ C -->|否| E["修訂設計"]
+ E --> B
+ D --> F["報告效應與不確定性"]
+```
+
+### 時序圖 Sequence
+
+```mermaid
+sequenceDiagram
+ participant R as 研究者
+ participant P as 參與者
+ participant D as 數據
+ R->>P: 知情同意
+ P->>D: 提供反應
+ R->>D: 檢查分佈
+ D-->>R: 估計與區間
+```
+
+### 狀態圖 State
+
+```mermaid
+stateDiagram-v2
+ [*] --> 假設
+ 假設 --> 預註冊
+ 預註冊 --> 收集
+ 收集 --> 分析
+ 分析 --> 複製檢驗
+ 複製檢驗 --> 修訂理論
+ 修訂理論 --> 假設
+```
+
+### 類別圖 Class
+
+```mermaid
+classDiagram
+ class 構念 {
+  +定義
+  +操作化
+ }
+ class 測量 {
+  +信度
+  +效度
+ }
+ class 模型 {
+  +參數
+  +假設
+ }
+ 構念 --> 測量
+ 測量 --> 模型
+```
+
+### 關係圖 ER
+
+```mermaid
+erDiagram
+ PARTICIPANT ||--o{ OBSERVATION : provides
+ CONTEXT ||--o{ OBSERVATION : shapes
+ MEASURE ||--o{ OBSERVATION : records
+ PARTICIPANT {
+  string id
+ }
+ OBSERVATION {
+  float score
+ }
+```
+
+### 甘特圖 Gantt
+
+```mermaid
+gantt
+ title 研究方法 研習進度
+ dateFormat YYYY-MM-DD
+ section 基礎
+ 概念與測量 :a1, 2026-01-05, 14d
+ section 應用
+ 案例分析 :a2, after a1, 14d
+ section 檢驗
+ 自測 :a3, after a2, 10d
+```
+
+### 心智圖 Mindmap
+
+```mermaid
+mindmap
+ root((研究方法))
+  理論
+   機制
+   邊界條件
+  證據
+   效應量
+   複製
+  應用
+   倫理
+   文化公平
+```
 
 
+## 補厚擴充一：三個完整 worked examples（逐步統計計算）
 
-## 中文總結 (Bilingual Summary)
+以下數字全屬教學演算（worked example），不是任何真實研究結果。演算次序固定為：
+先寫研究問題與比較，再寫公式與代入，最後才解讀。考試與報告都應維持這個次序，
+因為最常見的錯誤不是按錯計算機，而是未界定比較就先選檢驗。
 
-呢個 course 涵蓋咗以下核心概念：
+### 例一：兩組均值差、t、Cohen's d 與信賴區間
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+情境：隨機分配 128 名學生，介入組與對照組各 64 人，專注測驗（滿分 80）均值
+分別為 52 與 48，合併標準差（pooled SD）為 10。
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+第一步，原始效應（raw effect）就是兩均值之差：$52-48=4$ 分。原始單位永遠先報，
+因為「4 分」能直接對照測驗內容與介入成本，標準化效應不能取代它。
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+第二步，標準化效應 Cohen's d 把差除以合併標準差：
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+$$d=\frac{52-48}{10}=0.40$$
 
-### Career Pathways
+即介入組平均高出 0.40 個標準差。Cohen (1988) 的 .2/.5/.8 只是粗略參照，
+0.40 是否「值得」要看 4 分換來甚麼、介入要花多少課時，而不是看它接近哪個標籤。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+第三步，均值差的標準誤（standard error of the difference）同時受變異與樣本量影響：
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+$$SE=10\sqrt{\frac{1}{64}+\frac{1}{64}}=10\sqrt{\frac{2}{64}}\approx1.77$$
 
+第四步，t 值是差除以標準誤：$t=4/1.77\approx2.26$，自由度 $64+64-2=126$，
+雙尾 p 約 .026。注意 t 的分子是效應、分母是精確度，所以同一效應在更大樣本會
+得到更大 t 與更小 p，這正是詳解 5 的道理，數字在此再走一遍是為了讓讀者親手核對。
 
+第五步，95% 信賴區間約為 $4\pm1.96(1.77)$，即約 $[0.54,\ 7.46]$ 分。正確讀法是：
+與這批數據相容的真差異大致落在半分至七分半之間；區間下限接近零，代表「效應
+可能很小」仍未被排除。報告句式應同時給三樣東西：差 4.0 分，95% CI [0.5, 7.5]，
+d = 0.40，p = .026。只寫「顯著提升」把大小與不確定性都丟掉了。
 
-## Extended Notes (袁騰飛式)
+### 例二：相關係數的檢驗與 Fisher z 區間
 
-### Historical Context
+情境：102 名青少年，睡眠時數與翌日情緒評分 r = .30。
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+第一步，$r^2=.09$，即兩變項線性共享約 9% 變異。「共享變異」不是「睡眠解釋了
+9% 情緒的成因」，方向與第三變項都未定。
 
-### Modern Applications
+第二步，檢驗 r 是否異於零：
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+$$t=r\sqrt{\frac{n-2}{1-r^2}}=.30\sqrt{\frac{100}{1-.09}}\approx3.14,\quad df=100$$
 
-### Experimental Methods
+p 約 .002。第三步，r 的抽樣分佈偏斜，不能直接用 r ± 1.96SE，要先做 Fisher z
+轉換：$z=\text{atanh}(.30)\approx.310$，$SE_z=1/\sqrt{n-3}=1/\sqrt{99}\approx.101$，
+z 的 95% 區間約 [.112, .507]，再以 tanh 轉回 r 尺度，得到約 [.11, .47]。區間
+不對稱（下距 .19、上距 .17）正是轉換的結果。解讀：關聯方向為正的證據不弱，
+但強度可以是弱（.11）也可以接近中等（.47），規劃介入時應按區間下限保守估計，
+而不是按點估計 .30 樂觀承諾。
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+### 例三：2×2 列聯表、卡方、風險比與勝算比
 
-### Computational Tools
+情境：200 名學生，介入組 100 人中 40 人達標，對照組 100 人中 25 人達標。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+第一步，期望頻數（expected frequency）：總達標率 65/200 = .325，每組期望達標
+32.5 人、未達標 67.5 人。第二步，卡方把每格「觀察減期望」平方後除以期望再加總：
 
-### Self-Study Path
+$$\chi^2=2\left[\frac{(40-32.5)^2}{32.5}+\frac{(60-67.5)^2}{67.5}\right]\approx5.13,\quad df=1$$
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+p 約 .024。第三步，效應量有三種讀法，必須分清：風險差（risk difference）=
+.40 − .25 = .15，即每 100 人多 15 人達標，倒數約 6.7，意思是平均介入約 7 人
+多換來 1 人達標（number needed to treat）；風險比（risk ratio）= .40/.25 = 1.60；
+勝算比（odds ratio）= (40×75)/(60×25) = 2.00。勝算比 2.0 聽起來比風險比 1.6
+「大」，但兩者描述同一批數據。媒體最愛報勝算比，讀者要追問基線率：達標率由
+25% 升到 40% 與由 2.5% 升到約 4.9% 可以有相近勝算比，實務意義完全不同。
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+## 補厚擴充二：效應量與檢定力數字表
+
+### 樣本量與檢定力對照（兩組比較、雙尾 α = .05）
+
+下表用常態近似 $n=2(1.96+0.84)^2/d^2$ 計算每組所需人數（檢定力 .80），並列出
+每組只有 50 人時對各效應的檢定力。數字是規劃近似，正式申請要用專門軟件按設計
+（配對、群集、流失）再算。
+
+| Cohen's d | 每組所需 n（檢定力 .80） | 每組 n = 50 時檢定力 | 判讀 |
+|---|---|---|---|
+| 0.20 | 393 | 約 .17 | 小效應研究若只有百人，陰性結果幾乎不提供資訊 |
+| 0.30 | 175 | 約 .32 | 心理學常見效應量級，多數小型研究檢定力不足 |
+| 0.50 | 63 | 約 .71 | 中等效應也要每組六十多人 |
+| 0.80 | 25 | 約 .98 | 大效應才容許小樣本 |
+
+讀表要點有三。第一，所需樣本與 $d^2$ 成反比：效應減半，樣本要變四倍，不是兩倍，
+這是預算規劃最常低估的一步。第二，檢定力 .17 的研究即使真效應存在，十次有八次
+以上得不到顯著；此時「不顯著」不能讀成「無效應」，只能讀成「未有結論」。第三，
+規劃時應代入最小有意義效應（smallest effect size of interest），而不是文獻裏
+被贏家詛咒膨脹過的點估計，否則複製研究會系統性樣本不足。
+
+### 效應量換算速查
+
+| 指標 | 公式或定義 | 例：d = 0.40 時 |
+|---|---|---|
+| Cohen's d | 均值差 / 合併標準差 | 0.40 |
+| 點二列相關 r | $r=d/\sqrt{d^2+4}$（兩組等大） | 約 .196 |
+| 變異解釋比例 | $r^2$ | 約 .038，即約 3.8% |
+| 兩分佈重疊 | 標準常態重疊面積 | 約 84% 重疊 |
+| 隨機抽一對勝出機率 | $\Phi(d/\sqrt{2})$ | 約 .61 |
+
+這張表專治「d = 0.40 好像很大、r² = 3.8% 好像很小」的錯覺：它們是同一效應的
+不同尺度。介入令隨機一名介入組學生有約 61% 機會高於隨機一名對照組學生，同時
+兩組分佈仍有約八成重疊。向決策者報告時，原始單位與達標率變化通常比任何標準化
+指標都更能支持成本效益判斷。
+
+### 信度、測量標準誤與題數
+
+Cronbach's alpha 在題目平均題間相關 $\bar r$、題數 k 時近似
+$\alpha=k\bar r/[1+(k-1)\bar r]$。10 題、平均題間相關 .30 時
+$\alpha=3.0/3.7\approx.81$；把題數減半至 5 題，$\alpha=1.5/2.2\approx.68$。
+這說明 alpha 高有一部分只是題多、題目彼此重複，不等於構念覆蓋全面。測量標準誤
+$SEM=SD\sqrt{1-\text{信度}}$：量表 SD = 10、信度 .84 時 SEM = 4 分，個人分數
+的約 95% 區間寬達 ±8 分。用這種量表給個別學生貼「高焦慮」標籤，誤差遠大於
+多數人想像；同一量表用於組均值比較時誤差被樣本平均掉，結論可以穩健得多。
+信度是「對誰、作甚麼決定」的問題，不是量表的固定屬性。
+
+## 補厚擴充三：雙語術語深化與誤解澄清
+
+### 術語深化表（進階）
+
+| English | 中文 | 一句判讀 |
+|---|---|---|
+| Standard error | 標準誤 | 估計量在重複抽樣下的波動，不是數據本身的標準差 |
+| Sampling distribution | 抽樣分佈 | 假想重複做研究時估計值的分佈，區間與 p 都建基於此 |
+| Type I / II error | 第一／二類錯誤 | 假陽性／假陰性；調低一個通常推高另一個 |
+| Statistical vs practical significance | 統計與實務顯著性 | 前者問精確度，後者問值不值得，兩者獨立 |
+| Regression to the mean | 迴歸均值 | 極端分數下次傾向回落，選低分者介入最易誤認療效 |
+| Attrition | 流失 | 流失若與分組及結果相關，隨機分配的保護即失效 |
+| Intention-to-treat | 意向治療分析 | 按原分組分析，保留隨機化；只分析完成者會引入選擇偏差 |
+| Manipulation check | 操縱檢核 | 確認介入真的改變了目標心理狀態，而非只改了程序 |
+| Demand characteristics | 需求特徵 | 參與者猜到假設後配合或抗拒作答 |
+| Common method variance | 共同方法變異 | 同一問卷同日自評，相關可被方法本身膨脹 |
+| Range restriction | 範圍限制 | 樣本太同質（如只收精英學生）會壓低相關 |
+| Sensitivity analysis | 敏感度分析 | 換合理假設重算，看結論是否翻轉 |
+
+### 誤解澄清（進階六則）
+
+**誤解：信賴區間包含零，所以效應不存在。** 修正：區間同時包含零與有意義的數值
+時，結論是證據不足；要主張「效應小到可忽略」，需要等值檢驗（equivalence test），
+證明區間整段落在預先定明的無意義範圍內。缺席證據與證據缺席是兩回事。
+
+**誤解：p = .049 與 p = .051 是兩種結論。** 修正：兩者的證據強度幾乎相同，
+跨門檻只是標籤翻轉。報告精確 p 與區間，讓讀者看到連續證據，正是為了避免這種
+二分跳躍。
+
+**誤解：控制了人口變項，觀察研究就等同實驗。** 修正：統計控制只處理已測量且
+模型形式正確的混淆；未測混淆、測量誤差與錯誤函數形式都不會因「加了協變項」
+消失。控制變項清單長，不代表因果假設強。
+
+**誤解：前測分數最低的學生進步最多，證明介入對弱者最有效。** 修正：迴歸均值
+保證極端低分者下次平均回升，即使介入完全無效。沒有對照組的「弱者進步」圖案
+幾乎必然出現，不能作效應證據。
+
+**誤解：樣本很大，所以結果可信。** 修正：大樣本只縮小隨機誤差，不修復選擇偏差、
+測量偏差與混淆；偏差不變而標準誤變小，結果是「非常精確地錯」，區間窄得令人
+誤以為可信。
+
+**誤解：預註冊了就不能改分析。** 修正：預註冊鎖定的是驗證性結論的資格，不是
+禁止學習；偏離可以做、可以報，但須披露並把新分析標為探索性，留待新數據驗證。
+
+### 設計選擇決策表
+
+| 問題類型 | 首選設計 | 主要威脅 | 結論等級 |
+|---|---|---|---|
+| 介入是否有效 | 隨機對照試驗 | 流失、期望效應、實施忠誠度 | 樣本內因果 |
+| 政策已實施、不能隨機 | 差異中的差異／斷點迴歸 | 平行趨勢或斷點附近操縱 | 假設成立下因果 |
+| 變項不能操縱（性格、家境） | 縱貫加因果圖 | 未測混淆、反向因果 | 關聯加方向證據 |
+| 篩查工具是否可用 | 效標效度加基礎比率分析 | 盛行率低令陽性多為假 | 分類表現，非因果 |
+| 機制如何運作 | 實驗操縱中介／調節設計 | 中介未隨機化 | 機制證據，強度視操縱而定 |
+
+用表的方法是先認問題類型再選設計，而不是先有方便的數據再倒推問題。每行最後一欄
+提醒：結論措辭必須與設計等級匹配，相關設計寫「預測」，準實驗寫「在假設下估計」，
+隨機實驗才寫「造成」。

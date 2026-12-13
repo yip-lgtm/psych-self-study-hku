@@ -1,557 +1,528 @@
-# PSYC2002 — Psychological Testing and Measurement
+# PSYC2002 — Psychological Testing and Measurement 心理測驗與測量
 
-/** HKU | BPsych | 6 credits | Advanced Core */
-**自學路徑**: BSc → MSocSc ClinPsy/General → Clinical/Scientific Researcher
+HKU BPsych 6 credits, Advanced Core。先修 PSYC1001、PSYC1004。
+本課目標：由測驗使用者變成測驗評估者。
+你會學懂怎樣判斷一個分數是否可信、是否測到它聲稱測的東西、
+以及對不同群體是否公平。臨床、教育、招聘、研究都離不開這三問。
+分數從來不是人本身；分數是人在某日、某情境、某套題目下的表現樣本。
+專家的功夫，是把樣本推論到建構時，清楚交代誤差與證據。
 
----
+## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
 
-## 問題 1：這個領域所有專家共享的 5 個核心心智模型是什麼？
-## What are the 5 core mental models every expert shares?
-
-### 1. 古典測驗理論 (Classical Test Theory, CTT)
-**專家如何思考**: 觀察分數 = 真分數 + 誤差分數。專家理解這個基本等式的所有含義，並知道其局限性。
-**典型學者**: Spearman (1904) — General Intelligence; Novick (1966) — The Theory and Some Applications
-**驗證案例**: CTT 仍是大多數心理測驗的基礎，假設觀察分數與真分數呈線性關係
-
-### 2. 測量信度理論 (Reliability Theory)
-**專家如何思考**: 信度是測量一致性的指標，不是「真實性」的指標。專家知道不同估計方法（重測、內部一致性、分半）測量不同類型的信度。
-**典型學者**: Cronbach (1951) — Coefficient Alpha; Kuder & Richardson (1937) — Formula 20
-**驗證案例**: 心理測驗的信度係數通常在 0.70-0.90 範圍；低於 0.70 的測驗臨床使用受限
-
-### 3. 效度概念整合觀 (Unified Validity Concept)
-**專家如何思考**: 效度不是「有」或「沒有」，而是程度問題。專家從多個來源收集效度證據，建構效度是核心。
-**典型學者**: Messick (1995) — Validity of Psychological Assessment; Kane (2013) — Validating Interpretations
-**驗證案例**: 現代效度理論認為所有效度都是建構效度，區別只是便利標籤
-
-### 4. 因素分析思維 (Factor Analysis Thinking)
-**專家如何思考**: 因素分析是探索和驗證心理結構的工具。專家知道探索性 (EFA) 和驗證性 (CFA) 的目的差異，並理解因素結構的穩定性問題。
-**典型學者**: Thurstone (1947) — Multiple Factor Analysis; Jöreskog (1969) — Factor Analysis as a Theory
-**驗證案例**: 在心理學中使用 EFA 的研究，僅 27% 報告因素結構穩定性檢驗 (Howard et al., 2016)
-
-### 5. 測驗偏見與公平性 (Test Bias and Fairness)
-**專家如何思考**: 測驗偏見不僅是統計問題，也是社會正義問題。專家關注測驗在不同群體中的功能同等性。
-**典型學者**: Cleary (1968) — Test Bias; Reynolds & Suzuki (2013) — Should We Be Concerned?
-**驗證案例**: 智商測驗的種族差異爭議持續，但研究者同意差異不等於偏見
-
----
-
-
-
-### Key equations (S.I. units where applicable)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$E = h\nu \quad (\text{Planck 1901})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$h = 6.626 \times 10^{-34}\,\text{J·s}$$
-
-$$\hbar = h/2\pi = 1.054 \times 10^{-34}\,\text{J·s}$$
-
-$$c = 2.998 \times 10^8\,\text{m/s}$$
-
-*Per Newton 1687, Planck 1901, Schrödinger 1926.*
-
-## 問題 2：這個領域 3 最根本的分歧點是什麼？
-## What are the 3 fundamental disagreements in this field?
-
-### 分歧 1: CTT vs IRT 的實用價值
-- **CTT 派**: CTT 足夠臨床使用，簡單易解釋
-- **IRT 派**: IRT 提供更精確的測量，電腦化測驗必備
-
-### 分歧 2: 智商測驗的合法性
-- **支持派**: 智商測驗預測重要生活結果，有實用價值
-- **批評派**: 智商測驗文化偏見，強化社會不平等
-
-### 分歧 3: 效度證據的優先順序
-- **內容優先派**: 專家 panel 確認內容效度是首要
-- **效標優先派**: 預測效度才是測驗存在的理由
-
----
-
-## 問題 3：10 個區分真實理解 vs 死記硬背的深度問題
-1. 解釋為什麼「信度高的測驗不一定效度高，但效度高的測驗一定信度高」。
-2. 什麼是「天花板效應」和「地板效應」？它們如何威脅效度？
-3. 設計一個研究檢驗某測驗的跨文化等值性。
-4. 比較 Spearman-Brown 公式和 Cronbach's alpha 的使用情境。
-5. 什麼是「測量不變性」(measurement invariance)？為什麼它重要？
-6. 解釋「內隱測驗」和「外顯測驗」的區別。
-7. 在什麼條件下，「電腦化自適應測驗」(CAT) 比傳統測驗更優越？
-8. 什麼是「建構效度」？它與「內容效度」的關係是什麼？
-9. 描述「效標污染」和「效標污染」如何影響效度研究。
-10. 設計一個完整的測驗建構過程，包括所有必要步驟。
-
----
-
-# 核心心智模型深化（中英對照）
-
-## 1. 古典測驗理論 (CTT)
-
-### 1.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| True score | 真分數 |
-| Error score | 誤差分數 |
-| Observed score | 觀察分數 |
-| Parallel tests | 平行測驗 |
-| Reliability coefficient | 信度係數 |
-| Standard error of measurement | 測量標準誤 |
-
-### 1.2 理論與實證
-- **基本等式**: X = T + E（觀察 = 真實 + 誤差）
-- **信度定義**: ρ² = σ²T / σ²X（真分數變異 / 觀察分數變異）
-- **應用**: 計算測量標準誤 (SEM = SD × √(1-r))
-
-### 1.3 批判性觀察
-CTT 的「真分數」概念是理論建構，無法直接觀察。平行測驗假設在實踐中很少完全滿足。
-
-### 1.4 Deep test question
-一個測驗的 SD = 15, r = 0.85。計算 SEM，並解釋其臨床意義。
-
-### 1.5 圖解
-```mermaid
-flowchart TD
-    A[觀察分數 X] --> B{"是什麼？"}
-    B --> C["X = T + E"]
-    B --> D["觀察到的分數"]
-    
-    C --> E["T = 真分數<br/>（理論建構）"]
-    C --> F["E = 誤差分數<br/>（隨機，不可預測）"]
-    
-    F --> G[信度 r = Var(T)/Var(X)]
-    
-    E -.->|"假設：<br/>誤差均值為0<br/>誤差與真分數無關"| C
-```
-
----
-
-## 2. 效度理論
-
-### 2.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Construct validity | 建構效度 |
-| Content validity | 內容效度 |
-| Criterion validity | 效標效度 |
-| Convergent validity | 聚合效度 |
-| Discriminant validity | 區別效度 |
-| Face validity | 表面效度 |
-
-### 2.2 理論與實證
-- **Messick (1995) 統一效度觀**: 所有效度證據服務建構效度
-- **效度證據來源**: 內容、內部結構、反應過程、與其他變項關係、後果
-- **使用情境**: 效標效度用於預測；建構效度用於理論檢驗
-
-### 2.3 批判性觀察
-效度不是測驗的屬性，而是「對分數解釋」的屬性。同樣的測驗分數，針對不同群體或目的，效度可能不同。
-
-### 2.4 Deep test question
-一個憂鬱量表顯示與焦慮量表高相關 (r = 0.75)。這是聚合還是區別效度問題？如何解釋？
-
-### 2.5 圖解
-```mermaid
-flowchart TD
-    subgraph 效度證據來源
-        A[內容效度<br/>專家審查]
-        B[內部結構<br/>因素分析]
-        C[反應過程<br/>認知訪談]
-        D[聚合/區別<br/>相關研究]
-        E[預測效度<br/>縱貫研究]
-    end
-    
-    A --> F["建構效度"]
-    B --> F
-    C --> F
-    D --> F
-    E --> F
-    
-    F --> G["對分數解釋的論證"]
-```
-
----
-
-## 3. 因素分析
-
-### 3.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Exploratory factor analysis | 探索性因素分析 |
-| Confirmatory factor analysis | 驗證性因素分析 |
-| Factor loading | 因素負荷 |
-| Eigenvalue | 特徵值 |
-| Factor rotation | 因素旋轉 |
-| Bifactor model | 雙因素模型 |
-
-### 3.2 理論與實證
-- **EFA**: 探索數據中的潛在結構
-- **CFA**: 驗證預設結構
-- **因素負荷解讀**: > 0.30 通常視為顯著
-
-### 3.3 批判性觀察
-因素數量的決定（特徵值 > 1、陡坡檢驗、理論驅動）沒有絕對標準，主觀判斷不可避免。
-
-### 3.4 Deep test question
-比較最大似然估計 (MLE) 和主軸因子法 (PAF) 在因素分析中的適用情境。
-
-### 3.5 圖解
-```mermaid
-flowchart LR
-    subgraph EFA 流程
-        A["數據輸入"] --> B["因素提取"]
-        B --> C["決定因素數量"]
-        C --> D["因素旋轉"]
-        D --> E["解釋因素"]
-    end
-    
-    subgraph CFA 流程
-        F["理論設定模型"] --> G["參數估計"]
-        G --> H["模型擬合評估"]
-        H --> I["修正指標"]
-        I --> J["最終模型"]
-    end
-    
-    style A fill:#ffcccc
-    style F fill:#ccffcc
-```
-
----
-
-## 4. 項目反應理論 (IRT)
-
-### 4.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Item response theory | 項目反應理論 |
-| Latent trait | 潛在特質 |
-| Item characteristic curve | 項目特徵曲線 |
-| Item difficulty | 項目難度 |
-| Item discrimination | 項目區分度 |
-| Information function | 資訊函數 |
-
-### 4.2 理論與實證
-- **單參數 (Rasch)**: 僅難度參數
-- **雙參數**: 難度 + 區分度
-- **三參數**: 難度 + 區分度 + 猜測參數
-- **優點**: 樣本獨立性、更精確的測量誤差估計
-
-### 4.3 批判性觀察
-IRT 模型假設（局部獨立性、單維性）在實踐中很少完全滿足。模型-數據擬合檢驗至關重要。
-
-### 4.4 Deep test question
-解釋為什麼 CAT（電腦化自適應測驗）使用 IRT 而非 CTT。
-
-### 4.5 圖解
-```mermaid
-flowchart TD
-    subgraph IRT 假設
-        A[單維性<br/>測量單一建構]
-        B[局部獨立性<br/>項目間無殘差相關]
-        C[項目特徵曲線<br/>S型函數]
-    end
-    
-    A --> D[ICC 形狀]
-    B --> D
-    C --> D
-    
-    D --> E["θ = 潛在能力"]
-    D --> F["P(θ) = 正確反應概率"]
-    
-    E --> G[項目資訊函數]
-    F --> G
-    
-    G --> H[總測驗資訊]
-    H --> I[更精確的能力估計]
-```
-
----
-
-## 5. 測驗公平性與偏見
-
-### 5.1 Bilingual 概念對照
-| English | 中文 |
-|---------|------|
-| Test bias | 測驗偏見 |
-| Differential item functioning | 差異項目功能 |
-| Measurement invariance | 測量等值性 |
-| Fairness | 公平性 |
-| Validity generalization | 效度推廣 |
-| Adverse impact | 負面影響 |
-
-### 5.2 理論與實證
-- **DIF 分析**: 識別在不同群體中功能不同的項目
-- **等值性檢驗**: 多群組驗證性因素分析
-- **Cleary (1968)**: 測驗預測相同標準時無偏見
-
-### 5.3 批判性觀察
-測驗偏見和測驗差異不是同一件事。差異可能反映真實群體差異，而非偏見。
-
-### 5.4 Deep test question
-設計一個 DIF 分析流程，檢驗某認知測驗在男性和女性間是否存在偏見。
-
-### 5.5 圖解
-```mermaid
-flowchart TD
-    A[DIF 分析目標] --> B{"什麼項目<br/>在不同群體中<br/>功能不同？"}
-    
-    B --> C[邏輯斯迴歸或<br/>項目分離分析]
-    
-    C --> D{結果}
-    D -->|"DIF 存在"| E[檢查原因]
-    D -->|"無 DIF"| F[項目保留]
-    
-    E --> G["內容不當？"]
-    G -->|"是"| H[修訂/删除]
-    G -->|"否"| I["真實差異<br/>保留"]
-    
-    style H fill:#ffcccc
-    style F fill:#ccffcc
-```
-
----
-
-## 深度自測問題詳解（中英對照）
-
-### Q1: 信度估計方法選擇
-**題目**: 一個性格量表（30題）報告 α = 0.65。你如何評估和改善這個信度？
-**Solution/解答**:
-```
-信度評估與改善策略:
-
-1. 信度解讀
-   α = 0.65 低於臨床可接受標準 (0.70)
-   可能原因：
-   - 試題同質性低
-   - 試題數量不足
-   - 測量多個面向
-
-2. 診斷步驟
-   - 檢查試題-總分相關（刪除相關 < 0.20 的題目）
-   - 檢查因素結構（是否有多個因素？）
-   - 計算分半信度對比
-
-3. 改善策略
-   - 增加試題（Spearman-Brown 預測公式）
-   - 刪除低相關題目
-   - 修訂模糊試題
-   - 考慮分量表
-
-4. 計算示例
-   若增加到 60 題：
-   ρ_new = 2ρ_old / (1 + ρ_old)
-   = 2(0.65) / 1.65 = 0.79
-```
-
----
-
-## 5 個 Mermaid 圖解
-
-### 圖 1: 測驗建構流程圖
-```mermaid
-flowchart TD
-    A[理論建構] --> B[項目生成]
-    B --> C[專家審查]
-    C --> D[預試]
-    D --> E[項目分析]
-    E --> F{達標？}
-    F -->|"否"| G[修訂項目]
-    G --> D
-    F -->|"是"| H[正式版建構]
-    H --> I[效度研究]
-    I --> J{效度足夠？}
-    J -->|"否"| K[修正重測]
-    K --> H
-    J -->|"是"| L[標準化]
-    L --> M[建立常模]
-    M --> N[發布使用]
-```
-
-### 圖 2: 效度證據來源圖
-```mermaid
-flowchart LR
-    subgraph 效度證據類型
-        A[內容]
-        B[內部結構]
-        C[反應過程]
-        D[相關變項]
-        E[後果]
-    end
-    
-    A --> F["建構效度論證"]
-    B --> F
-    C --> F
-    D --> F
-    E --> F
-    
-    style F fill:#ccffcc
-```
-
-### 圖 3: 信度-效度關係圖
-```mermaid
-flowchart LR
-    A["信度"] 
-    B["效度"]
-    
-    A -->|"高信度"| C["可能有效度"]
-    A -->|"低信度"| D["不可能有效度"]
-    
-    B -->|"有效度"| E["需要高信度"]
-    B -->|"無效度"| F["信度可能高或低"]
-    
-    style C fill:#ffffcc
-    style D fill:#ffcccc
-    style E fill:#ccffcc
-    style F fill:#ffcccc
-```
-
-### 圖 4: 測量標準誤圖
-```mermaid
-flowchart LR
-    A["觀察分數 X = 100"] --> B["SD = 15"]
-    
-    B --> C["r = 0.85"]
-    
-    C --> D["SEM = SD × √(1-r)"]
-    D --> E["SEM = 15 × √0.15"]
-    E --> F["SEM = 5.81"]
-    
-    F --> G["95% CI: 100 ± 1.96×5.81"]
-    G --> H["真實分數範圍: 88.6 - 111.4"]
-```
-
-### 圖 5: IRT vs CTT 比較圖
-```mermaid
-flowchart LR
-    subgraph CTT
-        A1["樣本依賴"]
-        A2["固定測驗特性"]
-        A3["簡單計算"]
-    end
-    
-    subgraph IRT
-        B1["樣本獨立"]
-        B2["項目層次分析"]
-        B3["支持 CAT"]
-    end
-    
-    style A1 fill:#ffcccc
-    style B1 fill:#ccffcc
-    style A3 fill:#ccffcc
-    style B2 fill:#ccffcc
-```
-
----
-
-## 總結
-
-PSYC2002 讓你從「測驗使用者」變成「測驗評估者」。核心心智模型：
-
-1. **CTT 框架** — 觀察分數是真相和誤差的混合
-2. **信度理解** — 信度是一致性，不是真實性
-3. **效度整合** — 所有效度都是建構效度的不同面向
-4. **因素分析** — 統計工具揭示潛在結構
-5. **公平性警覺** — 測驗不偏見是社會責任
-
-**終極問題**: 當你批評一個測驗時，你是否有足夠的證據證明它「不夠好」？
-
----
-
-## 附錄：HKU 官方描述
-
-**PSYC2002 – Psychological testing and measurement**
-- 6 credits, BPsych 高級核心
-- 心理測驗主要概念和技術
-- 實作經驗常用測驗
-- 先修: PSYC1001, PSYC1004
-
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
+| English | 中文 | 一句定義 |
 |---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
+| Classical test theory (CTT) | 古典測驗理論 | 觀察分數等於真分數加誤差 |
+| True score | 真分數 | 無限次平行測驗的期望分數 |
+| Observed score | 觀察分數 | 實際得到的分數 |
+| Reliability | 信度 | 分數的一致性與精確度 |
+| Validity | 效度 | 分數解釋與用途的證據強度 |
+| Construct validity | 建構效度 | 分數是否反映目標心理建構 |
+| Content validity | 內容效度 | 題目是否代表內容領域 |
+| Criterion validity | 效標效度 | 分數與外在效標的關係 |
+| Convergent validity | 聚合效度 | 與同建構測量應高相關 |
+| Discriminant validity | 區別效度 | 與異建構測量應低相關 |
+| Factor analysis | 因素分析 | 由題目相關推論潛在結構 |
+| Item response theory (IRT) | 項目反應理論 | 以潛在特質預測答對概率 |
+| Differential item functioning | 差異項目功能 | 同能力不同群體答對率不同 |
+| Measurement invariance | 測量不變性 | 跨群體測量參數相等 |
+| Standard error of measurement | 測量標準誤 | 觀察分數周圍的不確定範圍 |
+| Norm | 常模 | 參照群體的分數分佈 |
+| Ceiling / floor effect | 天花板／地板效應 | 題太易或太難而擠在頂／底 |
+| Adverse impact | 負面影響 | 選拔率對某群體不利 |
 
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
+## 五個核心心智模型 / Five Core Mental Models
 
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
+### 1. 古典測驗理論：分數等於真相加噪音
+專家先問：這分數有多少是穩定個人差異，多少是當日狀態、猜測與題目抽樣？
+Spearman (1904) 由測驗相關推論一般智力 g，奠下真分數思想。
+Novick (1966) 把 CTT 形式化，指出真分數是期望值而非靈魂中的固定量。
+平行測驗假設兩套題真分數相同、誤差變異相同，現實中只能逼近。
+推論：同一人兩次分數不同，不必然是能力改變，可能只是誤差。
+臨床報告應給區間，不應把 99 與 101 說成兩種人。
 
+### 2. 信度是一致性，不是真實性
+Cronbach (1951) 的 alpha 估計內部一致性；Kuder and Richardson (1937) 給二分題公式。
+重測信度問時間穩定性，分半信度問題目抽樣，評分者信度問判斷一致。
+三者不可互換：情緒量表重測低可能因狀態真變，不是量表壞。
+一般研究用途約 0.70 以上，個人高風險決策要更高，原文指低於 0.70 臨床受限。
+信度高只代表量得穩，不代表量得對；體重磅量身高可以很穩但無效。
 
+### 3. 效度是論證，不是貼紙
+Messick (1995) 統一效度觀：內容、反應過程、內部結構、與他變項關係、後果，
+全是建構效度的證據來源。Kane (2013) 以論證為本，要求逐環交代推論。
+效度屬於分數的解釋與用途，不屬於測驗本身。
+同一抑鬱量表用作篩查、診斷、療效指標，所需證據各不同。
+表面效度只影響接受度，不能代替證據。
 
-## 中文總結 (Bilingual Summary)
+### 4. 因素分析：結構要驗證，不要命名了事
+Thurstone (1947) 多因素分析主張多種基本心理能力。
+Jöreskog (1969) 推動驗證性因素分析，把理論寫成可檢驗模型。
+探索性因素分析找結構，驗證性因素分析驗結構，兩者不可同本數據自證。
+因素負荷、旋轉、因素數目都有判斷成分；命名一個因素不等於發現實體。
+原文提醒：不少研究未報告結構穩定性，跨樣本複製至關重要。
 
-呢個 course 涵蓋咗以下核心概念：
+### 5. 公平性：差異不等於偏見，偏見要查功能
+Cleary (1968) 主張若測驗對各群體以同一迴歸線預測效標，則無預測偏見。
+現代做法再查差異項目功能與測量不變性，及選拔的負面影響。
+群體平均差異可能反映機會與真實差異，未必是題目偏見。
+反之，平均相同也可能掩蓋個別題目對某群體不利。
+公平同時是統計問題與社會正義問題，兩邊證據都要看。
 
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
+## 核心方程 / Core Equations
 
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
+$$X = T + E$$
+解釋：觀察分數 X 等於真分數 T 加隨機誤差 E；誤差期望為零且與真分數不相關是 CTT 假設。
 
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
+$$\rho_{XX'} = \frac{\sigma_T^2}{\sigma_X^2} = 1 - \frac{\sigma_E^2}{\sigma_X^2}$$
+解釋：信度是真分數變異佔觀察變異比例；誤差變異愈大，信度愈低。
 
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
+$$SEM = SD_X \sqrt{1-r_{XX'}}$$
+解釋：測量標準誤把信度換成原始分數單位；SD 為 15、信度 0.85 時 SEM 約 5.81，95% 區間約正負 11.4 分。
 
-### Career Pathways
+$$\alpha = \frac{k}{k-1}\left(1-\frac{\sum \sigma_i^2}{\sigma_X^2}\right)$$
+解釋：Cronbach alpha 隨題數 k 與題間共同變異上升；題多而重複也可推高 alpha，故不能只看數字。
 
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
+$$\rho_{new}=\frac{n\rho_{old}}{1+(n-1)\rho_{old}}$$
+解釋：Spearman-Brown 公式預測加長測驗 n 倍後的信度，前提是新題與舊題平行。
 
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
+$$P(\theta)=\frac{1}{1+\exp[-a(\theta-b)]}$$
+解釋：雙參數 IRT 模型中，潛在能力 theta 愈高、題目難度 b 愈低、區分度 a 愈大，答對概率愈高。
 
+$$r_{corrected}=\frac{r_{xy}}{\sqrt{r_{xx}r_{yy}}}$$
+解釋：衰減校正估計若兩測量全無誤差時的相關；它提醒低信度會壓低觀察效度。
 
+## 圖解總覽
 
-## Extended Notes (袁騰飛式)
+```mermaid
+flowchart TD
+    A[觀察分數] --> B[真分數]
+    A --> C[誤差]
+    B --> D[信度]
+    C --> E[測量標準誤]
+    D --> F[區間報告]
+    E --> F
+```
 
-### Historical Context
+```mermaid
+sequenceDiagram
+    participant U as 使用者
+    participant T as 測驗
+    participant R as 報告
+    U->>T: 施測並記錄情境
+    T->>R: 分數加信度區間
+    R->>U: 解釋連同限制
+```
 
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
+```mermaid
+stateDiagram-v2
+    [*] --> 建構定義
+    建構定義 --> 寫題
+    寫題 --> 預試
+    預試 --> 修訂
+    修訂 --> 預試
+    預試 --> 常模建立
+    常模建立 --> [*]
+```
 
-### Modern Applications
+```mermaid
+pie title 效度證據來源示意
+    "內容" : 20
+    "內部結構" : 20
+    "反應過程" : 15
+    "與他變項關係" : 30
+    "後果" : 15
+```
 
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
+```mermaid
+timeline
+    title 測量理論里程碑
+    1904 : Spearman 一般智力
+    1937 : Kuder Richardson 公式
+    1951 : Cronbach alpha
+    1968 : Cleary 測驗偏見
+    1995 : Messick 統一效度
+    2013 : Kane 論證效度
+```
 
-### Experimental Methods
+```mermaid
+mindmap
+  root((心理測量))
+    信度
+      重測
+      內部一致性
+      評分者
+    效度
+      內容
+      建構
+      效標
+    公平
+      差異項目功能
+      不變性
+```
 
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
+## 三個根本分歧 / Three Fundamental Disagreements
 
-### Computational Tools
+### 分歧 1：古典測驗理論夠用，還是必須用項目反應理論？
+CTT 派最強論點：簡單、透明、小樣本可算，總分在多數臨床量表已足夠，
+且 IRT 假設單維與局部獨立，違反時精確只是假象。
+IRT 派最強論點：題目參數與樣本較獨立，可估計每人不同精確度，
+支援電腦化自適應測驗、題庫等值與差異項目功能分析。
+裁決：按用途選。固定表格、總分決策用 CTT 加嚴謹效度證據；
+自適應、大型題庫、跨版本等值用 IRT。工具先進不自動等於解釋有效。
 
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
+### 分歧 2：智力測驗是有效工具，還是固化不平等？
+支持派最強論點：智力分數能預測學業與工作表現，標準化比主觀印象公平，
+且可識別需要支援的兒童。
+批評派最強論點：題目與常模帶文化與教育機會痕跡，
+把分數當天生價值會標籤兒童並合理化資源差距。
+裁決：分數可作有限預測與支援分配證據，不可作人的價值或潛力上限。
+使用時須查本地常模、語言適切性、不變性與後果，並配合多源資料。
 
-### Self-Study Path
+### 分歧 3：效度證據先看內容，還是先看預測？
+內容派最強論點：若題目根本不代表領域，預測再好也可能是測錯東西，
+專家審查與反應過程是第一關。
+效標派最強論點：測驗存在是為決策，能否預測學業、復發、工作表現最實際。
+裁決：次序依宣稱而定。聲稱測某建構，內容與結構不可缺；
+聲稱作選拔，預測與公平後果不可缺。Messick 的整合觀要求全盤論證。
 
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
+## 十條深度理解問題 / Ten Deep Questions
 
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
+1. 為何信度高不保證效度高，但效度高要求信度不能太低？
+2. 天花板與地板效應如何威脅效度與改變偵測？
+3. 如何設計跨文化等值性研究？
+4. Spearman-Brown 公式與 alpha 各在何時使用？
+5. 測量不變性有哪幾層，為何比較群體平均前要查？
+6. 內隱與外顯測驗有何分別，各有何限制？
+7. 電腦化自適應測驗何時優於固定表格？
+8. 建構效度與內容效度是何關係？
+9. 效標污染與效標不足如何扭曲效度研究？
+10. 如何由零建構一套完整測驗？
+
+## Deep Dive 1：信度家族不要混為一談
+Alpha 假設題目大致同等負荷同一建構；多維量表總 alpha 高可能掩蓋子量表弱。
+重測間隔太短有記憶效應，太長有真改變；要按建構穩定性選間隔。
+評分者信度要用組內相關或 kappa 並報告評分者訓練。
+報告信度必須連同樣本：同量表在同質樣本中信度會較低，因真變異較小。
+所以信度是分數在某人群某用途的性質，不是量表出廠標籤。
+
+## Deep Dive 2：效度論證怎樣寫
+先寫宣稱：分數代表甚麼、用於誰、作何決定。
+再逐環列推論：作答反映建構、總分概括作答、推廣到其他情境、推論到效標。
+每環找最弱處補證據，例如認知訪談查理解、因素分析查結構、追蹤查預測。
+最後查後果：誤判代價、標籤、群體影響。Kane (2013) 的價值在此。
+沒有後果檢視的效度論證，在高風險測驗並不完整。
+
+## Deep Dive 3：因素分析的陷阱
+特徵值大於一只是粗略規則，平行分析與理論更可靠。
+斜交旋轉容許因素相關，通常更符合心理建構。
+在同數據探索又驗證會過度擬合；應分樣本或新樣本複製。
+雙因素模型可分一般因素與特殊因素，但易過度抽取、解釋含糊。
+因素命名要保守：負荷圖案支持甚麼，就說甚麼。
+
+## Deep Dive 4：項目反應理論與自適應測驗
+IRT 以題目特徵曲線描述能力與答對概率，資訊函數顯示何處量得最準。
+自適應測驗按上一題表現選下一題，在目標能力附近集中出題，
+故較少題目可達相近精確度，前提是題庫已校準且內容平衡。
+猜測參數適用多項選擇，但參數多需要大樣本。
+模型擬合差時，個人估計再精確也不可信。
+
+## Deep Dive 5：公平、常模與香港情境
+翻譯量表要做翻譯、回譯、認知訪談與本地驗證，不能只譯字面。
+常模要代表使用人群：年齡、教育、語言版本都要對應。
+比較香港與外國平均前先查純量不變性，否則差異可能源自題目門檻不同。
+篩查切點要按本地盛行率與誤判代價定，不能照搬外國切點。
+公平審計應定期做，因為人群與語言習慣會變。
+
+## 詳解 / Solutions
+
+### 詳解 1 / Solution 1
+信度是穩定，效度是測對。穩定的錯誤測量可高信度低效度。
+效度相關受兩測量信度上限約束，衰減公式顯示信度太低時觀察相關必被壓低。
+但信度只是必要條件之一，內容與建構證據仍不可缺。
+
+### 詳解 2 / Solution 2
+天花板效應令高能力者擠在頂部，分辨不到差異，進步也量不出。
+地板效應令低分者擠在底部，惡化與差異同樣被遮。
+兩者壓縮變異、降低信度與效度。解法是加難易題、改計分或選合適難度測驗。
+
+### 詳解 3 / Solution 3
+先做概念等值：建構在兩文化是否同義；再翻譯回譯與認知訪談。
+大樣本施測後查因素結構、負荷、截距不變性與差異項目功能。
+最後查效標關係與切點後果。只比平均分是未查等值先下結論。
+
+### 詳解 4 / Solution 4
+Alpha 由現有題目資料估內部一致性。Spearman-Brown 預測加減題數後信度。
+例：三十題 alpha 0.65，加倍至六十題平行題，預測約 0.79。
+前提是新題同質；加題若重複灌水，信度升而效度未必升。
+
+### 詳解 5 / Solution 5
+形態不變性：因素圖案相同。度量不變性：負荷相同，可比關係。
+純量不變性：截距相同，才可比潛在平均。嚴格不變性再加殘差相同。
+未達純量而比平均，差異可能只是答題門檻不同。
+
+### 詳解 6 / Solution 6
+外顯測驗問自陳態度，易受社會期望影響但直接。
+內隱測驗如聯結任務量反應時聯結，較難偽裝，但信度與預測常較弱，
+且分數受情境與熟悉度影響。兩者測的未必同一層次，不應互相取代。
+
+### 詳解 7 / Solution 7
+題庫大、已校準、需跨能力精確量度或頻密重測時，自適應較優。
+樣本小、建構多維未明、內容覆蓋需固定時，固定表格更穩。
+自適應還要處理曝光率、內容平衡與受測者體驗。
+
+### 詳解 8 / Solution 8
+在 Messick 整合觀下，內容證據是建構效度論證的一部分。
+題目代表領域支持分數解釋，但還需結構、反應過程與外在關係證據。
+故內容效度不是與建構效度並列的另一種效度，而是證據來源。
+
+### 詳解 9 / Solution 9
+效標污染是效標評分者知道測驗分數，令相關虛高。
+效標不足是效標只代表成功的一部分，如只看考試分不看適應。
+對策：盲評、獨立收集、多元效標，並交代效標本身信效度。
+
+### 詳解 10 / Solution 10
+步驟：定義建構與用途、寫藍圖、生成題目、專家審查、認知訪談、
+預試與項目分析、修訂、因素與信度分析、效度與公平研究、
+建立常模與切點、編手冊、培訓施測者、持續監測後果。
+每步都要留證據鏈，不能只交一份 alpha。
+
+## 一頁總結 / One-Page Summary
+- 分數等於真分數加誤差，報告要給區間。
+- 信度問一致，效度問解釋與用途是否站得住。
+- Alpha 不是效度，也不是單維證明。
+- 因素分析要分探索與驗證，並跨樣本複製。
+- IRT 強在題庫、自適應與個人精確度，CTT 強在簡單透明。
+- 群體差異不等於偏見；查差異項目功能、不變性與後果。
+- 翻譯不等於本地驗證，常模與切點要本地化。
+- 高風險決策永遠多源資料，不靠單一分數。
+
+## 延伸閱讀 / Further Reading
+- Spearman (1904), General intelligence objectively determined and measured.
+- Cronbach (1951), Coefficient alpha and the internal structure of tests.
+- Cleary (1968), Test bias: Prediction of grades of Negro and white students.
+- Messick (1995), Validity of psychological assessment.
+- Kane (2013), Validating the interpretations and uses of test scores.
+- American Educational Research Association et al. (2014), Standards for Educational and Psychological Testing.
+- DeVellis (2017), Scale Development: Theory and Applications.
+
+## 案例演練：評估一份新量表
+情境：一所學校引入十題焦慮篩查量表。
+供應商宣稱 alpha 為 0.92，故此量表有效。
+專家應逐項追問，而不是接受宣稱。
+第一，建構定義是甚麼？
+是狀態焦慮、特質焦慮，還是考試焦慮？
+三者的題目與重測期望完全不同。
+第二，樣本是誰？
+若校準樣本是大學生，不能直接用於中學生。
+第三，題目內容是否覆蓋認知、生理與迴避三面？
+若十題全是重複問心跳快，alpha 高只是冗餘。
+第四，反應過程如何？
+學生是否理解題意，還是按社會期望作答？
+第五，內部結構如何？
+因素分析是否支持單一總分？
+第六，與效標關係如何？
+與臨床訪談、缺課、求助行為的關係怎樣？
+第七，切點如何定？
+敏感度與特異度如何取捨？
+學校盛行率低時，假陽性人數可能很多。
+第八，後果如何？
+被標籤的學生會否被污名化？
+轉介服務能否承接轉介量？
+第九，公平如何？
+不同性別、語言背景的題目功能是否相同？
+第十，施測條件如何？
+私隱、知情同意、結果通知程序是否清楚？
+結論：alpha 只是入場券，不是通行證。
+
+## 施測與解釋守則
+- 施測前查資格與培訓要求。
+- 查測驗版本與語言是否合適。
+- 查受測者視力、聽力、疲勞與藥物狀態。
+- 標準化指示不可隨意改寫。
+- 計時測驗要準確計時。
+- 異常情境要記錄在報告。
+- 分數要連同信度區間報告。
+- 不把百分位誤讀為答對率。
+- 不把年齡等值分數當真實年齡。
+- 不以單一分數作診斷。
+- 向受測者解釋限制與下一步。
+- 保存原始資料與版本紀錄。
+
+## 常見誤讀清單
+誤讀一：信度 0.90 代表九成正確。
+正解：信度是變異比例，不是正確率。
+誤讀二：顯著相關等於效度高。
+正解：大樣本小相關也可顯著，要看效應量。
+誤讀三：專家說題目好，效度便成立。
+正解：內容證據只是其中一環。
+誤讀四：因素命名後，因素便真實存在。
+正解：命名是解釋，需要外在驗證。
+誤讀五：群體平均不同，測驗便有偏見。
+正解：要查預測、題目功能與機會差異。
+誤讀六：翻譯準確便可比較跨國平均。
+正解：還要查測量不變性。
+誤讀七：切點是自然界線。
+正解：切點是按代價作的決策界線。
+誤讀八：常模愈大愈好。
+正解：常模要代表目標人群，舊常模要更新。
+
+## 自學檢查表
+- 能否手算測量標準誤？
+- 能否解釋 alpha 受題數影響？
+- 能否分辨四種信度？
+- 能否寫出效度論證的宣稱？
+- 能否列五種效度證據？
+- 能否分辨探索與驗證因素分析？
+- 能否解釋差異項目功能？
+- 能否列測量不變性層次？
+- 能否說明自適應測驗原理？
+- 能否評估一份測驗手冊？
+每項答不到，便回到相應 Deep Dive 重讀。
+學習測量不是背公式，而是養成追問證據的習慣。
+
+## 測驗手冊審讀練習
+先看建構定義是否清楚。
+再看樣本代表性。
+查信度種類與樣本。
+查效度證據五來源。
+查常模年份與人群。
+查切點證據。
+查公平分析。
+查施測資格。
+查報告範例。
+查限制聲明。
+最後才看宣傳宣稱。
+手冊沉默之處正是風險。
+記錄每個未答問題。
+向供應商索取技術報告。
+高風險用途要求獨立複製。
+
+## 四週自學計劃
+第一週讀核心模型。
+第二週做深度問題。
+第三週讀 Deep Dive。
+第四週核對詳解。
+每週寫一頁筆記。
+把術語中英對照背熟。
+用例子解釋每個方程。
+用圖解複述理論。
+找同學互相提問。
+錯題記錄概念混淆。
+複習時先回憶後看書。
+把知識連到香港情境。
+考試前做一頁總結。
+保持睡眠與間隔複習。
+
+---
+
+## 補充專章：經典錨點、逐步計算與考試應用
+
+### 一、實證與歷史錨點表
+
+| 經典 | 年份 | 貢獻與數字 | 今日讀法 |
+|---|---|---|---|
+| Spearman 智力二因素 | 1904 | 由測驗間正相關（正流形）推論一般因素 g | g 的統計現實與因果詮釋至今仍有爭論 |
+| Binet & Simon 量表 | 1905 | 首個實用智力測驗，為識別需要支援的學童而設 | 原意是教育支援而非固定標籤，Binet 本人反對僵化詮釋 |
+| Spearman 衰減校正 | 1910 | 校正測量誤差壓低的相關 | 分清理論關係與實務預測效度 |
+| Thorndike 等《測量入門》傳統 | 20 世紀初 | 把教育與心理測量系統化 | 測量熱潮亦帶來過度應用的歷史教訓 |
+| Cronbach's alpha | 1951 | 內部一致性係數，成為最常用信度指標 | Alpha 高不等於單維，題數多亦可推高 alpha |
+| Campbell & Fiske 多特質多方法 | 1959 | 以匯聚與區分效度檢驗構念 | 仍是效度論證的經典設計 |
+| Jensen 論文爭議 | 1969 | 主張智力遺傳與群體差異引發大辯論 | 提醒測驗分數的社會後果與詮釋責任 |
+| Flynn 效應 | 1984、1987 報告 | 多國智力測驗平均分每十年升約 3 分 | 常模會過時，環境因素不可忽略 |
+| Messick 效度統一觀 | 1989、1995 | 效度是對分數詮釋與使用的整體判斷，含後果面向 | 現代效度論證的理論骨幹 |
+| Schmidt & Hunter 元分析傳統 | 1998 等 | 一般認知能力預測工作表現，效度曾估計約 .51 | Sackett 等（2022）重新評估後估計較低，約 .31 量級，教訓是效度數字會隨方法修正 |
+| 項目反應理論成熟 | 1960–80 年代（Rasch, 1960；Lord 等） | 題目參數與能力分離，支援自適應測驗 | 模型假設（單維、局部獨立）要檢驗而非假設 |
+
+### 二、Worked Example 1：標準測量誤差（SEM）與分數區間
+
+情境：智力測驗平均 100、標準差 15，信度 .91。某學童得分 112。問真分數的約 95% 區間。
+
+步驟一，SEM = SD × √(1 − r_xx) = 15 × √(1 − .91) = 15 × √.09 = 15 × .30 = 4.5。
+
+步驟二，95% 區間約為觀察分數 ± 1.96 × SEM ≈ 112 ± 8.8，即約 103 至 121。
+
+步驟三，解釋：報告「112 分」而不給區間是假精確；區間寬度顯示把學童與切點（例如 110）硬性比較的風險。信度由 .91 提升到 .96 時 SEM 降至 3.0，區間收窄——這是高風險決策要求高信度的量化理由。還要注意：SEM 假設誤差在全分數範圍均勻，項目反應理論下精確度隨能力水平而變，極端分數的誤差通常較大。
+
+### 三、Worked Example 2：由平均題間相關算 alpha
+
+情境：10 題量表，平均題間相關 r̄ = .30。alpha = (k × r̄) / (1 + (k − 1) × r̄) = (10 × .30) / (1 + 9 × .30) = 3.0 / 3.7 ≈ .81。
+
+解釋與陷阱：同一 r̄ 下題數加倍 alpha 會再升，所以跨量表比較 alpha 要同時看題數。Alpha .81 不證明單維：兩組各自高度相關的題目也可以給出高 alpha，維度要靠因素分析檢驗。Alpha 也不等於重測信度：內部一致的量表若測的是狀態，重測仍可不穩。考試常見錯誤是把 alpha 當成「效度」或「穩定性」的同義詞。
+
+### 四、Worked Example 3：z 分數、T 分數與百分位
+
+情境：某量表平均 50、標準差 10，考生得 65 分。z = (65 − 50) / 10 = 1.5。T 分數 = 50 + 10z = 65（此例巧合相同，勿混淆）。常態假設下 z = 1.5 約為第 93 百分位。
+
+提醒三點：百分位不是百分比答對率；百分位在分佈中段擠迫、兩端稀疏，百分位差異不可當等距分數運算；若原始分佈偏態，常態百分位換算會失真，應使用常模樣本的實證百分位。報告分數時同時給原始分、標準分與常模參照群體，缺一不可。
+
+### 五、Worked Example 4：回歸平均——極端分數重測多數會「退步」
+
+情境：測驗信度 .80，平均 100。某生首測 130（高出平均 30 分）。預測重測分數 = 平均 + r ×（首測 − 平均）= 100 + .80 × 30 = 124。
+
+解釋：預期下降 6 分不是能力退步，而是首測的正誤差在重測時不再重現。反之低分者重測多數上升，令「補救計劃有效」的評估容易被高估——沒有對照組時，回歸平均會冒充治療效果。這是 Galton 以來的經典陷阱，評估介入研究時必須檢查。
+
+### 六、Worked Example 5：效度與選拔效用（概念計算）
+
+情境：效度 r = .30 的測驗用於錄取，錄取率 20%。直覺上 r² = 9% 好像很小，但選拔是在分佈上尾挑人：效度 .30 配合低錄取率，錄取者的預期表現明顯高於隨機錄取。Taylor-Russell 表的邏輯正是把效度、錄取率與基礎成功率三者結合估計成功比例。考試答法：效用取決於效度 × 選拔槓桿 × 決策後果；同時要監測不利影響（adverse impact），效度高不自動等於公平，公平分析要查分組預測與切點後果。
+
+### 七、雙語術語擴充
+
+| 中文 | English | 分辨要點 |
+|---|---|---|
+| 古典測驗理論 | classical test theory, CTT | 觀察分數 = 真分數 + 誤差 |
+| 項目反應理論 | item response theory, IRT | 以能力與題目參數建模答對機率 |
+| 標準測量誤差 | standard error of measurement | 分數區間的寬度來源 |
+| 內部一致性 | internal consistency | 題目彼此一致程度，非穩定性 |
+| 重測信度 | test–retest reliability | 跨時間穩定，受真實改變影響 |
+| 評分者信度 | inter-rater reliability | 評分者一致，常用 kappa 或 ICC |
+| 內容效度證據 | content evidence | 題目是否代表構念領域 |
+| 效標關聯證據 | criterion evidence | 分數與外在效標的關係 |
+| 構念效度 | construct validity | 整體效度論證的核心 |
+| 匯聚與區分 | convergent / discriminant | 與相近構念相關、與無關構念低相關 |
+| 測量不變性 | measurement invariance | 不同群體中量表是否測同一回事 |
+| 差異題目功能 | differential item functioning, DIF | 同能力不同群體答對機率不同 |
+| 常模 | norms | 參照群體的分數分佈，會過時 |
+| 切點 | cut score | 決策門檻，涉及價值判斷與誤判成本 |
+| 不利影響 | adverse impact | 選拔率的群體差異，需監測與解釋 |
+| 自適應測驗 | computerized adaptive testing | 按能力即時選題，縮短測驗長度 |
+| 題目難度／區分度 | item difficulty / discrimination | 答對比例／區分高低能力者的程度 |
+| 效度概化 | validity generalization | 效度能否推到新情境（Schmidt & Hunter） |
+
+### 八、常見誤解澄清
+
+誤解一：「信度高即是測得準。」錯。信度是一致性，效度才是「測的是不是想測的、詮釋是否成立」。一把永遠多報 5 公斤的磅信度完美、效度有問題。反之效度受信度上限約束：效度係數不可能超過兩者信度平方根之積。
+
+誤解二：「alpha 超過 .70 就合格。」過度簡化。合格門檻取決於用途：群體研究可接受的信度，用於個人高風險決策遠遠不足；而且 alpha 受題數影響，要連同維度證據一起看。
+
+誤解三：「智力測驗分數即是天生能力。」錯。Flynn 效應顯示平均分隨世代大幅移動；分數反映測驗當刻的表現，受教育、語言、熟悉度與動機影響。把分數當固定標籤正是 Binet 原意所反對的。
+
+誤解四：「群體平均差異證明測驗有偏見。」需要證據而非直覺。偏見要查測量不變性、DIF 與預測公平性；平均差異本身既不證明偏見，也不證明無偏見。Messick 的後果面向提醒：即使心理測量上公平，使用後果仍要監測。
+
+誤解五：「新測驗用 AI 計分一定更客觀。」錯。演算法繼承訓練資料的偏差，且可能測到構念無關變異（如口音、背景噪音）。AI 計分同樣需要信度、效度與公平證據，而且透明度要求更高。
+
+### 九、考試式應用題連詳解
+
+**題目一**：學校用一份信度 .75 的量表決定學生是否入讀資優班，切點 120 分。指出三個問題並改進。
+
+詳解：一，信度 .75 對個人高風險決策太低，SEM = 15 × √.25 = 7.5，95% 區間寬約 ±15 分，切點附近誤判嚴重。二，單一分數決策忽略其他證據，應結合學業表現、教師提名與作品。三，常模是否本地、是否過時（Flynn 效應）未交代。改進：提高信度或多次測量、多來源證據、切點附近設覆核區間、監測不同背景學生的入選率。
+
+**題目二**：新編「抗逆力量表」alpha = .92，作者宣稱效度優良。寫出你的審查清單。
+
+詳解：alpha 只談內部一致，且可能源於題目冗餘重複。要查：構念定義與題目內容覆蓋、因素結構、與既有量表的匯聚／區分關係、對外在效標（實際適應結果）的預測、重測穩定性、不同群體的測量不變性、常模樣本代表性。結論句式：「現有證據只支持內部一致，效度論證尚未建立。」
+
+**題目三**：補習社廣告：「學員智力測驗平均提升 10 分，證明課程有效。」用測量知識拆解。
+
+詳解：至少四個替代解釋——練習效應（重測熟悉題型）、回歸平均（若學員因低分入讀）、常模過時或版本不同、無對照組無法排除成熟與學校教育。要求證據：隨機對照設計、平行版本、盲評、效應的遷移（不只測驗本身進步）與持續性。10 分是三分之二個標準差，若為真效應屬巨大，更應要求嚴格證據。
+
+**題目四**：公司用性格量表篩選，某群體通過率明顯較低。人事部說「量表有信度，所以公平」。回應。
+
+詳解：信度不等於公平。要查測量不變性與 DIF（題目對不同群體是否同義）、預測效度是否分組一致、切點是否與工作要求掛鉤、有無效度相若但不利影響較小的替代工具。依 Messick 觀點，使用後果是效度論證的一部分；監測與記錄本身就是專業責任。
+
+### 十、本章自測清單（補充）
+
+- [ ] 能默寫 SEM、alpha、衰減校正公式並各完成一例計算。
+- [ ] 能解釋回歸平均為何會冒充介入效果。
+- [ ] 能用 Flynn 效應說明常模為何要更新。
+- [ ] 能分辨信度、效度、公平三者並各舉反例。
+- [ ] 能說出 Schmidt & Hunter 效度估計被 Sackett 等（2022）修正的教訓。
+- [ ] 能為一份新量表寫出五來源效度證據清單。
