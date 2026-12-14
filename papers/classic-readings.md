@@ -90,6 +90,8 @@
 
 （按所選 subfield 增補實際閱讀條目）
 
+(Add entries for actual reading according to the chosen subfield)
+
 ### Subfield Paper 1（選定方向後填實際論文）
 - **Date read:** （閱讀後填實際日期 / record actual date）
 - **Pass 1:** （填實際記錄 / record actual）
@@ -127,6 +129,8 @@
 
 # 深度重寫：中英對照與結構化深化 / Deep Rewrite
 > 本節在保留上文原有事實、數字、連結與第一身記錄原意的前提下深化結構：經典閱讀日誌：Müller-Lyer（1869）、Asch（1951）、Milgram（1963）、Kahneman 與 Tversky（1979）、Treisman 與 Gelade（1980）、Baddeley（2000）、Ainsworth 等（1978）、Costa 與 McCrae（1992）、Piaget（1936）、Bandura（1977）；目標第六個月累計 30 篇以上。下文的模型與問題是分析工具，不取代原始記錄；凡屬個人進度之處，一律以實際記錄為準，不作虛構補寫。
+
+> This section deepens the structure on the premise of preserving the original facts, figures, links and the original intent of the first-person record above: classic readings log: Müller-Lyer (1869), Asch (1951), Milgram (1963), Kahneman and Tversky (1979), Treisman and Gelade (1980), Baddeley (2000), Ainsworth et al. (1978), Costa and McCrae (1992), Piaget (1936), Bandura (1977); target of 30 or more papers in total by Month 6. The models and questions below are analytical tools and do not replace the original record; wherever personal progress is concerned, the actual record alone governs, with no fictional supplementation.
 >
 > This section deepens structure while preserving the facts, figures, links and first-person record above: classic readings log: Müller-Lyer (1869), Asch (1951), Milgram (1963), Kahneman & Tversky (1979), Treisman & Gelade (1980), Baddeley (2000), Ainsworth et al. (1978), Costa & McCrae (1992), Piaget (1936), Bandura (1977); target 30+ papers by Month 6. Models and questions are analytical tools, not replacements for the original record.
 
@@ -155,11 +159,16 @@
 
 把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
 
+Treat the model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record its boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the model fails.
+
 The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 - **操作化 / Operationalisation:** 把「經典是論證而非紀念碑」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “classics are arguments, not monuments” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Citing only the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result contradicts the model's prediction, which assumption would I doubt first? The answer must be written down before seeing the result.
 
 ### 模型 2：先效應後解釋 / Model 2: Effect before explanation
 
@@ -169,11 +178,16 @@ The reading order of this model is: first describe the phenomenon, then propose 
 
 此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
 
+The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
+
 The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 - **操作化 / Operationalisation:** 把「先效應後解釋」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “effect before explanation” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Citing only the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result contradicts the model's prediction, which assumption would I doubt first? The answer must be written down before seeing the result.
 
 ### 模型 3：方法是訊息 / Model 3: Method is the message
 
@@ -183,11 +197,16 @@ The core of this model is not a slogan but a checkable causal chain: first disti
 
 這個模型的核心不是口號，而是一條可檢查的因果鏈：先分清輸入、機制與輸出，再問哪一環最弱。若只記名稱而不寫判準，遇到新情境時便無法遷移；寫得出「甚麼證據會令我改觀」，模型才算真正可用。實作時每週只挑一個環節改進，並用同一指標前後比較，避免同時改太多變項而不知何者有效。
 
+The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
+
 Treat the model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record its boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the model fails.
 
 - **操作化 / Operationalisation:** 把「方法是訊息」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “method is the message” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Citing only the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result contradicts the model's prediction, which assumption would I doubt first? The answer must be written down before seeing the result.
 
 ### 模型 4：複製更新信念 / Model 4: Replication updates belief
 
@@ -197,11 +216,16 @@ Treat the model as a map, not the territory: it simplifies deliberately, and its
 
 把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
 
+Treat the model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record its boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the model fails.
+
 The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 - **操作化 / Operationalisation:** 把「複製更新信念」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “replication updates belief” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Citing only the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result contradicts the model's prediction, which assumption would I doubt first? The answer must be written down before seeing the result.
 
 ### 模型 5：連結才不衰減 / Model 5: Connect or it decays
 
@@ -211,15 +235,22 @@ The reading order of this model is: first describe the phenomenon, then propose 
 
 此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
 
+The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
+
 The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 - **操作化 / Operationalisation:** 把「連結才不衰減」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “connect or it decays” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Citing only the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result contradicts the model's prediction, which assumption would I doubt first? The answer must be written down before seeing the result.
 
 ## 形式化模型與量表公式 / Formal Models and Scale Formulas
 
 以下公式把上文判斷量化；符號定義緊隨公式，數值例子只作方法示範，不冒充個人或臨床記錄。The formulas below formalise the judgements above; worked numbers illustrate method only.
+
+The formulas below quantify the judgements above; symbol definitions immediately follow each formula, and the numerical examples serve only as demonstrations of method, not as impersonations of personal or clinical records.
 
 **Asch 從眾率 / Conformity rate**
 
@@ -549,3 +580,5 @@ mindmap
 ## 結語 / Closing
 
 本文件的用法是循環而非一次讀完：先以概念表校準詞彙，再用五個模型組織判斷，以三個分歧檢查立場盲點，用十條問題與十條詳解驗證理解，最後把結論寫回原始記錄並在下一週期對照。知識的價值不在收藏，而在下一次決策時能否被正確調用。Used cyclically — vocabulary, models, disagreements, questions, worked solutions, then back to the record — this document turns reading into a decision tool rather than an archive.
+
+The way to use this document is cyclical rather than reading it once through: first calibrate vocabulary with the concept table, then organise judgement with the five models, check blind spots in one's position with the three disagreements, verify understanding with the ten questions and ten worked solutions, and finally write the conclusions back into the original record and compare them in the next cycle. The value of knowledge lies not in collecting it, but in whether it can be correctly invoked at the next decision.

@@ -122,6 +122,8 @@ Doctoral-level specialty experience for PSU and dissertation.
 # 深度重寫：中英對照與結構化深化 / Deep Rewrite
 > 本節在保留上文原有事實、數字、連結與第一身記錄原意的前提下深化結構：實習三：專科聚焦、複雜個案、全面評估與進階介入（第二年，先修 PSYC7030）。下文的模型與問題是分析工具，不取代原始記錄；凡屬個人進度之處，一律以實際記錄為準，不作虛構補寫。
 >
+> This section deepens the structure while preserving the original facts, figures, links and the intended meaning of the first-person record above: Practicum III: specialty focus, complex cases, comprehensive assessment and advanced intervention (Year 2, prerequisite PSYC7030). The models and questions below are analytical tools and do not replace the original record; wherever personal progress is concerned, the actual record always prevails, with no fictional material added.
+>
 > This section deepens structure while preserving the facts, figures, links and first-person record above: Practicum III: specialty focus, complex cases, comprehensive assessment and advanced intervention (Year 2, prerequisite PSYC7030). Models and questions are analytical tools, not replacements for the original record.
 
 ## 雙語概念對照表 / Bilingual Concept Table
@@ -147,13 +149,20 @@ Doctoral-level specialty experience for PSU and dissertation.
 
 **中文闡述：** 博士級專科技能必須建基於通才底盤：能辨識風險、共病與自身勝任力邊界，專深才不變成盲點。
 
+Doctoral-level specialty skills must be built on a generalist base: being able to recognise risk, comorbidity and the boundaries of one's own competence, so that specialty depth does not become a blind spot.
+
 把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
+
+Treat this mental model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record the mental model's boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the mental model fails.
 
 The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 - **操作化 / Operationalisation:** 把「專科深度與通才安全」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “specialty depth with generalist safety” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Merely citing the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result is the opposite of what the model predicts, which assumption will I question first? The answer must be written down before seeing the result.
 
 ### 模型 2：先概念化後方案 / Model 2: Formulation before protocol
 
@@ -161,13 +170,20 @@ The reading order of this model is: first describe the phenomenon, then propose 
 
 **中文闡述：** 方案選擇與調整應由個案概念化驅動，而非只按診斷標籤套用手冊。
 
+The selection and adaptation of a protocol should be driven by case formulation, rather than applying a manual solely according to the diagnostic label.
+
 此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
+
+The reading order of this mental model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 - **操作化 / Operationalisation:** 把「先概念化後方案」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “formulation before protocol” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Merely citing the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result is the opposite of what the model predicts, which assumption will I question first? The answer must be written down before seeing the result.
 
 ### 模型 3：評估即假設檢驗 / Model 3: Assessment as hypothesis testing
 
@@ -175,13 +191,20 @@ The core of this model is not a slogan but a checkable causal chain: first disti
 
 **中文闡述：** 評估組合中每項工具都應能區分已命名的競爭假設，否則只是堆砌分數。
 
+Every tool in an assessment battery should be able to discriminate between the named competing hypotheses; otherwise it is merely piling up scores.
+
 這個模型的核心不是口號，而是一條可檢查的因果鏈：先分清輸入、機制與輸出，再問哪一環最弱。若只記名稱而不寫判準，遇到新情境時便無法遷移；寫得出「甚麼證據會令我改觀」，模型才算真正可用。實作時每週只挑一個環節改進，並用同一指標前後比較，避免同時改太多變項而不知何者有效。
+
+The core of this mental model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 Treat the model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record its boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the model fails.
 
 - **操作化 / Operationalisation:** 把「評估即假設檢驗」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “assessment as hypothesis testing” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Merely citing the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result is the opposite of what the model predicts, which assumption will I question first? The answer must be written down before seeing the result.
 
 ### 模型 4：回饋導向調整 / Model 4: Feedback-informed adjustment
 
@@ -189,13 +212,20 @@ Treat the model as a map, not the territory: it simplifies deliberately, and its
 
 **中文闡述：** 與案主共同檢視重複結果數據，比單靠臨床印象更能及早發現無反應個案（Lambert, 2013）。
 
+Reviewing repeated outcome data together with the client can detect non-responding cases earlier than relying on clinical impression alone (Lambert, 2013).
+
 把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
+
+Treat this mental model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record the mental model's boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the mental model fails.
 
 The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 - **操作化 / Operationalisation:** 把「回饋導向調整」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “feedback-informed adjustment” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Merely citing the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result is the opposite of what the model predicts, which assumption will I question first? The answer must be written down before seeing the result.
 
 ### 模型 5：督導即校準 / Model 5: Supervision as calibration
 
@@ -203,17 +233,26 @@ The reading order of this model is: first describe the phenomenon, then propose 
 
 **中文闡述：** 督導的價值在以實際工作材料校準判斷，而非只聽自我報告。
 
+The value of supervision lies in calibrating judgement against material from actual work, rather than listening only to self-report.
+
 此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
+
+The reading order of this mental model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 - **操作化 / Operationalisation:** 把「督導即校準」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  Write “supervision as calibration” as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  Merely citing the model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  If the result is the opposite of what the model predicts, which assumption will I question first? The answer must be written down before seeing the result.
 
 ## 形式化模型與量表公式 / Formal Models and Scale Formulas
 
 以下公式把上文判斷量化；符號定義緊隨公式，數值例子只作方法示範，不冒充個人或臨床記錄。The formulas below formalise the judgements above; worked numbers illustrate method only.
+
+The formulas below quantify the judgements above; definitions of the symbols follow each formula, and the numerical examples serve only as demonstrations of method and do not masquerade as personal or clinical records.
 
 **可靠改變指數 / Reliable Change Index**
 
@@ -542,3 +581,5 @@ mindmap
 ## 結語 / Closing
 
 本文件的用法是循環而非一次讀完：先以概念表校準詞彙，再用五個模型組織判斷，以三個分歧檢查立場盲點，用十條問題與十條詳解驗證理解，最後把結論寫回原始記錄並在下一週期對照。知識的價值不在收藏，而在下一次決策時能否被正確調用。Used cyclically — vocabulary, models, disagreements, questions, worked solutions, then back to the record — this document turns reading into a decision tool rather than an archive.
+
+This document is meant to be used cyclically rather than read through once: first calibrate vocabulary with the concept table, then use the five models to organise judgement, use the three disagreements to check for blind spots in one's position, use the ten questions and ten worked solutions to verify understanding, and finally write the conclusions back into the original record and compare them in the next cycle. The value of knowledge lies not in collecting it, but in whether it can be correctly invoked at the next decision.

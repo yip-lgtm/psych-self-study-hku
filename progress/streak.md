@@ -75,12 +75,18 @@
 > Days with ⭐ = PSY lunch fired (real PSY reading happened).
 > Days with ★ = weekend bootcamp mode.
 
+**Verification note:** Verify the hours and adjust them if they do not match your actual study log. Days with ⭐ are days when the PSY lunch session fired (real PSY reading happened). Days with ★ are weekend bootcamp mode.
+
+
 ---
 
 ---
 
 # 深度重寫：中英對照與結構化深化 / Deep Rewrite
 > 本節在保留上文原有事實、數字、連結與第一身記錄原意的前提下深化結構：連續學習記錄（2026 年 6 月 21 日至 7 月 15 日）：回溯估算 24 日共 70.5 小時、PSY 午間學習 9/24 日、7 月合計 52.6 小時、6 月下旬 17.9 小時；時數由 cron 活動估算，尚未核實。下文的模型與問題是分析工具，不取代原始記錄；凡屬個人進度之處，一律以實際記錄為準，不作虛構補寫。
+>
+> This section deepens the structure on the premise of preserving the original facts, figures, links and the intended meaning of the first-person record above: the streak log (21 June to 15 July 2026) is a retrospective estimate totalling 70.5 hours over 24 days, with PSY lunch study on 9 of 24 days, a July total of 52.6 hours, and 17.9 hours in the latter part of June; the hours were estimated from cron activity and have not yet been verified. The models and questions below are analytical tools and do not replace the original record; wherever personal progress is concerned, the actual record is always authoritative, and nothing is invented to fill gaps.
+>
 >
 > This section deepens structure while preserving the facts, figures, links and first-person record above: streak log 21 Jun–15 Jul 2026: retrospective estimate 70.5h over 24 days, PSY lunch 9/24 days, July total 52.6h, June partial 17.9h; hours estimated from cron activity and not yet verified. Models and questions are analytical tools, not replacements for the original record.
 
@@ -109,11 +115,20 @@
 
 把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
 
+Treat the model as a map rather than the territory: it simplifies deliberately, and its value lies in identifying leverage points and blind spots. When using it, also record the model's boundary conditions — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample, reminding yourself when the model fails.
+
+
 The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 - **操作化 / Operationalisation:** 把「低門檻不斷鏈」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  
+  Write "chain with a low floor" as one observable indicator, one time window and one failure criterion; all three are indispensable.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  
+  Merely citing the mental model's name to endorse a predetermined conclusion, without checking its boundary conditions in this situation.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  
+  If the result runs counter to the model's prediction, which assumption would I doubt first? The answer must be written down before seeing the result.
 
 ### 模型 2：先估算後核實 / Model 2: Estimate then verify
 
@@ -123,11 +138,20 @@ The reading order of this model is: first describe the phenomenon, then propose 
 
 此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
 
+The order for interpreting this model is: describe the phenomenon first, then propose a mechanism, and only then make an evaluation. Many errors come from reversing that order — having a conclusion first and then selecting evidence. Put into daily practice, this means every record separates "observed facts" from "my interpretation" into two columns; the interpretation may be bold, but its level of confidence and what remains to be verified must be stated.
+
+
 The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 - **操作化 / Operationalisation:** 把「先估算後核實」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  
+  Express "estimate then verify" as one observable indicator, one time window and one failure criterion; none of the three can be omitted.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  
+  Using the mental model's name alone to back a conclusion already reached, rather than examining where it does and does not apply here.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  
+  Should the outcome contradict what the model predicts, which assumption would I question first? Write the answer before looking at the outcome.
 
 ### 模型 3：自動化是提示而非學習 / Model 3: Automation as cue, not learning
 
@@ -137,11 +161,20 @@ The core of this model is not a slogan but a checkable causal chain: first disti
 
 這個模型的核心不是口號，而是一條可檢查的因果鏈：先分清輸入、機制與輸出，再問哪一環最弱。若只記名稱而不寫判準，遇到新情境時便無法遷移；寫得出「甚麼證據會令我改觀」，模型才算真正可用。實作時每週只挑一個環節改進，並用同一指標前後比較，避免同時改太多變項而不知何者有效。
 
+The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you remember only the name without writing down the criteria, you cannot transfer it when you meet a new situation; only when you can write "what evidence would change my mind" is the model truly usable. In practice, choose just one link to improve each week and compare before and after using the same indicator, avoiding changing too many variables at once and not knowing which one worked.
+
+
 Treat the model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record its boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the model fails.
 
 - **操作化 / Operationalisation:** 把「自動化是提示而非學習」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  
+  Set out "automation as cue, not learning" as one observable indicator, one time window and one failure criterion; all three are required.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  
+  Invoking the model by name as support for a fixed conclusion, without testing its boundary conditions in the present case.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  
+  If results go against the model's prediction, which assumption will I suspect first? That answer has to be recorded before the results are seen.
 
 ### 模型 4：多軌並行組合 / Model 4: Portfolio of parallel tracks
 
@@ -151,11 +184,20 @@ Treat the model as a map, not the territory: it simplifies deliberately, and its
 
 把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
 
+Regard the model as a map, not the territory itself: the simplification is intentional, and its worth is in pointing to leverage points and blind spots. In use, record its boundary conditions at the same time — the people, situations and time scales for which it holds — or a local pattern will readily be taken for a universal law. A good note includes a counterexample as a reminder of when the model breaks down.
+
+
 The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
 
 - **操作化 / Operationalisation:** 把「多軌並行組合」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  
+  Formulate "portfolio of parallel tracks" as one observable indicator, one time window and one failure criterion; each of the three is essential.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  
+  Simply quoting the model's name to justify a settled conclusion, while neglecting to check its limits in this context.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  
+  When an outcome conflicts with the model's prediction, which assumption would I challenge first? The answer must be set down in advance of seeing it.
 
 ### 模型 5：集中度訊號 / Model 5: Concentration signal
 
@@ -165,15 +207,27 @@ The reading order of this model is: first describe the phenomenon, then propose 
 
 此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
 
+This model should be read in sequence: first describe the phenomenon, next propose a mechanism, and only finally pass judgement. A great many mistakes arise from inverting the sequence — reaching a conclusion first and then picking the evidence. Applied to everyday practice, each record keeps "the facts observed" and "my interpretation" in separate columns; interpretation can be bold, provided its confidence level and the points still to be verified are marked.
+
+
 The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
 
 - **操作化 / Operationalisation:** 把「集中度訊號」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+  
+  State "concentration signal" as one observable indicator, one time window and one failure criterion; all three must be present.
 - **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+  
+  Citing only the model's name in support of a foregone conclusion, instead of checking the conditions under which it holds here.
 - **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+  
+  If the result is the opposite of the model's prediction, which assumption would I doubt first? The answer needs to be written before the result is known.
 
 ## 形式化模型與量表公式 / Formal Models and Scale Formulas
 
 以下公式把上文判斷量化；符號定義緊隨公式，數值例子只作方法示範，不冒充個人或臨床記錄。The formulas below formalise the judgements above; worked numbers illustrate method only.
+
+The formulas below quantify the judgements above; definitions of the symbols immediately follow each formula, and the numerical examples serve only as demonstrations of method and do not purport to be personal or clinical records.
+
 
 **日均時數 / Mean daily hours**
 
@@ -501,3 +555,6 @@ mindmap
 ## 結語 / Closing
 
 本文件的用法是循環而非一次讀完：先以概念表校準詞彙，再用五個模型組織判斷，以三個分歧檢查立場盲點，用十條問題與十條詳解驗證理解，最後把結論寫回原始記錄並在下一週期對照。知識的價值不在收藏，而在下一次決策時能否被正確調用。Used cyclically — vocabulary, models, disagreements, questions, worked solutions, then back to the record — this document turns reading into a decision tool rather than an archive.
+
+The way to use this document is cyclically rather than reading it through once: first calibrate vocabulary with the concept table, then organise judgement with the five mental models, check blind spots in your position with the three fundamental disagreements, verify understanding with the ten questions and ten worked solutions, and finally write the conclusions back into the original record and compare them in the next cycle. The value of knowledge lies not in collecting it, but in whether it can be correctly called upon at the next decision.
+
