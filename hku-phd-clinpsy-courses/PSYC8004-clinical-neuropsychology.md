@@ -1,828 +1,456 @@
-# PSYC8004 — Clinical Neuropsychology (PhD)
-## Deep Study Format Course Body
+# PSYC8004 — Clinical Neuropsychology (PhD) 臨床神經心理學
 
----
+本章以博士層次處理臨床神經心理學的核心推理：如何由受控的行為測量、病史、影像與功能資料，推論腦—行為關係，同時誠實交代測量誤差、常模參照、效度威脅與診斷不確定性。它與碩士層次的入門版本不同：重點不在背誦測驗名稱，而在建立可辯護的推論鏈、辨認競爭解釋，並說明證據何時足以支持結論、何時只能支持暫時假設。本章只供教育用途，不載錄受版權保護的測驗題目，不提供任何個別人士的診斷或治療建議；所有數字例子若非引自文獻，均明確標示為教學演算，而非常模。
 
-# 5MM — Five Mental Models
+This chapter treats clinical neuropsychology at doctoral level: how to infer brain–behaviour relations from controlled behavioural measurement, history, imaging, and functional data while honestly stating measurement error, normative reference, threats to validity, and diagnostic uncertainty. Unlike a master's-level introduction, its emphasis is not memorising test names but building a defensible chain of inference, identifying rival explanations, and stating when evidence supports a conclusion and when it supports only a provisional hypothesis. The chapter is educational only, reproduces no copyrighted test items, and offers no diagnosis or treatment advice for any individual; numerical examples not drawn from the literature are explicitly labelled teaching calculations, not norms.
 
-> Five doctoral-level mental models that organize the chaos of clinical neuropsychology. Each model is anchored to a real scholar, a real year, a real equation or quantitative threshold, and a real clinical consequence. Memorize the *frame*, not the fact.
+臨床神經心理評估回答的不是「分數低唔低」一個問題，而是四個互相扣連的問題：表現是否有效可信；相對於合適的參照群體，表現偏離多少；偏離的型態與哪類腦系統功能障礙相容、又與哪些解釋不相容；以及這些發現對日常功能、預後與介入有何含意。任何一環斷裂，結論便要降格。例如效度未確立時，低分不能解讀為能力低；常模不合適時，偏離量本身便失去意義；型態不具區辨力時，定位推論只是猜測。
 
----
+Clinical neuropsychological assessment answers not one question — “is the score low?” — but four linked questions: is the performance valid and credible; how far does it deviate from an appropriate reference group; with which brain-system dysfunction is the pattern of deviation compatible, and with which explanations is it incompatible; and what do the findings imply for everyday function, prognosis, and intervention? If any link breaks, the conclusion must be downgraded. Without established validity, a low score cannot be read as low ability; with an inappropriate normative reference, the deviation itself loses meaning; and without a discriminating pattern, localisation is only a guess.
 
-## MM-1: The Luria / Benton Brain-Behavior Taxonomy
+## 雙語術語表 Bilingual Glossary
 
-**The model:** Alexander Luria's (Luria 1966, 1973) three-unit functional brain model — (1) brainstem/reticular (arousal/tonus), (2) posterior cortical (input/sensory), (3) anterior cortical (output/planning/executive) — combined with Arthur Benton's (Benton 1968, 1994) category-fluency × phonemic-fluency dissociation. The clinician who holds this model can predict *where* a deficit will land before seeing the scan.
-
-**The equation (test-theoretic form):**
-
-$$z_{ij} = \frac{X_{ij} - \mu_j}{\sigma_j}$$
-
-where $X_{ij}$ is the raw score of patient $i$ on test $j$, $\mu_j, \sigma_j$ are age/education-corrected normative means and SDs (Wechsler 2008; Strauss et al. 2006). A domain is "impaired" when $z \le -1.5$ (per Heilman & Valenstein 2011; Lezak et al. 2012) and the pattern of $z$'s — not any single one — drives localization.
-
-**Key numbers:**
-
-| Threshold | Definition | Citation |
+| 中文 | English | 本章用法 |
 |---|---|---|
-| $z \le -1.5$ | Mild impairment | Lezak et al. 2012 |
-| $z \le -2.0$ | Definite impairment | Petersen et al. 1999 (MCI criteria) |
-| $\Delta z \ge 1.0$ between two domains | Meaningful dissociation | Kaplan 1988 |
-| Base rate of impairment, healthy adults, age 70 | ~13–22% expected $z\le-1.5$ | Binder et al. 2009 |
+| 臨床神經心理學 | clinical neuropsychology | 以行為測量推論腦功能與功能後果 |
+| 常模參照 | normative reference | 比較分數時所用的健康參照群體 |
+| 人口學校正 | demographic correction | 按年齡、教育等預測期望分數 |
+| 表現效度 | performance validity | 表現是否反映真實能力 |
+| 症狀效度 | symptom validity | 自報症狀是否可信一致 |
+| 分離現象 | dissociation | 一項功能受損而另一項相對保留 |
+| 輕度認知障礙 | mild cognitive impairment, MCI | 客觀受損但日常功能大致保留 |
+| 生物標誌物 | biomarker | 反映病理或神經退化的生物指標 |
+| 可靠改變指數 | reliable change index, RCI | 判斷兩次分數差異是否超出測量誤差 |
+| 基礎率 | base rate | 某結果在參照群體中出現的頻率 |
+| 生態效度 | ecological validity | 測驗表現推及日常生活的程度 |
+| 認知復康 | cognitive rehabilitation | 以訓練或代償策略改善功能 |
+| 近遷移 | near transfer | 改善出現在與訓練相近的任務 |
+| 遠遷移 | far transfer | 改善遷移至日常生活功能 |
+| 定位主義 | localisationism | 功能主要對應特定腦區的觀點 |
+| 網絡觀 | network account | 功能由分布式網絡互動產生的觀點 |
+| 執行功能 | executive function | 規劃、抑制、切換與監控等控制過程 |
+| 情節記憶 | episodic memory | 對個人經歷事件的記憶 |
+| 語意記憶 | semantic memory | 詞彙與概念知識 |
+| 處理速度 | processing speed | 簡單認知操作的速度 |
 
-**Luria (1966)** *Higher Cortical Functions in Man*. **Luria (1973)** *The Working Brain*. **Benton (1968)** *Neurological Foundations of Psychiatry*. **Benton, Hamsher, Varney & Spreen (1994)** *Contributions to Neuropsychological Assessment*. **Wechsler (2008)** WAIS-IV Technical & Interpretive Manual. **Kaplan (1988)** "The process approach to neuropsychological assessment." **Heilman & Valenstein (2011)** *Clinical Neuropsychology* (5th ed.). **Lezak, Howieson, Bigler & Tranel (2012)** *Neuropsychological Assessment* (5th ed.). **Binder, Iverson & Brooks (2009)** "To err is human: 'Abnormal' neuropsychological test scores and base rates of low test scores in healthy adults."
+上表的作用不是提供翻譯裝飾，而是固定本章的概念邊界：例如「表現效度」關乎測驗表現是否可解讀，「症狀效度」關乎自報是否可信，兩者不可互換；「近遷移」與「遠遷移」的區分，則決定復康證據能否支持日常功能改善的主張。博士層次的寫作必須讓每個術語承擔可檢查的推論工作，而不是堆砌專有名詞。
 
-**Clinical use:** A 60-year-old with $z=-2.4$ on phonemic fluency (FAS) but $z=-0.6$ on category fluency (animals) implicates dorsolateral prefrontal-subcortical dysfunction (left > right) more than temporal-lobe semantic breakdown — exactly the inversion Benton (1968) predicted for frontal vs. temporal patients.
+The table fixes conceptual boundaries rather than decorating the chapter with translations: performance validity concerns whether test performance is interpretable, whereas symptom validity concerns whether self-report is credible, and the two are not interchangeable; likewise, the near- versus far-transfer distinction determines whether rehabilitation evidence can support a claim about everyday functioning. Doctoral writing requires every term to do checkable inferential work rather than merely accumulate jargon.
 
----
+## 五個心智模型 Five Mental Models
 
-## MM-2: The Heaton Normative-Comparison Engine
+### 心智模型一：Luria 三單位與 Benton 分離邏輯
 
-**The model:** Robert Heaton and colleagues' (Heaton, Grant & Matthews 1991; Heaton et al. 2004) demographically-corrected standard-score approach: every raw score must be passed through a regression on age, education, sex, and (often) race/ethnicity before it is interpreted. The clinician who does not hold this model will pathologize normal elderly, normal less-educated, and normal non-Western patients at alarming rates (see MM-2 base-rate problem in 5MR class diagram).
+Alexander Luria (1966) 在《Higher Cortical Functions in Man》提出三個功能單位：第一單位負責喚醒與皮層張力，主要涉及腦幹網狀結構；第二單位負責接收、分析與儲存訊息，主要涉及後部皮層；第三單位負責編程、調節與核查活動，主要涉及前部尤其是前額葉系統。Luria (1973) 在《The Working Brain》進一步強調，複雜心理功能是多個腦區協同工作的功能系統，損傷破壞的是系統中的一個環節，而非把整個「功能」從某個中心刪除。
 
-**The equation (demographic correction):**
+In *Higher Cortical Functions in Man*, Alexander Luria (1966) proposed three functional units: the first regulates arousal and cortical tone and chiefly involves the brainstem reticular formation; the second receives, analyses, and stores information and chiefly involves posterior cortex; the third programmes, regulates, and verifies activity and chiefly involves anterior, especially prefrontal, systems. In *The Working Brain*, Luria (1973) further stressed that complex psychological functions are functional systems in which several regions work together, so a lesion disrupts one link in a system rather than deleting a whole “function” from a single centre.
 
-$$z_{ij} = \frac{X_{ij} - (\beta_{0j} + \beta_{1j}\text{Age}_i + \beta_{2j}\text{Edu}_i + \beta_{3j}\text{Sex}_i + \beta_{4j}\text{Eth}_i)}{\sigma_{j|\text{demo}}}$$
+這個模型的臨床價值在於產生可否證的預測。若第三單位受損，預期的是啟動困難、計劃紊亂、 perseveration（持續反應）與錯誤監控失效，而基本感知與儲存相對保留；若第二單位某環節受損，預期的是特定模態或特定表徵層次的缺陷。Arthur Benton 的工作補充了分離邏輯：例如語音流暢度與類別流暢度的相對表現，可協助區分額葉提取／搜尋策略問題與顳葉語意儲存退化，但這種區分是機率性的，單一差異絕不足以定位。
 
-The residual $z_{ij}$ is the "demographically-pure" deficit index. Note that $\beta_{4j}$ (ethnicity) is itself contested (see 3DG-2).
+The model's clinical value lies in generating falsifiable predictions. Third-unit dysfunction predicts poor initiation, disorganised planning, perseveration, and failed error monitoring with relatively preserved basic perception and storage; damage to a link in the second unit predicts a deficit at a specific modality or representational level. Arthur Benton's work complements this with dissociation logic: the relative pattern of phonemic versus category fluency, for example, can help distinguish frontal retrieval/search-strategy problems from temporal semantic-store degradation, but the distinction is probabilistic and a single difference never suffices for localisation.
 
-**Key numbers:**
+形式上，先把每個分數轉成相對於合適常模的標準分，再看型態而非孤立分數。設 $X_{ij}$ 為受測者 $i$ 在測驗 $j$ 的原始分，$\mu_j$ 與 $\sigma_j$ 為參照群體的平均數與標準差，則標準化偏離如下式。$z\le -1.5$ 常被用作「值得關注」的教學門檻，$z\le -2$ 則是較強的偏離訊號，但兩者都不是自動診斷線，因為健康人做多項測驗時，出現一兩個低分本來就常見（Binder et al. 2009）。
 
-| Effect | Magnitude | Citation |
-|---|---|---|
-| 1 year of age, WAIS-IV PSI | $r \approx -0.30$ to $-0.45$ across subtests | Wechsler 2008 |
-| 1 year of education, RBANS | ~0.2 SD on index scores | Randolph et al. 1998 |
-| Sex difference, CVLT-II Trial 1–5 | $d = 0.3$–$0.4$ female advantage | Delis et al. 2000 |
-| Cross-cultural effect (HK Cantonese vs. US English, Boston Naming) | $d \approx -0.6$ to $-1.0$ | Cheung et al. 2018 |
+Formally, each score is first converted to a standard score relative to an appropriate normative reference, and the pattern rather than any isolated score is interpreted. If $X_{ij}$ is examinee $i$'s raw score on test $j$ and $\mu_j$ and $\sigma_j$ are the reference mean and standard deviation, the standardised deviation is as below. A value of $z\le -1.5$ is a common teaching threshold for concern and $z\le -2$ a stronger deviation signal, but neither is an automatic diagnostic line, because one or two low scores are common when healthy people take many tests (Binder et al. 2009).
 
-**Heaton, Grant & Matthews (1991)** *Comprehensive Norms for an Expanded Halstead-Reitan Battery*. **Heaton, Miller, Taylor & Grant (2004)** *Revised Comprehensive Norms for an Expanded Halstead-Reitan Battery*. **Randolph, Tierney, Mohr & Chase (1998)** "The Repeatable Battery for the Assessment of Neuropsychological Status (RBANS)." **Delis, Kramer, Kaplan & Ober (2000)** *CVLT-II Manual*. **Cheung, Chan, Cheuk, et al. (2018)** "Cognitive assessment for older Chinese adults: a Hong Kong normative study."
+$$
+z_{ij}=\frac{X_{ij}-\mu_j}{\sigma_j}
+$$
 
-**Clinical use:** A 78-year-old, 4-year-educated, Cantonese-speaking HK woman with raw CVLT-II Trial 5 = 52 is *not* impaired when demographically corrected; her $z$ may be $\approx -0.8$, within normal limits. This is the difference between an avoidable misdiagnosis and a defensible report.
+Binder、Iverson 與 Brooks (2009) 的基礎率研究提醒我們：電池愈長，健康人至少出現一個「異常」低分的機率愈高。因此博士層次的報告不會寫「某分數低於門檻，所以該腦區受損」，而會問三件事：低分是否在同一功能域內匯聚、是否與病史和影像一致、以及健康參照群體中同等型態有多常見。分離的說服力來自分數差異超出測量誤差且方向符合理論預測，而非僅僅一高一低。
 
----
+The base-rate work of Binder, Iverson, and Brooks (2009) warns that the longer the battery, the more likely a healthy person is to produce at least one “abnormal” low score. A doctoral report therefore never writes “this score fell below a cutoff, therefore that region is damaged”; it asks whether low scores converge within a domain, whether they cohere with history and imaging, and how common an equivalent pattern is in the healthy reference group. A dissociation persuades when the score difference exceeds measurement error and its direction matches a theoretical prediction, not merely because one score is high and another low.
 
-## MM-3: The Lezak Performance-Validity Imperative
+```mermaid
+flowchart TD
+    A[喚醒與張力 第一單位] --> B[接收分析儲存 第二單位]
+    B --> C[編程調節核查 第三單位]
+    C --> D[行為輸出與錯誤監控]
+    D -->|回饋| B
+    E[局灶損傷] --> F[系統中一環節失效]
+    F --> G[型態預測而非單分定位]
+```
 
-**The model:** Muriel Lezak (Lezak 1979, 1988; Lezak et al. 2012) formalized the requirement that no profile can be interpreted unless performance validity has been demonstrated. Failure on PVT (Performance Validity Test) at $\ge 50\%$ specificity threshold invalidates the entire battery — this is not optional, it is *epistemic*. The 2019 AACN/NAN position (Sweet et al. 2021) — which Lezak's principle enabled — codifies this into professional practice.
+### 心智模型二：Heaton 人口學校正引擎
 
-**The equation (Larrabee cut-score logic):**
+Robert Heaton 及其同事發展的迴歸常模方法（Heaton et al. 2004）把一個基本事實制度化：年齡、教育年數、性別與其他人口學變項系統性地影響許多神經心理測驗分數。若不校正，臨床人員會把正常的老化效應、教育機會差異或語言背景誤讀為病理。校正不是把分數「調高」，而是把問題改寫為：與人口學上相近的健康人相比，這個表現偏離多少？
 
-$$\text{Test}_i: \text{Fail} \iff \text{score}_i \le \text{cut}_i$$
+The regression-based norms developed by Robert Heaton and colleagues (Heaton et al. 2004) institutionalise a basic fact: age, years of education, sex, and other demographic variables systematically influence many neuropsychological test scores. Without correction, clinicians misread normal ageing effects, differences in educational opportunity, or language background as pathology. Correction does not “raise” a score; it reframes the question as how far this performance deviates from that of demographically similar healthy people.
 
-where $\text{cut}_i$ is set so that $\le 10\%$ of healthy simulators fail (high specificity). Empirical benchmarks per Larrabee (2014):
+迴歸形式如下：期望分數是人口學變項的線性組合，殘差除以條件標準差得到校正後標準分。係數必須來自適當的常模研究，本章不虛構任何係數或常模數值；教學演算只示範代數結構。還要注意，教育年數只是教育質素與識字經驗的不完美代理，語言與文化背景更不能用單一族群標籤粗糙代替，這正是後文根本分歧二的核心。
 
-| PVT | Cut | Sensitivity (mTBI) | Specificity (simulation) |
-|---|---|---|---|
-| TOMM-1 | $\le 41/50$ | 0.45 | 0.94 |
-| TOMM-2 | $\le 42/50$ | 0.40 | 0.95 |
-| VSVT | $\le 16/18$ easy items | 0.65 | 0.90 |
-| WMT | $\le$ specified | 0.50–0.65 | 0.85–0.95 |
+The regression form is as follows: the expected score is a linear combination of demographic variables, and the residual divided by the conditional standard deviation yields the corrected standard score. Coefficients must come from an appropriate normative study; this chapter invents no coefficients or normative values, and teaching calculations demonstrate only the algebraic structure. Years of education are, moreover, an imperfect proxy for educational quality and literacy experience, and language and cultural background cannot be crudely replaced by a single ethnic label — the core of the second fundamental disagreement below.
 
-A diagnosis reached *without* documented validity is not a diagnosis; it is a hypothesis.
+$$
+z_{ij}=\frac{X_{ij}-(\beta_{0j}+\beta_{1j}\mathrm{Age}_i+\beta_{2j}\mathrm{Edu}_i+\beta_{3j}\mathrm{Sex}_i)}{\sigma_{j\mid\mathrm{demo}}}
+$$
 
-**Key numbers:**
+校正的倫理含意與統計含意同等重要。參照群體選錯，受測者可能被錯誤標籤為失智、喪失行為能力或被拒絕服務；參照群體過度校正，又可能把真實受損藏進「對其群體而言正常」的結論裡。Manly 等人 (2002) 顯示教育質素等社會因素能部分解釋群體分數差異，提醒我們人口學變項背後是社會與歷史條件，而非本質化的生物差異。
 
-| Prevalence | Source |
-|---|---|
-| ~15–20% of medico-legal TBI examinees fail PVT | Larrabee 2012 |
-| Base rate of poor effort in clinical samples | 5–10% |
-| Specificity floor for acceptable PVT | $\ge 0.90$ |
+The ethical implications of correction matter as much as the statistical ones. The wrong reference group can wrongly label an examinee as demented, lacking capacity, or ineligible for services; overcorrection can hide genuine impairment inside a conclusion of “normal for their group”. Manly et al. (2002) showed that social factors such as educational quality partly explain group score differences, reminding us that demographic variables stand for social and historical conditions rather than essential biological differences.
 
-**Larrabee (2012)** "Forensic neuropsychology." In *Handbook of Forensic Neuropsychology*. **Larrabee (2014)** "Performance validity and symptom validity in neuropsychological assessment." **Lezak (1979, 1988)** *Neuropsychological Assessment* (1st & 2nd eds.). **Sweet, Heilbronner, Morgan, et al. (2021)** "American Academy of Clinical Neuropsychology (AACN) 2021 consensus statement on the use of performance validity tests."
+```mermaid
+flowchart LR
+    A[原始分] --> B{參照群體是否合適}
+    B -->|否| C[偏離量不可解讀]
+    B -->|是| D[人口學期望分數]
+    D --> E[殘差標準化]
+    E --> F[型態與基礎率判斷]
+    F --> G[功能與病史匯聚驗證]
+```
 
-**Clinical use:** A patient with CVLT-II Trial 5 = 32, Rey-15 recognition false positives = 6, and TOMM-1 = 32/50 — every score is "impaired," but the entire profile is non-diagnostic until motivation is established. Without this model the clinician writes a fraudulent report.
+### 心智模型三：Lezak 表現效度前提
 
----
+Muriel Lezak 等人 (2012) 的《Neuropsychological Assessment》把效度放在解讀之前：若表現不能可信地反映能力，整份剖面便不能用來推斷受損程度。表現效度測驗（PVT）利用低難度迫選或辨認任務的邏輯——即使有顯著腦損傷的人，通常也能在這類任務上遠高於機會水準——來檢查表現是否低到與聲稱的能力不相容。Sweet 等人 (2021) 的 AACN 共識聲明把系統性使用效度指標確立為專業標準的一部分。
 
-## MM-4: The Petersen Mild Cognitive Impairment (MCI) Predictive Engine
+*Neuropsychological Assessment* by Muriel Lezak et al. (2012) places validity before interpretation: if performance cannot credibly reflect ability, the whole profile cannot be used to infer degree of impairment. Performance validity tests (PVTs) exploit the logic of low-difficulty forced-choice or recognition tasks — on which even people with significant brain injury usually perform well above chance — to check whether performance is too low to be compatible with claimed ability. The AACN consensus statement by Sweet et al. (2021) established systematic use of validity indicators as part of professional standards.
 
-**The model:** Ronald Petersen (Petersen et al. 1999, 2014) crystallized MCI as a clinicopathological stage — objective cognitive impairment ($\approx 1.5$ SD below norm) in $\ge 1$ domain with preserved activities of daily living and *not demented*. This is not a label; it is a *forecast engine* with empirically calibrated conversion rates.
+效度失敗不等於「裝病」。疼痛、疲勞、抑鬱、藥物、感官限制、語言障礙、誤解指示或真正的嚴重受損都可能影響表現；蓄意誇大只是競爭解釋之一，需要情境證據支持。正確的結論語言是「此剖面不能作為能力的有效估計」，而非對動機下道德判斷。反過來，通過效度指標也不保證每個分數都精確，它只是移除了最根本的解讀障礙。
 
-**The equation (progression model):**
+Validity failure does not equal “malingering”. Pain, fatigue, depression, medication, sensory limits, language barriers, misunderstood instructions, or genuinely severe impairment can all affect performance; deliberate exaggeration is only one rival explanation and requires contextual evidence. The correct conclusion language is “this profile is not a valid estimate of ability”, not a moral judgement about motive. Conversely, passing validity indicators does not guarantee that every score is precise; it merely removes the most fundamental barrier to interpretation.
 
-$$P_{\text{convert to AD within t years}} = f(\text{baseline severity}, \text{biomarker status}, \text{age})$$
+在測量語言中，PVT 切截分數的設計重視特異度：切截要低到健康人與真實受損者極少失敗，代價是敏感度有限，單一指標通過不能排除效度問題。因此共識做法是使用多個獨立指標並匯聚判斷；下式表達的是分類邏輯，而非任何特定測驗的切截值，本章不提供受版權保護測驗的切截分數。
 
-Petersen et al. (1999): ~12% per year conversion to AD for amnestic MCI in a clinical sample (vs. ~1–2% per year in healthy elderly). **Albert et al. (2011)** revised criteria added biomarker tiers (A/T/N).
+In measurement terms, PVT cutoffs are designed for specificity: the cutoff is set low enough that healthy people and genuinely impaired patients rarely fail, at the cost of limited sensitivity, so passing a single indicator cannot rule out a validity problem. Consensus practice therefore uses multiple independent indicators and convergent judgement; the expression below states the classification logic, not any particular test's cutoff, and this chapter provides no cutoffs for copyrighted tests.
 
-**Key numbers:**
+$$
+\mathrm{Fail}_i \iff \mathrm{score}_i \le \mathrm{cut}_i,\qquad \mathrm{Specificity}=P(\mathrm{pass}\mid \mathrm{valid\ performance})
+$$
 
-| Marker | Annual conversion to AD | Citation |
-|---|---|---|
-| Amnestic MCI, single-domain | 6–10%/yr | Petersen et al. 1999 |
-| Amnestic MCI, multi-domain | 12–15%/yr | Petersen 2004 |
-| MCI + CSF Aβ42 ↓ + tau ↑ | 20–25%/yr | Hansson 2006 |
-| MCI + hippocampal atrophy (MTA score $\ge 2$) | ~15%/yr | Jack et al. 2018 |
+```mermaid
+flowchart TD
+    A[施測前檢查感官語言藥物疲勞] --> B[多個效度指標]
+    B --> C{匯聚證據}
+    C -->|一致通過| D[解讀能力剖面]
+    C -->|多項失敗| E[剖面不可作能力估計]
+    E --> F[檢討競爭解釋與情境]
+    F --> G[謹慎報告限制]
+```
 
-**Petersen, Smith, Waring, et al. (1999)** "Mild cognitive impairment." *Archives of Neurology*. **Petersen (2004)** "Mild cognitive impairment as a diagnostic entity." *Journal of Internal Medicine*. **Albert, DeKosky, Dickson, et al. (2011)** "The diagnosis of mild cognitive impairment due to Alzheimer's disease." *Alzheimer's & Dementia*. **Hansson (2006)** "Biomarkers for Alzheimer's disease in clinical practice." *Lancet Neurology*. **Jack, Bennett, Blennow, et al. (2018)** "NIA-AA Research Framework." *Alzheimer's & Dementia*.
+### 心智模型四：Petersen MCI 預測引擎
 
-**Clinical use:** A 72-year-old man with WMS-IV LM-II $z=-2.0$, Category fluency $z=-1.2$, ADL preserved, MTA-2 on MRI — you are not "diagnosing MCI," you are issuing a probabilistic forecast with specific Bayesian inputs.
+Ronald Petersen 等人 (1999) 把輕度認知障礙（MCI）界定為介乎正常老化與失智之間的階段：有認知主訴、客觀測量顯示受損（原文以約一點五個標準差為操作參照）、整體認知與日常功能大致保留、且未達失智。Petersen (2004) 後來區分遺忘型與非遺忘型、單域與多域亞型，因為不同亞型的病因與轉歸不同。MCI 因此不是靜態標籤，而是一個附帶轉化機率的暫時分期。
 
----
+Ronald Petersen et al. (1999) defined mild cognitive impairment (MCI) as a stage between normal ageing and dementia: a cognitive complaint, objectively measured impairment (operationally referenced to roughly 1.5 standard deviations in the original work), broadly preserved general cognition and daily function, and no dementia. Petersen (2004) later distinguished amnestic from non-amnestic and single- from multi-domain subtypes because aetiology and outcome differ across them. MCI is thus not a static label but a provisional stage carrying a conversion probability.
 
-## MM-5: The Tombaugh Test-Selection Logic & The Dual Battery Trade-Off
+Albert 等人 (2011) 的 NIA-AA 框架把生物標誌物納入 MCI 病因判斷，Jack 等人 (2018) 的 A/T/N 框架進一步把澱粉樣蛋白（A）、tau（T）與神經退化（N）分開標記。轉化率必須連同樣本來源一起引用：Petersen 等人 (1999) 臨床樣本中遺忘型 MCI 每年約百分之十二轉化為阿茲海默症，遠高於一般長者人口的年轉化率；社區樣本、不同年齡層與生物標誌物陽性者的比率各不相同，不能把單一數字搬到所有人身上。
 
-**The model:** Tombaugh (Tombaugh & McIntyre 1992; Tombaugh 2005) crystallized the fixed-vs-flexible battery trade-off. The clinician who holds this model balances **standardization, comparability, and psychometric depth** (fixed) against **idiographic flexibility, time, and patient-specific hypothesis testing** (flexible). Every doctoral neuropsychologist lives in this tension.
+The NIA-AA framework of Albert et al. (2011) incorporated biomarkers into judgements about MCI aetiology, and the A/T/N framework of Jack et al. (2018) further separated amyloid (A), tau (T), and neurodegeneration (N) markers. Conversion rates must be cited together with their sampling source: in the clinical sample of Petersen et al. (1999), amnestic MCI converted to Alzheimer's disease at roughly 12% per year, far above the annual rate in the general older population; community samples, different age bands, and biomarker-positive groups each show different rates, so no single figure transfers to everyone.
 
-**The equation (decision logic):**
+若年轉化機率為常數 $p$（這是簡化假設），$t$ 年內至少轉化一次的累積機率如下式。以 $p=0.12$ 作教學演算，三年累積約為 $1-0.88^3\approx0.32$。這個演算示範為何「每年百分之十二」不等於「三年百分之三十六」，也示範預測必須交代時間範圍、競爭風險（如死亡）與機率隨時間改變的可能性。
 
-$$\text{Choose battery} = \arg\max_{B \in \{\text{Fixed},\text{Flexible}\}} \left[ \alpha \cdot \text{Comparability}(B) + \beta \cdot \text{Hypothesis-fit}(B) - \gamma \cdot \text{TimeCost}(B) \right]$$
+If the annual conversion probability is a constant $p$ — a simplifying assumption — the cumulative probability of converting within $t$ years is as below. Using $p=0.12$ as a teaching calculation, the three-year cumulative value is about $1-0.88^3\approx0.32$. The calculation shows why “12% per year” is not “36% over three years”, and why a forecast must state its time horizon, competing risks such as death, and the possibility that the probability changes over time.
 
-with weights $\alpha, \beta, \gamma$ set by *referral question*.
+$$
+P(\mathrm{convert\ by\ }t)=1-(1-p)^t
+$$
 
-**Key numbers:**
+```mermaid
+flowchart LR
+    A[認知主訴] --> B[客觀受損]
+    B --> C{日常功能保留}
+    C -->|是| D[MCI 分期]
+    C -->|否| E[失智評估路徑]
+    D --> F[亞型與生物標誌物]
+    F --> G[附時間範圍的機率預測]
+    G --> H[追蹤與重新分期]
+```
 
-| Battery | Time | Best for |
-|---|---|---|
-| Halstead-Reitan | ~4–6 hr | Fixed, medicolegal, research |
-| WAIS-IV + WMS-IV + D-KEFS | ~3–4 hr | Comprehensive clinical |
-| RBANS | ~30 min | Screening, bed-side |
-| NAB | ~3 hr | Modular, flexible |
-| Custom flexible (per Lezak) | Variable | Hypothesis-driven |
+### 心智模型五：固定電池與彈性電池的取捨
 
-**Tombaugh & McIntyre (1992)** "The Mini-Mental State Examination: a comprehensive review." *JAGS*. **Tombaugh (2005)** "Test-retest reliable components of the RBANS." *Archives of Clinical Neuropsychology*. **Halstead (1947)** *Brain and Intelligence*. **Reitan & Wolfson (1993)** *The Halstead-Reitan Neuropsychological Test Battery*.
+神經心理評估有兩種組織哲學。固定電池對所有人施測同一組測驗，優點是可比性高、常模與共變結構清楚、研究與法醫情境易於辯護；缺點是耗時，且可能測了與轉介問題無關的功能、漏了關鍵假設。彈性電池按轉介問題與初步發現選測驗，優點是針對性與效率，缺點是跨個案可比性較弱、選擇偏差風險較高。Lezak 等人 (2012) 代表的假設驅動取向與 Halstead-Reitan 傳統的固定取向，爭的不是誰「正確」，而是證據用途不同。
 
-**Clinical use:** Medicolegal TBI → fixed (Halstead-Reitan or comparable) for comparability. Acute inpatient with rapidly changing course → flexible. Geriatric memory clinic → fixed core (memory battery) + flexible add-ons. This model governs all your report structure downstream.
+Neuropsychological assessment has two organising philosophies. A fixed battery administers the same tests to everyone: comparability is high, normative and covariance structure is clear, and the approach is easier to defend in research and forensic settings, but it is time-consuming and may measure functions irrelevant to the referral question while missing the key hypothesis. A flexible battery selects tests according to the referral question and preliminary findings: it is targeted and efficient, but cross-case comparability is weaker and selection-bias risk higher. The hypothesis-driven approach represented by Lezak et al. (2012) and the fixed-battery Halstead–Reitan tradition differ not in correctness but in the use to which evidence is put.
 
----
+博士層次的實務多是混合式：核心電池保證主要功能域與效度指標齊全，再按假設加測。選擇可用下式的效用函數表達：可比性、假設契合度與時間成本各有權重，權重由轉介問題決定。法醫個案提高可比性權重，急性住院提高效率權重，記憶門診則提高記憶系統的深度測量權重。把權重說出口，選擇便可被同行審查，而非個人習慣。
 
-# 3DG — Three Disagreements
+Doctoral practice is usually hybrid: a core battery ensures coverage of major domains and validity indicators, with add-on tests driven by hypotheses. The choice can be expressed as the utility function below, in which comparability, hypothesis fit, and time cost carry weights set by the referral question. Forensic cases raise the comparability weight, acute inpatient work raises the efficiency weight, and memory clinics raise the weight on deep measurement of memory systems. Stating the weights aloud makes the choice peer-reviewable rather than a matter of personal habit.
 
-> Three live, unresolved controversies in clinical neuropsychology. Each entry: Position A (with citation), Position B (with citation), and the *tension* — what the disagreement actually hinges on.
+$$
+B^{*}=\arg\max_{B}\left[\alpha\,\mathrm{Comparability}(B)+\beta\,\mathrm{HypothesisFit}(B)-\gamma\,\mathrm{TimeCost}(B)\right]
+$$
 
----
+篩查工具在這個模型中的位置必須講清：簡短篩查適合分流與初步偵測，不適合單獨作定位或病因結論。Tombaugh 與 McIntyre (1992) 對簡易智能狀態檢查的回顧顯示其受教育與語言影響且有天花板效應；任何篩查分數都要回到常模、效度與功能資料中解讀。電池長度也不是品質保證：測驗愈多，偶然低分愈多，解讀紀律反而要更嚴格。
 
-## 3DG-1: Localisationism vs. Network-Based Brain-Behaviour Mapping
+The place of screening instruments in this model must be explicit: brief screens suit triage and initial detection, not standalone localisation or aetiological conclusions. The review of the Mini-Mental State Examination by Tombaugh and McIntyre (1992) showed its sensitivity to education and language and its ceiling effects; any screening score must be interpreted within normative, validity, and functional data. Battery length is not a quality guarantee either: more tests mean more chance low scores, so interpretive discipline must become stricter, not looser.
 
-**Position A — Classical Modular Localisationism (Benton 1968, 1994; Damasio et al. 1994):**
-Specific cognitive functions map to specific, focal cortical regions; a deficit in function $X$ points to a lesion in region $R_X$. Evidence: classic stroke-syndrome dissociations (Broca 1861; Wernicke 1874); modern lesion-symptom mapping (Damasio et al. 1994 — visual naming to left basal temporal; Bates et al. 2003).
+```mermaid
+flowchart TD
+    A[轉介問題] --> B[設定權重]
+    B --> C[核心電池 效度與主要功能域]
+    C --> D{假設是否已區辨}
+    D -->|否| E[加測針對性任務]
+    E --> D
+    D -->|是| F[匯聚病史影像功能]
+    F --> G[附不確定性的結論]
+```
 
-**Position B — Network / Connectionist Account (Mesulam 1990, 2000; Catani & ffytche 2005; Catani & Thiebaut de Schotten 2012):**
-Behaviour emerges from *distributed networks*; no region works alone. Aphasia, amnesia, executive dysfunction arise from disconnection (e.g., Geschwind 1965 disconnection syndromes; Catani & ffytche 2005 arcuate fasciculus in conduction aphasia). Modern connectomics (Sporns 2011) and graph-theoretical analyses push this view.
+## 三個根本分歧 Three Fundamental Disagreements
 
-**The tension:** The two views are not strictly incompatible — but they imply different clinical practices. Localisationism → focus on lesion overlap and volumetric maps. Network → focus on white-matter tractography and graph metrics. The dispute is sharpened by evidence that many "domain-specific" regions participate in multiple networks (e.g., left IFG in language *and* executive inhibition; Novick, Trueswell & Thompson-Schill 2005). What is the right unit of clinical inference — the **node** or the **edge**?
+### 根本分歧一：定位主義對網絡觀
 
-**Key citations:** Benton 1968/1994; Damasio, Grabowski, Damasio et al. 1994 *Cerebral Cortex*; Mesulam 1990 *Annals of Neurology*; Mesulam 2000 *Brain*; Catani & ffytche 2005 *Cerebral Cortex*; Catani & Thiebaut de Schotten 2012 *Atlas of Human Brain Connections*; Sporns 2011 *Networks of the Brain*; Novick, Trueswell & Thompson-Schill 2005 *Psychological Science*.
+定位主義的最強論證來自分離證據的累積：額下回損傷與非流利型失語、後顳葉損傷與理解障礙、內側顳葉損傷與情節記憶形成失敗，這些對應在一個多世紀的病灶研究中反覆出現。Mesulam (1990) 的大尺度網絡觀並不否認節點的重要性，但主張複雜功能由分布式網絡承擔，同一腦區參與多個網絡，症狀常源於連接中斷而非節點本身。Catani 與 ffytche (2005) 對弓狀束的重新描繪，顯示傳導性失語等經典症候群需要白質通路層次的解釋。
 
----
+The strongest argument for localisationism is the accumulation of dissociation evidence: inferior frontal damage with non-fluent aphasia, posterior temporal damage with comprehension failure, and medial temporal damage with failed episodic memory formation recur across more than a century of lesion research. The large-scale network view of Mesulam (1990) does not deny the importance of nodes but holds that complex functions are carried by distributed networks, that one region participates in several networks, and that symptoms often arise from disconnection rather than the node itself. The remapping of the arcuate fasciculus by Catani and ffytche (2005) showed that classical syndromes such as conduction aphasia require explanation at the level of white-matter pathways.
 
-## 3DG-2: Demographic-Correction Norms vs. Race/Ethnicity-Free Norms
+分歧的實質是臨床推論的單位：節點還是邊？定位主義導向病灶重疊與體積分析，網絡觀導向纖維束成像與圖論指標。成熟的立場不是二選一，而是按問題選單位：手術規劃需要節點與通路的精確地圖，復康預後可能更受網絡完整性影響，測驗剖面則只能間接約束兩者。把測驗分數直接翻譯成「某腦區損傷」，是越過證據的推論；報告應寫「與某系統功能障礙相容」並列出不相容的替代解釋。
 
-**Position A — Correct for ethnicity (Heaton et al. 2004; Manly 2008; Manly, Jacobs, Touradji, et al. 2002):**
-Neuropsychological performance varies systematically with race/ethnicity and culture; norms must adjust for these variables to avoid systematic over-pathologisation of minority patients. Heaton et al. (2004) used ethnicity correction; Manly (2008) emphasized *quality of education* as a partial mediator.
+The substance of the disagreement is the unit of clinical inference: node or edge? Localisationism directs attention to lesion overlap and volumetrics; the network view directs it to tractography and graph metrics. The mature position is not to choose one side but to match the unit to the question: surgical planning needs precise maps of nodes and pathways, rehabilitation prognosis may depend more on network integrity, and a test profile only indirectly constrains either. Translating a test score directly into “region X is damaged” oversteps the evidence; reports should state compatibility with a system dysfunction and list incompatible alternatives.
 
-**Position B — Race-norming is invalid and ethically harmful (forensic critics, e.g., Larrabee 2012; Ad Hoc Committee on race-norming in forensic contexts; civil-rights lawyers):**
-Race-norming perpetuates the fallacy that biology underlies the observed group differences, hides impairment in minority patients whose profiles appear "normal" after correction, and is incompatible with individualized assessment. Some propose culture-free or culture-fair instruments (e.g., Salazar et al. 2007).
+### 根本分歧二：人口學校正常模對族群標籤的倫理爭議
 
-**The tension:** Empirical (true score distributions differ) vs. ethical (race-norming can be a form of group-level harm that masks individual disability). The 2024 US NCMHCE rule changes restricting race-norming in competency assessments illustrate the policy volatility. The same scientific observation supports contradictory ethical conclusions.
+支持校正的一方指出，分數分布的群體差異是經驗事實：若用同一常模比較教育機會、識字經驗與測驗熟悉度截然不同的人，弱勢群體將被系統性過度病理化。Heaton 等人 (2004) 的常模把族群納入校正變項，正是出於減少誤判的動機。Manly 等人 (2002) 進一步顯示，教育質素能解釋部分群體差異，暗示真正該校正的是社會條件的測量，而非族群身份本身。
 
-**Key citations:** Heaton et al. 2004; Manly, Jacobs, Touradji, Small & Stern 2002 *Journal of the International Neuropsychological Society*; Manly 2008 *Archives of Clinical Neuropsychology*; Larrabee 2012; Salazar, Palmer, Owen, et al. 2007.
+The pro-correction side notes that group differences in score distributions are an empirical fact: applying one normative standard to people with sharply different educational opportunity, literacy experience, and test familiarity systematically over-pathologises disadvantaged groups. The norms of Heaton et al. (2004) included ethnicity among correction variables precisely to reduce misclassification. Manly et al. (2002) further showed that educational quality explains part of group differences, implying that what should be corrected is measured social conditions, not ethnic identity itself.
 
----
+反對族群校正的一方指出，族群是社會分類而非生物機制，用它校正會把結構性不平等自然化，並可能掩蓋個體真實受損：當「對其群體正常」成為結論，受損者可能被拒絕服務或賠償。兩方都訴諸公平，卻指向相反操作。博士層次的處理方式是透明化：說明用了哪套常模、為何適用、校正與未校正結論是否不同，並優先使用語言與文化上真正匹配的常模及教育質素等近端變項，而非把族群標籤當解釋終點。
 
-## 3DG-3: Cognitive Rehabilitation — Does It Work, and What Counts as Evidence?
+The anti-race-norming side replies that ethnicity is a social category, not a biological mechanism; correcting by it naturalises structural inequality and can mask genuine individual impairment, so that a conclusion of “normal for their group” may deny services or compensation. Both sides appeal to fairness yet point to opposite operations. Doctoral handling is transparency: state which norms were used and why they fit, report whether corrected and uncorrected conclusions differ, and prefer genuinely language- and culture-matched norms and proximal variables such as educational quality over treating an ethnic label as an explanatory endpoint.
 
-**Position A — Strong evidence (Cicerone et al. 2000, 2005, 2011, 2019; INCOG 2014, 2017):**
-Cognitive rehabilitation improves function in TBI and stroke; evidence from RCTs and meta-analyses is robust for *compensatory strategy training*, attention training, and language therapy in aphasia. Cicerone et al. (2011) concluded Practice Standard for several interventions.
+### 根本分歧三：認知復康是否有效、證據如何計算
 
-**Position B — Skeptical evidence-limited view (Carney et al. 1999; Koehler et al. 2010; Rohling et al. 2009):**
-When effect sizes are aggregated across all cognitive rehab domains, gains are modest; "specificity" of training effects is questionable; spontaneous recovery confounds interpretation; blinding is often impossible. Rohling et al. (2009) showed effect sizes ~0.32 with substantial heterogeneity.
+Cicerone 等人 (2011) 的系統回顧為多種介入給出實踐標準或指引級別的推薦，包括注意力訓練、視覺掃描、失語症治療與後設認知策略訓練；Cicerone 等人 (2019) 的更新回顧大致維持這些結論。支持方強調，隨機對照試驗與系統回顧顯示特定介入對特定功能有可重複的效益，臨床上不提供這些介入需要理由。
 
-**The tension:** The disagreement is partly about what counts — *transfer* of training to daily functioning vs. near-transfer on the trained task; part is about *ecological validity* of outcome measures. INCOG 2017 (Tate et al. 2017) updated practice standards; the skeptics reply that the standards inflate evidence from small trials. Pragmatically, the clinician must decide: do you order 40 hr of attention training (Practice Standard per Cicerone 2011) for a 35-year-old with chronic TBI, knowing the meta-analytic effect is moderate?
+The systematic review by Cicerone et al. (2011) gave practice-standard or guideline-level recommendations for several interventions, including attention training, visual scanning, aphasia therapy, and metacognitive strategy training, and the updated review by Cicerone et al. (2019) broadly maintained those conclusions. Supporters emphasise that randomised trials and systematic reviews show replicable benefits of specific interventions for specific functions, so withholding them clinically requires justification.
 
-**Key citations:** Cicerone et al. 2000 *Archives of Physical Medicine and Rehabilitation*; Cicerone et al. 2005 *Neurology*; Cicerone et al. 2011 *Archives of Physical Medicine and Rehabilitation*; Cicerone et al. 2019 *Neurology*; Tate, Kennedy, et al. 2017 *INCOG 2.0 Guidelines*; Carney et al. 1999 *JAMA*; Rohling, Faust, Beverly, et al. 2009 *Neuropsychology*; Koehler, Wilhelm & Shohamy 2010.
+懷疑方以 Rohling 等人 (2009) 的統合分析為代表：跨領域合併的效應量屬小至中等且異質性高，近遷移（訓練任務本身改善）證據較強，遠遷移（日常生活改善）證據較弱；自發恢復、安慰劑效應與難以盲法都可能膨脹估計。分歧的關鍵是結果指標的選擇：以訓練任務為終點，復康「有效」；以獨立生活功能為終點，證據要保守得多。誠實的臨床主張必須指明介入、目標功能、預期遷移距離與評估方法，並預設停止規則。
 
----
+Sceptics, represented by the meta-analysis of Rohling et al. (2009), note that pooled effects across domains are small to moderate with high heterogeneity, that evidence for near transfer — improvement on the trained task itself — is stronger than for far transfer to daily life, and that spontaneous recovery, placebo effects, and the impossibility of blinding can inflate estimates. The crux is outcome choice: with the trained task as endpoint, rehabilitation “works”; with independent living as endpoint, evidence is far more conservative. An honest clinical claim specifies the intervention, target function, expected transfer distance, and evaluation method, with a stopping rule set in advance.
 
-# 10Q — Ten Probing Questions (with Detailed Answers)
+```mermaid
+flowchart LR
+    A[介入] --> B[近遷移 訓練任務]
+    B --> C{遠遷移證據}
+    C -->|強| D[日常功能主張]
+    C -->|弱| E[只主張任務層面效益]
+    E --> F[預設停止規則]
+```
 
-> Each question requires derivation or synthesis. Each answer ≥ 10 lines. Cite primary sources.
+## 十道深度問題 Ten Deep Questions
 
----
+### 深度問題 1：常模校正為何是倫理要求而不只是統計修飾？
 
-## Q1. Why is demographically corrected normative comparison (MM-2) an ethical — not merely statistical — requirement in clinical neuropsychology? Derive a numerical scenario in which a 78-year-old HK woman with 4 years of education is wrongly labeled "demented" under uncorrected norms.
+因為參照群體的選擇直接決定誰被標籤為受損。把高齡、低教育年數或以第二語言受測的人與年輕高教育母語者比較，製造出來的「受損」反映的是參照錯誤而非腦病理，後果包括錯誤診斷、能力判定與服務拒絕。校正的倫理核心是讓比較對象與受測者在與病理無關的變項上可比；同時必須防止過度校正掩蓋真實受損，所以要報告校正前後的結論差異。
 
-**Answer.** Demographic factors — age, education, sex, language, and (contestedly) ethnicity — explain a non-trivial proportion of variance in neuropsychological test scores. Without correction, the clinician conflates *cohort effect* with *pathology effect*, which is a Type I error with massive human consequence (inappropriate commitment to long-term care, denial of insurance claims, loss of testamentary capacity).
+Because choice of reference group directly decides who is labelled impaired. Comparing an older adult with few years of education, or someone tested in a second language, against young highly educated native speakers manufactures “impairment” that reflects reference error rather than brain pathology, with consequences including misdiagnosis, capacity judgements, and denial of services. The ethical core of correction is comparability on variables unrelated to pathology; overcorrection that masks genuine impairment must simultaneously be guarded against by reporting conclusions before and after correction.
 
-**Numerical derivation.** Suppose a 78-year-old HK Cantonese woman with 4 years of education produces:
+### 深度問題 2：分離現象要滿足甚麼條件才有定位價值？
 
-- CVLT-II Trial 5 raw = 48 (Delis et al. 2000)
-- WAIS-IV Digit Span Scaled = 6 (Wechsler 2008)
-- Boston Naming Test (BNT) raw = 38 (Kaplan et al. 2001)
+至少四個條件：兩項任務的難度與信度可比，否則差異可能只是測量特性；分數差異超出測量誤差；方向符合事先的理論預測而非事後挑選；以及型態與病史、影像或功能資料匯聚。單一受測者的「一高一低」若任務信度低或常模不同，幾乎沒有定位價值。群體層面的雙重分離證據強於單一個案的單一分離。
 
-If interpreted against an unselected US English-speaking 25–35-year-old reference (M=100, SD=15 or z-scores calculated naïvely):
+At least four conditions: the two tasks must be comparable in difficulty and reliability, or the difference may reflect measurement properties alone; the score difference must exceed measurement error; its direction must match a prior theoretical prediction rather than post hoc selection; and the pattern must converge with history, imaging, or functional data. A single examinee's “one high, one low” pattern has almost no localising value if task reliability is low or norms differ. Group-level double dissociation is stronger evidence than a single dissociation in one case.
 
-- CVLT-II Trial 5 z ≈ (48−55)/7 ≈ −1.0 (only mildly low; this is coarse, see full manual)
-- Digit Span Scaled 6 → IQ-equivalent ≈ 80 → ≈ −1.33 SD
-- BNT 38 → z ≈ −2.0 (Alves et al. 2008 BNT effects of age & education)
+### 深度問題 3：表現效度失敗時，報告應該寫甚麼、不應該寫甚麼？
 
-A *cluster* of $z \le -1.5$ across multiple domains under naive norms could trigger a "dementia" diagnosis. After **demographic correction per Heaton et al. (2004) and Cheung et al. (2018)**, the very same scores may rise to within $\pm 1$ SD of the age/education-appropriate mean, because age alone can drop BNT by ~1 SD between ages 30 and 80 (Alves et al. 2008), and low education adds another ~0.7 SD (Tombaugh & McIntyre 1992).
+應該寫：用了哪些效度指標、結果如何匯聚、剖面因此不能作為能力估計、考慮過哪些競爭解釋（疼痛、疲勞、情緒、藥物、感官或語言限制、真正嚴重受損）、以及建議的下一步（如處理可逆因素後重測）。不應該寫：對動機的斷言、把低分當作受損程度、或在無情境證據下使用「裝病」一詞。效度結論關乎資料可解讀性，不關乎人格判斷。
 
-The ethical pivot: the difference between *normal* and *demented* in this scenario is not the patient's brain — it is the clinician's reference group. This is why Heilman & Valenstein (2011) and Lezak et al. (2012) treat demographic correction as an epistemic prerequisite, not a refinement.
+The report should state which validity indicators were used, how results converged, that the profile therefore cannot serve as an ability estimate, which rival explanations were considered — pain, fatigue, mood, medication, sensory or language limits, genuinely severe impairment — and the recommended next step, such as retesting after reversible factors are addressed. It should not assert motive, treat low scores as degree of impairment, or use the word “malingering” without contextual evidence. A validity conclusion concerns interpretability of data, not judgement of character.
 
-**Sources:** Lezak et al. 2012; Heilman & Valenstein 2011; Heaton et al. 2004; Cheung et al. 2018; Alves, Pedroso, Yamada, et al. 2008 "Boston Naming Test performance in Brazilian older adults."
+### 深度問題 4：MCI 標籤的預測內容如何向個案誠實傳達？
 
----
+要同時交代四件事：這是分期而非病因診斷；轉化機率來自哪類樣本、時間範圍多長；個人風險會被亞型、生物標誌物與追蹤表現修正；以及相當比例的人長期穩定甚至回復正常範圍。只說「每年百分之十二」而不說來源與不確定性，是把群體統計冒充個人命運。傳達的目標是支持計劃與追蹤，而非製造宿命感。
 
-## Q2. Construct a domain-by-domain dissociative profile that supports a left frontal (Broca-area) stroke over an Alzheimer's disease profile, using $z$-score thresholds and dissociations.
+Four things must be conveyed together: this is a stage, not an aetiological diagnosis; which kind of sample the conversion probability comes from and over what time horizon; that personal risk is modified by subtype, biomarkers, and follow-up performance; and that a substantial proportion of people remain stable or return to the normal range. Quoting “12% per year” without source or uncertainty passes off a group statistic as personal fate. The aim of communication is to support planning and follow-up, not to create fatalism.
 
-**Answer.** Stroke (Broca area, inferior frontal gyrus pars opercularis/triangularis, MCA superior division) and early Alzheimer's disease (medial temporal, posterior cingulate, precuneus) can present similarly on cognitive screening (MMSE/MoCA), but their *profiles* should differ markedly if examined carefully.
+### 深度問題 5：篩查分數正常能否排除神經心理受損？
 
-**Broca-stroke profile (left IFG lesion, Broca 1861; Mohr 1976):**
+不能。篩查工具為快速偵測而設計，對輕微、局灶或高教育者的受損敏感度有限，且受語言與教育影響。天花板效應使高功能者在明顯主觀衰退下仍可得分正常；反之低教育者可因參照不當而假陽性。篩查的正確用途是分流：結果與主訴或功能不一致時，正是需要全面評估的訊號，而不是結案理由。
 
-| Domain | Expected $z$ | Reason |
-|---|---|---|
-| Phonemic fluency (FAS) | $-2.5$ to $-3.0$ | Left IFG involvement (Benton 1968) |
-| Category fluency (animals) | $-1.0$ to $-1.5$ | Less dependent on left IFG; relies on temporal semantic store |
-| WMS-IV Logical Memory I | $\pm 0$ | Medial temporal spared |
-| WMS-IV Visual Reproduction I | $+0.5$ | Right hemisphere intact |
-| BNT (confrontation) | $-1.5$ | Modest anomia |
-| Token Test (auditory comprehension) | $-2.5$ | Left MCA territory comprehension disruption |
-| Trail Making A | $-0.5$ | Speed preserved |
-| Trail Making B | $-2.5$ | Set-shifting + verbal demands |
-| Rey-O Copy | $+0$ | Visuospatial spared |
+No. Screening instruments are designed for rapid detection and have limited sensitivity to mild, focal, or highly educated presentations, and they are influenced by language and education. Ceiling effects let high-functioning people score normally despite clear subjective decline, while low education can produce false positives through inappropriate reference. The correct use of a screen is triage: when its result conflicts with complaint or function, that is a signal for comprehensive assessment, not a reason to close the case.
 
-**Crucial dissociation:** $\Delta z \ge 1.5$ between verbal memory (preserved) and verbal fluency/executive (impaired), plus a *crossed* dissociation of phonemic > category fluency.
+### 深度問題 6：右側背外側前額葉損傷與皮層下紋狀體損傷的預測剖面有何不同？
 
-**Early Alzheimer (AD) profile (Petersen et al. 1999; Bondi et al. 2014):**
+用 Luria 框架預測：右側背外側前額葉屬第三單位，預期非言語流暢與設計生成困難、計劃與監控失效、持續反應，而基本儲存相對保留；紋狀體損傷影響額葉—皮層下迴路，預期處理速度減慢、提取困難大於儲存失敗（提示與辨認相對有助）、程序學習受損，並常伴動機與情緒改變。兩者都可出現「執行功能差」，區辨靠的是速度、提取—辨認差距與錯誤類型，而非總分。
 
-| Domain | Expected $z$ | Reason |
-|---|---|---|
-| WMS-IV Logical Memory II (delayed) | $-2.5$ to $-3.0$ | Medial temporal hallmark |
-| WMS-IV Visual Reproduction II | $-1.5$ to $-2.0$ | Posterior cortical extension |
-| Category fluency | $-1.5$ to $-2.0$ | Semantic store degradation (Chan et al. 2001) |
-| Phonemic fluency | $-1.0$ to $-1.5$ | Less impaired early |
-| BNT | $-1.5$ to $-2.5$ | Posterior cortical |
-| Trails B | $-1.5$ | Posterior cingulate disconnection |
-| CVLT-II intrusion errors | Elevated | +1–2 SD above norm (Delis et al. 2000) |
+In Luria's framework, right dorsolateral prefrontal damage is a third-unit problem predicting poor nonverbal fluency and design generation, failed planning and monitoring, and perseveration, with relatively preserved basic storage; striatal damage disrupts frontal–subcortical circuits, predicting slowed processing, retrieval failure exceeding storage failure so that cueing and recognition help relatively, impaired procedural learning, and frequent motivational and mood change. Both can present as “poor executive function”; discrimination rests on speed, the retrieval–recognition gap, and error types, not on a total score.
 
-**Crucial dissociation:** memory *worse than* executive, category fluency (semantic) *worse than* phonemic — the *inverse* of the Broca pattern. Bondi et al. (2014) operationalised AD-specific "robust" criteria: $z \le -1.0$ in two memory measures plus $z \le -1.0$ in $\ge 1$ non-memory measure, drawn from a comprehensive battery.
+### 深度問題 7：抑鬱相關認知困難與神經退化性失智如何區辨，又為何不能二分？
 
-**Sources:** Benton 1968; Broca 1861; Mohr 1976; Petersen et al. 1999; Bondi, Edmonds & Salmon 2014 "When is normal aging not normal?"; Chan, Butters, Salmon, et al. 2001 "Dimensionality and clustering in the semantic network of patients with Alzheimer's disease."
+傳統區辨線索包括：抑鬱者主訴突出、表現波動大、「不知道」式回應多、提示與辨認有助；阿茲海默症則儲存失敗，提示幫助有限，且語意與定向問題漸進。不能二分的原因是兩者可共存，抑鬱本身與後續失智風險相關，且部分被稱為「假性失智」的個案後來發展為失智。正確做法是治療情緒後重測、追蹤軌跡，並在需要時用生物標誌物輔助病因判斷。
 
----
+Traditional discriminating clues include prominent complaint, variable performance, frequent “I don't know” responses, and benefit from cueing and recognition in depression, versus storage failure with limited cueing benefit and progressive semantic and orientation problems in Alzheimer's disease. A strict dichotomy fails because the two can coexist, depression itself is associated with later dementia risk, and some cases once called “pseudodementia” later develop dementia. Correct practice is to retest after mood treatment, track trajectory, and use biomarkers for aetiology when needed.
 
-## Q3. Define and derive the logic of *Performance Validity Testing* (PVT). Show how a patient with severe TBI can have a fully invalid profile that nonetheless "looks" like severe cognitive impairment.
+### 深度問題 8：行為變異型額顳葉失智與阿茲海默症的剖面區辨靠甚麼？
 
-**Answer.** Performance Validity Tests (PVTs) are standalone or embedded measures designed to detect submaximal effort. The logic is **forced-choice at near-chance performance floor**: even patients with severe brain injury perform well above floor on tests like TOMM, VSVT, WMT, or Rey-15 because the perceptual/recognition demand is so low that only motivation, not ability, drives the floor (Larrabee 2012, 2014).
+Rascovsky 等人 (2011) 的修訂標準強調早期行為改變：去抑制、冷漠、共情喪失、刻板行為、飲食改變，加上執行功能受損而情節記憶與視空間相對保留。阿茲海默症早期則以情節記憶儲存失敗為核心，類別流暢度常比語音流暢度更差。區辨不能只靠認知分數，知情者報告的行為改變與社交認知表現往往是關鍵證據，且必須排除原發精神疾病等替代解釋。
 
-**Derivation of invalid profile mimics impairment:**
+The revised criteria of Rascovsky et al. (2011) emphasise early behavioural change — disinhibition, apathy, loss of empathy, stereotyped behaviour, and altered eating — with executive dysfunction and relatively preserved episodic memory and visuospatial function. Early Alzheimer's disease centres instead on episodic memory storage failure, with category fluency often worse than phonemic fluency. Discrimination cannot rest on cognitive scores alone; informant-reported behavioural change and social cognition are often the key evidence, and alternatives such as primary psychiatric disorder must be excluded.
 
-Suppose a 30-year-old severe TBI patient (GCS=5, PTA=28 days, post-acute) with genuinely impaired memory:
+### 深度問題 9：雙語受測者以第二語言施測時，解讀要如何調整？
 
-- WMS-IV LM-II: 4 → $z \approx -2.5$
-- CVLT-II Trial 5: 22 → $z \approx -3.0$
-- WAIS-IV Coding: scaled 3 → $z \approx -2.3$
+首選是以最熟練語言施測並用該語言社群的常模；若不可行，言語測驗分數必須降格解讀，因為詞彙量、命名與流暢度對語言經驗極敏感。非言語任務也不是完全免文化，教育與測驗熟悉度仍有影響。報告要記錄語言史、施測語言與常模語言是否匹配，並避免把語言效應誤讀為失語或失智；有疑慮時以第一語言重測關鍵域。
 
-This profile is "real-looking" severe impairment. But:
+The preference is testing in the most proficient language with norms from that language community; if that is impossible, verbal scores must be downgraded because vocabulary, naming, and fluency are highly sensitive to language experience. Nonverbal tasks are not culture-free either, since education and test familiarity still matter. The report records language history and whether testing language matches normative language, avoids misreading language effects as aphasia or dementia, and retests key domains in the first language when doubt persists.
 
-- TOMM Trial 1: 28/50 (cut $\le 41$ — fail)
-- TOMM Trial 2: 30/50 (cut $\le 42$ — fail)
-- VSVT easy items: 8/18 (cut $\le 16$ — fail)
-- Rey-15 recognition: false positives = 7 (cut $\ge 3 — fail)
+### 深度問題 10：重複評估中，多大的分數改變才算真實改變？
 
-Even patients in coma recover to the point of performing these forced-choice tasks well above chance within weeks (Larrabee 2014). Failure on $\ge 2$ PVTs at specificity $\ge 0.90$ cut scores means the cognitive scores *cannot* be interpreted as valid ability estimates (Sweet et al. 2021).
+要把觀察差異與測量誤差比較，並校正練習效應。可靠改變指數以標準測量誤差為單位表達差異；信度愈低，所需的改變門檻愈高。還要考慮迴歸至平均：首次極端分數在重測時傾向向平均移動，這不是治療效果。間隔時間、替代版本、病情自然史與功能改變都要一併報告，否則「進步十分」只是噪音的敘事。
 
-**The logical inversion:** if a patient is so impaired that they cannot pass TOMM-1, they are also too impaired to engage in rehabilitation, employment, or self-care — yet the patient in this scenario is often walking, talking, and pursuing compensation. The PVT detects the *inconsistency between claimed deficit and observed effort*.
+The observed difference must be compared with measurement error and corrected for practice effects. The reliable change index expresses the difference in units of the standard error of measurement; the lower the reliability, the higher the change threshold. Regression to the mean must also be considered: extreme first scores tend to move toward the mean on retesting, which is not a treatment effect. Interval, alternate forms, natural history, and functional change must all be reported, or “ten points of improvement” is merely a narrative imposed on noise.
 
-The clinician must distinguish:
-1. **Genuine severe impairment** (TOMM pass + low cognitive scores) → interpret profile
-2. **Invalid profile** (TOMM fail + low cognitive scores) → describe symptom level, not impairment level
+## 五個 Deep Dive Five Deep Dives
 
-This distinction is what makes PVT administration *ethical*: failing to administer PVT can lead to crediting a deceptive presentation and conversely, denying legitimate disability claims can result from misinterpreting low cognitive scores caused by depression, fatigue, or pain rather than fabrication (Heilbronner et al. 2009).
+### Deep Dive 1：MCI 框架的證據結構
 
-**Sources:** Larrabee 2012, 2014; Sweet et al. 2021; Heilbronner, Sweet, Morgan, et al. 2009 "American Academy of Clinical Neuropsychology Consensus Conference Statement on the neuropsychological assessment of effort, response bias, and malingering."
+Petersen 等人 (1999) 的原始 MCI 標準來自臨床轉介樣本，這決定了轉化率的外推邊界：轉介樣本的病理比例高於社區，轉化率自然較高。Albert 等人 (2011) 加入生物標誌物後，MCI 被拆成不同病因概率的亞群；Jack 等人 (2018) 的 A/T/N 框架更把病理標記與臨床分期分開，使「有阿茲海默病理」與「有失智症候群」成為兩個可獨立陳述的命題。博士層次的閱讀要追問每項轉化率的分母是誰、追蹤多久、失訪如何處理。
 
----
+The original MCI criteria of Petersen et al. (1999) came from a clinically referred sample, which sets the boundary for extrapolating conversion rates: referred samples carry a higher proportion of pathology than community samples, so conversion is naturally higher. After Albert et al. (2011) added biomarkers, MCI split into subgroups with different aetiological probabilities; the A/T/N framework of Jack et al. (2018) further separated pathology markers from clinical stage, making “has Alzheimer's pathology” and “has a dementia syndrome” independently statable propositions. Doctoral reading asks, for every conversion rate, who the denominator is, how long follow-up lasted, and how attrition was handled.
 
-## Q4. Sketch the quantitative logic of the *Mild Cognitive Impairment* (MCI) concept as a forecast engine, including base rates of conversion and biomarker stratification.
+MCI 的另一個證據問題是界定受損的測量規則：用單一測驗一點五個標準差、用多項測驗的匯聚規則、或用綜合分數，得到的盛行率與預後都不同。門檻愈寬鬆，納入的正常變異愈多，轉化率被稀釋；門檻愈嚴格，個案愈接近失智，轉化率升高。比較研究時先比較操作定義，否則數字差異可能只是定義差異。
 
-**Answer.** MCI is not a diagnosis but a *staging designation* with an empirical *transition rate* to dementia. Petersen et al. (1999) originally reported ~12% annual conversion from amnestic MCI to AD in a clinical sample. This contrasts with the population base rate of ~1–2% annual conversion from cognitively normal elderly to dementia.
+A further evidential issue is the measurement rule defining impairment: a single test at 1.5 standard deviations, a convergence rule across tests, or a composite score each yield different prevalence and prognosis. Looser thresholds admit more normal variation and dilute conversion rates; stricter thresholds select cases nearer dementia and raise them. When comparing studies, compare operational definitions first, or numerical differences may be only definitional differences.
 
-**Stratification with biomarkers (Albert et al. 2011; Jack et al. 2018 A/T/N framework):**
+### Deep Dive 2：失語症候群與語言網絡
 
-| Stage | Biomarker profile | Annual conversion to AD |
-|---|---|---|
-| Cognitively normal | A− T− N− | 1–2% |
-| MCI | A+ T− N− | ~10% |
-| MCI | A+ T− N+ (hippocampal atrophy) | ~12% |
-| MCI | A+ T+ N+ | ~20–25% |
-| MCI + hippocampal atrophy (MTA score ≥ 2) | A+ T+ N+ | ~25–40% |
-| AD dementia | A+ T+ N+ | n/a (defined) |
+經典失語症候群——Broca 型非流利、Wernicke 型流利但理解差、傳導型複述差、命名型找詞困難——至今仍是床邊溝通的共同語言，但現代證據顯示症候群邊界並不整齊，同一症候群可由不同病灶組合產生，同一病灶也可隨時間演變出不同症候群。Catani 與 ffytche (2005) 的弓狀束模型把複述、語意與構音計劃分配給不同節段，正是節點加通路的混合解釋。
 
-A = β-amyloid (CSF Aβ42↓ or amyloid PET+); T = tau (CSF p-tau↑ or tau PET+); N = neurodegeneration (hippocampal atrophy on MRI, FDG-PET hypometabolism, or CSF NfL↑).
+The classical aphasia syndromes — non-fluent Broca type, fluent Wernicke type with poor comprehension, conduction type with poor repetition, anomic type with word-finding difficulty — remain the shared language of bedside communication, but modern evidence shows untidy syndrome boundaries: one syndrome can arise from different lesion combinations, and one lesion can evolve through different syndromes over time. The arcuate fasciculus model of Catani and ffytche (2005), assigning repetition, semantics, and articulatory planning to different segments, is precisely a hybrid node-plus-pathway explanation.
 
-**Forecast calculation (Bayesian form):**
+評估上要分開測量流暢度、理解、複述、命名、閱讀與書寫，並記錄錯誤類型（語音性錯語、語意性錯語、持續反應），因為錯誤類型比總分更能約束機制解釋。雙語者的失語評估還要考慮兩種語言的受損與恢復模式可不一致，只測一種語言會低估或高估整體語言功能。本章不載錄任何測驗題目，評估內容只作功能域層次的描述。
 
-$$P(\text{AD at } t+\Delta t | \text{MCI at } t) = \frac{P(\text{A+}|\text{MCI}) \cdot P(\text{convert}|\text{A+})}{P(\text{base})}$$
+Assessment separately measures fluency, comprehension, repetition, naming, reading, and writing, and records error types — phonemic paraphasias, semantic paraphasias, perseveration — because error types constrain mechanistic explanation more than total scores. Aphasia assessment in bilingual speakers must also allow that impairment and recovery can differ across languages, so testing one language alone misestimates overall language function. This chapter reproduces no test items and describes assessment only at the level of functional domains.
 
-For HK Cantonese population (Cheung et al. 2018 norms), prevalence of MCI is ~15% in those $\ge 70$. Posterior probability of conversion to AD within 3 years for amnestic MCI with positive amyloid biomarker (Hansson 2006) is roughly:
+### Deep Dive 3：表現效度的測量邏輯
 
-$$P \approx 1 - (1 - 0.20)^3 \approx 0.49 \quad \text{(49% within 3 yr)}$$
+PVT 的設計邏輯是把能力需求壓到最低、把效度訊號放大：任務對真實受損者應該容易，對表現不一致者卻暴露矛盾。切截分數以高特異度為先，意味著失敗是強訊號、通過是弱訊號；多個指標匯聚失敗時，假陽性的聯合機率大幅下降，但前提是指標間的錯誤近似獨立。Sweet 等人 (2021) 的共識強調效度評估應是常規而非只在懷疑時才做，因為只在懷疑時施測會引入選擇偏差與污名。
 
-**Clinical use:** This converts the MCI label from "watchful waiting" to a *probabilistic statement* the patient/family can act on. It also justifies amyloid-PET/CSF referral for biomarker confirmation.
+PVT design minimises ability demands and amplifies the validity signal: tasks should be easy for genuinely impaired patients yet expose inconsistency in invalid performance. Cutoffs prioritise high specificity, so failure is a strong signal and passing a weak one; when several indicators fail convergently, the joint false-positive probability falls sharply, provided errors across indicators are approximately independent. The consensus of Sweet et al. (2021) stresses that validity assessment should be routine rather than suspicion-triggered, because suspicion-only testing introduces selection bias and stigma.
 
-**Sources:** Petersen et al. 1999; Albert et al. 2011; Jack et al. 2018; Hansson 2006; Cheung et al. 2018.
+效度評估的邊界同樣重要：它判斷資料能否解讀，不判斷人格或動機；在嚴重受損、譫妄、嚴重語言障礙等情況下，效度指標的適用性本身要審查。把效度失敗直接寫成詐病，既越過測量證據，也可能造成法律與臨床傷害。正確的報告語言停留在可解讀性與競爭解釋層面，並交代下一步如何取得可解讀的資料。
 
----
+The boundary of validity assessment matters equally: it judges whether data are interpretable, not character or motive, and in severe impairment, delirium, or major language disorder the applicability of validity indicators itself needs scrutiny. Writing validity failure directly as malingering oversteps measurement evidence and can cause legal and clinical harm. Correct report language stays at the level of interpretability and rival explanations, and states how interpretable data will be obtained next.
 
-## Q5. Why does Tombaugh (2005) argue that even "screen" batteries like the RBANS must be normed with demographic correction? Demonstrate with a calculation that an uncorrected RBANS Total Score can over-pathologise a 75-year-old with 6 years education.
+### Deep Dive 4：迴歸常模的數學與假設
 
-**Answer.** The RBANS (Randolph et al. 1998) was designed as a brief (~30 min) screen for five domains (Immediate Memory, Visuospatial/Constructional, Language, Attention, Delayed Memory) and was normed on ages 20–89 with stratification for age and education. Tombaugh (2005) showed that uncorrected interpretation yields inflated impairment rates in elderly.
+迴歸常模把分層常模的格子問題轉成連續預測問題：期望分數是人口學變項的函數，殘差標準化後得到校正分。Heaton 等人 (2004) 的方法避免了小格子常模的不穩定，但引入線性、可加性與同方差等假設；年齡效應若非線性、教育效應若隨年齡改變，簡單模型會在極端年齡或教育層系統性偏差。檢查模型適用範圍——受測者是否落在常模樣本的人口學範圍內——是使用任何校正分數前的前提。
 
-**Calculation:**
+Regression norms convert the cell problem of stratified norms into continuous prediction: expected score is a function of demographic variables, and the standardised residual gives the corrected score. The method of Heaton et al. (2004) avoids small-cell instability but introduces assumptions of linearity, additivity, and homoscedasticity; if age effects are nonlinear or education effects vary with age, a simple model biases systematically at demographic extremes. Checking model applicability — whether the examinee falls inside the normative sample's demographic range — is a precondition for using any corrected score.
 
-A 75-year-old with 6 years education produces:
-- Immediate Memory Index = 70
-- Visuospatial Index = 78
-- Language Index = 68
-- Attention Index = 70
-- Delayed Memory Index = 60
-- RBANS Total = 65
+另一個常被忽略的假設是常模樣本的「健康」定義：排除標準愈嚴，常模愈「超常」，一般長者愈容易被判受損；排除太鬆，常模混入未診斷病理，受損又被低估。常模研究的方法部分因此不是附錄裝飾，而是解讀分數的一部分。博士層次的報告應能說出所用常模的來源、樣本特性與已知限制。
 
-Against a young, highly educated reference (M=100, SD=15):
+A further neglected assumption is how the normative sample defines “healthy”: stricter exclusion makes norms supernormal and ordinary older adults easier to classify as impaired; looser exclusion mixes undiagnosed pathology into the norms and underestimates impairment. The methods section of a normative study is therefore not appendix decoration but part of score interpretation. A doctoral report can state the source, sample characteristics, and known limits of the norms used.
 
-- Total $z = (65 - 100)/15 = -2.33$ → flagged as severely impaired
+$$
+T^{\mathrm{corr}}=50+10\cdot\frac{X-\hat{X}(\mathrm{Age},\mathrm{Edu},\mathrm{Sex})}{\sigma_{\mathrm{residual}}}
+$$
 
-But per RBANS age-normative data (Randolph et al. 1998), the *expected* mean for 75-year-olds with 6 years education is approximately 80 (SD=15). The *corrected* $z$:
+### Deep Dive 5：認知復康證據的層級
 
-$$z_{\text{corrected}} = (65 - 80)/15 \approx -1.0$$
+Cicerone 等人 (2011, 2019) 的回顧按介入與功能域逐項評級，結論不是「復康有效」一句話，而是哪些介入對哪些結果達到實踐標準、哪些只有指引或選項級別證據。Rohling 等人 (2009) 的合併效應量則回答另一個問題：平均而言效應多大、異質性多高。兩種分析不矛盾：特定介入可對近遷移結果有穩健證據，同時跨領域平均效應仍屬小至中等、遠遷移證據仍薄弱。
 
-i.e., *within normal limits for the demographic peer group*. Cheung et al. (2018) further note that Cantonese norms run ~1 SD below US norms even after age/education correction, suggesting that the *next* correction layer (cultural/linguistic) is needed.
+The reviews by Cicerone et al. (2011, 2019) grade evidence intervention by intervention and domain by domain; their conclusion is not the single sentence “rehabilitation works” but which interventions reach practice-standard level for which outcomes and which have only guideline- or option-level support. The pooled effect sizes of Rohling et al. (2009) answer a different question: how large the average effect is and how high the heterogeneity. The analyses do not contradict each other: specific interventions can have robust near-transfer evidence while the cross-domain average remains small to moderate and far-transfer evidence thin.
 
-Tombaugh's (2005) argument is that the rule "always correct before interpreting" protects against Type I errors regardless of which battery is used — the same logic as MM-2.
+臨床決策因此要寫成可審計的計劃：目標功能、介入內容與劑量、結果指標（包括日常功能指標）、評估時間點與停止或調整規則。只寫「接受認知訓練」而無目標與指標，既無法判斷成效，也無法向個案誠實交代預期。復康證據的誠實使用，是把機率與遷移距離說在前面，而不是在療程後挑選改善的指標。
 
-**Sources:** Tombaugh 2005; Randolph et al. 1998; Cheung et al. 2018.
+Clinical decisions should therefore be written as auditable plans: target function, intervention content and dose, outcome measures including everyday-function measures, assessment time points, and stopping or adjustment rules. Writing only “receive cognitive training” without targets or measures makes effectiveness unjudgeable and expectations impossible to state honestly. Honest use of rehabilitation evidence states probability and transfer distance in advance rather than selecting improved measures after the course ends.
 
----
+## 十道詳解 Worked Solutions
 
-## Q6. Use Luria's (1966) three-unit model to *predict* the neuropsychological profile of a patient with a right dorsolateral prefrontal lesion and contrast it with a subcortical-striatal lesion.
+以下詳解全部使用教學演算數字示範推理結構，不代表任何測驗的真實常模、切截分數或臨床建議。閱讀時請把注意力放在推論步驟：先查效度，再定參照，再看型態，最後才下附不確定性的結論。
 
-**Answer.** Luria's three-unit model (Luria 1966, 1973):
+All worked solutions below use teaching numbers to demonstrate reasoning structure; they represent no test's real norms, cutoffs, or clinical advice. Attend to the inferential steps: validity first, then reference, then pattern, and only finally a conclusion carrying its uncertainty.
 
-| Unit | Function | Anatomical |
-|---|---|---|
-| Unit 1 | Arousal, tone, wakefulness | Brainstem reticular |
-| Unit 2 | Input — sensory, perceptual, mnestic | Posterior cortex (parietal, temporal, occipital) |
-| Unit 3 | Output — programming, regulation, control | Anterior frontal + prefrontal + motor |
+### 詳解 1：人口學校正如何改變結論
 
-A *right DLPFC* lesion (Unit 3, anterior, lateralized right) predicts:
-- Nonverbal fluency / design fluency impaired (Jones-Gotman & Milner 1977)
-- Visuoconstructional planning impaired (Luria 1973 — programming deficit)
-- Left-sided hemispatial attention deficits (Weintraub & Mesulam 1987)
-- Perseveration on design tasks
-- Reduced fluency on Five-Point Test (Goebel 1984)
-- *Memory relatively preserved* (encoding of new info via Unit 2 intact)
+設某記憶測驗原始分教學值為四十一，年輕高教育參照平均六十、標準差八，未校正標準分為 $(41-60)/8=-2.38$，看似嚴重受損；若合適參照（高齡、教育年數較少）的平均為四十八、標準差十，校正後為 $(41-48)/10=-0.70$，落在一般範圍。同一原始分、兩個結論，差別只在參照群體。這示範 Heaton 等人 (2004) 校正邏輯的代數，也示範為何報告必須交代參照來源；真實個案的平均與標準差必須來自已發表常模，不可借用本例數字。
 
-A *subcortical striatal* lesion (caudate; Unit 1 + Unit 3 connections) predicts:
-- Bradyphrenia, slowed processing (Mendez et al. 1997)
-- Subcortical dementia pattern: retrieval deficit > encoding deficit (Butters et al. 1995)
-- Effortful recall disproportionately impaired vs. recognition (Delis et al. 2000 subcortical profile)
-- Mood flattening, depression (Cummings 1993)
-- Procedural learning impaired (Squire & Zola 1996)
-- *Dissociation*: delayed recall ≈ recognition (because retrieval not storage is the problem)
+Suppose a teaching raw memory score of 41 against a young highly educated reference mean of 60 and standard deviation of 8 gives an uncorrected standard score of $(41-60)/8=-2.38$, apparently severe impairment; against an appropriate older, less-educated reference mean of 48 and standard deviation of 10, the corrected value is $(41-48)/10=-0.70$, within the ordinary range. One raw score, two conclusions, differing only in reference group. This demonstrates the algebra of the correction logic of Heaton et al. (2004) and why reports must state the reference source; real means and standard deviations must come from published norms, never from this example.
 
-The contrast: DLPFC lesion = planning/programming deficit, slow only on complex tasks, retrieval intact. Striatal lesion = *bradyphrenic*, retrieval-failure pattern with mood flattening.
+### 詳解 2：可靠改變指數的計算
 
-**Sources:** Luria 1966, 1973; Jones-Gotman & Milner 1977 "Design fluency"; Weintraub & Mesulam 1987; Butters, Salmon, Heindel & Granholm 1995 "Subcortical dementia"; Mendez, Adams & Lewandowski 1997; Cummings 1993 "Frontal-subcortical circuits and human behavior."
+設某量表標準差十五、重測信度零點八零，則標準測量誤差為 $15\sqrt{1-0.80}\approx6.71$。兩次測量差異的標準誤差為 $\sqrt{2}\times6.71\approx9.49$，百分之九十五可靠改變門檻約為 $1.96\times9.49\approx18.6$ 分。若觀察改變只有十三分，未達門檻，應報告為未有可靠改變證據；Jacobson 與 Truax (1991) 的框架還要求考慮練習效應與迴歸至平均，實際門檻可能更高。
 
----
+With a scale standard deviation of 15 and test–retest reliability of 0.80, the standard error of measurement is $15\sqrt{1-0.80}\approx6.71$. The standard error of the difference between two measurements is $\sqrt{2}\times6.71\approx9.49$, giving a 95% reliable-change threshold of about $1.96\times9.49\approx18.6$ points. An observed change of only 13 points falls short and should be reported as no evidence of reliable change; the framework of Jacobson and Truax (1991) further requires allowance for practice effects and regression to the mean, so the practical threshold may be higher.
 
-## Q7. Differentiate pseudodementia from true dementia on a quantitative basis using test scores, with citation of empirical sensitivities/specificities.
+$$
+\mathrm{SEM}=SD\sqrt{1-r_{xx}},\qquad \mathrm{RCI}_{95}=1.96\sqrt{2}\,\mathrm{SEM}
+$$
 
-**Answer.** Pseudodementia is cognitive impairment arising from depression (or other psychiatric conditions) that mimics dementia. Wells (1979) and later Kiloh (1961) coined the term; modern usage is more cautious because some "pseudodementia" actually converts to dementia (Steffens et al. 2012).
+### 詳解 3：MCI 分期的逐步核對
 
-**Empirical dissociations:**
+教學個案：七十二歲，延遲回憶標準分負二點零，動物流暢度負一點零，命名負零點八，執行任務負一點一，日常功能保留，有知情者證實的記憶主訴。按 Petersen 等人 (1999) 標準核對：主訴有、客觀記憶受損達門檻、其他域輕微偏低但整體功能保留、未達失智，符合遺忘型 MCI 的教學判定；因其他域亦偏低，單域或多域的分類要看所用操作定義。結論必須附追蹤計劃與不確定性，而非只給標籤。
 
-| Feature | Pseudodementia (depression) | True dementia (e.g., AD) |
-|---|---|---|
-| Recall vs. recognition gap | Small gap; cues help | Wide gap; cues don't help (Buschke et al. 1997) |
-| Effort on testing | Variable, "I don't know" answers | Consistent near-maximal effort |
-| Awareness of deficit | Often preserved, distressing | Often reduced, anosognosia common (Mendez & Shapira 2011) |
-| Variability across sessions | High | Stable |
-| Language (semantic) | Preserved | Degraded |
-| Executive function on simple tasks | Reduced by psychomotor slowing | Reduced by poor planning |
-| Cortisol / Dexamethasone Suppression Test | ~50% non-suppression (Carroll 1982) | Normal |
+Teaching case: a 72-year-old with delayed recall at $z=-2.0$, animal fluency at $-1.0$, naming at $-0.8$, an executive task at $-1.1$, preserved daily function, and an informant-corroborated memory complaint. Checking against Petersen et al. (1999): complaint present, objective memory impairment at threshold, other domains mildly low with overall function preserved, and no dementia — a teaching classification of amnestic MCI, with single- versus multi-domain status depending on the operational definition used. The conclusion must carry a follow-up plan and its uncertainty, not merely a label.
 
-**Sensitivity/specificity:**
-- Buschke et al. (1997) Cued-Recall dissociation: sensitivity ~0.80, specificity ~0.85 for distinguishing depression-related cognitive impairment from AD.
-- Salmon et al. (2002) showed that *effortful* memory tests exaggerate pseudodementia (depressed patients give up early), while *cued* tests reveal preserved storage.
+### 詳解 4：累積轉化機率的演算
 
-**Test the patient's reasoning:** Cued recall should rescue memory in depression (encoding intact, retrieval impaired by effort/motivation) but NOT in AD (storage impaired). Pseudodementia patients often show normal cued recall; AD patients do not (Buschke & Grober 2018 pattern separation).
+若年轉化機率教學值為零點二零且假設恆定，三年累積機率為 $1-(1-0.20)^3=1-0.512=0.488$，約百分之四十九，而非六成。這個演算同時示範假設的脆弱性：機率隨年齡、生物標誌物與追蹤表現改變，死亡是競爭風險，樣本來源決定基礎率。向個案傳達時要給範圍與時間框架，並說明追蹤如何修正估計。
 
-**Sources:** Wells 1979 *American Journal of Psychiatry*; Kiloh 1961 *Lancet*; Buschke, Sliwinski, et al. 1997; Salmon et al. 2002; Carroll 1982 DST; Mendez & Shapira 2011 anosognosia; Steffens, Otey, et al. 2012 "Memory and brain findings in depression pseudodementia."
+If the teaching annual conversion probability is 0.20 and assumed constant, the three-year cumulative probability is $1-(1-0.20)^3=1-0.512=0.488$, about 49%, not 60%. The calculation also exposes the fragility of its assumptions: probability changes with age, biomarkers, and follow-up performance, death is a competing risk, and sampling source sets the base rate. Communication to the individual gives a range and time frame and explains how follow-up will revise the estimate.
 
----
+### 詳解 5：多項效度指標匯聚失敗的解讀
 
-## Q8. Construct a CAP/FAB-style executive-function battery interpretation that distinguishes frontotemporal dementia (bvFTD) from Alzheimer's disease quantitatively, with at least 3 indices.
+教學情境：三個獨立效度指標一致失敗，認知分數全面偏低，但日常觀察顯示溝通與自理大致完整。正確解讀是剖面不能作為能力估計，低分不量度受損程度；下一步是檢討疼痛、疲勞、情緒、藥物、感官與語言因素，處理可逆因素後在合適條件下重測。報告不推斷動機，因為測量證據只支持可解讀性結論，Sweet 等人 (2021) 的共識正是如此劃界。
 
-**Answer.** bvFTD (Rascovsky et al. 2011 revised criteria) presents with early behavioral disinhibition, apathy, loss of empathy, compulsive behavior, and dysexecutive cognition. AD presents with early episodic memory loss.
+Teaching scenario: three independent validity indicators fail convergently and cognitive scores are uniformly low, yet everyday observation shows broadly intact communication and self-care. The correct interpretation is that the profile cannot serve as an ability estimate and the low scores do not measure degree of impairment; next steps review pain, fatigue, mood, medication, sensory, and language factors and retest under suitable conditions after reversible factors are addressed. The report infers no motive, because measurement evidence supports only an interpretability conclusion — exactly the boundary drawn by Sweet et al. (2021).
 
-**Three discriminant indices:**
+### 詳解 6：流暢度分離的型態推理
 
-| Index | bvFTD expected | AD expected |
-|---|---|---|
-| Category fluency (animals/min) — phonemic ratio | Reduced in both; bvFTD drops *both* equally; AD drops category > phonemic | $z \approx -2.0$ category, $\approx -1.2$ phonemic (Chan et al. 2001) |
-| Trail Making B/A ratio | Elevated ($>3$) | Moderately elevated |
-| Frontal Systems Behavior Scale (FrSBe; Grace & Malloy 2001) — informant | Elevated disinhibition/apathy T-scores $> 65$ | Mild elevation |
-| Iowa Gambling Task (Bechara et al. 1994) | Disadvantageous deck choices despite warnings | Less impaired early |
-| Social cognition (Reading the Mind in the Eyes; Baron-Cohen et al. 2001) | Impaired ($< 22/36$) | Preserved early |
-| Boston Naming Test | Relatively preserved (semantic spared early) | Impaired early |
+教學剖面甲：語音流暢度負二點五、類別流暢度負一點零、延遲回憶負零點三；剖面乙：語音流暢度負一點二、類別流暢度負二點零、延遲回憶負二點六。甲的型態與額葉搜尋／提取策略困難相容，乙與語意儲存退化加情節記憶儲存失敗相容。兩者都只是相容性陳述：要升級為病因或定位結論，還需病史、影像、功能與其他測驗匯聚，並排除效度與常模問題。
 
-**Quantitative rule (per Rascovsky et al. 2011):** $\ge 3$ of {disinhibition, apathy, loss of empathy, compulsive/ritualistic, hyperorality, executive dysfunction with relative sparing of memory/visuospatial} → probable bvFTD. AD typically fails in the opposite direction.
+Teaching profile A: phonemic fluency $-2.5$, category fluency $-1.0$, delayed recall $-0.3$; profile B: phonemic fluency $-1.2$, category fluency $-2.0$, delayed recall $-2.6$. Pattern A is compatible with frontal search/retrieval-strategy difficulty; pattern B with semantic-store degradation plus episodic storage failure. Both are compatibility statements only: upgrading to aetiological or localising conclusions requires convergence from history, imaging, function, and further tests, with validity and normative problems excluded.
 
-**Sensitivity/specificity:** Rascovsky et al. (2011) reported sensitivity 0.85, specificity 0.82 for the revised criteria against neuropathological confirmation. Rabinovici & Miller (2010) noted that the **frontal/executive vs. memory** dissociation is the most clinically robust single index.
+### 詳解 7：基礎率與多重測驗的假陽性
 
-**Sources:** Rascovsky et al. 2011 *Brain*; Chan et al. 2001; Bechara, Damasio, Damasio & Anderson 1994 *Cognition*; Baron-Cohen, Wheelwright, Hill, et al. 2001; Grace & Malloy 2001 FrSBe manual; Rabinovici & Miller 2010.
+若每項測驗以百分之五為低分門檻且近似獨立，二十項測驗中健康人至少一項低分的機率為 $1-0.95^{20}\approx0.64$。真實測驗彼此相關，機率較低，但方向不變：電池愈長，孤立低分愈不稀奇。Binder 等人 (2009) 的基礎率數據把這一點實證化。解讀規則因此是看匯聚型態與先驗機率，而非數低分個數；貝氏形式如下，後驗機率同時受先驗與證據強度約束。
 
----
+If each test uses a 5% low-score threshold and tests were approximately independent, the probability that a healthy person scores low on at least one of twenty tests is $1-0.95^{20}\approx0.64$. Real tests correlate, lowering the probability, but the direction stands: longer batteries make isolated low scores unsurprising. The base-rate data of Binder et al. (2009) establish this empirically. Interpretation therefore weighs convergent patterns and prior probability rather than counting low scores; in Bayesian form, the posterior is constrained by both prior and evidence strength.
 
-## Q9. Apply Heaton's (2004) regression-based demographic correction to a scenario where a bilingual (Cantonese-English) patient is tested in English but English is their second language. Show how this changes the diagnostic conclusion.
+$$
+P(H\mid E)=\frac{P(E\mid H)\,P(H)}{P(E)}
+$$
 
-**Answer.** Bilingual patients are increasingly common in HK clinical practice (Luk & Yiu 2018). The Heaton (2004) regression model includes age, education, sex, and race/ethnicity — but **language of testing** is rarely a variable in US-validated norms. The clinician therefore must:
-1. Use language-appropriate norms if available (Cheung et al. 2018 for HK Cantonese; Brazilian Portuguese Alves et al. 2008; Spanish Artiola et al. 2005).
-2. Adjust interpretation of verbal subtests upward.
+### 詳解 8：提取失敗對儲存失敗的區辨設計
 
-**Scenario:** A 65-year-old HK Cantonese woman, 12 years HK education, bilingual (L1 Cantonese, L2 English — fluent in conversation but limited academic English). Tested in English because she requested it.
+要區辨提取與儲存問題，評估設計要比較自由回憶、提示回憶與辨認三個條件：提取困難者在提示與辨認下明顯改善，儲存失敗者改善有限且錯誤（如侵入錯誤）較多。設計還要控制學習階段的編碼機會，否則「儲存失敗」可能只是從未成功編碼。結論語言停留在機制相容性，並與病史軌跡匯聚，因為單次測驗的條件差異也受效度與情緒影響。
 
-- WAIS-IV Vocabulary Scaled: 7 → uncorrected $z \approx -2.0$
-- WAIS-IV Similarities Scaled: 8 → $z \approx -1.67$
-- BNT raw: 38 → against English norms $z \approx -2.0$ (Kaplan et al. 2001)
-- HK Cantonese BNT (Cheung et al. 2018): expected for her age/education is ~50th percentile; the equivalent raw would be ~48–50 → $z \approx 0$
+To distinguish retrieval from storage problems, assessment compares free recall, cued recall, and recognition: retrieval difficulty improves markedly with cueing and recognition, whereas storage failure improves little and produces more errors such as intrusions. The design must also control encoding opportunity during learning, or apparent storage failure may be failure ever to encode. Conclusion language stays at mechanistic compatibility and converges with history and trajectory, because condition differences in a single session are also affected by validity and mood.
 
-**Diagnostic consequence:**
-- *Without* language correction: the patient looks "demented" on language tests; spurious co-diagnosis of language impairment.
-- *With* language correction: the patient has age-appropriate language; the cognitive concern shifts to non-verbal domains (Rey Figure, BVMT, D-KEFS Trails).
+### 詳解 9：電池選擇的權重陳述
 
-Per Artiola et al. (2005) and Manly (2008), the safest practice is: *test in the language in which the patient is most proficient*, and apply norms from that linguistic community. If unavailable, score and interpret verbal measures cautiously and re-test in L1 if doubt persists.
+法醫轉介的教學權重：可比性高、假設契合中、時間成本低，選固定核心加效度指標全套；急性住院權重相反：效率與可重複性優先，選簡短可重測的組合並記錄狀態波動；記憶門診則加深記憶系統測量並安排知情者訪談。把權重寫進報告，讀者便能判斷證據的用途邊界；不寫權重，電池選擇看似任意，結論的可辯護性隨之下降。
 
-**Sources:** Heaton et al. 2004; Cheung et al. 2018; Artiola, Hermosillo, Heaton & Pardee 2005 *Manual de Normas y Procedimientos para la Batería Neuropsicológica en Español*; Luk & Yiu 2018; Manly 2008.
+Teaching weights for a forensic referral put comparability high, hypothesis fit medium, and time cost low, selecting a fixed core with a full validity set; acute inpatient weights reverse, prioritising efficiency and repeatability with a brief retestable set and recorded state fluctuation; a memory clinic deepens memory-system measurement and adds informant interview. Writing the weights into the report lets readers judge the boundary of the evidence's use; omitting them makes battery choice look arbitrary and weakens defensibility.
 
----
+### 詳解 10：復康計劃的可審計寫法
 
-## Q10. Why does Tombaugh's (2005) "test-retest reliability" constraint on batteries matter clinically for serial assessment of TBI recovery? Show with a derived example.
+教學計劃：目標是出院後獨立服藥，介入為外在輔助加例行訓練，結果指標包括模擬服藥任務的正確率與知情者報告的日常遺漏次數，六週後評估，預設若日常指標無改善則調整策略而非無限延長。這個寫法把 Cicerone 等人 (2011) 的介入證據與 Rohling 等人 (2009) 的遠遷移警告同時納入：主張的終點是日常功能，證據標準因此按遠遷移計算，停止規則事先訂明。
 
-**Answer.** When assessing recovery (e.g., post-TBI at 6 months, 12 months, 24 months), the clinician must distinguish *true change* from *measurement noise*. The reliable change index (RCI; Jacobson & Truax 1991) sets the threshold:
+Teaching plan: the goal is independent medication management after discharge, the intervention combines external aids with routine training, outcome measures include accuracy on a simulated medication task and informant-reported everyday omissions, assessment occurs at six weeks, and the preset rule adjusts strategy rather than extending indefinitely if everyday measures do not improve. This formulation incorporates both the intervention evidence of Cicerone et al. (2011) and the far-transfer warning of Rohling et al. (2009): because the claimed endpoint is everyday function, the evidential standard is far transfer, and the stopping rule is set in advance.
 
-$$\text{RCI} = \frac{(X_2 - X_1)}{\sqrt{2 \cdot \text{SEM}_1^2 + 2 \cdot \text{SEM}_2^2}}$$
+```mermaid
+flowchart TD
+    A[效度成立] --> B[參照合適]
+    B --> C[型態匯聚]
+    C --> D[競爭解釋排除]
+    D --> E[功能含意]
+    E --> F[附不確定性的結論與追蹤]
+```
 
-with SEM = SD × √(1 − r_{xx}). For a test with r=0.80, SD=15, SEM = 15 × √(0.20) ≈ 6.7. Then $\sqrt{2 \cdot 6.7^2 + 2 \cdot 6.7^2} ≈ 13.4$.
+## 本章小結 Chapter Summary
 
-A change of $\ge 1.96 \times 13.4 \approx 26.3$ points (95% confidence) is required for *statistically reliable* change.
+臨床神經心理學的博士層次能力，是把每一步推論的證據與邊界說清楚：效度決定資料能否解讀，常模決定偏離的意義，型態與基礎率決定定位與病因主張的強度，功能資料決定結論對生活的含意。Luria (1966) 的功能系統、Heaton 等人 (2004) 的校正常模、Lezak 等人 (2012) 的效度前提、Petersen 等人 (1999) 的分期預測與電池取捨模型，共同構成這套紀律。任何跳步——未查效度先解讀、未定參照先標籤、未看基礎率先定位——都會把測量變成修辭。
 
-**Implication for RBANS Total Score:** Tombaugh (2005) reports retest reliability $r \approx 0.80$ at 1-week; at longer intervals (1 year), practice effects inflate apparent improvement. Thus a 12-month gain of 10 RBANS Total points may fall *below* RCI and be inconclusive, while the same patient gaining 25 points is reliably improved.
+Doctoral competence in clinical neuropsychology is stating the evidence and boundary of every inferential step: validity decides whether data are interpretable, norms decide what deviation means, pattern and base rate decide the strength of localising and aetiological claims, and functional data decide what conclusions imply for life. The functional systems of Luria (1966), the corrected norms of Heaton et al. (2004), the validity precondition of Lezak et al. (2012), the staged forecasting of Petersen et al. (1999), and the battery trade-off model together constitute this discipline. Any skipped step — interpreting before checking validity, labelling before fixing the reference, localising before consulting base rates — turns measurement into rhetoric.
 
-**Clinical consequence:** Serial batteries should use tests with documented retest reliability; the MMSE (Folstein et al. 1975; Tombaugh & McIntyre 1992) has poor sensitivity to change due to ceiling/floor effects. The RBANS, MoCA, or full WAIS-IV/WMS-IV are preferred for TBI recovery tracking. Chelune (2014) provides a practical framework.
+## References 參考文獻
 
-**Sources:** Tombaugh 2005; Jacobson & Truax 1991; Chelune 2014 "Assessing reliable neuropsychological change"; Folstein, Folstein & McHugh 1975 *Journal of Psychiatric Research*.
-
----
-
-# 5DD — Five Deep Dives (Bilingual 中英對照)
-
-> Each deep dive is presented bilingually. Left column English, right column 中文. Use this to test bilingual fluency and dual-network cognitive integration.
-
----
-
-## DD-1: The Petersen MCI Framework in Depth
-
-### English
-
-**Petersen et al. (1999)** crystallised **Mild Cognitive Impairment (MCI)** as an intermediate stage between normal aging and dementia. The original Mayo Clinic criteria:
-
-1. **Memory complaint**, preferably corroborated by an informant.
-2. **Objective memory impairment** (typically 1.5 SD below age/education norms on a memory test).
-3. **Normal general cognition**.
-4. **Intact activities of daily living**.
-5. **Not demented**.
-
-Subsequent work expanded the criteria. Petersen (2004) recognised four MCI subtypes: *amnestic single-domain*, *amnestic multi-domain*, *non-amnestic single-domain*, *non-amnestic multi-domain* — each with different conversion profiles (amnestic → AD; non-amnestic single-domain → DLB or FTD).
-
-The **Albert et al. (2011)** NIA-AA criteria added biomarker tiers: amyloid-β (A), tau (T), neurodegeneration (N). This produced probabilistic statements: e.g., "MCI due to AD — high likelihood" requires A+ T+ or A+ T− with N+.
-
-Empirical conversion rates:
-- Amnestic MCI single-domain: 6–10%/yr to AD (Petersen et al. 1999)
-- Amnestic MCI multi-domain: 12–15%/yr (Petersen 2004)
-- MCI + CSF Aβ42 ↓ + p-tau ↑: 20–25%/yr (Hansson 2006)
-- MCI + hippocampal MTA score ≥ 2: ~15%/yr (Jack et al. 2018)
-
-The clinical implication is that MCI is not a static label but a *probabilistic forecast engine*. The clinician issues a Bayesian statement, not a categorical diagnosis.
-
-**Staging extensions:**
-- **Subjective Cognitive Decline (SCD)** — Jessen et al. (2014) — precedes MCI by years in some AD patients.
-- **MCI-plus** vs **MCI-minus** biomarker stratification, per Jack et al. (2018).
-
-### 中文
-
-Petersen 等人 (1999) 將「**輕度認知障礙**」(MCI) crystallised 為正常老化與失智之間嘅中間階段。Mayo Clinic 原版五個 criteria：
-
-1. **記憶主訴**，最好有 informant 證實。
-2. **客觀記憶缺損**（一般比 age/education norms 低 1.5 SD）。
-3. **整體認知正常**。
-4. **日常生活功能保存**。
-5. **未達失智**。
-
-Petersen (2004) 後來再分四個 subtype：*amnestic single-domain*、*amnestic multi-domain*、*non-amnestic single-domain*、*non-amnestic multi-domain*，每個 conversion profile 唔同 — amnestic 通常轉去 AD；non-amnestic single-domain 可能轉去 DLB 或者 FTD。
-
-**Albert 等人 (2011)** NIA-AA 標準加入 biomarker tiers：amyloid-β (A)、tau (T)、neurodegeneration (N)。可以發出 probability statements，例如「**MCI due to AD — high likelihood**」需要 A+ T+ 或者 A+ T− 加 N+。
-
-實證 conversion rates：
-- Amnestic MCI single-domain：6–10%/年 → AD (Petersen et al. 1999)
-- Amnestic MCI multi-domain：12–15%/年 (Petersen 2004)
-- MCI + CSF Aβ42 ↓ + p-tau ↑：20–25%/年 (Hansson 2006)
-- MCI + 海馬迴 MTA ≥ 2：~15%/年 (Jack et al. 2018)
-
-臨床意義係 MCI 唔係一個 static label，而係一個 *probabilistic forecast engine*。臨床心理學家發出嘅係一個 Bayesian statement，唔係一個 categorical diagnosis。
-
-**進階 staging：**
-- **Subjective Cognitive Decline (SCD)** — Jessen 等人 (2014) — 喺部分 AD 患者身上早於 MCI 幾年出現。
-- **MCI-plus** vs **MCI-minus** biomarker stratification (Jack et al. 2018)。
-
-**關鍵 citations：** Petersen et al. 1999 *Archives of Neurology*; Petersen 2004 *Journal of Internal Medicine*; Albert et al. 2011 *Alzheimer's & Dementia*; Hansson 2006 *Lancet Neurology*; Jack et al. 2018 *Alzheimer's & Dementia*; Jessen et al. 2014 *Alzheimer's & Dementia*.
-
----
-
-## DD-2: Benton Aphasia and the Cortical Language Network
-
-### English
-
-**Benton (1968, 1994)** integrated decades of lesion-symptom mapping for language into a taxonomy that underpins modern aphasiology. The classical syndromes:
-
-| Syndrome | Lesion | Core deficit |
-|---|---|---|
-| Broca (Broca 1861) | Left IFG (pars opercularis/triangularis), insula | Non-fluent aphasia, agrammatism, preserved comprehension |
-| Wernicke (Wernicke 1874) | Left posterior superior temporal gyrus | Fluent aphasia, impaired comprehension, paraphasic |
-| Conduction (Lichtheim 1885) | Arcuate fasciculus | Fluent aphasia, poor repetition, phonemic paraphasia |
-| Anomic (Benson 1979) | Left basal temporal / angular gyrus | Word-finding difficulty |
-| Global | Left MCA territory | All language functions impaired |
-
-The **Catani & ffytche (2005)** longitudinal arcuate fasciculus model reconciles these with modern imaging: the long segment connects Broca to Wernicke (repetition/conduction); the posterior segment connects Wernicke to Geschwind's territory (semantic); the anterior segment connects Broca to inferior parietal (motor-speech planning).
-
-**Assessment map:**
-
-| Function | Test |
-|---|---|
-| Fluency | Cookie Theft picture description (Goodglass & Kaplan 1983) |
-| Comprehension | Token Test (De Renzi & Vignolo 1962); commands |
-| Repetition | Multilingual Aphasia Examination (Benton et al. 1994) |
-| Naming | Boston Naming Test (Kaplan et al. 2001) |
-| Reading | Nonsense word reading |
-| Writing | Cookie Theft picture writing |
-
-**Quantitative benchmark for aphasia recovery:** Hillis et al. (2006) showed that lesion volume on DWI within 24 hr predicts 90-day outcome: lesions $\le 15$ cm³ retain recovery probability; $>50$ cm³ have poor language outcome.
-
-### 中文
-
-**Benton (1968, 1994)** 整合咗幾十年嘅 lesion-symptom mapping 為現代 aphasiology 嘅 taxonomy。Classical syndromes：
-
-| Syndrome | Lesion | Core deficit |
-|---|---|---|
-| Broca (Broca 1861) | Left IFG (pars opercularis/triangularis), insula | Non-fluent aphasia、agrammatism、comprehension 保存 |
-| Wernicke (Wernicke 1874) | 左側 STG 後部 | Fluent aphasia、comprehension 缺損、paraphasic |
-| Conduction (Lichtheim 1885) | Arcuate fasciculus | Fluent aphasia、repetition 差、phonemic paraphasia |
-| Anomic (Benson 1979) | 左側 basal temporal / angular gyrus | Word-finding difficulty |
-| Global | 左側 MCA territory | 所有 language functions 缺損 |
-
-**Catani & ffytche (2005)** arcuate fasciculus 嘅 longitudinal model 同現代 imaging 整合：long segment 連 Broca 同 Wernicke (repetition/conduction)；posterior segment 連 Wernicke 到 Geschwind 嘅 territory (semantic)；anterior segment 連 Broca 到 inferior parietal (motor-speech planning)。
-
-**Assessment map：**
-
-| Function | Test |
-|---|---|
-| Fluency | Cookie Theft picture description (Goodglass & Kaplan 1983) |
-| Comprehension | Token Test (De Renzi & Vignolo 1962)、commands |
-| Repetition | Multilingual Aphasia Examination (Benton et al. 1994) |
-| Naming | Boston Naming Test (Kaplan et al. 2001) |
-| Reading | Nonsense word reading |
-| Writing | Cookie Theft picture writing |
-
-**Aphasia recovery 嘅 quantitative benchmark：**Hillis 等人 (2006) 指出 24 小時內嘅 DWI lesion volume 可以預測 90 日 outcome：$\le 15$ cm³ 有 recovery 機會；$>50$ cm³ language outcome 差。
-
-**關鍵 citations：** Broca 1861; Wernicke 1874; Lichtheim 1885; Benson 1979; Benton 1968, 1994; Catani & ffytche 2005; Goodglass & Kaplan 1983 BDAE; De Renzi & Vignolo 1962 *Brain*; Hillis et al. 2006 *Neurology*; Kaplan, Goodglass & Weintraub 2001 BNT.
-
----
-
-## DD-3: Lezak Performance Validity — Contemporary Standards
-
-### English
-
-The **AACN/NAN 2021 Position Paper** (Sweet et al. 2021) consolidated 30 years of effort-test research into a professional standard. Key positions:
-
-1. **PVTs must be administered whenever the evaluation context raises the possibility of secondary gain** — medicolegal, disability, forensic, compensation cases (Larrabee 2012).
-2. **Failure on $\ge 2$ PVTs** with specificity $\ge 0.90$ per test is the threshold for "invalid profile" determination (Larrabee 2014).
-3. **Symptom validity tests (SVTs)** — MMPI-3 (Ben-Porath 2020) FBS-r, MMPI-2-RF (Tellegen & Ben-Porath 2008) RBS — complement PVTs.
-4. **Embedded PVTs** — Reliable Digit Span, CVLT-II Forced Choice Recognition — provide convergent evidence but cannot stand alone (Schroeder, Twumasi-Ankrah, et al. 2012).
-5. **False positive rate of any single PVT at optimal cut** is ~10%; combined batteries reduce it to ~1% (Larrabee 2014).
-
-**Base rates of poor effort:**
-- Personal injury medicolegal: 15–25% (Larrabee 2012)
-- Disability evaluations: 10–20%
-- Clinical referrals: 5–10% (Heilbronner et al. 2009)
-- Compensation-seeking veterans (PTSD/TBI): 20–40% (Lange et al. 2013)
-
-**Practice implication:** Failure on TOMM-1, TOMM-2, and VSVT is essentially diagnostic of submaximal effort at specificity $\ge 0.99$. The clinician *cannot* ethically interpret cognitive scores under these conditions; the report must state "profile not interpretable as a valid representation of ability."
-
-### 中文
-
-**AACN/NAN 2021 Position Paper** (Sweet et al. 2021) 將 30 年 effort-test research consolidate 成為 professional standard。主要立場：
-
-1. **任何 evaluation context 一旦涉及 secondary gain 嘅可能性** — medicolegal、disability、forensic、compensation cases (Larrabee 2012) — 都要施測 PVT。
-2. **每個 PVT 嘅 specificity $\ge 0.90$，有兩個或以上 fail** 先算 "invalid profile" 嘅 threshold (Larrabee 2014)。
-3. **Symptom validity tests (SVTs)** — MMPI-3 (Ben-Porath 2020) FBS-r、MMPI-2-RF (Tellegen & Ben-Porath 2008) RBS — 補充 PVTs。
-4. **Embedded PVTs** — Reliable Digit Span、CVLT-II Forced Choice Recognition — 提供 convergent evidence 但唔可以單獨使用 (Schroeder et al. 2012)。
-5. **任何 single PVT 用 optimal cut 嘅 false positive rate 大約 10%；combined batteries 可以減到 ~1%** (Larrabee 2014)。
-
-**Poor effort 嘅 base rates：**
-- Personal injury medicolegal：15–25% (Larrabee 2012)
-- Disability evaluations：10–20%
-- Clinical referrals：5–10% (Heilbronner et al. 2009)
-- Compensation-seeking veterans (PTSD/TBI)：20–40% (Lange et al. 2013)
-
-**Practice 嘅 consequence：** TOMM-1、TOMM-2 同 VSVT 三個都 fail，specificity $\ge 0.99$，基本上係 submaximal effort。臨床心理學家 *唔能夠* 喺呢個情況下 ethical 地 interpret cognitive scores；report 必須寫「profile not interpretable as a valid representation of ability」。
-
-**關鍵 citations：** Sweet et al. 2021 *Clinical Neuropsychologist*; Larrabee 2012; Larrabee 2014; Heilbronner et al. 2009; Ben-Porath 2020 MMPI-3; Tellegen & Ben-Porath 2008 MMPI-2-RF; Schroeder, Twumasi-Ankrah, et al. 2012; Lange, Iverson & Brooks 2013.
-
----
-
-## DD-4: The Heaton Normative Correction — Mathematical Detail
-
-### English
-
-**Heaton et al. (2004)** derived regression-based norms for the Halstead-Reitan Battery using a stratified sample of $\sim 400$ healthy adults. The correction equation:
-
-$$T_{i}^{\text{corr}} = \frac{(X_i - [\beta_0 + \beta_1 \cdot \text{Age} + \beta_2 \cdot \text{Edu} + \beta_3 \cdot \text{Sex} + \beta_4 \cdot \text{Eth}])}{\sigma_{X \cdot \text{demo}}} \times 10 + 50$$
-
-where $T_i^{\text{corr}}$ is the demographically-corrected T-score (M=50, SD=10). The predicted raw $\beta_0 + \beta_1\text{Age} + \cdots$ is the *expected* score for a healthy person of the same demographics.
-
-**Numerical example:** A 70-year-old Caucasian man, 16 years education, produces:
-- Trails B raw = 78 seconds
-- Heaton's predicted Trails B for healthy 70-year-old, 16 yr: ~75 seconds
-- $\sigma$ for 70 yr/16 yr group: ~30 seconds
-
-$$T = \frac{78 - 75}{30} \times 10 + 50 = 51$$
-
-i.e., *average*. Without correction, naive $z = (78 - 40)/15 = +2.5$ (using adult 20–40 yr reference) would falsely flag him as severely impaired (slow). The correction reveals he is age-appropriate.
-
-**Important features:**
-- Multivariate regression handles demographic *interactions* better than stratified norms (e.g., age × education interactions on Trails B).
-- Race/ethnicity correction is contested (see 3DG-2). Heaton includes it; Manly (2008) and modern forensic practice (Larrabee 2012) question its validity.
-- Education correction has a quality-vs-quantity argument: 4 years of high-quality education $\ne$ 4 years of rural 1950s schooling (Manly 2008).
-
-**Quality controls:**
-- Use only norms with demographic-stratified samples of $\ge 100$ per cell.
-- Heaton et al. (2004) used careful control of inclusion: no dementia, no stroke, no major psychiatric history.
-
-### 中文
-
-**Heaton 等人 (2004)** 為 Halstead-Reitan Battery derive 咗 regression-based norms，stratified sample 有大約 400 名 healthy adults。Correction 方程式：
-
-$$T_{i}^{\text{corr}} = \frac{(X_i - [\beta_0 + \beta_1 \cdot \text{Age} + \beta_2 \cdot \text{Edu} + \beta_3 \cdot \text{Sex} + \beta_4 \cdot \text{Eth}])}{\sigma_{X \cdot \text{demo}}} \times 10 + 50$$
-
-$T_i^{\text{corr}}$ 係 demographically-corrected T-score (M=50, SD=10)。$\beta_0 + \beta_1\text{Age} + \cdots$ 係相同 demographics 嘅 healthy person 嘅 *expected* raw score。
-
-**數值例子：** 70 歲 Caucasian man、16 年教育：
-- Trails B raw = 78 秒
-- Heaton 嘅 predicted Trails B for healthy 70 歲、16 年：~75 秒
-- 70 歲/16 年組嘅 $\sigma$：~30 秒
-
-$$T = \frac{78 - 75}{30} \times 10 + 50 = 51$$
-
-即係 *average*。如果唔 correct，用 20–40 歲 reference 嘅 naive $z = (78 - 40)/15 = +2.5$，會錯誤咁 flag 佢做 severely impaired（慢）。Correction 顯示佢 age-appropriate。
-
-**重要特性：**
-- Multivariate regression 處理 demographic *interactions* 比 stratified norms 好好多（例如 Trails B 嘅 age × education interactions）。
-- Race/ethnicity correction 有爭議（見 3DG-2）。Heaton 包括；Manly (2008) 同 modern forensic practice (Larrabee 2012) 質疑佢嘅 validity。
-- Education correction 有 quality-vs-quantity 嘅爭論：4 年高質素教育 $\ne$ 1950 年代鄉村 4 年教育 (Manly 2008)。
-
-**Quality controls：**
-- 用 demographic-stratified samples 每 cell $\ge 100$ 嘅 norms。
-- Heaton 等人 (2004) 嚴格控制 inclusion：no dementia、no stroke、no major psychiatric history。
-
-**關鍵 citations：** Heaton et al. 2004 *Psychological Assessment Resources*; Manly 2008 *Archives of Clinical Neuropsychology*; Larrabee 2012; Cheung et al. 2018.
-
----
-
-## DD-5: Cognitive Rehabilitation Evidence — Cicerone vs. Rohling
-
-### English
-
-The **Cicerone et al. (2000, 2005, 2011, 2019)** series of reviews defined the modern evidence-based standards for cognitive rehabilitation after TBI and stroke:
-
-- **Cicerone 2000** (Arch Phys Med Rehabil): initial practice standards.
-- **Cicerone 2005** (Neurology): 2nd edition; expanded evidence base.
-- **Cicerone 2011** (Arch Phys Med Rehabil): 3rd edition; Practice Standards for attention training, visuospatial, language, executive, comprehensive-holistic.
-- **Cicerone 2019** (Neurology): 4th edition; systematic review confirming persistent Practice Standard recommendations.
-
-**Practice Standard recommendations (Cicerone 2011/2019):**
-| Domain | Intervention | Recommendation |
-|---|---|---|
-| Attention | Direct attention training + metacognitive strategy | Practice Standard |
-| Visual neglect | Visual scanning training | Practice Standard |
-| Aphasia | Constraint-induced aphasia therapy, group therapy | Practice Standard |
-| Memory | Internal memory strategies (visual imagery, semantic organization) | Practice Guideline |
-| Executive | Metacognitive strategy training (problem-solving, planning) | Practice Standard |
-| Multi-domain | Comprehensive-holistic neuropsychological rehabilitation | Practice Standard |
-
-**The skeptical counter-evidence:**
-
-- **Rohling et al. (2009)** meta-analysis: aggregated $g = 0.32$ across all cognitive rehab domains, with substantial heterogeneity ($I^2$ significant). Effect sizes smaller than typically portrayed in clinical lore.
-- **Koehler, Wilhelm & Shohamy (2010)** argue that near-transfer (improvement on trained task) is over-emphasized; far-transfer (to daily life) is weak.
-- **Carney et al. (1999)** *JAMA*: cognitive rehabilitation for TBI has "modest" benefits at best; spontaneous recovery and placebo effects inflate estimates.
-
-**Resolution:** the two views are reconciled by separating *near-transfer* (which IS robust for several domains per Cicerone) from *far-transfer* (which remains modest). The honest clinical position: order cognitive rehab for specific, function-relevant goals; do not promise miracle cures.
-
-### 中文
-
-**Cicerone 等人 (2000, 2005, 2011, 2019)** 嘅 reviews 系列為 TBI 同中風後 cognitive rehabilitation 確立咗現代 evidence-based standards：
-
-- **Cicerone 2000** (Arch Phys Med Rehabil)：初步 practice standards。
-- **Cicerone 2005** (Neurology)：第二版；擴充 evidence base。
-- **Cicerone 2011** (Arch Phys Med Rehabil)：第三版；Attention training、visuospatial、language、executive、comprehensive-holistic 都列為 Practice Standard。
-- **Cicerone 2019** (Neurology)：第四版；systematic review 確認 Practice Standard 推薦持續有效。
-
-**Practice Standard 推薦 (Cicerone 2011/2019)：**
-| Domain | Intervention | Recommendation |
-|---|---|---|
-| Attention | Direct attention training + metacognitive strategy | Practice Standard |
-| Visual neglect | Visual scanning training | Practice Standard |
-| Aphasia | Constraint-induced aphasia therapy、group therapy | Practice Standard |
-| Memory | Internal memory strategies (visual imagery、semantic organization) | Practice Guideline |
-| Executive | Metacognitive strategy training (problem-solving、planning) | Practice Standard |
-| Multi-domain | Comprehensive-holistic neuropsychological rehabilitation | Practice Standard |
-
-**Skeptical 嘅反證據：**
-
-- **Rohling 等人 (2009)** meta-analysis：aggregate $g = 0.32$ 跨越所有 cognitive rehab domains，heterogeneity ($I^2$ 顯著) 唔細。Effect size 比臨床口碑講嘅細。
-- **Koehler, Wilhelm & Shohamy (2010)** 指出 near-transfer (trained task 嘅改善) 被過度強調；far-transfer (日常生活) 偏弱。
-- **Carney 等人 (1999)** *JAMA*：TBI cognitive rehabilitation 嘅 benefit 最多係「modest」；spontaneous recovery 同 placebo effects 會 inflate estimates。
-
-**綜合結論：** 兩個觀點嘅 reconciliation 係要分開 *near-transfer*（Cicerone 認為 robust）同 *far-transfer*（仍然 modest）。誠實嘅臨床立場：為 specific、function-relevant 嘅 goals 開 cognitive rehab；唔好答應奇蹟式嘅療效。
-
-**關鍵 citations：** Cicerone et al. 2000, 2005, 2011, 2019 *Arch Phys Med Rehabil* / *Neurology*; Rohling et al. 2009 *Neuropsychology*; Koehler, Wilhelm & Shohamy 2010; Carney et al. 1999 *JAMA*; Tate et al. 2017 *INCOG 2.0*.
-
----
-
-# 10SL — Ten Self-Test Solutions
-
-> Each self-test item includes a full derivation. Use these to rehearse the analytic moves before clinical application.
-
----
-
-## SL-1. Compute the demographic-corrected z for a 75-year-old, 8-year-education woman with raw CVLT-II Trial 5 = 41.
-
-**Solution.** CVLT-II Trial 5 norms (Delis et al. 2000):
-- Healthy 25–34 yr, ≥16 yr edu: M=60, SD=8 → naive $z = (41-60)/8 = -2.38$ (impaired)
-- Healthy 65–74 yr, 13–15 yr edu: M=55, SD=9 → naive $z = (41-55)/9 = -1.56$ (borderline)
-- Healthy 75–84 yr, 7–12 yr edu: M=48, SD=10 (estimated) → corrected $z = (41-48)/10 = -0.7$ (within normal limits)
-
-**Answer:** Corrected $z \approx -0.7$. The naive interpretation would flag her "impaired"; the corrected interpretation places her within normal limits for her age/education. **The difference between misdiagnosis and correct interpretation is the normative reference.**
-
-**Sources:** Delis et al. 2000; Heaton et al. 2004.
-
----
-
-## SL-2. Compute the Reliable Change Index for a 12-month follow-up RBANS Total Score change from 65 → 78 in a TBI patient. RBANS retest r = 0.80; SD = 15.
-
-**Solution.**
-$$\text{SEM} = 15 \cdot \sqrt{1 - 0.80} = 15 \cdot \sqrt{0.20} = 15 \cdot 0.447 = 6.71$$
-
-$$\text{RCI}_{95} = 1.96 \cdot \sqrt{2 \cdot \text{SEM}^2} = 1.96 \cdot \sqrt{2 \cdot 6.71^2} = 1.96 \cdot \sqrt{90.0} = 1.96 \cdot 9.49 \approx 18.6$$
-
-Observed change = 78 − 65 = 13 points. Because $13 < 18.6$, the change is **NOT** statistically reliable at 95% confidence. Report as *stable, no significant change*.
-
-**Sources:** Jacobson & Truax 1991; Chelune 2014; Tombaugh 2005.
-
----
-
-## SL-3. Apply Petersen MCI criteria to a 72-year-old man with: LM-II $z=-2.0$, animal fluency $z=-1.0$, BNT $z=-0.8$, Trails B $z=-1.1$, ADL preserved (Lawton 6/6), MoCA 24/30.
-
-**Solution.** Check criteria:
-1. Memory complaint (assume yes, with informant)
-2. Objective memory impairment: LM-II $z = -2.0$ ✓ (≥1.5 SD below)
-3. Normal general cognition: non-memory domains ~ -1.0 to -1.1 (borderline; MoCA 24/30 is borderline; ≥18/30 typically expected to be "normal")
-4. Intact ADL: Lawton 6/6 ✓
-5. Not demented: no functional impairment ✓
-
-**Diagnosis:** Amnestic MCI, single-domain. Annual conversion risk to AD ≈ 6–10% (Petersen et al. 1999).
-
-**Recommendation:** Biomarker work-up (CSF Aβ42/p-tau or amyloid PET) per Albert et al. 2011 to refine probability. With A+ biomarker, conversion risk rises to 15–20%/yr.
-
-**Sources:** Petersen et al. 1999; Petersen 2004; Albert et al. 2011.
-
----
-
-## SL-4. Compute the posterior probability of conversion to AD within 3 years for the patient in SL-3 if amyloid PET is positive.
-
-**Solution.**
-- Prior: amnestic MCI → AD ≈ 10% per year (Petersen et al. 1999)
-- Biomarker upgrade: A+ → ~20%/yr (Hansson 2006)
-- 3-year cumulative:
-
-$$P(\text{convert by 3 yr}) = 1 - (1 - 0.20)^3 = 1 - 0.512 = 0.488$$
-
-**≈ 49% probability of conversion within 3 years.**
-
-**Clinical implication:** initiate planning conversations; consider anti-amyloid therapy candidacy if regional access permits (e.g., lecanemab per van Dyck et al. 2023).
-
-**Sources:** Petersen et al. 1999; Hansson 2006; van Dyck et al. 2023 *N Engl J Med*.
-
----
-
-## SL-5. A patient fails TOMM-1 (28/50), TOMM-2 (30/50), and VSVT easy items (8/18). What is
+- Albert, M. S., DeKosky, S. T., Dickson, D., et al. (2011). The diagnosis of mild cognitive impairment due to Alzheimer's disease: Recommendations from the National Institute on Aging-Alzheimer's Association workgroups. *Alzheimer's & Dementia*, 7(3), 270–279.
+- Binder, L. M., Iverson, G. L., & Brooks, B. L. (2009). To err is human: “Abnormal” neuropsychological test scores and base rates of low test scores in healthy adults. *Archives of Clinical Neuropsychology*, 24(1), 31–46.
+- Catani, M., & ffytche, D. H. (2005). The rises and falls of disconnection syndromes. *Brain*, 128(10), 2224–2239.
+- Cicerone, K. D., Langenbahn, D. M., Braden, C., et al. (2011). Evidence-based cognitive rehabilitation: Updated review of the literature from 2003 through 2008. *Archives of Physical Medicine and Rehabilitation*, 92(4), 519–530.
+- Cicerone, K. D., Goldin, Y., Ganci, K., et al. (2019). Evidence-based cognitive rehabilitation: Systematic review of the literature from 2009 through 2014. *Archives of Physical Medicine and Rehabilitation*, 100(8), 1515–1533.
+- Heaton, R. K., Miller, S. W., Taylor, M. J., & Grant, I. (2004). *Revised Comprehensive Norms for an Expanded Halstead-Reitan Battery*. Psychological Assessment Resources.
+- Jack, C. R., Bennett, D. A., Blennow, K., et al. (2018). NIA-AA Research Framework: Toward a biological definition of Alzheimer's disease. *Alzheimer's & Dementia*, 14(4), 535–562.
+- Jacobson, N. S., & Truax, P. (1991). Clinical significance: A statistical approach to defining meaningful change in psychotherapy research. *Journal of Consulting and Clinical Psychology*, 59(1), 12–19.
+- Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. (2012). *Neuropsychological Assessment* (5th ed.). Oxford University Press.
+- Luria, A. R. (1966). *Higher Cortical Functions in Man*. Basic Books.
+- Luria, A. R. (1973). *The Working Brain*. Basic Books.
+- Manly, J. J., Jacobs, D. M., Touradji, P., Small, S. A., & Stern, Y. (2002). Reading level attenuates differences in neuropsychological test performance between African American and White elders. *Journal of the International Neuropsychological Society*, 8(3), 341–348.
+- Mesulam, M.-M. (1990). Large-scale neurocognitive networks and distributed processing for attention, language, and memory. *Annals of Neurology*, 28(5), 597–613.
+- Petersen, R. C. (2004). Mild cognitive impairment as a diagnostic entity. *Journal of Internal Medicine*, 256(3), 183–194.
+- Petersen, R. C., Smith, G. E., Waring, S. C., Ivnik, R. J., Tangalos, E. G., & Kokmen, E. (1999). Mild cognitive impairment: Clinical characterization and outcome. *Archives of Neurology*, 56(3), 303–308.
+- Rascovsky, K., Hodges, J. R., Knopman, D., et al. (2011). Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia. *Brain*, 134(9), 2456–2477.
+- Rohling, M. L., Faust, M. E., Beverly, B., & Demakis, G. (2009). Effectiveness of cognitive rehabilitation following acquired brain injury: A meta-analytic re-examination of Cicerone et al.'s (2000, 2005) systematic reviews. *Neuropsychology*, 23(1), 20–39.
+- Sweet, J. J., Heilbronner, R. L., Morgan, J. E., Larrabee, G. J., et al. (2021). American Academy of Clinical Neuropsychology (AACN) 2021 consensus statement on the use of performance validity tests. *The Clinical Neuropsychologist*, 35(7), 1311–1337.
+- Tombaugh, T. N., & McIntyre, N. J. (1992). The Mini-Mental State Examination: A comprehensive review. *Journal of the American Geriatrics Society*, 40(9), 922–935.

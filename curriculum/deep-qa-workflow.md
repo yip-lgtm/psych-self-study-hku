@@ -436,15 +436,45 @@ pie title First Session Time Budget
 ## 10條深度理解問題 / 10 Deep Understanding Questions
 
 1. 為何盲答必須在看心智模型之前，順序顛倒會失去什麼？
+
+   Why must the blind attempt come before looking at the mental models, and what is lost if the order is reversed?
+
 2. 提取練習為何比重讀保留更久，機制是什麼？
+
+   Why does retrieval practice produce longer retention than rereading, and what is the mechanism?
+
 3. 合意困難與有害困難的界線在哪裡，如何判斷？
+
+   Where is the boundary between desirable difficulties and harmful difficulties, and how can it be judged?
+
 4. 流暢錯覺如何污染學習者對自己程度的判斷？
+
+   How does the fluency illusion contaminate learners' judgements of their own level of understanding?
+
 5. 間隔效應的最佳間隔由什麼決定，為何沒有固定天數？
+
+   What determines the optimal interval for the spacing effect, and why is there no fixed number of days?
+
 6. 交錯練習為何主觀感覺較差、客觀效果較好？
+
+   Why does interleaved practice feel worse subjectively but work better objectively?
+
 7. 永久筆記與課程筆記的分別是什麼，為何要分開？
+
+   What is the difference between permanent notes and course notes, and why should they be kept separate?
+
 8. 如何用校準誤差把後設認知變成可追蹤指標？
+
+   How can calibration error be used to turn metacognition into a trackable indicator?
+
 9. Deep-QA 產出如何具體進入文獻回顧與個人陳述？
+
+   How do Deep-QA outputs concretely enter the literature review and the personal statement?
+
 10. 若時間只剩一半，四步協議應保留哪一步、壓縮哪一步？
+
+   If only half the time remains, which step of the four-step protocol should be kept and which should be compressed?
+
 
 ## Deep Dive 1：盲答的設計細節 / Designing the Blind Attempt
 
@@ -646,12 +676,33 @@ The one thing never to cut is the order: retrieve before reading.
 ## 快速清單 / Quick Checklist
 
 - [ ] 已完成目標課程的基礎課程指南 Finished the basic course guide
+
+  Finished the basic course guide for the target course.
+
 - [ ] 已讀至少一篇相關經典論文 Read at least one related classic paper
+
+  Read at least one related classic paper.
+
 - [ ] 已盲答十條深度問題 Blind-attempted the ten deep questions
+
+  Blind-attempted the ten deep questions.
+
 - [ ] 已研讀五個心智模型與三個分歧 Studied five models and three disagreements
+
+  Studied the five mental models and the three disagreements.
+
 - [ ] 已重答並記錄成長 Re-attempted and noted growth
+
+  Re-attempted the questions and recorded your growth.
+
 - [ ] 已在 Obsidian 沉澱一至三條永久洞見 Captured one to three permanent insights
+
+  Captured one to three permanent insights in Obsidian.
+
 - [ ] 已連結專題或個人陳述相關要點 Linked capstone or personal statement points
+
+  Linked the relevant points for the capstone or personal statement.
+
 
 ## 檔案參考 / Files Reference
 

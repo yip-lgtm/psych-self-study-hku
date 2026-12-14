@@ -3,11 +3,29 @@
 ## 課程簡介 / Course Introduction
 
 - **Code 課程編號：** PSYC7319
+
+  **Code:** PSYC7319
+
 - **Title 課程名稱：** Introduction to Psychopathology（心理病理學導論）
+
+  **Title:** Introduction to Psychopathology
+
 - **MSocSc(Psy) Compulsory 必修：** Yes, one of eight compulsory courses（八科必修之一）
+
+  **MSocSc(Psy) Compulsory:** Yes, one of eight compulsory courses
+
 - **BPsych Equivalent 本科對應：** PSYC2062 Abnormal Psychology（異常心理學）
+
+  **BPsych Equivalent:** PSYC2062 Abnormal Psychology
+
 - **Self-Study Month 自學月份：** Month 4（第四個月）
+
+  **Self-Study Month:** Month 4
+
 - **Estimated Study Hours 預計時數：** 40–50 hours（40 至 50 小時）
+
+  **Estimated Study Hours:** 40–50 hours
+
 
 心理病理學研究心理困擾與精神障礙的表現、分類、成因、發展軌跡與治療原則。
 Psychopathology studies the presentation, classification, causes, course, and treatment principles of psychological distress and mental disorders.
@@ -30,13 +48,37 @@ This text preserves the original twelve topics, objectives, resources, and case-
 By the end of this course, you should be able to:
 
 1. 描述 DSM-5-TR、ICD-11 與 RDoC 三種分類框架。Describe the DSM-5-TR, ICD-11, and RDoC frameworks.
+
+   Describe the DSM-5-TR, ICD-11, and RDoC classification frameworks.
+
 2. 識別主要精神障礙類別的症狀與流行病學。Identify symptoms and prevalence of major disorder categories.
+
+   Identify the symptoms and epidemiology of the major categories of mental disorders.
+
 3. 用生物心理社會框架討論病因。Discuss etiology using a biopsychosocial framework.
+
+   Discuss etiology using a biopsychosocial framework.
+
 4. 將素質—壓力模型應用於個案概念化。Apply the diathesis-stress model to case conceptualisation.
+
+   Apply the diathesis–stress model to case conceptualisation.
+
 5. 批判評估類別式診斷的優點與限制。Critically evaluate categorical diagnosis.
+
+   Critically evaluate the advantages and limitations of categorical diagnosis.
+
 6. 認識文化在表達、求助與診斷中的作用。Recognise cultural influences on expression, help-seeking, and diagnosis.
+
+   Recognise the role of culture in expression, help-seeking, and diagnosis.
+
 7. 討論診斷與治療的倫理問題。Discuss ethical issues in diagnosis and treatment.
+
+   Discuss ethical issues in diagnosis and treatment.
+
 8. 以結構化格式撰寫個案概念化。Write a structured case conceptualisation.
+
+   Write a case conceptualisation in a structured format.
+
 
 ## 主題地圖 / Topic Map
 
@@ -367,15 +409,45 @@ classDiagram
 ## 10條深度理解問題 / 10 Deep Understanding Questions
 
 1. 為何同一診斷的兩名患者可以幾乎沒有共同症狀？這對效度意味什麼？
+
+   Why can two patients with the same diagnosis have almost no symptoms in common? What does this mean for validity?
+
 2. 共病如此普遍，是疾病真的共同出現，還是分類系統把同一過程切碎？
+
+   Is comorbidity so common because disorders genuinely co-occur, or because the classification system cuts a single process into pieces?
+
 3. 如果症狀是連續體，診斷閾值應該由科學、臨床效用還是社會價值決定？
+
+   If symptoms form a continuum, should diagnostic thresholds be determined by science, clinical utility, or social values?
+
 4. 多巴胺假說能解釋思覺失調的哪些部分，又不能解釋哪些部分？
+
+   Which parts of schizophrenia can the dopamine hypothesis explain, and which parts can it not explain?
+
 5. 為何迴避短期減輕焦慮、長期卻維持焦慮障礙？
+
+   Why does avoidance relieve anxiety in the short term yet maintain anxiety disorders in the long term?
+
 6. 遺傳度高是否意味環境干預無用？請用形式化定義回答。
+
+   Does high heritability mean that environmental intervention is useless? Answer using the formal definition.
+
 7. 文化如何同時影響症狀表達、臨床判斷與治療接受度？
+
+   How does culture simultaneously influence symptom expression, clinical judgement, and acceptance of treatment?
+
 8. 篩查工具敏感度高，為何在低患病率人群中仍可能弊大於利？
+
+   Why can a screening tool with high sensitivity still do more harm than good in a low-prevalence population?
+
 9. 人格障礙維度模型比類別模型多保留了什麼臨床資訊？
+
+   What clinical information does the dimensional model of personality disorders preserve that the categorical model does not?
+
 10. 個案概念化與診斷有何不同？何時概念化比標籤更重要？
+
+   How does case conceptualisation differ from diagnosis? When is conceptualisation more important than the label?
+
 
 ## Deep Dive 1：焦慮的維持循環 / The Anxiety Maintenance Cycle
 
@@ -621,11 +693,29 @@ A good formulation is a revisable hypothesis, reviewed with the person and teste
 ### 教材與影片 / Textbooks and Videos
 
 - Noba Project Psychopathology module（免費開放教材）
+
+  Noba Project Psychopathology module (free open educational material)
+
 - OpenStax Psychology 2e, Chapter 15 Psychological Disorders（心理障礙章）
+
+  OpenStax Psychology 2e, Chapter 15 Psychological Disorders (the chapter on psychological disorders)
+
 - Barlow, Durand and Stewart, Abnormal Psychology（異常心理學，綜合教材）
+
+  Barlow, Durand and Stewart, Abnormal Psychology (a comprehensive textbook on abnormal psychology)
+
 - DSM-5-TR（圖書館參考，不是教科書）
+
+  DSM-5-TR (a library reference, not a textbook)
+
 - Crash Course Psychology Episodes 28–32（影片入門）
+
+  Crash Course Psychology Episodes 28–32 (an introductory video series)
+
 - Yale Introduction to Psychology, Week 9 Psychopathology（耶魯課程第九週）
+
+  Yale Introduction to Psychology, Week 9 Psychopathology (Week 9 of the Yale course)
+
 
 ### 關鍵文獻 / Key Papers
 
@@ -656,15 +746,45 @@ Save it to capstone/case-conceptualization.md.
 ### 進度清單 / Progress Tracker
 
 - [ ] 主題 1–3 完成 Topics 1–3 completed
+
+  Topics 1–3 completed
+
 - [ ] 主題 4–6 完成 Topics 4–6 completed
+
+  Topics 4–6 completed
+
 - [ ] 主題 7–9 完成 Topics 7–9 completed
+
+  Topics 7–9 completed
+
 - [ ] 主題 10–12 完成 Topics 10–12 completed
+
+  Topics 10–12 completed
+
 - [ ] 理解 DSM-5-TR 結構 DSM-5-TR structure understood
+
+  DSM-5-TR structure understood
+
 - [ ] 理解 ICD-11 與 RDoC ICD-11 and RDoC understood
+
+  ICD-11 and RDoC understood
+
 - [ ] 個案概念化已寫並保存 Case conceptualisation written and saved
+
+  Case conceptualisation written and saved
+
 - [ ] 自我檢測完成 Self-check questions completed
+
+  Self-check questions completed
+
 - [ ] 討論題已書面作答 Discussion questions answered in writing
+
+  Discussion questions answered in writing
+
 - [ ] 專題倫理已檢視 Ethics for capstone reviewed if applicable
+
+  Ethics for capstone reviewed if applicable
+
 
 ## 一頁總結 / One-Page Summary
 
