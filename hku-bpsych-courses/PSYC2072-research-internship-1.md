@@ -13,11 +13,15 @@
 > 實習一與實習二可由同一位督導指導，
 > 亦可由兩位不同督導指導。
 >
+> HKU BPsych, 6 credits. Prerequisite: PSYC1001. Assessment: one hundred per cent coursework. Under the supervision of a faculty member in the Department of Psychology, students take part in an ongoing empirical research project, devoting ten to twelve hours per week to assisting with various research activities. The internship includes participating in lab meetings or meeting individually with the supervisor, reading relevant theoretical and empirical literature, assisting with an ongoing empirical project, and writing an internship report. The research projects offering internship places and the application procedures are as announced on the Department of Psychology website. Internship I and Internship II may be supervised by the same supervisor, or by two different supervisors.
+>
 > 本章是實習的方法指南與反思框架，
 > 不是任何人的實習經歷記錄。
 > 凡涉及具體實驗室、項目與成果之處，
 > 均以條件式與提問式寫法呈現，
 > 由修讀者按自身獲分配的崗位填寫與核實。
+>
+> This chapter is a methodological guide and reflective framework for the internship, not a record of anyone's internship experience. Wherever specific laboratories, projects and outcomes are concerned, they are presented in conditional and questioning terms, for the student to fill in and verify according to the placement to which they are assigned.
 
 ---
 
@@ -50,19 +54,30 @@
 
 完成本課程後，學生應能：
 
+On completing this course, students should be able to:
+
 1. 參與進行中的心理學實證研究；
+  Participate in ongoing empirical research in psychology;
 2. 把課堂知識應用於真實研究項目；
+  Apply classroom knowledge to a real research project;
 3. 發展具體研究技能，如編碼、數據收集與分析；
+  Develop specific research skills, such as coding, data collection and analysis;
 4. 閱讀並綜合研究文獻；
+  Read and synthesise research literature;
 5. 以口頭與書面形式溝通研究發現；
+  Communicate research findings in oral and written form;
 6. 與教師建立指導關係；
+  Build a mentoring relationship with a faculty member;
 7. 就研究職業作出知情決定。
+  Make an informed decision about a research career.
 
 這七項目標有先後關係：
 先能可靠地執行既定程序，
 再能解釋程序背後的理由，
 最後才能判斷自己是否適合研究職業。
 跳過執行直接談志向，判斷便沒有證據基礎。
+
+These seven objectives stand in a sequential relationship: first, being able to carry out established procedures reliably; next, being able to explain the reasoning behind the procedures; and only finally being able to judge whether one is suited to a research career. If execution is skipped and aspirations are discussed directly, the judgement has no evidential basis.
 
 ---
 
@@ -86,6 +101,8 @@ Merton（1942）所說的有組織的懷疑，
 招募記錄、同意書歸檔、檔名規範，
 都是證據鏈的一部分。
 
+Novices often imagine research as a moment of inspiration, whereas experts see research as a chain of procedures: asking questions, design, ethics, recruitment, collection, cleaning, analysis, writing, and responding to review. If any link in the chain is unreliable, the conclusion is unreliable, and errors are often discovered only months later. The intern's primary value is not to propose a grand theory, but to make the link for which they are responsible checkable and redoable. This means following the protocol, recording deviations, and asking first when unsure rather than improvising changes on one's own. What Merton (1942) called organised scepticism, at the level of the internship, means this: every number should be traceable to its source. Once this is understood, trivial work is no longer trivial: recruitment records, filing consent forms, and file-naming conventions are all part of the chain of evidence.
+
 ### 模型 2：文獻閱讀是定位，不是收集摘要
 
 背景閱讀的目的，是知道本項目站在哪裡：
@@ -100,6 +117,8 @@ Merton（1942）所說的有組織的懷疑，
 Cohen（1988）提醒效應量先於顯著性；
 閱讀時先看效應大小與信賴區間，
 再看 p 值，次序不可顛倒。
+
+The purpose of background reading is to know where this project stands: what predecessors have established, what is disputed, what limitations the methods have, and which gap this project fills. If one only writes article-by-article summaries, one can read ten papers and still not piece together a map. An effective way to read is first to read the laboratory's representative works and latest papers, then the methods papers, and finally to expand outward along the citation network. For each paper, answer only four questions: the question, the design, the key results, and the limitations. After reading, one should be able to report to the supervisor in three sentences: what this paper changed, which point I do not believe, and what could be done next. Cohen (1988) reminds us that effect size comes before significance; when reading, look first at the size of the effect and the confidence interval, and only then at the p value — the order must not be reversed.
 
 ### 模型 3：數據素養先於統計技巧
 
@@ -119,6 +138,8 @@ Gelman 與 Loken（2014）指出分析選擇的自由度
 把清理與分析決策寫進日誌，
 是實習生能做的最實在的防線。
 
+The buttons in analysis software are easy to learn; data literacy is hard to learn. Literacy includes: never overwriting the raw data, writing variable definitions into a dictionary, writing cleaning steps as scripts, and being able to regenerate every figure from a script with one click. Manually changing values in a spreadsheet is a source of error and untraceability. The tools encountered in an internship vary by laboratory; common ones include R, Python, PsychoPy and MATLAB, as well as laboratory manuals, protocols and databases. The correct order for learning tools is first to understand data structures, then to learn syntax; first to be able to check inputs, then to pursue complex models. Gelman and Loken (2014) point out that degrees of freedom in analytical choices can inadvertently manufacture significant results; writing cleaning and analysis decisions into a log is the most practical line of defence an intern can provide.
+
 ### 模型 4：倫理是設計約束，不是行政表格
 
 倫理審查與知情同意常被誤解為開工前的手續。
@@ -134,6 +155,8 @@ American Psychological Association（2017）
 公正與尊重權利列為一般原則。
 遇到協議未涵蓋的情況，正確動作是暫停並請示，
 而非以「應該沒問題」自行放行。
+
+Ethics review and informed consent are often misunderstood as formalities to complete before work begins. Experts regard them as design constraints: however interesting the research question, data must not be obtained at the cost of deception, harm or invasion of privacy. Interns are closest to participants in the recruitment and session-running stages, and therefore most need to understand the substance of consent: what participants know, what they may refuse, how their data will be handled if they withdraw, and how information will be kept confidential. The ethics code of the American Psychological Association (2017) lists beneficence and nonmaleficence, fidelity and responsibility, integrity, justice, and respect for rights as general principles. When a situation arises that the protocol does not cover, the correct action is to pause and seek instructions, rather than letting it through on one's own with 'it should be fine'.
 
 ### 模型 5：反思要有證據，職業判斷才有依據
 
@@ -151,6 +174,8 @@ American Psychological Association（2017）
 更提供建立教師推薦關係的機會；
 但訊號的價值來自真實投入與可核查的貢獻，
 不是來自崗位名稱本身。
+
+The output of an internship is not only a report; it also includes a judgement about one's own fit. If reflection contains only feelings and no evidence, it cannot guide the next step. Useful reflection records three things each week: the specific skill learned this week, the difficulty encountered and how it was handled, and one small hypothesis to test next week. Looking back over the records at the end of term, one can distinguish whether what one enjoys is asking questions, execution, analysis, writing, or collaborating with people. This is crucial for decisions about further study and career: a research internship is the best training for preparing an individual empirical project, is also a powerful signal in applications to research postgraduate programmes, and moreover provides an opportunity to build a faculty referee relationship; but the value of the signal comes from genuine investment and checkable contribution, not from the name of the placement itself.
 
 ---
 
@@ -171,6 +196,8 @@ American Psychological Association（2017）
 督導的責任是把階梯寫清楚，
 實習生的責任是主動爭取下一級並接受核查。
 
+Side A's strongest argument: starting with recruitment, filing and coding makes it possible to understand the whole chain of evidence and to build a record of reliability; coming into contact with analysis before reliability has been proven carries a higher cost of error. Side B's strongest argument: doing only chores teaches no research thinking, the intern becomes free labour, and motivation and the learning curve are wasted by the end of term. Adjudication: resolve this through staged authorisation. First prove reliability with tasks of small scope, then gradually expand to cleaning, analysis and reporting, with clear checking standards at each level. The supervisor's responsibility is to spell out the ladder clearly; the intern's responsibility is to actively strive for the next level and accept checking.
+
 ### 分歧 2：選與志向完全對口的實驗室，還是選訓練最紮實的？
 
 甲方最強論點：對口實驗室的文獻、方法與人脈
@@ -183,6 +210,8 @@ American Psychological Association（2017）
 題目可換，壞習慣難改；
 但若兩者相近，選對口者，
 因為持續閱讀同一文獻的累積效應真實存在。
+
+Side A's strongest argument: the literature, methods and networks of a laboratory that matches one's aspirations can transfer directly to the capstone project and to applications for further study, so the compounding return on the time invested is highest. Side B's strongest argument: aspirations often change during the undergraduate years, solid methods training and a good supervisor can transfer to any subfield, and a matching placement with lax training instead wastes a year. Adjudication: the order of priority is supervisor quality, training structure, and topic match. Topics can be changed, but bad habits are hard to change; however, if the two are similar, choose the matching one, because the cumulative effect of continuously reading the same literature really exists.
 
 ### 分歧 3：自學者能否複製實習經驗？
 
@@ -197,6 +226,8 @@ American Psychological Association（2017）
 公開預註冊與材料，接受外部批評；
 缺了回饋的自學，只是把練習誤作訓練。
 
+Side A's strongest argument: those without a formal placement can assist with a faculty project, independently replicate published research, and join online research consortia, and can likewise practise skills and produce presentable outcomes. Side B's strongest argument: the value of a real laboratory lies in immediate feedback, team norms and contact with participants; replicating alone lacks the two links of socialisation and ethical supervision. Adjudication: the self-study route is feasible, but the feedback loop must be supplied. Find a faculty member or peer willing to review progress regularly, publicly pre-register and share materials, and accept external criticism; self-study without feedback merely mistakes practice for training.
+
 ---
 
 ## 代表性實習結構 / Representative Structure
@@ -204,57 +235,87 @@ American Psychological Association（2017）
 具體活動取決於實驗室與督導，
 以下為原文給出的代表性結構與時數範圍。
 
+The specific activities depend on the laboratory and the supervisor; what follows is the representative structure and range of hours given in the original text.
+
 ### 階段一：實驗室入職適應（五至十小時）
 
 - 了解實驗室期望與規範；
+  Understand the laboratory's expectations and norms;
 - 實驗室安全（如適用）；
+  Laboratory safety (if applicable);
 - 倫理審查與倫理培訓；
+  Ethics review and ethics training;
 - 設備與軟件設置；
+  Equipment and software set-up;
 - 認識實驗室成員。
+  Get to know the laboratory members.
 
 ### 階段二：背景閱讀（十五至二十五小時）
 
 - 實驗室的奠基論文；
+  The laboratory's foundational papers;
 - 近期發表成果；
+  Recent published outcomes;
 - 方法論文；
+  Methods papers;
 - 綜合與討論。
+  Synthesis and discussion.
 
 ### 階段三：數據收集（三十至五十小時）
 
 - 招募參與者；
+  Recruit participants;
 - 主持實驗環節（如屬實驗研究）；
+  Run experimental sessions (if it is experimental research);
 - 數據編碼；
+  Data coding;
 - 維護實驗室日誌。
+  Maintain the laboratory notebook.
 
 ### 階段四：數據分析（二十至三十小時）
 
 - 清理數據；
+  Clean the data;
 - 執行分析；
+  Carry out analyses;
 - 製作圖表；
+  Produce figures and tables;
 - 學習實驗室的分析流程。
+  Learn the laboratory's analysis pipeline.
 
 ### 階段五：實驗室會議（每週持續）
 
 - 匯報研究進度；
+  Report research progress;
 - 討論近期論文；
+  Discuss recent papers;
 - 腦力激盪；
+  Brainstorming;
 - 接收回饋。
+  Receive feedback.
 
 ### 階段六：獨立項目（十五至二十五小時）
 
 - 視實驗室而定，或開展小型獨立研究；
+  Depending on the laboratory, either carry out a small independent study;
 - 或為進行中的項目作出實質貢獻。
+  Or make a substantive contribution to an ongoing project.
 
 ### 階段七：實習報告（十五至二十小時）
 
 - 十至十五頁報告；
+  A ten-to-fifteen-page report;
 - 背景、方法、結果（如適用）與反思；
+  Background, methods, results (if applicable) and reflection;
 - 採用 APA 格式。
+  Use APA format.
 
 ### 階段八：期末匯報（五至十小時）
 
 - 口頭匯報或海報展示；
+  Oral presentation or poster presentation;
 - 向實驗室以至學系匯報。
+  Report to the laboratory and even to the department.
 
 時數範圍相加與每週十至十二小時的節奏相符，
 但實際分配由項目階段決定：
@@ -262,6 +323,8 @@ American Psychological Association（2017）
 實習生應在學期初與督導確認
 各階段的預期產出與核查方式，
 避免學期末才發現期望不一致。
+
+The ranges of hours add up consistently with a rhythm of ten to twelve hours per week, but the actual allocation is determined by the stage of the project: the collection period emphasises execution, the analysis period emphasises checking, and the writing period emphasises argumentation. Interns should confirm with their supervisor at the start of term the expected outputs and checking methods for each stage, to avoid discovering only at the end of term that expectations were inconsistent.
 
 ---
 
@@ -279,6 +342,8 @@ American Psychological Association（2017）
 長期保存閱讀記錄，寫報告時文獻綜述便有材料，
 不必在截止前憑記憶拼湊引用。
 
+On the first pass, read only the abstract, the figures and tables, and the first paragraph of the discussion, and answer whether the question and the conclusion correspond. On the second pass, read the methods, checking item by item the sample, the manipulation and the measures, and write down how one would redo it oneself. Only on the third pass read the theoretical build-up in the introduction, distinguishing which parts are evidence and which are rhetoric. Finally write three lines: the contribution, the biggest limitation, and what could be followed up. Bringing these three lines to the lab meeting will make the quality of discussion markedly higher than retelling paragraph by paragraph. Keeping reading records over the long term means that when writing the report, the literature review will have material, and there will be no need to piece citations together from memory before the deadline.
+
 ## Deep Dive 2：編碼可靠性與一致性
 
 行為編碼的價值取決於編碼者之間的一致性。
@@ -290,6 +355,8 @@ American Psychological Association（2017）
 因為隨機猜測也能偶然一致；
 應使用校正機遇一致的指標。
 分歧不是失敗，而是手冊含糊之處的地圖。
+
+The value of behavioural coding depends on agreement between coders. First define the categories and boundary examples in a coding manual, then have two people independently code the same batch of material, calculate an agreement index, discuss disagreements and revise the manual, and only finally code the formal data. Reporting only percentage agreement overestimates reliability, because random guessing can also agree by chance; an index that corrects for chance agreement should be used. Disagreement is not failure, but a map of where the manual is ambiguous.
 
 ## Deep Dive 3：從原始數據到可重跑流程
 
@@ -303,6 +370,8 @@ American Psychological Association（2017）
 這套習慣看似繁瑣，卻是日後回應
 督導、審查者與自己疑問時的唯一憑據。
 
+Raw files are kept read-only, cleaning is executed by script, and each step outputs a checking summary: number of rows, missingness, and ranges. A variable dictionary records names, definitions, units and legal values. Analysis scripts and figure scripts are kept separate, and result numbers are written by script directly into the report draft, avoiding hand-copying errors. Version control records the reason for each change. This set of habits may seem cumbersome, yet it is the only evidence available later when responding to questions from the supervisor, reviewers and oneself.
+
 ## Deep Dive 4：招募與主持的專業操守
 
 招募材料須經倫理批准，措辭不得誇大報酬
@@ -315,6 +384,8 @@ American Psychological Association（2017）
 實習生最常見的錯誤是過度熱心：
 替參與者解釋題目、暗示期望答案。
 克制與一致，正是專業表現。
+
+Recruitment materials must receive ethics approval, and their wording must not exaggerate compensation or downplay risk; screening criteria are applied impartially to all. Sessions are run according to script, with tone and instructions kept consistent, and deviations from the protocol are recorded and reported immediately. If participants' questions concern the purpose of the research, they are handled according to the protocol in the debriefing stage; one must not improvise deception for the sake of smooth data collection. The most common error interns make is excessive enthusiasm: explaining items to participants and hinting at the expected answer. Restraint and consistency are precisely professional performance.
 
 ## Deep Dive 5：寫實習報告的論證次序
 
@@ -331,20 +402,32 @@ APA 格式的引用與圖表規範
 應在初稿階段便執行，
 而非交稿前夜才逐項修正。
 
+The order of the report should be background, methods, results and reflection, but the order of writing should preferably be methods before background: first write clearly what one actually did and how it was checked, then write how the literature positions this project, and finally write the results and limitations. The reflection section should avoid empty praise, and instead use evidence to write about changes in skill: what one could not do at the start of term, what one can now do independently, and what still needs the supervisor's checking. APA-format citation and figure/table conventions should be implemented at the first-draft stage, rather than corrected item by item on the night before submission.
+
 ---
 
 ## 深度理解問題 / Deep Understanding Questions
 
 1. 研究實習中「可靠性」如何被具體核查？
+  How is 'reliability' in a research internship checked concretely?
 2. 背景閱讀如何由摘要收集變為文獻定位？
+  How does background reading change from collecting summaries into positioning in the literature?
 3. 倫理審查與知情同意為何是設計約束？
+  Why are ethics review and informed consent design constraints?
 4. 編碼一致性為何不能只看百分比？
+  Why can coding agreement not be judged by percentage alone?
 5. 數據清理為何必須寫成腳本而非手工修改？
+  Why must data cleaning be written as a script rather than done by manual editing?
 6. 效應量與統計功效如何影響實習項目的解讀？
+  How do effect size and statistical power affect the interpretation of an internship project?
 7. 實驗室會議如何準備才有學習價值？
+  How should one prepare for a lab meeting for it to have learning value?
 8. 實習報告的反思如何以證據支持？
+  How is the reflection in an internship report supported by evidence?
 9. 如何判斷自己是否適合研究職業？
+  How does one judge whether one is suited to a research career?
 10. 無正式崗位時如何複製實習訓練並補上回饋環？
+  When there is no formal placement, how can internship training be replicated and the feedback loop supplied?
 
 ---
 
@@ -352,25 +435,37 @@ APA 格式的引用與圖表規範
 
 標準化平均差效應量：組間差除以合併標準差。
 
+Standardised mean-difference effect size: the between-group difference divided by the pooled standard deviation.
+
 $$d=\frac{\bar{X}_1-\bar{X}_2}{s_p}$$
 
 平均數標準誤：標準差除以樣本量平方根。
+
+Standard error of the mean: the standard deviation divided by the square root of the sample size.
 
 $$SE=\frac{s}{\sqrt{n}}$$
 
 統計功效定義：真有效應時拒絕虛無假設的概率。
 
+Definition of statistical power: the probability of rejecting the null hypothesis when there truly is an effect.
+
 $$\text{Power}=P(\text{reject }H_0\mid H_1\text{ true})=1-\beta$$
 
 科恩 kappa：校正機遇一致後的編碼一致性。
+
+Cohen's kappa: coding agreement after correcting for chance agreement.
 
 $$\kappa=\frac{p_o-p_e}{1-p_e}$$
 
 克隆巴赫 alpha：量表內部一致性。
 
+Cronbach's alpha: the internal consistency of a scale.
+
 $$\alpha=\frac{k}{k-1}\left(1-\frac{\sum_i\sigma_i^2}{\sigma_X^2}\right)$$
 
 兩組比較所需樣本量的常用近似關係。
+
+A commonly used approximate relationship for the sample size required for a two-group comparison.
 
 $$n\approx\frac{2(z_{1-\alpha/2}+z_{1-\beta})^2}{d^2}$$
 
@@ -480,6 +575,8 @@ classDiagram
 實習生應主動提交核查點，
 例如編碼一致性、清理日誌與腳本輸出。
 
+Reliability is demonstrated through checkable outputs: a complete log, standardised file names, recorded deviations, and consistent results when spot-checks are redone. What the supervisor checks is not expressions of attitude, but whether the same procedure, redone by someone else, can obtain the same result. Interns should proactively submit checking points, such as coding agreement, cleaning logs and script outputs.
+
 ### 解答 2
 定位式閱讀先問項目站在哪裡，
 再決定讀什麼。
@@ -489,6 +586,8 @@ classDiagram
 才算完成背景閱讀；
 摘要數量本身不是學習證據。
 
+Positioning-style reading first asks where the project stands, and only then decides what to read. From each paper, extract only the question, design, results and limitations, and mark its relationship to this project: support, contradiction, or methodological borrowing. Only when, after reading, one can draw a map of the disputes is the background reading complete; the number of summaries is not itself evidence of learning.
+
 ### 解答 3
 倫理約束決定哪些設計根本不可做，
 而非做完再補表格。
@@ -496,6 +595,8 @@ classDiagram
 保密與數據處理方式影響招募措辭與儲存設計。
 實習生接近參與者，
 必須理解同意的實質並在協議外情況請示。
+
+Ethical constraints determine which designs fundamentally cannot be done, rather than forms being filled in after the fact. Informed consent safeguards participants' autonomy and right to withdraw, and confidentiality and data-handling methods affect recruitment wording and storage design. Interns are close to participants, and must understand the substance of consent and seek instructions in situations outside the protocol.
 
 ### 解答 4
 百分比一致包含機遇一致，
@@ -505,6 +606,8 @@ kappa 校正機遇部分，
 報告時同時交代類別盛行率與分歧類型，
 避免單一數字掩蓋系統性含糊。
 
+Percentage agreement includes chance agreement; the more skewed the category distribution, the higher the random agreement. Kappa corrects for the chance component, and better reflects the true quality of the manual and the training. When reporting, also state the category prevalence and the types of disagreement, to avoid a single number concealing systematic ambiguity.
+
 ### 解答 5
 手工修改不可追溯、不可重做，
 數月後無人能解釋數字來源。
@@ -512,6 +615,8 @@ kappa 校正機遇部分，
 錯誤可定位、可修正、可重跑。
 原始數據唯讀保存，
 是整條證據鏈的起點。
+
+Manual editing is untraceable and cannot be redone; months later, no one can explain the source of the numbers. Scripted cleaning preserves the rules and checking outputs of each step, so errors can be located, corrected and rerun. Keeping the raw data read-only is the starting point of the whole chain of evidence.
 
 ### 解答 6
 效應量回答差異有多大，
@@ -521,12 +626,16 @@ kappa 校正機遇部分，
 解讀時報告效應量與信賴區間，
 避免以顯著與否作二分結論。
 
+Effect size answers how large the difference is, and power answers how great a chance the design has of detecting it. Internship project samples are often limited, and non-significance may stem from insufficient power rather than from the absence of an effect. When interpreting, report the effect size and confidence interval, and avoid drawing dichotomous conclusions based on whether or not something is significant.
+
 ### 解答 7
 會議前先寫三行：進度、卡點、需要的決定。
 帶數據或圖表而非口頭印象，
 對討論論文預備貢獻與限制各一點。
 會後把決定與負責事項寫入日誌，
 下週匯報時先交代上週決定執行情況。
+
+Before the meeting, first write three lines: progress, sticking points, and the decision needed. Bring data or figures rather than oral impressions, and prepare one point each on the contribution and the limitations of the paper under discussion. After the meeting, write the decisions and assigned responsibilities into the log, and when reporting the following week, first account for how last week's decisions were carried out.
 
 ### 解答 8
 反思以學期初與學期末的能力對照為證：
@@ -535,6 +644,8 @@ kappa 校正機遇部分，
 改寫可驗證的技能陳述，
 例如能獨立清理數據並重跑分析流程。
 
+Reflection takes as its evidence a contrast between abilities at the start and at the end of term: attach specific tasks, checking results, and areas still to be improved. Avoid empty phrases such as 'learned a lot', and instead write verifiable statements of skill, for example being able to clean data independently and rerun the analysis pipeline.
+
 ### 解答 9
 判斷依據是週記錄而非一時感受：
 自己在哪類任務中持續投入、
@@ -542,6 +653,8 @@ kappa 校正機遇部分，
 是否享受閱讀、執行、分析與寫作的日常。
 實習同時提供教師回饋與同儕對照，
 三者一致時判斷才可靠。
+
+The basis for judgement is weekly records rather than momentary feelings: in which kinds of tasks one remains engaged, how one reacts when facing frustration and uncertainty, and whether one enjoys the daily round of reading, execution, analysis and writing. The internship also provides faculty feedback and peer comparison; only when all three agree is the judgement reliable.
 
 ### 解答 10
 自學者可協助教師項目、複製已發表研究、
@@ -552,18 +665,28 @@ kappa 校正機遇部分，
 如此產出的成果可展示、可核查，
 接近正式實習的訓練價值。
 
+Self-learners can assist with a faculty project, replicate published research, or join an online research consortium. The key is to supply the feedback loop: pre-register, make materials public, regularly ask a faculty member or peers to review, revise according to criticism, and keep records. Outcomes produced in this way are presentable and checkable, and approach the training value of a formal internship.
+
 ---
 
 ## 進度追蹤 / Progress Tracker
 
 - [ ] 已確認實習崗位與督導
+  Internship placement and supervisor confirmed
 - [ ] 已完成背景閱讀
+  Background reading completed
 - [ ] 已參與數據收集
+  Participated in data collection
 - [ ] 已貢獻數據分析
+  Contributed to data analysis
 - [ ] 已出席實驗室會議並匯報
+  Attended lab meetings and reported
 - [ ] 已撰寫實習報告
+  Internship report written
 - [ ] 已完成期末匯報
+  Final presentation completed
 - [ ] 已建立教師推薦關係的基礎
+  Foundation for a faculty referee relationship established
 
 ## 與畢業項目的關係 / Capstone Connection
 
@@ -575,20 +698,32 @@ kappa 校正機遇部分，
 即使子領域不同，證據鏈與數據素養
 仍是所有實證項目的共同地基。
 
+A research internship is the best training for preparing an individual empirical project, is also a powerful signal in applications to research postgraduate programmes, and provides an opportunity to build faculty relationships in order to obtain references. Choosing a laboratory aligned with the subfield of the capstone project means the analysis and methods skills learned can transfer directly; even if the subfield differs, the chain of evidence and data literacy remain the common foundation of all empirical projects.
+
 ---
 
 ## 一頁總結 / One-Page Summary
 
 - 崗位本質：每週十至十二小時，在督導下參與真實研究。
+  Nature of the placement: ten to twelve hours per week, participating in real research under supervision.
 - 先修與評核：PSYC1001；百分之百 coursework。
+  Prerequisite and assessment: PSYC1001; one hundred per cent coursework.
 - 實習生首要價值是負責環節的可靠性與可追溯性。
+  The intern's primary value is the reliability and traceability of the link for which they are responsible.
 - 閱讀要定位爭議地圖，不是收集摘要。
+  Reading should position a map of the disputes, not collect summaries.
 - 倫理是設計約束；協議外情況先請示。
+  Ethics is a design constraint; in situations outside the protocol, seek instructions first.
 - 數據清理與分析必須腳本化，原始檔唯讀。
+  Data cleaning and analysis must be scripted, and raw files kept read-only.
 - 編碼要報校正機遇的一致性指標。
+  Coding should report an agreement index that corrects for chance.
 - 會議匯報先寫進度、卡點與所需決定。
+  For meeting reports, first write the progress, the sticking points and the decision needed.
 - 報告以方法與證據為骨，反思以能力對照為證。
+  The report takes methods and evidence as its skeleton, and reflection takes the contrast in abilities as its evidence.
 - 職業判斷來自週記錄與督導回饋，不來自一時感受。
+  Career judgement comes from weekly records and supervisor feedback, not from momentary feelings.
 
 ---
 

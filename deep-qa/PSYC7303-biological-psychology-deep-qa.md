@@ -8,6 +8,8 @@ Biological psychology asks how neural, endocrine, genetic and evolutionary proce
 本科的訓練目標不是背誦腦區名稱，而是學會在分子、細胞、迴路、系統與行為等不同分析層次之間移動，並判斷每一種證據究竟能支持甚麼結論、不能支持甚麼結論。
 讀完本章，你應能解釋突觸傳遞與可塑性、壓力軸的調節、遺傳與環境的交互作用，以及為何腦影像活化不等於心理歷程的證明。
 
+Biological psychology studies how neural, endocrine, genetic and evolutionary processes generate perception, emotion, learning and decision making, and at the same time studies how experience in turn reshapes those systems. The training goal of this course is not to memorise the names of brain regions, but to learn to move between different levels of analysis, such as the molecular, cellular, circuit, systems and behavioural levels, and to judge what conclusions each kind of evidence can support and what conclusions it cannot support. After reading this chapter, you should be able to explain synaptic transmission and plasticity, the regulation of the stress axis, and the interaction between genes and environment, as well as why activation in brain imaging is not proof of a psychological process.
+
 ---
 
 ## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
@@ -46,6 +48,8 @@ This view, articulated by Hebb (1949) in his cell-assembly proposal, forces ever
 工作記憶等心理構念，是對交互迴路的高層次描述，而非迴路內的小人。
 Hebb (1949) 的細胞集合假說奠定此觀點：每個心理主張都要提出可行的機制，每個神經主張都要指出行為後果，兩者互相約束。
 
+Mental processes are not separate entities that use the brain, but the organised activity of neural systems. Psychological constructs such as working memory are higher-level descriptions of interacting circuits, not a homunculus inside the circuits. Hebb's (1949) cell-assembly hypothesis laid the foundation for this view: every psychological claim must propose a feasible mechanism, every neural claim must point to a behavioural consequence, and the two constrain each other.
+
 - 自我檢測 Self-check 1：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
 - Give a fresh example of Model 1, stating what it predicts and what it does not predict.
 
@@ -58,6 +62,8 @@ Kandel (2001) showed how memory can be traced from synapse to system, yet the ex
 分子、細胞、系統與行為層次各提供其他層次無法提供的約束。
 知道受體藥理學不能預測一個人的選擇，知道選擇也不能辨認受體。
 Kandel (2001) 示範記憶如何由突觸追溯至系統，但解釋仍是多層次的：還原能提供資訊，卻不能取代高層次的規律性。
+
+The molecular, cellular, systems and behavioural levels each provide constraints that the other levels cannot provide. Knowing receptor pharmacology cannot predict a person's choice, and knowing a choice cannot identify a receptor. Kandel (2001) demonstrated how memory can be traced from synapse to system, but the explanation remains multi-level: reduction can provide information, yet it cannot replace higher-level regularities.
 
 - 自我檢測 Self-check 2：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
 - Give a fresh example of Model 2, stating what it predicts and what it does not predict.
@@ -73,6 +79,8 @@ Experts therefore assume modifiability, while asking what changes, at what times
 皮質地圖會隨使用而移動，Draganski et al. (2004) 亦報告雜耍訓練後的結構改變。
 因此專家預設系統可被改變，但會追問：改變的是甚麼、時間尺度多長、改變是適應性的還是僅僅可測量的。
 
+The brain continually reorganises during development, learning, injury and ageing. Cortical maps shift with use, and Draganski et al. (2004) also reported structural change after juggling training. Experts therefore presume that the system can be changed, but ask: what is it that changes, how long is the timescale, and is the change adaptive or merely measurable?
+
 - 自我檢測 Self-check 3：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
 - Give a fresh example of Model 3, stating what it predicts and what it does not predict.
 
@@ -86,6 +94,8 @@ Experts think in networks, gradients and dynamic recruitment, a stance supported
 杏仁核對顯著性、新奇性與價值都有反應，不只恐懼；恐懼招募的是分散網絡。
 專家以網絡、梯度與動態招募來思考，證據來自損傷、刺激與連結性研究的匯聚，而非單一地圖。
 
+No brain region does only one thing, and no function lives in only one brain region. The amygdala responds to salience, novelty and value, not only to fear; what fear recruits is a distributed network. Experts think in terms of networks, gradients and dynamic recruitment, with evidence coming from the convergence of lesion, stimulation and connectivity studies rather than from a single map.
+
 - 自我檢測 Self-check 4：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
 - Give a fresh example of Model 4, stating what it predicts and what it does not predict.
 
@@ -98,6 +108,8 @@ A trait's current use need not be the reason it evolved.
 大腦是演化歷史的產物：分層、節能且充滿取捨。
 自 Darwin (1872) 論情緒表達以來，比較研究能產生功能假說，但適應性故事必須接受系統發生、發展與機制的檢驗。
 一個特徵現在的用途，未必是它當初演化的原因。
+
+The brain is a product of evolutionary history: layered, energy-saving and full of trade-offs. Since Darwin (1872) wrote on the expression of emotion, comparative research can generate functional hypotheses, but adaptive stories must be tested against phylogeny, development and mechanism. The present use of a trait need not be the reason it originally evolved.
 
 - 自我檢測 Self-check 5：用一個新例子說明此模型，並指出它預測甚麼、不預測甚麼。
 - Give a fresh example of Model 5, stating what it predicts and what it does not predict.
@@ -120,6 +132,9 @@ Critical periods and canalisation limit reorganisation: many adult changes are q
 
 裁決：兩方各對一半。
 可塑性真實存在，但受迴路既有結構、年齡與劑量約束；臨床主張必須指出改變的層次與功能收益，不能只憑影像差異宣稱重塑成功。
+
+Adjudication: both sides are half right. Plasticity genuinely exists, but it is constrained by the pre-existing structure of circuits, by age and by dose; clinical claims must specify the level of change and the functional benefit, and cannot declare reshaping successful on the basis of imaging differences alone.
+
 The verdict is graded plasticity: real, bounded, and only meaningful when tied to behaviour.。
 
 ### 分歧 2 Disagreement 2 — 腦影像能告訴我們多少 What Neuroimaging Can Tell Us
@@ -137,6 +152,8 @@ Reverse inference remains weak because most regions join many processes; BOLD is
 裁決：影像最適合約束理論與產生假說，配合損傷、刺激與行為操弄才構成因果證據。
 單憑活化命名心理歷程是錯誤的；以多變量解碼加交叉驗證則可提供有限但真實的資訊。
 
+Adjudication: imaging is best suited to constraining theory and generating hypotheses, and only in combination with lesion, stimulation and behavioural manipulation does it constitute causal evidence. Naming a psychological process from activation alone is wrong; multivariate decoding combined with cross-validation can provide limited but genuine information.
+
 ### 分歧 3 Disagreement 3 — 還原論與湧現 Reductionism versus Emergence
 
 **甲方最強論點 Side A — strongest argument**
@@ -152,6 +169,8 @@ Regularities often appear only at higher levels of organisation; reducing everyt
 裁決：採取機制性多層次解釋。
 還原提供機制，多層次框架決定哪個層次的變量最能預測與介入。
 兩者衝突多半源於把解釋層次誤當本體論之爭。
+
+Adjudication: adopt a mechanistic multi-level explanation. Reduction provides mechanisms, and the multi-level framework decides which level's variables best predict and intervene. Conflict between the two mostly arises from mistaking a level of explanation for an ontological dispute.
 
 ---
 
@@ -191,12 +210,16 @@ It explains why resting potential sits near the potassium equilibrium and why op
 
 中文解釋：膜電位由各離子通透性加權決定，靜息時接近鉀平衡電位。
 
+Chinese explanation: membrane potential is determined by the permeability-weighted contributions of the ions, and at rest it sits close to the potassium equilibrium potential.
+
 $$\Delta w_{ij} = \eta\, x_i\, y_j$$
 
 Hebbian rule: weight change proportional to pre- and post-synaptic co-activity, with learning rate eta.
 Pure Hebbian growth is unstable, so real synapses add decay and normalisation.
 
 中文解釋：共同活動強化連結，但需衰減項避免無限增長。
+
+Chinese explanation: co-activity strengthens the connection, but a decay term is needed to avoid unlimited growth.
 
 $$h^2 = \frac{V_G}{V_P} = \frac{V_G}{V_G + V_E + V_{G\times E}}$$
 
@@ -205,11 +228,15 @@ Change the environment and the ratio changes.
 
 中文解釋：遺傳度是比例而非固定常數，環境改變時數值隨之改變。
 
+Chinese explanation: heritability is a proportion rather than a fixed constant, and when the environment changes, its value changes accordingly.
+
 $$P(\text{process}\mid\text{activation}) = \frac{P(\text{activation}\mid\text{process})\,P(\text{process})}{P(\text{activation})}$$
 
 Bayes rule exposes reverse inference: activation implies a process only if that process is a common cause of the activation relative to alternatives.
 
 中文解釋：反向推論的效度取決於該歷程在所有活化原因中的相對頻率。
+
+Chinese explanation: the validity of reverse inference depends on the relative frequency of that process among all the causes of the activation.
 
 $$\frac{dC}{dt} = k_1 S(t) - k_2 C(t)$$
 
@@ -217,6 +244,8 @@ Simple cortisol dynamics: secretion driven by stress input S with clearance rate
 Feedback and circadian terms extend the model; the form already predicts lag and recovery.
 
 中文解釋：皮質醇濃度由分泌與清除的平衡決定，預測反應的延遲與恢復。
+
+Chinese explanation: cortisol concentration is determined by the balance between secretion and clearance, which predicts the lag and recovery of the response.
 
 ---
 
@@ -236,6 +265,8 @@ flowchart TD
 
 讀圖要點 1：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Key point for reading Diagram 1: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 2 — sequenceDiagram
 
 ```mermaid
@@ -250,6 +281,8 @@ sequenceDiagram
 
 讀圖要點 2：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Key point for reading Diagram 2: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 3 — stateDiagram-v2
 
 ```mermaid
@@ -261,6 +294,8 @@ stateDiagram-v2
 ```
 
 讀圖要點 3：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+Key point for reading Diagram 3: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
 
 ### Diagram 4 — mindmap
 
@@ -279,6 +314,8 @@ mindmap
 
 讀圖要點 4：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Key point for reading Diagram 4: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 5 — pie title Evidence sources
 
 ```mermaid
@@ -290,6 +327,8 @@ pie title Evidence sources
 ```
 
 讀圖要點 5：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+Key point for reading Diagram 5: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
 
 ### Diagram 6 — gantt
 
@@ -307,6 +346,8 @@ gantt
 
 讀圖要點 6：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Key point for reading Diagram 6: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 7 — classDiagram
 
 ```mermaid
@@ -319,6 +360,8 @@ classDiagram
 ```
 
 讀圖要點 7：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+Key point for reading Diagram 7: identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
 
 ---
 
@@ -337,6 +380,8 @@ Each step is a drug target and a failure point, which is why channelopathies and
 每一步都是藥物靶點與故障點，因此通道病與毒素能照亮正常功能。
 理解這條鏈，才能判斷某藥物效應發生在哪個環節。
 
+The resting potential arises from the ion gradients maintained by the sodium-potassium pump and from selective leak channels. When depolarisation reaches threshold, voltage-gated sodium channels open and the action potential propagates without decrement. Calcium entry at the terminal triggers vesicle release, and postsynaptic receptors convert the chemical signal back into a voltage change. Every step is a drug target and a point of failure, so channelopathies and toxins can illuminate normal function. Only by understanding this chain can one judge at which link a drug effect occurs.
+
 ### Deep Dive 2 — 學習的突觸機制 Synaptic Mechanisms of Learning
 
 Hebb (1949) proposed that co-active neurons strengthen their connection.
@@ -346,6 +391,8 @@ The lesson is specificity: plasticity claims must name the synapse, the inductio
 Hebb (1949) 提出共同活動的神經元會強化其連結。
 Bliss and Lomo (1973) 在海馬迴示範長時程增強，其後研究確認 NMDA 受體的重合偵測與 AMPA 受體插入為機制。
 教訓在於具體性：可塑性主張必須指明突觸、誘導規則與行為讀出，否則可塑性一詞甚麼都解釋、也甚麼都沒解釋。
+
+Hebb (1949) proposed that neurons that are active together strengthen their connection. Bliss and Lomo (1973) demonstrated long-term potentiation in the hippocampus, and subsequent research confirmed NMDA-receptor coincidence detection and AMPA-receptor insertion as mechanisms. The lesson lies in specificity: a plasticity claim must specify the synapse, the induction rule and the behavioural readout, otherwise the word plasticity explains everything and also explains nothing.
 
 ### Deep Dive 3 — 壓力軸與身心 Stress Axis and Mind-Body Regulation
 
@@ -358,6 +405,8 @@ McEwen (1998) 提出異穩態負荷：適應壓力的系統在長期啟動時累
 長期過高或過低都代表失調，單次採樣容易誤導；斜率、醒來反應與挑戰後恢復才攜帶真正資訊。
 這解釋了為何壓力研究必須重複測量。
 
+McEwen (1998) proposed allostatic load: systems that adapt to stress accumulate costs when they are activated over the long term. Cortisol has a diurnal rhythm, rises on waking, and feeds back to inhibit the hypothalamus and hippocampus. Being chronically too high or too low both indicate dysregulation, and a single sample is easily misleading; the slope, the awakening response and recovery after challenge are what carry the real information. This explains why stress research must measure repeatedly.
+
 ### Deep Dive 4 — 基因、環境與表觀遺傳 Genes, Environment and Epigenetics
 
 Genes do not code for behaviours; they code for proteins whose effects depend on cellular and environmental context.
@@ -368,6 +417,8 @@ Human translation requires caution, but the principle stands: development is gen
 Meaney (2001) 顯示母鼠照顧行為經表觀遺傳標記改變壓力相關基因表達。
 人類推論須謹慎，但原則成立：發展是基因與環境的共同作用，遺傳度描述族群變異，而非個人命運的固定程度。
 
+Genes do not directly code for behaviour, but code for proteins, whose effects depend on cellular and environmental context. Meaney (2001) showed that maternal care in rats alters the expression of stress-related genes through epigenetic marks. Inference to humans requires caution, but the principle stands: development is the joint action of genes and environment, and heritability describes population variation rather than the degree to which an individual's fate is fixed.
+
 ### Deep Dive 5 — 證據階梯 The Ladder of Evidence
 
 Strong biological-psychological inference triangulates: lesion shows necessity, stimulation shows sufficiency, recording shows timing, pharmacology shows mechanism, and behaviour anchors meaning.
@@ -377,6 +428,8 @@ Experts therefore grade claims by convergence across methods and species, and st
 強而有力的生物心理推論來自三角驗證：損傷顯示必要性，刺激顯示充分性，記錄顯示時序，藥理學顯示機制，行為錨定意義。
 任何單一方法單獨使用都會誤導。
 專家因此以跨方法、跨物種的匯聚程度來評級主張，並明說新發現位於證據階梯的哪一級。
+
+Strong biological-psychological inference comes from triangulation: lesions show necessity, stimulation shows sufficiency, recording shows timing, pharmacology shows mechanism, and behaviour anchors meaning. Any single method used alone will mislead. Experts therefore grade claims by the degree of convergence across methods and across species, and state plainly at which level of the ladder of evidence a new finding sits.
 
 ---
 
@@ -390,7 +443,10 @@ The network view fits better: deficits vary with task demands, connected regions
 
 中文要點：損傷破壞的是價值整合網絡，而非單一決策中心；智商測驗不測量真實情境的價值權衡，所以分數正常與生活決策災難可以並存。
 
+Chinese key point: what the damage destroys is the value-integration network, not a single decision centre; IQ tests do not measure value weighting in real situations, so a normal score and disastrous life decisions can coexist.
+
 - 評分要點 Marking point 1：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 1: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 2 Solution 2
 
@@ -400,7 +456,10 @@ A better statement: the amygdala helps detect biologically relevant stimuli and 
 
 中文要點：杏仁核是相關性偵測與學習協調的節點，不是恐懼的專屬中心；恐懼經驗可在杏仁核損傷後仍然出現，證明其非必要亦非充分。
 
+Chinese key point: the amygdala is a node for relevance detection and learning coordination, not a dedicated centre for fear; the experience of fear can still occur after amygdala damage, proving that it is neither necessary nor sufficient.
+
 - 評分要點 Marking point 2：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 2: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 3 Solution 3
 
@@ -410,7 +469,10 @@ Convergent change across levels, dose-response and reversibility after workload 
 
 中文要點：三種測量互相補足弱點，單一指標都不足以證明壓力改變了壓力軸調節。
 
+Chinese key point: the three kinds of measurement make up for one another's weaknesses, and no single indicator is enough to prove that stress has changed the regulation of the stress axis.
+
 - 評分要點 Marking point 3：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 3: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 4 Solution 4
 
@@ -420,7 +482,10 @@ Intervention implication: invest early, but adult training remains worthwhile an
 
 中文要點：證據支持敏感期而非嚴格關鍵期，早學有優勢但成人學習並非徒勞。
 
+Chinese key point: the evidence supports a sensitive period rather than a strict critical period; learning early has advantages, but adult learning is not futile.
+
 - 評分要點 Marking point 4：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 4: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 5 Solution 5
 
@@ -429,7 +494,10 @@ Non-supporting: faster reaction time alone, subjective alertness, or a BOLD incr
 
 中文要點：可塑性主張需要突觸或迴路層次的直接證據，行為變好本身可能來自喚醒、練習或策略改變。
 
+Chinese key point: a plasticity claim needs direct evidence at the synaptic or circuit level, because improvement in behaviour itself may come from arousal, practice or a change of strategy.
+
 - 評分要點 Marking point 5：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 5: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 6 Solution 6
 
@@ -439,7 +507,10 @@ Double dissociations, developmental trajectories and causal stimulation decide b
 
 中文要點：專門化與分散式並非互斥，現有證據支持專門節點嵌入互動網絡。
 
+Chinese key point: specialisation and distribution are not mutually exclusive, and the existing evidence supports specialised nodes embedded in an interactive network.
+
 - 評分要點 Marking point 6：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 6: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 7 Solution 7
 
@@ -450,7 +521,10 @@ Plomin et al.
 
 中文要點：雙生子與收養研究提供變異分解的基準，基因組研究則找具體變異，兩者互補而非取代。
 
+Chinese key point: twin and adoption studies provide the benchmark for partitioning variance, while genomic research looks for specific variants; the two complement rather than replace each other.
+
 - 評分要點 Marking point 7：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 7: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 8 Solution 8
 
@@ -461,7 +535,10 @@ A longitudinal design scanning trainees before qualification, comparing qualifie
 
 中文要點：橫斷相關無法排除自我選擇，縱貫追蹤受訓者才可檢驗因果方向。
 
+Chinese key point: cross-sectional correlation cannot rule out self-selection, and only longitudinally following trainees can test the causal direction.
+
 - 評分要點 Marking point 8：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 8: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 9 Solution 9
 
@@ -470,7 +547,10 @@ Drugs targeting modulators therefore shift mood, motivation and learning rates b
 
 中文要點：傳遞物質管快速訊號，調節物質管狀態與增益，藥物效應的時間與廣度因此不同。
 
+Chinese key point: transmitters handle fast signals and modulators handle state and gain, so the timing and breadth of drug effects therefore differ.
+
 - 評分要點 Marking point 9：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 9: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 10 Solution 10
 
@@ -479,7 +559,10 @@ Cross-sectional meditator comparisons confound lifestyle and self-selection.
 
 中文要點：沒有隨機分派與主動對照，灰質差異可能只是生活方式與自我選擇的結果。
 
+Chinese key point: without random assignment and an active control, a grey-matter difference may simply be the result of lifestyle and self-selection.
+
 - 評分要點 Marking point 10：結論明確、引用證據、承認限制，三者缺一扣分。
+  Marking point 10: the conclusion is clear, evidence is cited, and limitations are acknowledged; missing any one of the three loses marks.
 
 ---
 
@@ -492,6 +575,8 @@ Its discipline is evidential: name the level, state the method's limits, and tie
 它的紀律在於證據：指明分析層次、說明方法限制，並把每個神經主張連結回行為。
 可塑性真實但有界，腦區專門化但嵌入網絡，遺傳度描述族群而非命運，影像活化需要三角驗證才構成解釋。
 掌握這四句，便掌握本科的判斷框架。
+
+One-page summary: biological psychology explains mind through multi-level mechanisms — ions and synapses, circuits and networks, hormones and genes, development and evolution. Its discipline lies in evidence: specify the level of analysis, state the limits of the method, and connect every neural claim back to behaviour. Plasticity is real but bounded, brain regions are specialised but embedded in networks, heritability describes populations rather than fate, and imaging activation requires triangulation before it constitutes an explanation. Master these four sentences and you master the judgement framework of this course.
 
 考前清單 Exam checklist:
 

@@ -8,9 +8,15 @@
 > 改變想法、改變與想法的關係、改變注意力，
 > 三條路徑各自在何時有效？
 > 證據強度與適用邊界在哪裡？
+
+HKU BPsych, 6 credits, in the clinical practice direction. Self-study pathway: BSc → MPhil → clinical psychology practice / mindfulness training. This chapter asks three things: By what mechanisms is emotional distress maintained? Changing thoughts, changing one's relationship to thoughts, and changing attention — when is each of these three pathways effective? And where do the strength of the evidence and the boundaries of applicability lie?
+
 >
 > 本章為教材性質，不取代臨床評估與治療。
 > 涉及個人困擾時，應尋求合資格專業協助。
+
+This chapter is teaching material and does not replace clinical assessment and treatment. When personal distress is involved, qualified professional help should be sought.
+
 
 ---
 
@@ -64,6 +70,9 @@ Beck 指出抑鬱者常有消極認知三元組：
 學習時應同時留意效應大小、
 對照條件與隨訪長度，而非只數試驗數量。
 
+Ellis's (1955) rational emotive behaviour therapy and Beck's (1964) cognitive therapy share a core idea: a triggering event does not directly cause the emotional consequence; the beliefs and interpretations in between are the mediator. The same unanswered message can be interpreted as the other person being busy, or as rejection, and the emotion changes with the interpretation. Beck pointed out that people with depression often have a negative cognitive triad: seeing themselves as worthless, the world as full of obstacles, and the future as hopeless. Behind the triad lie deeper schemas, which are activated under stress, whereupon automatic thoughts surge forth. Treatment therefore proceeds in layers: first identifying automatic thoughts and testing the evidence, then revising intermediate rules, and finally reaching core beliefs. The evidence base for cognitive therapy is extensive, and the original text notes that its theory has been tested in a large number of randomised controlled trials; when studying it, one should also attend to effect sizes, control conditions and length of follow-up, rather than merely counting the number of trials.
+
+
 ### 模型 2：正念覺察——訓練注意力，鬆開反芻循環
 
 Kabat-Zinn（1990）把正念練習
@@ -86,6 +95,9 @@ Kuyken 等人（2016）的元分析
 目前處於緩解期的人士，
 而非所有情緒困擾的通用處方。
 
+Kabat-Zinn (1990) systematised mindfulness practice into the mindfulness-based stress reduction programme; on that basis, Segal, Williams and Teasdale (2002) developed mindfulness-based cognitive therapy, specifically to prevent depressive relapse. The hypothesised mechanism is that relapse often begins when a slight lowering of mood reactivates negative thinking patterns, which rumination then amplifies, forming a downward spiral. Mindfulness trains people to notice thoughts coming and going without following them, so that decentering can occur early in the spiral. The original text cites an effect size for mindfulness-based cognitive therapy in preventing relapse of about d = 0.62, and the meta-analysis by Kuyken et al. (2016), synthesising twenty-one studies, indicates that its preventive effect is superior to control conditions, with a number needed to treat of about five. In interpreting this, attention must be paid to the applicable population: the evidence is strongest for people who have had multiple depressive episodes and are currently in remission, rather than being a universal prescription for all emotional distress.
+
+
 ### 模型 3：接受而非控制——第三波療法的轉向
 
 Hayes（1999）的接受與承諾療法
@@ -105,6 +117,9 @@ Hayes（1999）的接受與承諾療法
 關鍵區分是：接受的是內在經驗，
 改變的是外在行動，兩者不可混淆。
 
+Hayes's (1999) acceptance and commitment therapy and Linehan's (1993) dialectical behaviour therapy represent the third wave of cognitive behavioural therapy. Their claim is that much suffering comes from trying to eliminate or control unwanted thoughts and emotions, and that the control strategies themselves become the problem. Suppressing thoughts makes them rebound, avoiding situations narrows one's life, and numbing emotions with drinking or procrastination creates new problems. Acceptance is not resignation; it is stopping the struggle against inner experience and redirecting resources back to value-guided action. The original text cites the trial by Hayes et al. (2006): for patients with chronic pain, acceptance and commitment therapy was superior to traditional methods in quality of life and psychological flexibility, with an effect size of about d = 0.45. The key distinction is that what is accepted is inner experience, and what is changed is outward action; the two must not be confused.
+
+
 ### 模型 4：元認知——困擾來自對思考的信念
 
 Wells（1995）的元認知療法指出，
@@ -123,6 +138,9 @@ Papageorgiou 與 Wells（2003）
 對照類型與發表偏誤，
 大效應量在小樣本文獻中須格外謹慎。
 
+Wells's (1995) metacognitive therapy points out that distress comes not only from negative thought content, but also from metacognitive beliefs about thinking: for example, believing that worry can prevent disaster, or believing that uncontrolled thoughts mean one will go mad. Papageorgiou and Wells (2003) used this model to explain the maintenance of rumination in depression. The goal of treatment is therefore not to rebut each thought one by one, but to revise meta-level beliefs such as "I must ruminate" and "thoughts are dangerous", and to train flexible shifting of attention. The original text cites the meta-analysis by Normann et al. (2014), which reported a relatively large effect size for metacognitive therapy for depression; in interpreting it, one should check the number of included studies, the type of control conditions and publication bias, and large effect sizes in a small-sample literature call for particular caution.
+
+
 ### 模型 5：心理教育——理解模型本身即是干預
 
 Beck（1979）的認知治療手冊
@@ -140,6 +158,9 @@ Beck（1979）的認知治療手冊
 須按當事人的語言與經驗度身講解，
 並以提問確認理解，
 否則資訊只增加焦慮而不增加能力。
+
+Beck's (1979) cognitive therapy manual places psychoeducation at the start of treatment: explaining the cognitive model of the symptoms to the client, so that they feel understood and gain a sense of control. Understanding brings three effects: the symptoms are reframed from "I am defective" to "a mechanism is at work", and self-blame declines; coping methods acquire a rationale, and adherence rises; and the client can anticipate high-risk situations and prepare in advance. The original text notes that cognitive behavioural programmes incorporating psychoeducation are more effective than the programme alone, with an additional effect size of about 0.20. But psychoeducation is not handing out a leaflet: it must be explained in a way tailored to the client's language and experience, with questions used to confirm understanding; otherwise information only increases anxiety without increasing capability.
+
 
 ---
 
@@ -160,6 +181,9 @@ Beck（1979）的認知治療手冊
 誠實標示「源自禪修的注意力訓練」，
 是學術與倫理上都站得住的定位。
 
+The strongest argument for Side A: mindfulness originates in Buddhist meditation, and after modern programmes strip away the ethics and the goal of liberation, only an attention technique remains; depth and original meaning are lost, and commercialised packaging conceals the source. The strongest argument for Side B: clinical application requires an operational definition, dosage and safety monitoring; secularisation allows people of different faiths to use it, and makes randomised trials possible. Adjudication: distinguish source, mechanism and use. Acknowledging the source and giving thanks does not mean a clinical programme must carry religious goals; at the same time, scientisation should not claim to have exhausted traditional wisdom. Honestly labelling it "attention training derived from meditation" is a position that stands up both academically and ethically.
+
+
 ### 分歧 2：接受與承諾療法是認知行為療法的一支，還是全新療法？
 
 甲方最強論點：兩者同屬行為科學傳統，
@@ -173,6 +197,9 @@ Beck（1979）的認知治療手冊
 問每種技術改變什麼中介變量、
 證據是否支持該中介，
 比爭論家族歸屬更能指導臨床選擇與研究設計。
+
+The strongest argument for Side A: both belong to the behavioural science tradition, both use learning principles, homework and behavioural experiments, and the difference is only one of technical emphasis, so setting up a separate school is a branding dispute. The strongest argument for Side B: traditional cognitive therapy revises thought content, whereas the acceptance approach changes one's relationship to thoughts, and the philosophical foundation shifts from mechanism to functional contextualism; the difference is enough to constitute a distinct theory of therapy. Adjudication: classifying by mechanism rather than by camp is most productive. Asking what mediating variable each technique changes, and whether the evidence supports that mediator, guides clinical choice and research design better than arguing about family membership.
+
 
 ### 分歧 3：正念的機制是注意力改善、接受提升，還是兩者結合？
 
@@ -189,6 +216,9 @@ Beck（1979）的認知治療手冊
 臨床上則應監測當事人實際改變了什麼，
 而非假設機制自動發生。
 
+The strongest argument for Side A: mindfulness training is in essence attention control, able to pull attention back from rumination to the present moment, and improvements on laboratory attention tasks support this view. The strongest argument for Side B: attention alone without an accepting attitude means awareness instead amplifies suffering; decentering and non-judgement are the key to emotional improvement. Adjudication: the existing evidence supports a multi-component model, in which attention, decentering, emotion regulation and self-concept may play roles at different stages. Research needs dismantling designs and mediation analyses, while clinically one should monitor what the client has actually changed, rather than assuming the mechanism happens automatically.
+
+
 ---
 
 ## Deep Dive 1：自動思維的識別與檢驗
@@ -204,6 +234,9 @@ Beck（1979）的認知治療手冊
 預測、行動、觀察、修正，
 證據來自經驗而非辯論勝負。
 
+Identification relies on emotional cues: where emotion suddenly shifts, an automatic thought has usually passed by. Record three columns — situation, thought, and emotional intensity — then examine the supporting and opposing evidence item by item, generate a more balanced alternative thought, and re-rate the emotion. The point is not to force positive thinking, but to treat thoughts as hypotheses to be tested. Behavioural experiments take the testing further into reality: predict, act, observe, revise; the evidence comes from experience rather than from winning an argument.
+
+
 ## Deep Dive 2：解離與反芻的打斷點
 
 解離是把「我一無是處」看作
@@ -215,6 +248,9 @@ Beck（1979）的認知治療手冊
 並在情緒低落早期部署應對計劃。
 練習的評價標準不是頭腦空白，
 而是分心後能覺察並溫和返回。
+
+Decentering is seeing "I am worthless" as "I am having a worthless thought". Once distance opens up, the thought changes from a command into an event, and the fuel for rumination decreases accordingly. Mindfulness-based cognitive therapy trains this ability through practices such as the body scan, breath awareness and the three-minute breathing space, and deploys a coping plan early when mood dips. The criterion for evaluating practice is not an empty mind, but being able to notice distraction and gently return.
+
 
 ## Deep Dive 3：接受與承諾療法的六個過程
 
@@ -230,6 +266,9 @@ Beck（1979）的認知治療手冊
 干預便有明確靶點，
 而非泛泛鼓勵「想開一點」。
 
+The six core processes are acceptance, cognitive defusion, contact with the present moment, self-as-context, values, and committed action. Together, the six point to psychological flexibility: choosing action in line with one's values even while thoughts and emotions are present. Psychological inflexibility is the opposite: fusion, avoidance, dwelling on past and future, a rigid self-concept, unclear values, and stagnant action. In assessment, locating the inflexible links item by item gives intervention a clear target, rather than vaguely encouraging someone to "think more positively".
+
+
 ## Deep Dive 4：重評的神經與行為基礎
 
 認知重評要求在情緒升起後
@@ -243,6 +282,9 @@ Beck（1979）的認知治療手冊
 先調節喚起，再處理認知，
 次序顛倒常令當事人感到被否定。
 
+Cognitive reappraisal requires reinterpreting the meaning of a situation after emotion has arisen, involving changes in the coupling between prefrontal regulation and amygdala responding. Behaviourally, reappraisal is most effective when emotional intensity is moderate and time is ample; when intensity is extremely high, one first lowers arousal through breathing, leaving the scene, or sensory grounding, and only then discusses interpretation. This explains the importance of skill sequencing: regulate arousal first, then work on cognition; reversing the order often leaves the client feeling invalidated.
+
+
 ## Deep Dive 5：課程設計與安全監測
 
 八週課程的共同骨架包括
@@ -255,20 +297,53 @@ Beck（1979）的認知治療手冊
 把安全寫進設計而非事後補救，
 是臨床課程與坊間活動的分界。
 
+The common skeleton of an eight-week programme includes weekly group classes, daily home practice, a mid-programme full-day practice, and a relapse prevention plan. In designing it, inclusion criteria, withdrawal arrangements, adverse-effect monitoring and referral pathways must be specified. Mindfulness practice may evoke painful memories or anxiety, and facilitators must be trained and able to identify those who need individual assessment. Building safety into the design rather than remedying problems afterwards is what separates a clinical programme from a folk activity.
+
+
 ---
 
 ## 深度理解問題 / Deep Understanding Questions
 
 1. 消極認知三元組與圖式有何關係？
+
+   What is the relationship between the negative cognitive triad and schemas?
+
 2. 自動思維如何被識別、挑戰與改變？
+
+   How are automatic thoughts identified, challenged and changed?
+
 3. 解離與覺察而不反應有何關係？
+
+   What is the relationship between decentering and noticing without reacting?
+
 4. 接受與承諾療法六過程如何解釋心理僵化？
+
+   How do the six processes of acceptance and commitment therapy explain psychological inflexibility?
+
 5. 認知重評為何有效、何時失效？
+
+   Why is cognitive reappraisal effective, and when does it fail?
+
 6. 理性情緒行為療法模型如何處理災難化？
+
+   How does the rational emotive behaviour therapy model handle catastrophising?
+
 7. 認知融合與解離如何影響行為控制？
+
+   How do cognitive fusion and defusion affect behavioural control?
+
 8. 消極元認知信念如何解釋強迫症？
+
+   How do negative metacognitive beliefs explain obsessive-compulsive disorder?
+
 9. 正念減壓與正念認知療法有何核心區別？
+
+   What is the core difference between mindfulness-based stress reduction and mindfulness-based cognitive therapy?
+
 10. 如何為香港中學生設計八週考試壓力課程？
+
+   How would one design an eight-week examination-stress programme for Hong Kong secondary school students?
+
 
 ---
 
@@ -276,25 +351,43 @@ Beck（1979）的認知治療手冊
 
 標準化效應量：組間差除以合併標準差。
 
+Standardised effect size: the between-group difference divided by the pooled standard deviation.
+
+
 $$d=\frac{\bar{X}_1-\bar{X}_2}{s_p}$$
 
 需治人數：絕對風險下降的倒數。
+
+Number needed to treat: the reciprocal of the absolute risk reduction.
+
 
 $$NNT=\frac{1}{ARR}=\frac{1}{p_{\text{control}}-p_{\text{treatment}}}$$
 
 認知中介的路徑表示：事件經信念影響後果。
 
+Path representation of cognitive mediation: the event affects the consequence through belief.
+
+
 $$A \xrightarrow{\;B\;} C$$
 
 中介效應：間接路徑係數之積。
+
+Mediation effect: the product of the coefficients of the indirect path.
+
 
 $$\text{Indirect effect}=a\times b$$
 
 可靠改變指數：前後差除以測量誤差。
 
+Reliable change index: the pre–post difference divided by measurement error.
+
+
 $$RCI=\frac{X_{\text{post}}-X_{\text{pre}}}{S_{\text{diff}}}$$
 
 反芻螺旋的簡化遞推：低落與反芻互相放大。
+
+A simplified recurrence for the rumination spiral: low mood and rumination amplify each other.
+
 
 $$M_{t+1}=M_t+\gamma R_t,\qquad R_{t+1}=R_t+\delta M_t$$
 
@@ -405,6 +498,9 @@ classDiagram
 治療由表面入手，逐步觸及深層，
 因為直接挑戰核心信念常遇強烈抵抗。
 
+The cognitive triad is the negative view of self, world and future during depression, and is the surface manifestation after a schema has been activated. A schema is a deep structure, normally latent, which under stress dominates information processing and generates automatic thoughts. Treatment starts from the surface and gradually reaches the depths, because directly challenging core beliefs often meets strong resistance.
+
+
 ### 詳解 2 / Solution 2
 以情緒轉變為線索記錄情境與想法，
 檢驗支持與反對證據，
@@ -412,6 +508,9 @@ classDiagram
 行為實驗把檢驗帶進現實。
 目標是準確而非正面，
 想法被當作假設而非敵人。
+
+Using shifts in emotion as the cue, record the situation and the thought, examine the supporting and opposing evidence, generate a balanced alternative thought, and re-rate the emotional intensity. Behavioural experiments take the testing into reality. The goal is accuracy rather than positivity, and thoughts are treated as hypotheses rather than enemies.
+
 
 ### 詳解 3 / Solution 3
 解離是把想法看作心理事件，
@@ -422,6 +521,9 @@ classDiagram
 正念認知療法以此預防復發，
 尤其在輕微低落的早期階段。
 
+Decentering is seeing thoughts as mental events, and noticing without reacting is the way it is practised. Together, the two interrupt rumination: a thought appears, is noticed, and is not followed, so the emotional spiral loses its fuel. Mindfulness-based cognitive therapy uses this to prevent relapse, especially at the early stage of a slight dip in mood.
+
+
 ### 詳解 4 / Solution 4
 六過程為接受、解離、接觸當下、
 自我即情境、價值、承諾行動。
@@ -430,6 +532,9 @@ classDiagram
 價值不清、行動停滯。
 評估定位僵化環節後，
 干預逐項對應，目標是心理靈活性。
+
+The six processes are acceptance, defusion, contact with the present moment, self-as-context, values, and committed action. Psychological inflexibility is the reverse of the six: avoidance, fusion, dwelling, a rigid self, unclear values, and stagnant action. Once assessment has located the inflexible links, intervention corresponds item by item, with psychological flexibility as the goal.
+
 
 ### 詳解 5 / Solution 5
 重評以新解釋改變情緒含義，
@@ -440,6 +545,9 @@ classDiagram
 壓抑否認情緒，重評承認情緒
 並改變其解釋框架。
 
+Reappraisal changes the emotional meaning through a new interpretation, and is most effective when arousal is moderate and time is ample. When arousal is extremely high, cognitive resources are insufficient, and arousal must first be lowered through breathing and grounding. Reappraisal is not suppression: suppression denies the emotion, whereas reappraisal acknowledges the emotion and changes its interpretive frame.
+
+
 ### 詳解 6 / Solution 6
 模型依次為觸發事件、信念、後果、
 駁斥與新效果。
@@ -449,6 +557,9 @@ classDiagram
 以「很不方便但可承受」取代
 「絕對不能發生」，情緒隨之緩和。
 
+The model proceeds in order through the activating event, beliefs, consequences, disputation, and new effects. Catastrophising is an irrational belief: imagining an adverse outcome as unbearable. Disputation tests the belief with evidence and logic, replacing "it absolutely must not happen" with "it is very inconvenient but bearable", and the emotion eases accordingly.
+
+
 ### 詳解 7 / Solution 7
 認知融合把想法當字面真相，
 行為被想法直接支配。
@@ -456,6 +567,9 @@ classDiagram
 以「我注意到我有一個想法」表述，
 拉開距離，減弱字面支配，
 令價值而非想法決定行動。
+
+Cognitive fusion treats thoughts as literal truth, and behaviour is directly governed by thoughts. Defusion techniques, such as naming the thought or phrasing it as "I notice I am having a thought", open up distance, weaken literal dominance, and let values rather than thoughts determine action.
+
 
 ### 詳解 8 / Solution 8
 消極元認知信念如「想法失控意味發瘋」
@@ -466,6 +580,9 @@ classDiagram
 並以分離式正念改變與想法的關係，
 而非逐一反駁入侵內容。
 
+Negative metacognitive beliefs such as "uncontrolled thoughts mean going mad" or "intrusive thoughts must be neutralised" drive compulsive behaviour and thought suppression, bringing short-term relief and long-term maintenance of anxiety. Metacognitive therapy revises these beliefs and uses detached mindfulness to change one's relationship to thoughts, rather than rebutting intrusive content item by item.
+
+
 ### 詳解 9 / Solution 9
 正念減壓面向廣泛壓力與慢性病適應，
 以正念練習為核心。
@@ -473,6 +590,9 @@ classDiagram
 結合認知療法的復發模型、
 早期警訊識別與應對計劃，
 適用人群與證據基礎更為特定。
+
+Mindfulness-based stress reduction is aimed at broad stress and adaptation to chronic illness, with mindfulness practice at its core. Mindfulness-based cognitive therapy is designed specifically to prevent depressive relapse, combining cognitive therapy's relapse model, early-warning-sign identification and coping plans, with a more specific target population and evidence base.
+
 
 ### 詳解 10 / Solution 10
 八週課程應含壓力心理教育、
@@ -485,20 +605,53 @@ classDiagram
 課程定位為壓力管理教育，
 不取代個別臨床評估。
 
+An eight-week programme should include stress psychoeducation, breath and body awareness, decentering practice, cognitive testing of examination situations, sleep and routine management, a value-guided revision plan, and pathways to seeking help. The consent of the school and parents must be obtained, withdrawal arrangements and referral criteria specified, and effects and adverse reactions assessed with pre- and post-programme scales. The programme is positioned as stress-management education and does not replace individual clinical assessment.
+
+
 ---
 
 ## 一頁總結 / One-Page Summary
 
 - 情緒由解釋中介：改變想法可改變情緒。
+
+  Emotion is mediated by interpretation: changing thoughts can change emotion.
+
 - 三元組是表面，圖式是深層，自動思維是入口。
+
+  The triad is the surface, the schema is the depth, and automatic thoughts are the entry point.
+
 - 正念訓練注意力與解離，打斷反芻螺旋。
+
+  Mindfulness trains attention and decentering, interrupting the rumination spiral.
+
 - 正念認知療法證據最強於多次發作後的復發預防。
+
+  The evidence for mindfulness-based cognitive therapy is strongest for relapse prevention after multiple episodes.
+
 - 接受內在經驗、改變外在行動，是第三波轉向。
+
+  Accepting inner experience and changing outward action is the third-wave turn.
+
 - 元認知信念維持困擾，修訂信念勝於逐一反駁想法。
+
+  Metacognitive beliefs maintain distress; revising beliefs beats rebutting thoughts one by one.
+
 - 心理教育令模型可理解，依從性與控制感隨之上升。
+
+  Psychoeducation makes the model understandable, and adherence and sense of control rise accordingly.
+
 - 重評先降喚起再談解釋，次序不可顛倒。
+
+  In reappraisal, lower arousal before discussing interpretation; the order must not be reversed.
+
 - 課程設計必須包含安全監測與轉介路徑。
+
+  Programme design must include safety monitoring and referral pathways.
+
 - 解讀效應量要看人群、對照與隨訪，不只看數字。
+
+  In interpreting effect sizes, look at the population, control conditions and follow-up, not only at the number.
+
 
 ---
 
@@ -521,6 +674,9 @@ classDiagram
 
 正念療法的文獻常被「古老智慧」與「最新研究」兩種修辭夾擊。以下錨點把關鍵學者、年份與主張排清楚，方便查核而非崇拜。
 
+The literature on mindfulness therapies is often caught between two rhetorics, "ancient wisdom" and "the latest research". The anchors below lay out the key scholars, years and claims clearly, to make checking easy rather than to invite worship.
+
+
 | 學者與年份 | 貢獻 | 要點 |
 |---|---|---|
 | Kabat-Zinn (1979 起；1990《Full Catastrophe Living》) | 於麻省大學醫學院創立正念減壓課程（MBSR），把冥想修習改編為八週、世俗化、可研究的醫療課程 | 起初針對慢性痛症與壓力；「正念」的操作定義——有意、當下、不批判地注意——源於此 |
@@ -541,11 +697,26 @@ classDiagram
 
 這是 MBCT 課程中把正式練習帶進日常的核心工具，分三步，每步約一分鐘。以下以「會議前收到批評電郵、心跳加速、腦中反芻『我又搞砸了』」為例。
 
+This is the core tool in the MBCT programme for bringing formal practice into daily life, in three steps of about one minute each. The example below is "receiving a critical email before a meeting, heart racing, ruminating in one's head over 'I've messed up again'".
+
+
 1. **覺察（Awareness）**：停下，問「此刻有甚麼？」——身體：肩頸繃緊；情緒：羞恥與焦慮；想法：「我又搞砸了」正在重播。只命名，不解決。這一步運用 Bishop et al. (2004) 的第二成分：好奇而接納的取向。
+
+   **Awareness**: Stop and ask, "What is here right now?" — body: tight shoulders and neck; emotions: shame and anxiety; thought: "I've messed up again" replaying. Only name, do not solve. This step uses the second component of Bishop et al. (2004): a curious and accepting orientation.
+
 2. **匯聚（Gathering）**：把注意收窄到呼吸的身體感覺——鼻端氣流、腹部的起伏。想法拉走注意時，溫和帶回。這是注意力自我調節的訓練，Shapiro et al. (2006) IAA 模型中的 Attention。
+
+   **Gathering**: Narrow attention to the bodily sensations of breathing — the airflow at the nostrils, the rise and fall of the abdomen. When thoughts pull attention away, gently bring it back. This is training in attentional self-regulation, the Attention in Shapiro et al.'s (2006) IAA model.
+
 3. **擴展（Expanding）**：把覺察擴展至全身與周遭空間，帶着這種較寬廣的注意回到會議準備：先回覆電郵確認收到、把實質回應留待情緒降溫後。此時「我又搞砸了」仍在，但已被看成一個想法而非事實——這正是解離（decentering）：由「我是失敗者」轉為「我留意到我有『我是失敗者』的想法」。
 
+   **Expanding**: Expand awareness to the whole body and the surrounding space, and return to preparing for the meeting with this broader attention: first reply to the email to confirm receipt, and leave the substantive response until the emotion has cooled. At this point "I've messed up again" is still present, but it has been seen as a thought rather than a fact — this is precisely decentering: moving from "I am a failure" to "I notice I am having the thought 'I am a failure'".
+
+
 教學要點：呼吸空間不是放鬆技巧，目標不是令心跳立刻變慢，而是打斷自動導航，在刺激與反應之間插入選擇的空隙。若練習中出現強烈痛苦或創傷回閃，應按課程安全指引縮短練習、睜眼錨定環境，並與導師商量——正念練習並非對所有人、所有時刻都無害。
+
+Teaching point: the breathing space is not a relaxation technique, and its goal is not to make the heart slow down immediately, but to interrupt autopilot and insert a gap of choice between stimulus and response. If intense suffering or traumatic flashbacks arise during practice, one should, following the programme's safety guidance, shorten the practice, open the eyes to anchor in the environment, and discuss it with the teacher — mindfulness practice is not harmless for everyone at every moment.
+
 
 ## 雙語術語補充 / Extended Bilingual Glossary
 
@@ -572,24 +743,63 @@ classDiagram
 
 **誤解一：「正念就是放空腦袋、甚麼都不想。」** Kabat-Zinn 的定義恰恰相反：有意地注意當下經驗，包括想法本身。目標不是無念，而是覺察念頭而不被拖走；練習中「分心了再回來」正是訓練本身，不是失敗。
 
+**Misconception 1: "Mindfulness means emptying the mind and thinking of nothing."** Kabat-Zinn's definition is exactly the opposite: intentionally attending to present-moment experience, including thoughts themselves. The goal is not no-thought, but noticing thoughts without being dragged away by them; "getting distracted and coming back" during practice is precisely the training itself, not a failure.
+
+
 **誤解二：「MBCT 對所有抑鬱都有效，愈早用愈好。」** Teasdale et al. (2000) 與 Ma & Teasdale (2004) 的效應集中於發作三次或以上、已康復者的復發預防；急性重度發作期，專注力與動機受損，MBCT 不是首選。把證據用在對的人群與時機，是實證實務的基本功。
+
+**Misconception 2: "MBCT works for all depression, and the earlier it is used the better."** The effects found by Teasdale et al. (2000) and Ma & Teasdale (2004) are concentrated in relapse prevention for people who have had three or more episodes and have recovered; during an acute severe episode, concentration and motivation are impaired, and MBCT is not the first choice. Applying evidence to the right population at the right time is a basic skill of evidence-based practice.
+
 
 **誤解三：「正念是宗教，進醫院只是包裝。」** MBSR 自 Kabat-Zinn (1979) 起便刻意世俗化：去除了宗教教義，保留注意力訓練，並以隨機對照試驗檢驗。參加者可自行賦予靈性意義，但課程的宣稱只建立在可檢驗的結果上。
 
+**Misconception 3: "Mindfulness is a religion, and entering hospitals is just packaging."** Since Kabat-Zinn (1979), MBSR has been deliberately secularised: religious doctrine was removed, attention training was retained, and it has been tested with randomised controlled trials. Participants may give it spiritual meaning themselves, but the programme's claims rest only on testable outcomes.
+
+
 **誤解四：「接受 = 認命、放棄改變。」** 第三波療法的接受只針對內在經驗（想法、情緒、感覺），對外在行為恰恰要求積極改變——ACT 的全名就是接納「與承諾」行動。接受情緒存在，正是為了騰出手做重要的事。
 
+**Misconception 4: "Acceptance = resignation, giving up on change."** Acceptance in third-wave therapies targets only inner experience (thoughts, emotions, sensations), while for outward behaviour it precisely demands active change — the full name of ACT is acceptance "and committed" action. Accepting that emotions exist is exactly what frees one's hands to do what matters.
+
+
 **誤解五：「正念練習完全無害，人人適合。」** 文獻記錄練習可引發焦慮上升、創傷回閃或解離感，尤其在創傷背景與精神病性症狀人群。負責任的課程包含篩查、安全監測、練習劑量調整與轉介路徑；「天然」不等於「無風險」。
+
+**Misconception 5: "Mindfulness practice is completely harmless and suitable for everyone."** The literature records that practice can provoke increased anxiety, traumatic flashbacks or feelings of dissociation, especially in people with trauma backgrounds and psychotic symptoms. A responsible programme includes screening, safety monitoring, adjustment of practice dosage, and referral pathways; "natural" does not equal "risk-free".
+
 
 ## 應用題詳解 / Applied Problems
 
 **應用題 1：** 個案抑鬱發作過四次，現已康復八個月，仍有輕微殘餘症狀，問應否停藥改做 MBCT。如何以證據回應？
+
+**Applied Problem 1:** A client has had four depressive episodes, has now been recovered for eight months, and still has mild residual symptoms; they ask whether they should stop medication and do MBCT instead. How should one respond with the evidence?
+
 **詳解：** 人群正中證據核心：多次發作加殘餘症狀是 MBCT 效應最明確的一群（Teasdale et al., 2000；Kuyken et al., 2016，風險比約 0.69）。但 Kuyken et al. (2015) 顯示 MBCT 加逐步停藥「不優於」維持藥物，只是效果相若的替代選項。回應應包括：與處方醫生共同決策、停藥需逐步並監測、MBCT 需完成八週課程加日常練習、訂立復發徵兆應對計劃。不能建議「停藥改冥想」這種二選一口號。
 
+**Solution:** The population sits right at the core of the evidence: multiple episodes plus residual symptoms is the group for whom the MBCT effect is clearest (Teasdale et al., 2000; Kuyken et al., 2016, hazard ratio about 0.69). But Kuyken et al. (2015) showed that MBCT plus gradual discontinuation of medication was "not superior" to maintenance medication, only an alternative option with comparable effect. The response should include: shared decision-making with the prescribing doctor, gradual discontinuation with monitoring if medication is stopped, completion of the eight-week MBCT programme plus daily practice, and a coping plan for signs of relapse. One cannot recommend an either-or slogan such as "stop medication and meditate instead".
+
+
 **應用題 2：** 學員在身體掃描中突然哭泣，說想起多年前喪親經歷，想退出課程。導師如何處理？
+
+**Applied Problem 2:** During a body scan, a participant suddenly cries, says she is remembering a bereavement from many years ago, and wants to leave the programme. How should the teacher handle this?
+
 **詳解：** 先正常化：身體練習令被迴避的情緒浮現，是已知現象，不代表做錯。課堂上提供選擇：睜眼、改以腳掌感覺為錨、暫停練習；課後個別跟進，評估痛苦程度與安全，商量劑量調整（如縮短練習、坐姿代替躺姿）。若出現持續功能受損或創傷症狀，轉介個別治療。安全監測與退出自由是課程設計的一部分，不是例外處理。
 
+**Solution:** First normalise it: body practice bringing avoided emotions to the surface is a known phenomenon and does not mean she has done anything wrong. In class, offer choices: open the eyes, switch to the sensation of the soles of the feet as an anchor, or pause the practice; follow up individually after class, assess the degree of distress and safety, and discuss dosage adjustments (such as shortening the practice, or sitting instead of lying down). If persistent functional impairment or trauma symptoms appear, refer her for individual therapy. Safety monitoring and freedom to withdraw are part of programme design, not exceptional handling.
+
+
 **應用題 3：** 個案說：「我試過正念，腦子更吵，證明我不適合。」用模型解釋並調整。
+
+**Applied Problem 3:** A client says: "I've tried mindfulness and my mind got noisier, which proves it doesn't suit me." Explain this with a model and make adjustments.
+
 **詳解：** 「更吵」多半是覺察提升而非想法變多——自動導航時反芻同樣存在，只是沒被看見。向個案講解 Bishop et al. (2004) 兩成分：注意訓練初期必然暴露分心頻率，「發現分心並帶回」就是一次成功的訓練 rep。調整包括縮短練習、加入聲音或步行等外在錨點、檢查態度成分是否變成自我批判（「我連冥想都做不好」本身就是要被覺察的想法）。若數週後痛苦持續上升而非波動，則重新評估適合性。
 
+**Solution:** "Noisier" is mostly increased awareness rather than more thoughts — rumination was equally present on autopilot, only unseen. Explain to the client the two components of Bishop et al. (2004): attention training inevitably exposes the frequency of distraction at first, and "noticing distraction and bringing attention back" is itself one successful training rep. Adjustments include shortening the practice, adding external anchors such as sound or walking, and checking whether the attitude component has turned into self-criticism ("I can't even meditate properly" is itself a thought to be noticed). If distress keeps rising rather than fluctuating after several weeks, reassess suitability.
+
+
 **應用題 4：** 機構想為全體員工推行「正念午休」，宣稱可治療抑鬱與焦慮。評論其宣稱與設計。
+
+**Applied Problem 4:** An organisation wants to roll out a "mindfulness lunch break" for all staff, claiming it can treat depression and anxiety. Comment on its claims and design.
+
 **詳解：** 宣稱過度：MBCT 證據來自臨床人群的八週結構化課程與復發預防，低劑量職場練習的證據較弱且多為壓力與幸福感結果，不能宣稱治療精神疾病。設計上須有自願參與（強迫正念自相矛盾）、合資格導師、不良反應監測與轉介資訊，並避免把結構性問題（工時、人手）個人化為「員工不夠正念」。誠實的定位是健康促進選項之一，而非醫療干預的替代品。
+
+**Solution:** The claims are excessive: the MBCT evidence comes from structured eight-week programmes in clinical populations and from relapse prevention, while the evidence for low-dose workplace practice is weaker and mostly concerns stress and well-being outcomes; it cannot claim to treat mental illness. In design, there must be voluntary participation (compulsory mindfulness is self-contradictory), qualified teachers, adverse-effect monitoring and referral information, and structural problems (working hours, staffing) must not be individualised into "staff not being mindful enough". The honest positioning is as one health-promotion option, not a substitute for medical intervention.
+

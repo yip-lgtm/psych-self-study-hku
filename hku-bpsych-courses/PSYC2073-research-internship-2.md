@@ -6,6 +6,9 @@
 > 本章假設修讀者已有實驗室工作經驗。
 > 實習一與實習二可由同一位督導指導，
 > 亦可由兩位不同督導指導。
+
+> HKU BPsych, 6 credits, in the direction of a graduation project. Please first complete PSYC2072 Research Internship I; this chapter assumes that the reader already has laboratory work experience. Internship I and Internship II may be supervised by the same supervisor, or by two different supervisors.
+
 >
 > 實習一的核心問題是「如何可靠地執行」，
 > 實習二的核心問題是「如何獨立地負責」：
@@ -15,6 +18,9 @@
 > 不記錄任何人的具體實習經歷；
 > 涉及個人項目之處均以提問與準則呈現，
 > 由修讀者按自身崗位核實填寫。
+
+> The core question of Internship I is "how to execute reliably"; the core question of Internship II is "how to take responsibility independently": taking responsibility for research integrity, open science, project management, interdisciplinary collaboration, and one's own career judgement. This chapter is a framework of methods and reflection; it does not record any person's specific internship experience; where it touches on personal projects, it is presented throughout in the form of questions and criteria, for the reader to verify and fill in according to their own post.
+
 
 ---
 
@@ -65,6 +71,9 @@ John、Loewenstein 與 Prelec（2012）的調查顯示，
 不端行為要按制度報告。
 把三者混為一談，不是縱容，就是獵巫。
 
+Scientific progress depends on trust among researchers: trust that the data are genuine, the methods are transparent, and the conclusions are objective. Readers cannot redo every study, and peer review cannot check the original records item by item, so integrity is the infrastructure of the entire knowledge-production system. The ethics code of the American Psychological Association (2017) lists integrity as a general principle and sets out specific obligations in the chapter on research and publication. At one end of the integrity spectrum is excellent practice, in the middle are questionable research practices, and at the other end is academic misconduct. A survey by John, Loewenstein, and Prelec (2012) showed that questionable practices are more common than is publicly admitted, for example selectively reporting significant results and deciding the sample size after the fact. The advanced requirement of Internship II is to be able to distinguish three levels: errors are to be corrected, questionable practices are to be prevented through process, and misconduct is to be reported through the institutional system. To conflate the three is either indulgence or a witch hunt.
+
+
 ### 模型 2：開放科學以透明度換取可信度
 
 預註冊、開放數據與開放材料
@@ -85,6 +94,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 專家判斷的是「在倫理約束下最大透明」，
 而非口號式的全公開或全封閉。
 
+Pre-registration, open data, and open materials constrain researcher degrees of freedom in advance, so that exploratory and confirmatory analyses can be distinguished. The replication research of the Open Science Collaboration (2015) showed that a substantial portion of published effects in psychology are hard to reproduce, and this drove transparency reforms. Nosek et al. (2015) put forward a programme for an open research culture, and provided infrastructure through platforms such as the Open Science Framework. The original text cites Errington et al. (2021) as pointing out that transparency practices can greatly reduce researcher degrees of freedom; whatever the exact magnitude, the direction is clear: a decision written down before the data has greater evidential value than a narrative constructed afterwards. Openness does not mean making everything unconditionally public: participant privacy, sensitive data, and third-party rights still have to be handled through controlled access and de-identification. What expert judgement seeks is "maximum transparency under ethical constraints", not slogan-like total openness or total closure.
+
+
 ### 模型 3：研究是複雜系統，項目管理決定創意能否落地
 
 有效研究者同時管理時間、資源、團隊成員
@@ -101,6 +113,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 而非等到截止前才報告危機。
 管理不是官僚，而是保護研究問題
 不被可預見的執行問題吞沒。
+
+An effective researcher simultaneously manages time, resources, team members, and researcher degrees of freedom. The most common reason a project fails is not that the idea is bad, but that no one is guarding the critical path: the ethics approval has not arrived, recruitment is insufficient, the analysis script has not been written, and the writing is left to the final week. The core tools of project management are simple and effective: task decomposition, milestones, a Gantt chart, the critical path, weekly review, and a risk register. In Internship II you should be able to maintain a project plan independently, and when delay appears, propose trade-off options, rather than reporting a crisis only just before the deadline. Management is not bureaucracy; it protects the research question from being swallowed by foreseeable execution problems.
+
 
 ### 模型 4：跨學科協作是翻譯工作
 
@@ -119,6 +134,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 溝通不同專業語言的能力，
 本身就是研究能力的一部分。
 
+Modern research depends on interdisciplinary collaboration: psychologists work together with statisticians, neuroscientists, and computer scientists. Collaboration often fails because of terms that share a name but differ in meaning: "model", "effect", and "validation" mean different things in different disciplines. The intern's contribution often lies at the level of translation: writing psychological constructs as computable variable definitions, translating statistical assumptions back into substantive meaning, and writing meeting decisions into records confirmed by all parties. Authorship and the recognition of contributions should be discussed early in a project, including the marking of co-first authorship and its implications for evaluation, to avoid disputes only after the results appear. The ability to communicate across different professional languages is itself part of research ability.
+
+
 ### 模型 5：職業生涯以價值觀與證據規劃，不以潮流規劃
 
 學術職業的不確定性極高：
@@ -134,6 +152,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 推薦人需要具體事例而非形容詞，
 實習生應主動提供貢獻清單與成果證據，
 並預留充足時間，而非截止前催促。
+
+The uncertainty of an academic career is extremely high: posts are scarce, evaluation cycles are long, and geographical mobility is often required. Understanding one's own values, risk tolerance, and career goals matters more than tracking mainstream topics. The evidence provided by Internship II includes: which kinds of daily work you enjoy, how you bear uncertainty, your actual performance in writing and presenting, and your supervisor's specific feedback. Only by comparing this evidence with the daily work of academic, industry, and applied posts does judgement have a basis. Preparing recommendation letters also belongs to this model: referees need specific examples rather than adjectives, and the intern should proactively provide a list of contributions and evidence of outcomes, and allow ample time, rather than urging at the deadline.
+
 
 ---
 
@@ -154,6 +175,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 實習證據能回答「我享受什麼日常」，
 回答不了「哪個行業更高尚」。
 
+The strongest argument for Side A: academic posts offer freedom to ask questions, the accumulation of knowledge, and teaching influence, whose long-term value is hard to replace; giving up academia means giving up the power to define problems. The strongest argument for Side B: industry and applied posts have more resources, faster feedback, and higher pay and stability, and psychological methods are equally influential in products, health, and policy. Verdict: the question is asked at the wrong level. What should be compared is the daily work, degree of autonomy, evaluation standards, and living conditions of specific posts, not abstract labels. Internship evidence can answer "what daily work do I enjoy"; it cannot answer "which industry is nobler".
+
+
 ### 分歧 2：專精化與廣泛化，何者是更好的生涯策略？
 
 甲方最強論點：專精建立可辨識的學術身份，
@@ -166,6 +190,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 選一個可深挖的問題域，
 同時保持統計、編程與寫作等可遷移技能；
 每隔一段時間以新證據檢視主幹是否仍值得。
+
+The strongest argument for Side A: specialisation builds a recognisable academic identity, citations and collaboration opportunities concentrate on experts, and broad dabbling easily becomes shallow in everything. The strongest argument for Side B: when problems cross boundaries, a broad reserve of methods and theory transfers better, and premature specialisation will be made obsolete by a single paradigm or technique. Verdict: compromise with "a specialised trunk and broad methods". Choose one problem domain that can be dug into deeply, while at the same time keeping transferable skills such as statistics, programming, and writing; every so often, review with new evidence whether the trunk is still worthwhile.
+
 
 ### 分歧 3：純研究與應用研究，資源如何分配？
 
@@ -180,6 +207,9 @@ Nosek 等人（2015）提出開放研究文化綱領，
 同時要求應用項目寫明證據鏈與評估計劃；
 實習生選題時應能說清自己的項目
 在這條鏈上位於何處。
+
+The strongest argument for Side A: basic research generates the concepts that are later applied, allocating resources by short-term use will strangle unexpected discoveries, and historically many applications originated in aimless exploration. The strongest argument for Side B: public resources are limited, taxpayers have the right to demand visible returns, and an applied orientation can shorten the distance from evidence to policy. Verdict: a portfolio rather than a choice between the two. The funding system should preserve a share for basic research, while at the same time requiring applied projects to set out clearly their chain of evidence and evaluation plan; when choosing a topic, the intern should be able to say clearly where their own project sits on this chain.
+
 
 ---
 
@@ -197,6 +227,9 @@ Kerr（1998）提出事後假設的概念：
 寫作時區分「我們預測」與「我們發現」，
 是實習二必須養成的語言紀律。
 
+Kerr (1998) put forward the concept of HARKing (hypothesising after the results are known): after the results are known, writing an exploratory finding as if it were a hypothesis predicted in advance. The problem is not exploration itself — exploration is the source of discovery; the problem is disguising the level of evidence: when the same data both generate the hypothesis and test the hypothesis, the error-rate guarantee of significance testing ceases to hold. The correct practice is to label exploratory analyses honestly, and to verify them with new data or a pre-registered study. Distinguishing in writing between "we predicted" and "we discovered" is a language discipline that Internship II must cultivate.
+
+
 ## Deep Dive 2：數據管理計劃的實際內容
 
 數據管理計劃至少回答六問：
@@ -211,6 +244,9 @@ Kerr（1998）提出事後假設的概念：
 實習生維護數據字典與存取記錄，
 是對團隊最持久的貢獻之一。
 
+A data management plan answers at least six questions: what is collected, what the formats and naming are, where it is stored, who can access it, how it is backed up and de-identified, and how long it is kept and how it is shared. The value of the plan becomes apparent in the middle of a project: when members hand over, when a new analysis begins, and when a reviewer asks for materials. In a project without a plan, knowledge exists only on personal computers and in memory; once a person leaves, the chain of evidence breaks. Maintaining a data dictionary and access records is one of the intern's most lasting contributions to the team.
+
+
 ## Deep Dive 3：倫理審查的平衡邏輯
 
 倫理審查在保護參與者與推進科學之間平衡。
@@ -222,6 +258,9 @@ Kerr（1998）提出事後假設的概念：
 為何需要此程序、不用欺騙能否達成、
 退出後數據如何處理。
 能回答這些問題，設計本身通常也更乾淨。
+
+Ethics review balances protecting participants against advancing science. Review focuses on the ratio of risk to benefit, the quality of informed consent, safeguards for vulnerable groups, privacy, and data security. It is not about making research entirely risk-free, but about ensuring that risks are identified, minimised, and understood by participants. When submitting materials, the intern should anticipate the reviewer's questions: why is this procedure needed, can it be achieved without deception, and how will the data be handled after withdrawal? If you can answer these questions, the design itself is usually cleaner as well.
+
 
 ## Deep Dive 4：假設被推翻時的專業處理
 
@@ -237,6 +276,9 @@ Simmons、Nelson 與 Simonsohn（2011）
 能把陰性結果寫成有資訊的報告，
 是研究者成熟的標誌。
 
+A result contrary to the hypothesis is the norm in research, not a personal failure. The professional order of handling is: first check the procedure and data quality, then check the statistical assumptions and power, and then honestly report the result and update the theoretical understanding. Prohibited actions include repeatedly changing the analysis until it is significant, deleting unfavourable conditions, and packaging exploratory results as predictions. Simmons, Nelson, and Simonsohn (2011) demonstrated how analytic degrees of freedom manufacture false positives; remembering this gives you a process to follow when disappointed. Being able to write a negative result as an informative report is a sign of a researcher's maturity.
+
+
 ## Deep Dive 5：軟技能的可觀察定義
 
 軟技能常被寫成空話，須落到可觀察行為：
@@ -248,20 +290,33 @@ Simmons、Nelson 與 Simonsohn（2011）
 實習二的自我評估應逐項舉證，
 而非給自己貼上「溝通能力強」的標籤。
 
+Soft skills are often written as empty talk and must be brought down to observable behaviour: sending the agenda and materials before a meeting, writing a confirmation record after a decision, giving early warning of delay together with trade-off options, criticising the method rather than the person, and leaving documentation that others can take over at handover. These behaviours can be observed and recorded by the supervisor and written into a recommendation letter. Self-assessment in Internship II should provide evidence item by item, rather than sticking a label such as "strong communication skills" on oneself.
+
+
 ---
 
 ## 深度理解問題 / Deep Understanding Questions
 
 1. 研究者宣言與開放科學運動有何關係？
+   1. What is the relationship between a researcher declaration / manifesto and the open science movement?
 2. 事後假設為何是研究誠信問題？
+   2. Why is HARKing (hypothesising after the results are known) a research integrity problem?
 3. 數據管理計劃為何對項目成功日益重要？
+   3. Why is a data management plan increasingly important for project success?
 4. 倫理審查如何平衡保護參與者與推進科學？
+   4. How does ethics review balance protecting participants with advancing science?
 5. 共同第一作者對學術評估有何影響？
+   5. What impact does co-first authorship have on academic evaluation?
 6. 項目管理在研究環境中如何具體應用？
+   6. How is project management applied concretely in a research environment?
 7. 軟技能在研究團隊中如何培養與舉證？
+   7. How are soft skills cultivated and evidenced in a research team?
 8. 捏造、篡改與抄襲有何區別？
+   8. What are the differences among fabrication, falsification, and plagiarism?
 9. 申請研究院推薦信應從哪三方面準備？
+   9. From which three aspects should one prepare recommendation letters for applying to graduate school?
 10. 假設被結果推翻時應如何處理？
+    10. How should one handle it when a hypothesis is overturned by the results?
 
 ---
 
@@ -269,25 +324,43 @@ Simmons、Nelson 與 Simonsohn（2011）
 
 假陽性率在多重檢驗下的膨脹近似。
 
+An approximation of the inflation of the false-positive rate under multiple testing.
+
+
 $$P(\text{at least one false positive})=1-(1-\alpha)^m$$
 
 貝葉斯因子：數據在兩假設下的相對證據。
+
+The Bayes factor: the relative evidence for the data under the two hypotheses.
+
 
 $$BF_{10}=\frac{P(D\mid H_1)}{P(D\mid H_0)}$$
 
 效應量與其標準誤決定信賴區間寬度。
 
+The effect size and its standard error determine the width of the confidence interval.
+
+
 $$CI=\hat{\theta}\pm z_{1-\alpha/2}\,SE(\hat{\theta})$$
 
 預註冊約束後，驗證性檢驗的錯誤率回復名義水平。
+
+After constraint by pre-registration, the error rate of a confirmatory test returns to its nominal level.
+
 
 $$P(\text{reject }H_0\mid H_0\text{ true})=\alpha$$
 
 項目總工期由關鍵路徑任務時長之和決定。
 
+The total project duration is determined by the sum of the durations of the tasks on the critical path.
+
+
 $$T=\sum_{i\in\text{critical path}} t_i$$
 
 複製成功率可寫成重現效應數佔總數比例。
+
+The replication success rate can be written as the proportion of reproduced effects out of the total number.
+
 
 $$R=\frac{\text{replicated effects}}{\text{total effects attempted}}$$
 
@@ -398,6 +471,9 @@ classDiagram
 宣言若無對應產出，只是姿態；
 配合平台記錄，才成為證據。
 
+Initiatives of the researcher-declaration kind write open practices as a personal commitment: pre-registration, making materials public, and reporting all conditions and measures. Their relationship to the open science movement is that of bringing institutional reform down to the level of individual behaviour. The value of a commitment lies in its being checkable: a declaration without corresponding output is merely a posture; combined with platform records, it becomes evidence.
+
+
 ### 詳解 2 / Solution 2
 事後假設把探索發現偽裝成事先預測，
 令同一數據同時生成與檢驗假設，
@@ -407,6 +483,9 @@ Kerr（1998）指出此做法在文獻中普遍
 解法是誠實標示探索性質，
 並以新數據驗證。
 
+HARKing disguises an exploratory discovery as a prior prediction, so that the same data simultaneously generate and test the hypothesis; the error-rate guarantee fails, and readers overestimate the strength of the evidence. Kerr (1998) pointed out that this practice is common in the literature and is often tacitly permitted by the reward system. The solution is to label the exploratory nature honestly, and to verify with new data.
+
+
 ### 詳解 3 / Solution 3
 數據管理計劃確保數據可找、可懂、
 可存取、可重用，並符合倫理與私隱要求。
@@ -414,6 +493,9 @@ Kerr（1998）指出此做法在文獻中普遍
 計劃決定證據鏈是否完整。
 它日益重要，因為資助者與期刊
 已把數據可用性列為正式要求。
+
+A data management plan ensures that data are findable, understandable, accessible, and reusable, and that they meet ethical and privacy requirements. When project members turn over, analyses iterate, and reviewers ask for materials, the plan determines whether the chain of evidence is complete. It is increasingly important because funders and journals have made data availability a formal requirement.
+
 
 ### 詳解 4 / Solution 4
 倫理審查評估風險收益比例、
@@ -424,6 +506,9 @@ Kerr（1998）指出此做法在文獻中普遍
 設計者預先回答審查問題，
 通常能同時改善科學質量。
 
+Ethics review assesses the risk–benefit ratio, the quality of consent, safeguards for the vulnerable, and privacy arrangements, ensuring that risks are minimised and understood by participants. It does not prohibit risky research, but requires that risks have a legitimate justification and safeguards. When designers answer the review questions in advance, they usually improve the scientific quality at the same time.
+
+
 ### 詳解 5 / Solution 5
 共同第一作者標示同等首要貢獻，
 在評估中如何計算因機構與學科而異：
@@ -431,6 +516,9 @@ Kerr（1998）指出此做法在文獻中普遍
 因此貢獻認定應在項目早期書面討論，
 並在履歷中附貢獻說明，
 避免評估者自行猜測。
+
+Co-first authorship marks equal primary contribution; how it is counted in evaluation varies by institution and discipline: some count it in full, some count it as half, and some look only at the order. Recognition of contributions should therefore be discussed in writing early in the project, and a statement of contributions attached to the CV, to avoid evaluators guessing for themselves.
+
 
 ### 詳解 6 / Solution 6
 項目管理工具包括任務分解、甘特圖、
@@ -440,6 +528,9 @@ Kerr（1998）指出此做法在文獻中普遍
 版本控制與日誌屬同一系統：
 管理的不只是時間，還有決定記錄。
 
+Project management tools include task decomposition, a Gantt chart, the critical path, milestones, and a risk register. The researcher reviews the critical-path tasks weekly, and when there is delay proposes trade-offs rather than silently accumulating it. Version control and the lab notebook belong to the same system: what is managed is not only time, but also the record of decisions.
+
+
 ### 詳解 7 / Solution 7
 軟技能以可觀察行為培養：
 發議程、寫確認、提早預警、
@@ -448,6 +539,9 @@ Kerr（1998）指出此做法在文獻中普遍
 舉證方法是保存記錄與督導評語，
 而非自我形容。
 
+Soft skills are cultivated through observable behaviour: sending an agenda, writing confirmations, giving early warning, criticising the matter rather than the person, and leaving handover-ready documentation. The method of cultivation is deliberate practice plus feedback, and the method of evidencing is preserving records and the supervisor's comments, rather than self-description.
+
+
 ### 詳解 8 / Solution 8
 捏造是編造不存在的數據；
 篡改是操縱材料、程序或記錄以扭曲呈現；
@@ -455,6 +549,9 @@ Kerr（1998）指出此做法在文獻中普遍
 三者同屬學術不端，
 與誠實錯誤及可疑實踐須嚴格區分，
 處理程序亦不同。
+
+Fabrication is inventing data that do not exist; falsification is manipulating materials, procedures, or records so as to distort the presentation; plagiarism is using others' work without appropriate citation. All three belong to academic misconduct, must be strictly distinguished from honest error and questionable practices, and are handled by different procedures as well.
+
 
 ### 詳解 9 / Solution 9
 推薦信準備分三方面：
@@ -465,6 +562,9 @@ Kerr（1998）指出此做法在文獻中普遍
 推薦人寫得出具體事例，
 信件才有說服力。
 
+Preparing recommendation letters divides into three aspects: first, evidence — organising a list of contributions and outcomes; second, selection — finding referees who genuinely know one's work; third, etiquette — inviting early, providing materials and the deadline, and afterwards thanking them and reporting the result. Only when a referee can write specific examples does the letter have persuasive force.
+
+
 ### 詳解 10 / Solution 10
 先核查程序、數據與統計假設，
 確認陰性結果不是執行錯誤；
@@ -474,35 +574,59 @@ Kerr（1998）指出此做法在文獻中普遍
 把失敗寫成有資訊的報告，
 本身就是研究能力的證據。
 
+First check the procedure, data, and statistical assumptions, and confirm that the negative result is not an execution error; then report honestly, distinguish exploration from confirmation, update the theory, and propose a testable next step. Repeatedly changing the analysis in pursuit of significance is prohibited. Writing a failure as an informative report is itself evidence of research ability.
+
+
 ---
 
 ## 誠信決策檢查 / Integrity Check
 
 面對灰色地帶決定時，逐項自問：
 
+When facing a decision in a grey area, ask yourself item by item:
+
+
 - 若此決定公開，我是否仍能辯護？
+  If this decision were made public, could I still defend it?
 - 我是否在結果已知後改變了原計劃？
+  Did I change the original plan after the results were known?
 - 改變是否有與結果無關的理由並已記錄？
+  Is there a reason for the change that is unrelated to the results, and has it been recorded?
 - 讀者能否由公開材料重做我的分析？
+  Could a reader redo my analysis from the public materials?
 - 我是否把探索結果寫成了事先預測？
+  Did I write an exploratory result as a prior prediction?
 
 任一答案令人不安，便應暫停並請示督導，
 把決定與理由寫入日誌。
+
+If any answer is unsettling, you should pause and consult your supervisor, and write the decision and its reasons into the lab notebook.
+
 
 ---
 
 ## 一頁總結 / One-Page Summary
 
 - 實習二由可靠執行進階為獨立負責。
+  Internship II advances from reliable execution to independent responsibility.
 - 誠信是知識系統的信任基礎設施。
+  Integrity is the trust infrastructure of the knowledge system.
 - 錯誤、可疑實踐、不端行為須分級處理。
+  Errors, questionable practices, and misconduct must be handled at different levels.
 - 開放科學以事前約束換取證據可信度。
+  Open science exchanges prior constraint for the credibility of evidence.
 - 項目管理守護關鍵路徑與風險預警。
+  Project management guards the critical path and risk warnings.
 - 跨學科協作的核心是概念翻譯與貢獻認定。
+  The core of interdisciplinary collaboration is conceptual translation and recognition of contributions.
 - 事後假設的解法是誠實標示探索並另行驗證。
+  The solution to HARKing is to label exploration honestly and verify it separately.
 - 假設被推翻時依流程核查、報告、更新理論。
+  When a hypothesis is overturned, follow the process: check, report, and update the theory.
 - 職業判斷以價值觀與實習證據為據。
+  Career judgement is based on values and internship evidence.
 - 推薦信靠具體事例與提早準備。
+  Recommendation letters rely on specific examples and early preparation.
 
 ---
 
@@ -522,6 +646,9 @@ Kerr（1998）指出此做法在文獻中普遍
 ## 實證錨點表 / Empirical Anchors：可重現危機的經典文獻
 
 實習二談誠信與開放科學，背後有一串可查核的經典研究。把它們讀成一條因果鏈：誘因與自由度如何製造假陽性，學界又如何以制度回應。
+
+Internship II talks about integrity and open science, and behind it there is a string of checkable classic studies. Read them as a causal chain: how incentives and degrees of freedom manufacture false positives, and how academia has responded institutionally.
+
 
 | 文獻 | 核心發現／主張 | 對實習生的含意 |
 |---|---|---|
@@ -543,13 +670,25 @@ Kerr（1998）指出此做法在文獻中普遍
 
 以下為教學計算。假設你探索性地檢驗 20 個彼此獨立、實際上全無效應的假設，每個用 α = .05。
 
+The following is a teaching calculation. Suppose you exploratorily test 20 mutually independent hypotheses that in fact all have no effect, each using α = .05.
+
+
 1. 單一檢驗不犯第一型錯誤的機率 = 0.95。
+   The probability that a single test does not commit a Type I error = 0.95.
 2. 20 個全部不犯錯的機率 = 0.95²⁰ ≈ 0.358。
+   The probability that all 20 commit no error = 0.95²⁰ ≈ 0.358.
 3. 至少一個「顯著」的機率 = 1 − 0.358 ≈ 0.642，即約 64%。
+   The probability of at least one "significant" result = 1 − 0.358 ≈ 0.642, that is, about 64%.
 
 換句話說，只報告那一個 p = .04、隱瞞其餘 19 個，等於把 64% 的噪音機會包裝成 5% 的證據。這正是 Simmons et al. (2011) 示範的核心，也是為何探索性分析必須標示、並以新數據或校正（如 Bonferroni：α/20 = .0025）驗證。實習日誌裡誠實寫下「共試 20 條路徑，一條顯著，待驗證」，學術價值遠高於一篇假裝一擊即中的報告。
 
+In other words, reporting only that one p = .04 and concealing the other 19 amounts to packaging a 64% chance of noise as 5% evidence. This is precisely the core of what Simmons et al. (2011) demonstrated, and why exploratory analyses must be labelled and verified with new data or a correction (such as Bonferroni: α/20 = .0025). Honestly writing in the internship log "20 paths tried in total, one significant, awaiting verification" has far greater academic value than a report pretending to have hit the target in one shot.
+
+
 再看檢定力一面：若真效應 d = 0.3、每組 n = 30，雙尾 α = .05 的檢定力只有約兩成多。研究「不顯著」多半只是「看不見」，而偶然顯著的那次，效應量幾乎必然高估（Button et al., 2013 所說的贏家詛咒）。所以實習計劃書要事前寫明目標效應量、樣本量理據與停止規則——這不是官僚，而是保護參與者時間與結論可信度。
+
+Now look at the power side: if the true effect is d = 0.3 and each group has n = 30, the power of a two-tailed test at α = .05 is only a little over twenty percent. A study being "non-significant" is mostly just "unable to see", and on the occasion when it is significant by chance, the effect size is almost necessarily overestimated (what Button et al., 2013, called the winner's curse). So the internship proposal should state in advance the target effect size, the rationale for the sample size, and the stopping rule — this is not bureaucracy, but protection of participants' time and of the credibility of the conclusions.
+
 
 ## 雙語術語補充 / Extended Bilingual Glossary
 
@@ -578,24 +717,51 @@ Kerr（1998）指出此做法在文獻中普遍
 
 **誤解一：「p < .05 代表假設有 95% 機會為真。」** p 值是「假設無效應時，見到如此極端數據的機率」，不是假設為真的機率。先驗機率低、檢定力低時，顯著結果仍很可能是假陽性（Ioannidis, 2005）。
 
+**Misconception 1: "p < .05 means the hypothesis has a 95% chance of being true."** The p value is "the probability of seeing data this extreme when there is no effect", not the probability that the hypothesis is true. When the prior probability is low and power is low, a significant result may still very likely be a false positive (Ioannidis, 2005).
+
+
 **誤解二：「預註冊會扼殺創意，探索是次等科學。」** 預註冊只要求區分確認性與探索性：探索完全合法，發現新模式正是科學進步來源；不誠實的是把探索包裝成事前預測。好的實習報告兩者都有，且標示清楚。
+
+**Misconception 2: "Pre-registration will strangle creativity; exploration is second-class science."** Pre-registration only requires distinguishing confirmatory from exploratory work: exploration is entirely legitimate, and discovering new patterns is precisely a source of scientific progress; what is dishonest is packaging exploration as a prior prediction. A good internship report has both, clearly labelled.
+
 
 **誤解三：「重現失敗 = 原作者造假。」** 重現失敗原因眾多：原效應本不存在、效應量被高估、脈絡差異、重現本身檢定力不足。Open Science Collaboration (2015) 的 36% 是系統診斷，不是對個人的指控；造假是另一回事，需證據與程序。
 
+**Misconception 3: "Replication failure = the original author fabricated."** There are many reasons for replication failure: the original effect did not exist, the effect size was overestimated, contextual differences, or the replication itself had insufficient power. The 36% of the Open Science Collaboration (2015) is a system diagnosis, not an accusation against individuals; fabrication is another matter, requiring evidence and procedure.
+
+
 **誤解四：「樣本越大越好，收滿為止。」** 邊收邊看、顯著就停（optional stopping）會膨脹假陽性；樣本量應事前以檢定力分析訂定，序貫設計則要用相應的統計校正。大而無計劃，不如適中而有紀律。
 
+**Misconception 4: "The bigger the sample the better; collect until full."** Peeking while collecting and stopping when significant (optional stopping) inflates false positives; the sample size should be determined in advance by a power analysis, and sequential designs must use the corresponding statistical corrections. Large but unplanned is worse than moderate but disciplined.
+
+
 **誤解五：「開放數據就是把原始檔上傳。」** 未經清理、無碼本、含可識別資訊的檔案既不可重用亦可能違法。FAIR 要求元數據、授權與去識別化；敏感數據可用受控存取，而非全有或全無。
+
+**Misconception 5: "Open data means uploading the raw file."** A file that is uncleaned, has no codebook, and contains identifiable information is neither reusable nor possibly lawful. FAIR requires metadata, licensing, and de-identification; sensitive data can use controlled access, rather than all-or-nothing.
+
 
 ## 應用題詳解 / Applied Problems
 
 **應用題 1：** 督導說：「這條分析不顯著，換個共變量再試，試到顯著為止，論文才好看。」你如何回應？
 **詳解：** 先分清階段：若屬探索，試多條路徑可以，但必須全數記錄並標示探索性，結論留待新數據驗證；若已預註冊確認性分析，事後更換等於 HARKing 與選擇性報告。回應方式：以文獻與制度說話而非道德指控——引用 Simmons et al. (2011) 的自由度論證，提議把所有分析放進補充材料、主文報告預註冊結果，並把「不顯著」寫成有資訊量的零結果（附效應量與信賴區間）。若壓力持續，記錄於日誌並尋求課程導師或研究誠信渠道支援。
 
+**Applied Problem 1:** Your supervisor says: "This analysis is not significant; change a covariate and try again, keep trying until it is significant, so the paper looks better." How do you respond? **Solution:** First distinguish the stage: if it is exploration, trying multiple paths is acceptable, but all must be recorded in full and labelled exploratory, with conclusions left to be verified by new data; if it is a pre-registered confirmatory analysis, changing it afterwards amounts to HARKing and selective reporting. How to respond: speak with the literature and institutions rather than moral accusation — cite the degrees-of-freedom argument of Simmons et al. (2011), propose putting all analyses in supplementary materials, reporting the pre-registered result in the main text, and writing the "non-significant" result as an informative null result (with effect size and confidence interval). If the pressure continues, record it in the log and seek support from the course tutor or a research integrity channel.
+
+
 **應用題 2：** 你的實習項目假設被數據推翻，效應方向甚至相反。報告怎樣寫才專業？
 **詳解：** 依序：(1) 核查數據處理與編碼錯誤；(2) 如實報告預註冊分析的結果，附效應量與區間，不偷換假設；(3) 討論理論含意——是理論錯、操作化錯、還是邊界條件未明；(4) 探索性分析另段標示，提出可供下一個研究檢驗的新假設。零結果與反方向結果在註冊報告格式下同樣可發表；隱瞞它們才是對文獻的污染（檔案抽屜問題）。
+
+**Applied Problem 2:** The hypothesis of your internship project is overturned by the data, and the direction of the effect is even reversed. How should the report be written to be professional? **Solution:** In order: (1) check for data-processing and coding errors; (2) report the result of the pre-registered analysis truthfully, with effect size and interval, without secretly swapping the hypothesis; (3) discuss the theoretical implications — is the theory wrong, the operationalisation wrong, or are the boundary conditions unclear; (4) label exploratory analyses in a separate section and propose a new hypothesis that the next study can test. Null results and reversed-direction results are equally publishable under the Registered Report format; concealing them is what pollutes the literature (the file-drawer problem).
+
 
 **應用題 3：** 團隊想把問卷原始數據公開，但問卷含學校名稱與年齡，樣本只有 40 人。如何處理？
 **詳解：** 小樣本加準識別符（學校 × 年齡 × 性別）很容易重識別個人，違反保密承諾與倫理審批條件。做法：去識別化（移除或粗化準識別符）、只公開聚合或合成數據、或採受控存取（申請審批後使用），並在數據可用性聲明中說明限制。開放科學的原則是「盡可能開放、必要時封閉」，保護參與者永遠優先於透明度表演。
 
+**Applied Problem 3:** The team wants to make the raw questionnaire data public, but the questionnaire contains school name and age, and the sample is only 40 people. How should this be handled? **Solution:** A small sample plus quasi-identifiers (school × age × sex) makes it very easy to re-identify individuals, violating the confidentiality promise and the conditions of ethics approval. The approach: de-identify (remove or coarsen the quasi-identifiers), publish only aggregate or synthetic data, or adopt controlled access (use after application and approval), and explain the restrictions in the data availability statement. The principle of open science is "as open as possible, as closed as necessary"; protecting participants always takes priority over a performance of transparency.
+
+
 **應用題 4：** 你發現已畢業師兄留下的分析腳本有一處編碼錯誤，修正後團隊已投稿論文的核心結果不再顯著。下一步？
 **詳解：** 這是錯誤而非不端，但處理速度決定性質：立即保存原始與修正版本、量化影響、通知督導與所有共同作者、若已發表則聯絡期刊更正。主動更正在學界是信譽資產，拖延或掩蓋才會演變成誠信事件。實習生發現錯誤並依程序上報，正是實習二「獨立負責」的最佳證據，應寫入反思與推薦信素材。
+
+**Applied Problem 4:** You discover a coding error in an analysis script left behind by a senior student who has graduated, and after correction the core result of the team's submitted paper is no longer significant. What is the next step? **Solution:** This is an error rather than misconduct, but the speed of handling determines its nature: immediately preserve the original and corrected versions, quantify the impact, notify the supervisor and all co-authors, and if it has been published, contact the journal to correct it. Proactive correction is a reputational asset in academia; delay or concealment is what turns it into an integrity incident. An intern discovering an error and reporting it through proper procedure is precisely the best evidence of the "independent responsibility" of Internship II, and should be written into reflection and recommendation-letter material.
+

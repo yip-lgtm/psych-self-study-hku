@@ -8,6 +8,8 @@ Developmental psychology explains how children change over time through interact
 本科的訓練是分辨年齡差異與發展改變、相關與因果、表型連續與歷程連續，並設計能追蹤個體軌跡的研究。
 讀完本章，你應能評估階段理論、敏感期、依附預測與早期介入宣稱的證據強度。
 
+Developmental psychology explains how children change over time, through processes involving the interaction of biological, cognitive, emotional, social and cultural factors, and explains why timing, context and cascade effects are as important as the final outcome. The training in this subject is to distinguish age differences from developmental change, correlation from causation, and phenotypic continuity from process continuity, and to design research that can track individual trajectories. After reading this chapter, you should be able to evaluate the strength of the evidence for stage theories, sensitive periods, attachment predictions and claims about early intervention.
+
 ---
 
 ## 關鍵概念雙語對照表 / Key Concepts Bilingual Glossary
@@ -120,6 +122,8 @@ Apparent stages are artefacts of tasks and scales; finer methods reveal continuo
 裁決：重組真實存在，但邊界比經典階段更模糊、更依任務而定。
 實務上以階段作地圖、以動態系統作機制，兩者互補。
 
+Adjudication: Reorganisation is real, but its boundaries are fuzzier and more task-dependent than in classic stage theory. In practice, use stages as a map and dynamic systems as the mechanism; the two complement each other.
+
 ### 分歧 2 Disagreement 2 — 早期經驗的力量 Power of Early Experience
 
 **甲方最強論點 Side A — strongest argument**
@@ -135,6 +139,8 @@ Later intervention and adult experience redirect trajectories; over-emphasising 
 裁決：早期重要但非決定命運。
 敏感期加連鎖效應使早期介入槓桿最高，同時後期可塑性要求持續投資，兩者不矛盾。
 
+Adjudication: Early experience is important but does not determine destiny. Sensitive periods plus cascade effects give early intervention the greatest leverage, while later plasticity requires continued investment; the two do not contradict each other.
+
 ### 分歧 3 Disagreement 3 — 領域一般與領域特殊機制 Domain-General versus Domain-Specific Mechanisms
 
 **甲方最強論點 Side A — strongest argument**
@@ -148,6 +154,8 @@ Language, theory of mind, number and face processing show distinct trajectories 
 **裁決 Adjudication**
 
 裁決：核心知識系統與一般學習機制共同運作；問題是每個領域的混合比例，而非二選一。
+
+Adjudication: Core-knowledge systems and general learning mechanisms operate together; the question is the mixing proportion in each domain, not an either-or choice.
 
 ---
 
@@ -227,6 +235,8 @@ flowchart TD
 
 讀圖要點 1：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Diagram reading point 1: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 2 — sequenceDiagram
 
 ```mermaid
@@ -242,6 +252,8 @@ sequenceDiagram
 
 讀圖要點 2：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Diagram reading point 2: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 3 — stateDiagram-v2
 
 ```mermaid
@@ -253,6 +265,8 @@ stateDiagram-v2
 ```
 
 讀圖要點 3：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+Diagram reading point 3: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
 
 ### Diagram 4 — mindmap
 
@@ -268,6 +282,8 @@ mindmap
 
 讀圖要點 4：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Diagram reading point 4: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 5 — pie title Variance sources
 
 ```mermaid
@@ -278,6 +294,8 @@ pie title Variance sources
 ```
 
 讀圖要點 5：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+Diagram reading point 5: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
 
 ### Diagram 6 — gantt
 
@@ -295,6 +313,8 @@ gantt
 
 讀圖要點 6：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
 
+Diagram reading point 6: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
+
 ### Diagram 7 — classDiagram
 
 ```mermaid
@@ -307,6 +327,8 @@ classDiagram
 ```
 
 讀圖要點 7：指出圖中每個箭頭代表的因果或時序主張，並想一個能推翻它的觀察。
+
+Diagram reading point 7: Identify the causal or temporal claim represented by each arrow in the diagram, and think of an observation that could overturn it.
 
 ---
 
@@ -374,6 +396,8 @@ Current accounts separate conceptual expectation from performance demands: means
 
 - 評分要點 Marking point 1：結論明確、引用證據、承認限制，三者缺一扣分。
 
+  Marking point 1: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
+
 ### 詳解 2 Solution 2
 
 A critical period requires sharp onset and offset, irreversibility and necessity of specific input, as in Hubel and Wiesel (1970) visual deprivation.
@@ -382,6 +406,8 @@ Language shows gradual age effects, recovery after late first-language exposure 
 中文要點：嚴格關鍵期需要銳利邊界與不可逆性，語言證據只支持敏感期。
 
 - 評分要點 Marking point 2：結論明確、引用證據、承認限制，三者缺一扣分。
+
+  Marking point 2: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 3 Solution 3
 
@@ -393,6 +419,8 @@ Sroufe (2005) treats attachment as a probabilistic pathway starter, not a sole c
 
 - 評分要點 Marking point 3：結論明確、引用證據、承認限制，三者缺一扣分。
 
+  Marking point 3: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
+
 ### 詳解 4 Solution 4
 
 Heritability is a variance ratio in a population; equalise environments and genetic share rises, diversify them and it falls.
@@ -401,6 +429,8 @@ Gene-environment correlation means genetically influenced children receive diffe
 中文要點：遺傳度隨環境分布改變，描述族群變異而非個人可改變程度。
 
 - 評分要點 Marking point 4：結論明確、引用證據、承認限制，三者缺一扣分。
+
+  Marking point 4: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 5 Solution 5
 
@@ -411,6 +441,8 @@ A genuine shift predicts synchronised change across measures and new learning me
 
 - 評分要點 Marking point 5：結論明確、引用證據、承認限制，三者缺一扣分。
 
+  Marking point 5: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
+
 ### 詳解 6 Solution 6
 
 Stage theory predicts consistent failure before concrete operations and success after, across versions.
@@ -419,6 +451,8 @@ Dynamic systems predict variability: reducing language demands or salience of tr
 中文要點：階段論預測一致性，動態系統預測任務敏感的變異與震盪，微觀發生法可區分兩者。
 
 - 評分要點 Marking point 6：結論明確、引用證據、承認限制，三者缺一扣分。
+
+  Marking point 6: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 7 Solution 7
 
@@ -430,6 +464,8 @@ Cascades mean untreated environmental drivers re-create dysregulation, so combin
 
 - 評分要點 Marking point 7：結論明確、引用證據、承認限制，三者缺一扣分。
 
+  Marking point 7: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
+
 ### 詳解 8 Solution 8
 
 Phenotype continuity with process change: early and later aggression look alike, but toddler aggression reflects language limits while adolescent aggression reflects status goals.
@@ -438,6 +474,8 @@ Process continuity with phenotype change: secure-base behaviour becomes verbal h
 中文要點：外觀相同不代表機制相同，外觀改變也不代表歷程中斷，兩者必須分開追蹤。
 
 - 評分要點 Marking point 8：結論明確、引用證據、承認限制，三者缺一扣分。
+
+  Marking point 8: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
 
 ### 詳解 9 Solution 9
 
@@ -448,6 +486,8 @@ Cross-sectional correlation cannot carry the causal claim.
 
 - 評分要點 Marking point 9：結論明確、引用證據、承認限制，三者缺一扣分。
 
+  Marking point 9: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
+
 ### 詳解 10 Solution 10
 
 Cross-sectional designs confound age with cohort, schooling history and selective attrition, and cannot show within-person change or its shape.
@@ -456,6 +496,8 @@ Longitudinal and cohort-sequential designs separate age, cohort and time of meas
 中文要點：橫斷年齡差異混雜世代效應，無法顯示個體內改變的形狀，須以縱貫或世代序列設計補救。
 
 - 評分要點 Marking point 10：結論明確、引用證據、承認限制，三者缺一扣分。
+
+  Marking point 10: The conclusion is clear, evidence is cited and limitations are acknowledged; missing any one of the three loses marks.
 
 ---
 
@@ -467,6 +509,8 @@ Experts track trajectories, separate age from cohort, and grade causal claims by
 一頁總結：發展是多層次、重時機且交易性的——基因與環境共同作用，早期經驗連鎖擴大卻不固定命運，兒童主動建構自己的道路。
 專家追蹤個體軌跡、分辨年齡與世代，並依研究設計評級因果宣稱。
 記住：預測不等於造成，連續外觀不等於連續機制，早期重要不等於後期無望。
+
+One-page summary: Development is multilevel, timing-sensitive and transactional — genes and environments act together, early experience cascades and amplifies without fixing destiny, and children actively construct their own paths. Experts track individual trajectories, distinguish age from cohort, and grade causal claims according to research design. Remember: prediction is not the same as causation, continuity of appearance is not the same as continuity of mechanism, and the importance of the early years does not mean there is no hope later.
 
 考前清單 Exam checklist:
 
