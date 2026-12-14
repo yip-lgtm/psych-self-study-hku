@@ -97,358 +97,437 @@ Doctoral-level specialty experience for PSU.
 
 ## Progress Tracker
 
-- [ ] Direct service hours: ___/___
-- [ ] Supervision hours: ___/___
-- [ ] Full protocol cases: ___/___
+- [ ] Direct service hours: （填實際記錄 / record actual）/（填實際記錄 / record actual）
+- [ ] Supervision hours: （填實際記錄 / record actual）/（填實際記錄 / record actual）
+- [ ] Full protocol cases: （填實際記錄 / record actual）/（填實際記錄 / record actual）
 - [ ] Case conference delivered
 - [ ] Evaluation completed
-- [ ] Self-check questions: ___/5
+- [ ] Self-check questions: （填實際記錄 / record actual）/5
 
 ---
 
+---
 
+# 深度重寫：中英對照與結構化深化 / Deep Rewrite
+> 本節在保留上文原有事實、數字、連結與第一身記錄原意的前提下深化結構：實習四：完整方案、進階個案、團體、指導與 PSU 準備（先修 PSYC8011）。下文的模型與問題是分析工具，不取代原始記錄；凡屬個人進度之處，一律以實際記錄為準，不作虛構補寫。
+>
+> This section deepens structure while preserving the facts, figures, links and first-person record above: Practicum IV: full protocols, advanced cases, groups, mentoring and PSU preparation (prerequisite PSYC8011). Models and questions are analytical tools, not replacements for the original record.
 
-## 📊 Diagrams
+## 雙語概念對照表 / Bilingual Concept Table
 
-### Diagram 1: Course Concept Map
-```mermaid
-mindmap
-  root((Course))
-    Core
-      Concepts
-    Methods
-      Analytical
-      Numerical
-    Applications
-      Design
-      Analysis
-    Standards
-      SI units
-    Modern
-      ML
-      Open Science
-```
+| English | 中文 | 定義與判準 / Definition & criterion |
+|---|---|---|
+| case formulation | 個案概念化 | 以理論整合個案史、維持因素與治療靶點的可修正假設 |
+| differential diagnosis | 鑑別診斷 | 系統排除相似表現的其他解釋，而非只確認首選診斷 |
+| treatment fidelity | 治療忠實度 | 實際交付與實證方案核心成分的一致程度 |
+| therapeutic alliance | 治療同盟 | 目標、任務共識與情感連結三成分（Bordin 傳統） |
+| outcome monitoring | 結果監測 | 以重複量表追蹤進展並據此調整治療 |
+| clinical supervision | 臨床督導 | 以個案材料、觀察與回饋促進勝任力與安全 |
+| risk formulation | 風險概念化 | 整合靜態與動態風險、保護因素與情境觸發 |
+| consultation-liaison | 諮詢聯絡 | 向團隊與其他專業提供心理學意見並協調照護 |
+| reflective practice | 反思實踐 | 系統檢視自身反應如何影響臨床判斷 |
+| competency | 勝任力 | 在特定情境可觀察、可評估的知識技能態度整合 |
 
-### Diagram 2: Method Selection
+## 五個核心心智模型 / Five Core Mental Models
+
+### 模型 1：完整方案全程交付 / Model 1: Full protocol, whole arc
+
+**核心主張 / Core claim:** Delivering a full evidence-based protocol end-to-end teaches dose, sequencing and relapse prevention that fragments cannot.
+
+**中文闡述：** 完整交付實證方案全程，才能學到劑量、次序與復發預防，碎片式練習學不到。
+
+把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
+
+The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
+
+- **操作化 / Operationalisation:** 把「完整方案全程交付」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+- **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+- **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+
+### 模型 2：抗拒即資訊 / Model 2: Resistance as information
+
+**核心主張 / Core claim:** Treatment resistance signals a wrong formulation, unaddressed comorbidity or alliance rupture before it signals a difficult client.
+
+**中文闡述：** 治療無反應先提示概念化錯誤、共病未處理或同盟破裂，而非案主難搞。
+
+此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
+
+The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
+
+- **操作化 / Operationalisation:** 把「抗拒即資訊」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+- **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+- **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+
+### 模型 3：團體即機制 / Model 3: Group as mechanism
+
+**核心主張 / Core claim:** In group CBT/DBT skills work, peer modelling and universality are active ingredients, not just efficiency.
+
+**中文闡述：** 團體 CBT 與 DBT 技巧組中，同儕示範與普遍性是作用成分，不只是省時。
+
+這個模型的核心不是口號，而是一條可檢查的因果鏈：先分清輸入、機制與輸出，再問哪一環最弱。若只記名稱而不寫判準，遇到新情境時便無法遷移；寫得出「甚麼證據會令我改觀」，模型才算真正可用。實作時每週只挑一個環節改進，並用同一指標前後比較，避免同時改太多變項而不知何者有效。
+
+Treat the model as a map, not the territory: it simplifies deliberately, and its value lies in pointing out leverage points and blind spots. When using it, record its boundary conditions at the same time — for whom, in what situation, and over what time scale it holds — otherwise a local regularity is easily mistaken for a universal law. Good notes attach a counterexample to remind yourself when the model fails.
+
+- **操作化 / Operationalisation:** 把「團體即機制」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+- **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+- **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+
+### 模型 4：指導他人鞏固精通 / Model 4: Mentoring consolidates mastery
+
+**核心主張 / Core claim:** Teaching junior trainees exposes gaps in one's own reasoning and builds supervisory identity.
+
+**中文闡述：** 指導初階學員會暴露自身推理缺口，並建立督導者身份。
+
+把模型當成地圖而非領土：它刻意簡化，價值在於指出槓桿點與盲點。使用時要同時記錄模型的邊界條件——在甚麼人、甚麼情境、甚麼時間尺度下成立——否則容易把局部規律誤當普遍定律。好的筆記會附一個反例，提醒自己模型何時失效。
+
+The reading order of this model is: first describe the phenomenon, then propose a mechanism, and only then pass judgement. Many errors come from reversing that order — reaching a conclusion first and then picking evidence. Applied to daily practice, every record separates “observed facts” from “my interpretation” into two columns; interpretation may be bold, but its confidence level and what remains to be verified must be marked.
+
+- **操作化 / Operationalisation:** 把「指導他人鞏固精通」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+- **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+- **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+
+### 模型 5：自主而可審計 / Model 5: Autonomy with audit trail
+
+**核心主張 / Core claim:** Near-doctoral autonomy means decisions are documented so a supervisor can reconstruct them.
+
+**中文闡述：** 接近博士級的自主，意味決策有記錄、督導可重構推理過程。
+
+此模型的判讀次序是：先描述現象，再提出機制，最後才下評價。許多錯誤來自次序倒置——先有結論，再挑證據。把它落到日常操作，就是每次記錄都分開「觀察到的事實」與「我的詮釋」兩欄，詮釋可以大膽，但必須標明信心程度與待驗證之處。
+
+The core of this model is not a slogan but a checkable causal chain: first distinguish input, mechanism and output, then ask which link is weakest. If you only remember the name without writing down criteria, you cannot transfer it to a new situation; only when you can state “what evidence would change my mind” is the model truly usable. In practice, improve one link per week and compare before and after with the same indicator, avoiding changing too many variables at once and not knowing which one worked.
+
+- **操作化 / Operationalisation:** 把「自主而可審計」寫成一個可觀察指標、一個時間窗口與一個失敗判準，三者缺一不可。
+- **常見誤用 / Common misuse:** 只引用模型名稱為既定結論背書，而不檢查它在此情境的邊界條件。
+- **自我檢查 / Self-check:** 若結果與模型預測相反，我會先懷疑哪個假設？答案須在看結果之前寫下。
+
+## 形式化模型與量表公式 / Formal Models and Scale Formulas
+
+以下公式把上文判斷量化；符號定義緊隨公式，數值例子只作方法示範，不冒充個人或臨床記錄。The formulas below formalise the judgements above; worked numbers illustrate method only.
+
+**可靠改變指數 / Reliable Change Index**
+
+$$RCI=\frac{x_{post}-x_{pre}}{S_{diff}},\quad S_{diff}=\sqrt{2\,S_E^2},\quad S_E=SD\sqrt{1-r_{xx}}$$
+
+|RCI|>1.96 才可說改變超出量測誤差（Jacobson & Truax, 1991）；還須跨過臨床切截點才算臨床顯著。
+
+*EN: Only when |RCI|>1.96 can change be said to exceed measurement error (Jacobson & Truax, 1991); it must also cross a clinical cut-off to count as clinically significant.*
+
+**效應量 / Standardised effect size**
+
+$$d=\frac{M_{post}-M_{pre}}{SD_{pooled}}$$
+
+d 約 0.2/0.5/0.8 為小/中/大慣例（Cohen, 1988），但臨床意義須結合基線嚴重度與功能改善，不可只看 d。
+
+*EN: d of about 0.2/0.5/0.8 is the small/medium/large convention (Cohen, 1988), but clinical meaning must be judged with baseline severity and functional improvement, not d alone.*
+
+**個案負荷指數 / Caseload load index**
+
+$$L=\sum_i w_i h_i,\quad w_i\in\{1,1.5,2\}\ \text{by complexity}$$
+
+以複雜度加權工時而非個案數衡量負荷；L 持續高於督導與恢復容量時，質素與安全風險同時上升。
+
+*EN: Workload is measured by complexity-weighted hours rather than case count; when L stays above supervisory and recovery capacity, quality and safety risks rise together.*
+
+## 三個根本分歧 / Three Fundamental Disagreements
+
+### 分歧 1：完整手冊 vs 模組化拼搭
+
+**甲方最強論點 / Strongest case for A:** 完整方案的成分次序經試驗驗證，拆散可能失去協同。
+
+*EN: The component sequence of a complete protocol has been trial-tested; dismantling it may lose synergy.*
+
+**乙方最強論點 / Strongest case for B:** 共病與複雜創傷常需跨方案模組，單一手冊覆蓋不足。
+
+*EN: Comorbidity and complex trauma often need modules across protocols; a single manual does not cover enough.*
+
+**裁決與綜合 / Adjudication:** 先完整交付至少一輪建立基準，再以概念化為據模組化，並監測每次拼搭的結果。 判斷時不看哪方口號響亮，而看三件事：證據質量、適用邊界、錯誤代價。證據弱而代價高時應保守；證據強而可逆時可快速試行並量測。把裁決寫成「在條件 X 下選 A，出現證據 Y 時改選 B」，分歧便由立場之爭變成可更新的決策規則。
+
+*EN: First deliver at least one complete round to establish a baseline, then modularise on the basis of formulation and monitor the result of each combination. When judging, do not ask whose slogan is louder; ask three things: quality of evidence, boundary of applicability, and cost of error. Be conservative when evidence is weak and the cost is high; when evidence is strong and the step is reversible, trial quickly and measure. Write the adjudication as “choose A under condition X, switch to B when evidence Y appears”, and the disagreement becomes an updatable decision rule rather than a contest of positions.*
+
+### 分歧 2：團體 vs 個別治療
+
+**甲方最強論點 / Strongest case for A:** 團體提供普遍性、示範與人際練習，成本效益高。
+
+*EN: Groups provide universality, modelling and interpersonal practice at high cost-effectiveness.*
+
+**乙方最強論點 / Strongest case for B:** 高度羞恥、風險或創傷披露需求者，個別更安全。
+
+*EN: For people with intense shame, risk or trauma-disclosure needs, individual work is safer.*
+
+**裁決與綜合 / Adjudication:** 按機制選形式：需要人際學習選團體，需要安全披露與個別概念化選個別，可序貫結合。 判斷時不看哪方口號響亮，而看三件事：證據質量、適用邊界、錯誤代價。證據弱而代價高時應保守；證據強而可逆時可快速試行並量測。把裁決寫成「在條件 X 下選 A，出現證據 Y 時改選 B」，分歧便由立場之爭變成可更新的決策規則。
+
+*EN: Choose the format by mechanism: group for interpersonal learning, individual for safe disclosure and individual formulation; the two can be sequenced. When judging, do not ask whose slogan is louder; ask three things: quality of evidence, boundary of applicability, and cost of error. Be conservative when evidence is weak and the cost is high; when evidence is strong and the step is reversible, trial quickly and measure. Write the adjudication as “choose A under condition X, switch to B when evidence Y appears”, and the disagreement becomes an updatable decision rule rather than a contest of positions.*
+
+### 分歧 3：減少督導 vs 保持督導
+
+**甲方最強論點 / Strongest case for A:** 自主性是畢業要求，督導不退場則無法證明獨立勝任。
+
+*EN: Autonomy is a graduation requirement; if supervision never steps back, independent competence cannot be demonstrated.*
+
+**乙方最強論點 / Strongest case for B:** 高風險個案的錯誤代價不因學員年資而降低。
+
+*EN: The cost of error with high-risk cases does not fall because a trainee is more senior.*
+
+**裁決與綜合 / Adjudication:** 督導由常規覆核轉為按風險觸發與抽查覆核，自主範圍以已示範勝任力為界。 判斷時不看哪方口號響亮，而看三件事：證據質量、適用邊界、錯誤代價。證據弱而代價高時應保守；證據強而可逆時可快速試行並量測。把裁決寫成「在條件 X 下選 A，出現證據 Y 時改選 B」，分歧便由立場之爭變成可更新的決策規則。
+
+*EN: Supervision shifts from routine review to risk-triggered and sampled review, with the scope of autonomy bounded by demonstrated competence. When judging, do not ask whose slogan is louder; ask three things: quality of evidence, boundary of applicability, and cost of error. Be conservative when evidence is weak and the cost is high; when evidence is strong and the step is reversible, trial quickly and measure. Write the adjudication as “choose A under condition X, switch to B when evidence Y appears”, and the disagreement becomes an updatable decision rule rather than a contest of positions.*
+
+## 十條深度理解問題 / Ten Deep Questions
+
+### Q1. 完整方案與碎片技巧的學習差異？
+
+**答 / Answer:** 完整方案教次序、劑量與收尾，碎片只教單點技巧，遷移時易斷裂。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: A full protocol teaches sequence, dose and ending; fragments teach only single-point skills and break easily in transfer. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q2. 治療抗拒的鑑別次序？
+
+**答 / Answer:** 忠實度、同盟、概念化、共病、社會處境，逐層排除。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: Fidelity, alliance, formulation, comorbidity, social circumstances, excluded layer by layer. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q3. 團體篩選的關鍵判準？
+
+**答 / Answer:** 目標契合、能守保密與出席、風險可在團體框架內管理。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: Goal fit, ability to keep confidentiality and attendance, and risk manageable within a group frame. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q4. DBT 技巧組與完整 DBT 之別？
+
+**答 / Answer:** 技巧組只交付技巧模組，完整 DBT 含個別治療、電話指導與諮詢團隊。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: A skills group delivers only the skills modules; full DBT includes individual therapy, phone coaching and a consultation team. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q5. 指導初階學員的邊界？
+
+**答 / Answer:** 指導不等於正式督導，責任歸屬須明訂，風險個案即時上報。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: Mentoring is not formal supervision; responsibility must be specified and risk cases escalated immediately. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q6. 危機諮詢的結構？
+
+**答 / Answer:** 先安全與風險分層，再給團隊可執行步驟與覆核時間。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: First safety and risk stratification, then executable steps for the team and a review time. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q7. 人格障礙個案的同盟維護？
+
+**答 / Answer:** 一致框架、預告破裂、破裂後修復而非懲罰性收緊。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: A consistent frame, forewarning of ruptures, and repair after rupture rather than punitive tightening. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q8. 複雜創傷的階段取向？
+
+**答 / Answer:** 先穩定與技巧，後創傷處理，再整合；跳階常致惡化。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: Stabilisation and skills first, trauma processing next, then integration; skipping stages often causes deterioration. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q9. 質素保證與個案監測之別？
+
+**答 / Answer:** 前者看服務層面指標，後者看個人軌跡，兩者互補。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: The former looks at service-level indicators, the latter at individual trajectories; they complement each other. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+### Q10. 為 PSU 做準備的核心證據？
+
+**答 / Answer:** 跨個案類型的一致勝任力記錄，而非單一成功案例。 回答此題的關鍵是分清三層：事實層（原文或數據說了甚麼）、機制層（為何會如此）、決策層（因此下一步做甚麼）。三層混寫最容易自欺；分開寫，即使結論暫定，也能指出哪一層最需要新證據。
+
+*EN: A consistent record of competence across case types, not a single successful case. The key to answering this question is to separate three layers: the factual layer (what the source or data say), the mechanism layer (why it is so), and the decision layer (what to do next as a result). Mixing the three layers is the easiest way to deceive oneself; writing them separately shows, even when the conclusion is provisional, which layer most needs new evidence.*
+
+## 五個 Deep Dive / Five Deep Dives
+
+### Deep Dive 1：完整 CBT 方案的弧線
+
+由評估、概念化、行為啟動或暴露、認知工作到復發預防，每階段有進入與退出判準。博士級能力在於判斷何時停留、何時推進，而非照表操課。
+
+*EN: From assessment and formulation through behavioural activation or exposure and cognitive work to relapse prevention, each stage has entry and exit criteria. Doctoral ability lies in judging when to stay and when to advance, not in following a table mechanically.*
+
+**深化練習 / Practice:** 用一頁紙重寫本節：左欄寫主張，右欄寫支持證據與反例，最後一行寫「若要推翻此主張，需要甚麼觀察」。這練習把閱讀由被動接收轉為主動審計，亦是把知識遷移到新情境的橋樑。完成後隔一週不看原文重述一次，能重述出機制與邊界，才算內化；只能重述結論，代表仍停留在記憶層。
+
+*EN: Rewrite this section on one page: claims in the left column, supporting evidence and counterexamples in the right, and a final line stating “what observation would overturn this claim”. This exercise turns reading from passive reception into active audit, and is the bridge for transferring knowledge to new situations. A week later, restate it without looking at the source; only if you can restate the mechanism and its boundaries has it been internalised — restating only the conclusion means it remains at the level of memory.*
+
+### Deep Dive 2：共病與次序決策
+
+抑鬱與焦慮、創傷與物質使用並存時，先處理阻礙其他治療者與安全風險最高者，並寫明次序理由供覆核。
+
+*EN: When depression and anxiety, or trauma and substance use, coexist, treat first whatever blocks other treatment and carries the highest safety risk, recording the sequencing rationale for review.*
+
+**深化練習 / Practice:** 用一頁紙重寫本節：左欄寫主張，右欄寫支持證據與反例，最後一行寫「若要推翻此主張，需要甚麼觀察」。這練習把閱讀由被動接收轉為主動審計，亦是把知識遷移到新情境的橋樑。完成後隔一週不看原文重述一次，能重述出機制與邊界，才算內化；只能重述結論，代表仍停留在記憶層。
+
+*EN: Rewrite this section on one page: claims in the left column, supporting evidence and counterexamples in the right, and a final line stating “what observation would overturn this claim”. This exercise turns reading from passive reception into active audit, and is the bridge for transferring knowledge to new situations. A week later, restate it without looking at the source; only if you can restate the mechanism and its boundaries has it been internalised — restating only the conclusion means it remains at the level of memory.*
+
+### Deep Dive 3：團體動力與技巧交付
+
+團體領導者同時管理內容與過程：誰沉默、誰壟斷、衝突如何轉化為學習材料，都是技巧交付的一部分。
+
+*EN: A group leader manages content and process at once: who is silent, who monopolises, and how conflict becomes learning material are all part of skills delivery.*
+
+**深化練習 / Practice:** 用一頁紙重寫本節：左欄寫主張，右欄寫支持證據與反例，最後一行寫「若要推翻此主張，需要甚麼觀察」。這練習把閱讀由被動接收轉為主動審計，亦是把知識遷移到新情境的橋樑。完成後隔一週不看原文重述一次，能重述出機制與邊界，才算內化；只能重述結論，代表仍停留在記憶層。
+
+*EN: Rewrite this section on one page: claims in the left column, supporting evidence and counterexamples in the right, and a final line stating “what observation would overturn this claim”. This exercise turns reading from passive reception into active audit, and is the bridge for transferring knowledge to new situations. A week later, restate it without looking at the source; only if you can restate the mechanism and its boundaries has it been internalised — restating only the conclusion means it remains at the level of memory.*
+
+### Deep Dive 4：聯絡諮詢的系統思維
+
+團隊諮詢的對象是系統而非單一個人：改變轉介路徑、會議節奏與資訊流，常比多做一次個別會談有效。
+
+*EN: The object of team consultation is the system, not a single person: changing referral pathways, meeting rhythms and information flow is often more effective than one more individual session.*
+
+**深化練習 / Practice:** 用一頁紙重寫本節：左欄寫主張，右欄寫支持證據與反例，最後一行寫「若要推翻此主張，需要甚麼觀察」。這練習把閱讀由被動接收轉為主動審計，亦是把知識遷移到新情境的橋樑。完成後隔一週不看原文重述一次，能重述出機制與邊界，才算內化；只能重述結論，代表仍停留在記憶層。
+
+*EN: Rewrite this section on one page: claims in the left column, supporting evidence and counterexamples in the right, and a final line stating “what observation would overturn this claim”. This exercise turns reading from passive reception into active audit, and is the bridge for transferring knowledge to new situations. A week later, restate it without looking at the source; only if you can restate the mechanism and its boundaries has it been internalised — restating only the conclusion means it remains at the level of memory.*
+
+### Deep Dive 5：專業身份的形成
+
+由執行者到顧問與指導者的轉變，需要把默會知識寫成可傳授的原則，並在同儕審視下修正。
+
+*EN: The shift from implementer to consultant and mentor requires writing tacit knowledge as teachable principles and revising them under peer scrutiny.*
+
+**深化練習 / Practice:** 用一頁紙重寫本節：左欄寫主張，右欄寫支持證據與反例，最後一行寫「若要推翻此主張，需要甚麼觀察」。這練習把閱讀由被動接收轉為主動審計，亦是把知識遷移到新情境的橋樑。完成後隔一週不看原文重述一次，能重述出機制與邊界，才算內化；只能重述結論，代表仍停留在記憶層。
+
+*EN: Rewrite this section on one page: claims in the left column, supporting evidence and counterexamples in the right, and a final line stating “what observation would overturn this claim”. This exercise turns reading from passive reception into active audit, and is the bridge for transferring knowledge to new situations. A week later, restate it without looking at the source; only if you can restate the mechanism and its boundaries has it been internalised — restating only the conclusion means it remains at the level of memory.*
+
+## 十條編號詳解 / Ten Numbered Worked Solutions
+
+### 詳解 1：方案完成率：計劃 16 節、完成 13 節
+
+**解 / Solution:** 完成率 81%；分析缺席模式而非只報數字，缺席集中後段提示復發預防被跳過。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Completion rate 81%; analyse the absence pattern rather than only reporting the number, since absences clustered late suggest relapse prevention was skipped. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 2：團體出席：8 人組平均出席 6.4 人
+
+**解 / Solution:** 出席率 80%；低於此須檢視時間、篩選與團體凝聚。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Attendance rate 80%; below this, examine timing, selection and group cohesion. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 3：RCI 應用於無反應判定
+
+**解 / Solution:** 連續四週量表變化 |RCI|<1.96 且功能無改善，觸發概念化覆核。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Four consecutive weeks with |RCI|<1.96 and no functional improvement trigger a formulation review. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 4：共病次序決策表
+
+**解 / Solution:** 列安全、阻礙程度、可治療性三欄評分，最高優先先行。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Score safety, degree of blockage and treatability in three columns; the highest priority goes first. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 5：危機諮詢三步
+
+**解 / Solution:** 風險分層→即時步驟→24 小時覆核，全部書面化。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Risk stratification, immediate steps, 24-hour review, all in writing. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 6：指導回饋結構
+
+**解 / Solution:** 先問學員自評，再給一個強項證據、一個改進靶點、一個練習任務。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Ask the trainee's self-assessment first, then give one piece of evidence of strength, one improvement target and one practice task. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 7：同盟破裂修復
+
+**解 / Solution:** 命名破裂、承擔己方部分、重訂目標任務、監測下節同盟分數。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Name the rupture, own one's part, reset goals and tasks, and monitor the alliance score next session. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 8：質素指標設計
+
+**解 / Solution:** 選等待時間、完成率、可靠改善率三項，定義分母避免造數。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Choose waiting time, completion rate and reliable-improvement rate, defining denominators to prevent gaming. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 9：PSU 證據整理
+
+**解 / Solution:** 按勝任力範疇歸檔個案與回饋，缺口範疇優先補個案。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: File cases and feedback by competence domain; prioritise cases in gap domains. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+### 詳解 10：督導抽查比例
+
+**解 / Solution:** 低風險抽查 10%、高風險全覆核，比例寫入實習協議。 檢查步驟：先核對單位與分母，再核對時間窗口，最後問結論對假設有多敏感；若改動一個合理假設便翻轉結論，須把該假設明寫並優先驗證。
+
+*EN: Sample 10% of low-risk work and review all high-risk work, with the ratio written into the placement agreement. Checking steps: first verify units and denominators, then the time window, and finally ask how sensitive the conclusion is to its assumptions; if changing one reasonable assumption reverses the conclusion, state that assumption explicitly and verify it first.*
+
+## 五個 Mermaid 圖（不同類型）/ Five Mermaid Diagrams
+
+### 圖 1 流程圖 / Flowchart
 ```mermaid
 flowchart TD
-    A[Problem] --> B{Complexity}
-    B -->|Low| C[Analytical]
-    B -->|Medium| D[Semi-analytical]
-    B -->|High| E[Numerical FEA]
-    C --> F[Verify: Newton 1687]
-    D --> F
-    E --> F
+    A["完整方案 Full protocol"] --> B["進階個案 Advanced cases"]
+    B --> C{"證據足夠? / Evidence sufficient?"}
+    C -->|是 Yes| D["團體與指導 Groups and mentoring"]
+    C -->|否 No| E["補資料 / Gather more data"]
+    E --> B
+    D --> F["記錄與回顧 / Record and review"]
 ```
 
-### Diagram 3: Process Flow
+### 圖 2 序列圖 / Sequence Diagram
 ```mermaid
-graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check: standards]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
+sequenceDiagram
+    participant S as 學習者 Learner
+    participant M as 材料 Material
+    participant R as 記錄 Record
+    S->>M: 提出問題 Ask question
+    M-->>S: 證據與限制 Evidence and limits
+    S->>R: 寫下判斷與判準 Log judgement
+    R-->>S: 回顧時對照 Review against outcome
 ```
 
-### Diagram 4: Quality Loop
+### 圖 3 狀態圖 / State Diagram
 ```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Pass]
-    D --> F
-    E --> F
+stateDiagram-v2
+    [*] --> 未開始 NotStarted
+    未開始 NotStarted --> 進行中 InProgress: 訂下判準
+    進行中 InProgress --> 待驗證 ToVerify: 產出初稿
+    待驗證 ToVerify --> 進行中 InProgress: 證據不足
+    待驗證 ToVerify --> 已內化 Internalised: 能獨立重述
+    已內化 Internalised --> [*]
 ```
 
-### Diagram 5: Modern Tools
+### 圖 4 類別圖 / Class Diagram
 ```mermaid
-graph TD
-    A[Tools] --> B[LaTeX/MathJax]
-    A --> C[Python: NumPy/SciPy]
-    A --> D[Git/GitHub]
-    A --> E[arXiv]
-    A --> F[Standards]
+classDiagram
+    class 概念 Concept {
+        +名稱 name
+        +定義 definition
+        +邊界條件 boundary
+    }
+    class 證據 Evidence {
+        +來源 source
+        +質量 quality
+    }
+    class 決策 Decision {
+        +選項 options
+        +判準 criterion
+    }
+    概念 Concept --> 證據 Evidence : 由證據支持
+    證據 Evidence --> 決策 Decision : 約束選擇
 ```
 
-
-
-## Key References (袁騰飛式 Research-Based)
-
-| Citation | Year | Contribution |
-|---|---|---|
-| Newton (1687) | 1687 | Foundational contribution |
-| Einstein (1905) | 1905 | Foundational contribution |
-| Bohr (1913) | 1913 | Foundational contribution |
-| Schrödinger (1926) | 1926 | Foundational contribution |
-| Dirac (1928) | 1928 | Foundational contribution |
-| Feynman (1948) | 1948 | Foundational contribution |
-
-| Griffiths | 2018 | Standard textbook |
-| Sakurai | 2017 | Advanced treatment |
-| Ashcroft & Mermin | 1976 | Reference work |
-| Peskin & Schroeder | 1995 | QFT standard |
-| Zee | 2010 | QFT modern |
-
-*Per HKUST Catalog 2025-26; MIT OCW; arXiv.*
-
-
-
-## 中文總結 (Bilingual Summary)
-
-呢個 course 涵蓋咗以下核心概念：
-
-1. **基礎理論** — 由 Newton 1687 嘅 classical mechanics 開始，建立物理學嘅 foundation
-2. **核心方程式** — 全部 S.I. units 表達，跟 HKUST Catalog 2025-26 標準
-3. **實驗方法** — 從 Galileo 嘅 idealization 到 modern particle accelerators
-4. **應用領域** — 從 cosmology 到 condensed matter，到 quantum computing
-5. **前沿研究** — topological materials, gravitational waves, dark matter
-
-呢個 self-study 嘅重點係：唔好死背 equation，要理解每個 equation 背後嘅 physical intuition 同 experimental evidence。
-
-**Key insight:** 識 derive 個 equation 嘅人永遠贏過識背個 equation 嘅人。
-
-**English summary:** This course covers the 5 mental models that distinguish a deep understanding from surface knowledge. The key is not memorization but derivation — every equation should be derivable from first principles. We use S.I. units throughout, with primary sources from HKUST Catalog 2025-26, MIT OCW, and arXiv preprints.
-
-### Career Pathways
-
-- 學術：PhD → postdoc → faculty
-- 工業：tech companies (Google, IBM, Microsoft)
-- 政府：national labs (Argonne, Fermilab)
-- 教育：high school, university
-- 創業：deep tech, quantum computing
-
-**Engineering implication:** 物理學嘅 training 提供 rigorous problem-solving skills，applicable 喺任何 STEM 領域。
-
-
-
-## Extended Notes (袁騰飛式)
-
-### Historical Context
-
-呢個 course 嘅 conceptual framework 由 17 世紀開始建立。Newton 1687 喺 *Principia Mathematica* 奠定 classical mechanics 嘅 foundation，奠定咗後 300 年 physics 嘅 trajectory。Maxwell 1865 unify 電同磁，預言 EM waves 存在，速度 $c$ 同 light speed 相同。Einstein 1905 嘅 special relativity 同 photoelectric effect 推翻 classical worldview。Schrödinger 1926 嘅 wave equation 開創 quantum mechanics。
-
-### Modern Applications
-
-- **Quantum computing**: 利用 superposition 同 entanglement 做 parallel computation
-- **Gravitational wave detection**: LIGO 2015 first detection (GW150914)
-- **Particle physics**: Higgs boson 2012 discovery (ATLAS + CMS @ LHC)
-- **Cosmology**: dark matter 佔宇宙 27%, dark energy 68%
-- **Condensed matter**: topological materials, high-Tc superconductors
-
-### Experimental Methods
-
-- **Accelerator**: LHC (CERN) - 27 km ring, 13 TeV center-of-mass
-- **Detector**: ATLAS, CMS - 100M electronic channels
-- **Telescope**: JWST, Event Horizon Telescope
-- **Microscope**: STM, AFM - atomic resolution
-- **Interferometer**: LIGO - 10⁻²¹ strain sensitivity
-
-### Computational Tools
-
-- Python: NumPy, SciPy, SymPy, Matplotlib
-- Wolfram Mathematica
-- LaTeX: scientific typesetting
-- Git/GitHub: version control
-- Jupyter: interactive notebooks
-
-### Self-Study Path
-
-1. Read textbook chapter (Griffiths 2018, Sakurai 2017)
-2. Watch MIT OCW lectures (8.04, 8.05, 8.06)
-3. Solve problem sets (MIT OCW archive)
-4. Implement numerical solutions in Python
-5. Compare with analytical results
-6. Write up solutions in LaTeX
-
-**Goal:** 識 derive 唔識 memorize，識 understand 唔識 recall。
-
-
-
-## 深度解析 (Detailed Analysis 中文)
-
-呢個 section 提供更深入嘅中文 explanation，幫助理解 core concepts。
-
-### 概念拆解
-
-**核心心智模型嘅本質**：
-- 每一個心智模型都係一個 high-level framework
-- 用嚟 organize lower-level facts 同 observations
-- 識 derive 個 model 嘅人永遠強過識背個 model 嘅人
-
-**根本分歧嘅意義**：
-- 唔係邊個啱邊個錯嘅問題
-- 係點樣從唔同角度理解同一現象
-- 真正 expert 識欣賞唔同 paradigm 嘅 strengths 同 limitations
-
-**深度問題嘅目的**：
-- 唔係考你識唔識答案
-- 係考你識唔識 derive 個答案
-- 識 derive = 真正理解，識背 = 表面理解
-
-### 學習方法論
-
-1. **由 primary source 開始** — 唔好睇二手 summary
-2. **主動 derive** — 唔好睇 solution 先
-3. **比較 multiple approaches** — 唔好只識一種方法
-4. **應用到新 case** — 唔好只識原 case
-5. **教別人** — 教人嘅過程就係最深入嘅學習
-
-### 中英對照嘅重要性
-
-香港嘅 dual-language environment 提供獨特嘅 cognitive advantage：
-- 兩種語言 activate 兩套 cognitive networks
-- 中英對照加深 semantic understanding
-- 用母語思考，foreign language 表達 — 兩個 capability 都重要
-
-**Key insight:** 真正 expert 唔係一個 language 嘅奴隸，係 thought 嘅主人。
-
-
-
-## Equation Reference (S.I. units)
-
-$$F = ma \quad (\text{Newton 2nd law, Newton 1687})$$
-
-$$W = Fd = \Delta KE \quad (\text{work-energy theorem})$$
-
-$$p = mv \quad (\text{momentum, Newton 1687})$$
-
-$$KE = \frac{1}{2}mv^2 \quad (\text{kinetic energy})$$
-
-$$PE = mgh \quad (\text{gravitational PE})$$
-
-$$F = -kx \quad (\text{Hooke's law, Hooke 1678})$$
-
-$$\omega = 2\pi f = \sqrt{k/m} \quad (\text{angular frequency})$$
-
-$$T = 2\pi\sqrt{m/k} \quad (\text{period of SHM})$$
-
-$$\Delta S \geq 0 \quad (\text{2nd law, Clausius 1865})$$
-
-$$\Delta U = Q - W \quad (\text{1st law, Joule 1840})$$
-
-$$PV = nRT \quad (\text{ideal gas, Clapeyron 1834})$$
-
-$$\nabla \cdot \mathbf{E} = \rho/\epsilon_0 \quad (\text{Gauss, Maxwell 1865})$$
-
-$$\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0\epsilon_0 \frac{\partial \mathbf{E}}{\partial t} \quad (\text{Ampère-Maxwell})$$
-
-$$c = 1/\sqrt{\mu_0\epsilon_0} = 2.998 \times 10^8\,\text{m/s}$$
-
-$$E = h\nu = hc/\lambda \quad (\text{photon energy, Planck 1901})$$
-
-$$\lambda = h/p \quad (\text{de Broglie 1924})$$
-
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle = \hat{H}|\psi\rangle \quad (\text{Schrödinger 1926})$$
-
-$$\Delta x \Delta p \geq \hbar/2 \quad (\text{Heisenberg 1927})$$
-
-$$E = mc^2 \quad (\text{Einstein 1905})$$
-
-$$E^2 = (pc)^2 + (mc^2)^2 \quad (\text{relativistic energy-momentum})$$
-
-$$ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 \quad (\text{Minkowski, Einstein 1905})$$
-
-$$R_{\mu\nu} - \frac{1}{2}Rg_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \quad (\text{Einstein 1915})$$
-
-*Per Newton 1687, Maxwell 1865, Planck 1901, Einstein 1905/1915, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Dirac 1928.*
-
-
-
-## Self-Test Solutions (Bilingual)
-
-1. **Derive Newton's 2nd law from conservation of momentum**
-   $F = \frac{dp}{dt} = \frac{d(mv)}{dt} = m\frac{dv}{dt} = ma$ (Newton 1687)
-   
-2. **Calculate kinetic energy of 1 kg object at 10 m/s**
-   $KE = \frac{1}{2}(1)(10)^2 = 50\,\text{J}$ — verify with $W = Fd$
-   
-3. **Find period of 1 m pendulum on Earth**
-   $T = 2\pi\sqrt{L/g} = 2\pi\sqrt{1/9.81} = 2.006\,\text{s}$
-   
-4. **Compute photon energy of 500 nm green light**
-   $E = hc/\lambda = (6.626\times10^{-34})(2.998\times10^8)/(500\times10^{-9}) = 3.97\times10^{-19}\,\text{J} \approx 2.48\,\text{eV}$
-   
-5. **Find de Broglie wavelength of electron at 100 eV**
-   $p = \sqrt{2mKE} = \sqrt{2(9.11\times10^{-31})(100)(1.6\times10^{-19})} = 5.4\times10^{-24}\,\text{kg·m/s}$
-   $\lambda = h/p = 1.23\times10^{-10}\,\text{m} = 0.123\,\text{nm}$ — X-ray regime
-   
-6. **Compute time dilation for 0.5c spacecraft**
-   $\gamma = 1/\sqrt{1-0.25} = 1.155$ — 1 year on ship = 1.155 years on Earth
-   
-7. **Find Schwarzschild radius of Sun (M=2×10³⁰ kg)**
-   $r_s = 2GM/c^2 = 2(6.67\times10^{-11})(2\times10^{30})/(2.998\times10^8)^2 = 2.95\,\text{km}$
-   
-8. **Calculate ground state energy of H atom (Bohr model)**
-   $E_1 = -13.6\,\text{eV}$ (Bohr 1913) — matches Rydberg formula
-   
-9. **Find de Broglie wavelength of baseball (m=0.145 kg, v=40 m/s)**
-   $\lambda = h/(mv) = 6.626\times10^{-34}/(0.145 \times 40) = 1.14\times10^{-34}\,\text{m}$
-   — far too small to detect, classical regime
-   
-10. **Compute wavefunction normalization for 1D infinite square well**
-    $\int_0^L |\psi_n(x)|^2 dx = 1$ requires $\psi_n = \sqrt{2/L}\sin(n\pi x/L)$
-
-*Per Newton 1687, Bohr 1913, Schrödinger 1926, Heisenberg 1927, Einstein 1905/1915.*
-
-
-
-## Additional Practice Problems
-
-### Set 1: Classical Mechanics
-
-1. A 2 kg object moves at 5 m/s. Find its kinetic energy and momentum.
-   - $KE = \frac{1}{2}(2)(25) = 25\,\text{J}$
-   - $p = 2 \times 5 = 10\,\text{kg·m/s}$
-
-2. A spring with k=200 N/m is compressed 0.1 m. Find stored energy.
-   - $U = \frac{1}{2}(200)(0.1)^2 = 1\,\text{J}$
-
-3. A pendulum of length 0.5 m oscillates. Find its period.
-   - $T = 2\pi\sqrt{0.5/9.81} = 1.42\,\text{s}$
-
-4. A 1000 kg car at 20 m/s brakes to 0 in 5 s. Find braking force.
-   - $a = \Delta v/t = 20/5 = 4\,\text{m/s}^2$
-   - $F = ma = 1000 \times 4 = 4000\,\text{N}$
-
-5. A satellite orbits at 10000 km from Earth's center. Find orbital speed.
-   - $v = \sqrt{GM/r} = \sqrt{(6.67\times10^{-11})(5.97\times10^{24})/(10^7)} = 6.3\,\text{km/s}$
-
-### Set 2: Electromagnetism
-
-6. Find the electric field at 0.1 m from a 1 μC charge.
-   - $E = kQ/r^2 = (8.99\times10^9)(10^{-6})/(0.01) = 8.99\times10^5\,\text{N/C}$
-
-7. Find the magnetic field at 0.05 m from a 1 A wire.
-   - $B = \mu_0 I/(2\pi r) = (4\pi\times10^{-7})(1)/(2\pi \times 0.05) = 4\times10^{-6}\,\text{T}$
-
-8. Find the force between two 1 C charges separated by 1 m.
-   - $F = kQ^2/r^2 = 8.99\times10^9\,\text{N}$
-
-9. Find the resistance of a 1 mm² copper wire 100 m long.
-   - $R = \rho L/A = (1.68\times10^{-8})(100)/(10^{-6}) = 1.68\,\Omega$
-
-10. Find the energy stored in a 100 μF capacitor charged to 12 V.
-    - $U = \frac{1}{2}CV^2 = \frac{1}{2}(10^{-4})(144) = 7.2\times10^{-3}\,\text{J}$
-
-### Set 3: Quantum Mechanics
-
-11. Find the de Broglie wavelength of a 100 eV electron.
-    - $\lambda = h/\sqrt{2mKE} \approx 0.123\,\text{nm}$
-
-12. Find the energy of a photon with wavelength 500 nm.
-    - $E = hc/\lambda \approx 2.48\,\text{eV}$
-
-13. Find the ground state energy of a particle in a 1 nm box.
-    - $E_1 = h^2/(8mL^2) \approx 0.376\,\text{eV}$ (Griffiths 2018)
-
-14. Find the probability of finding a particle in the first half of an infinite well.
-    - $P = \int_0^{L/2} |\psi|^2 dx = 1/2$ (by symmetry)
-
-15. Find the angular momentum of a 2p electron.
-    - $L = \sqrt{l(l+1)}\hbar = \sqrt{2}\hbar$ (Schrödinger 1926)
-
-*All problems use S.I. units; per Newton 1687, Maxwell 1865, Einstein 1905, Bohr 1913, Schrödinger 1926.*
+### 圖 5 心智圖 / Mindmap
+```mermaid
+mindmap
+  root((PSYC8012 實習四))
+    核心概念
+      完整方案 Full protocol
+      進階個案 Advanced cases
+    方法
+      量測
+      回顧
+    應用
+      團體與指導 Groups and mentoring
+      遷移新情境
+```
+
+## References / 參考文獻
+
+- Beck, A. T., Rush, A. J., Shaw, B. F., & Emery, G. (1979). *Cognitive Therapy of Depression*. Guilford Press.
+- Jacobson, N. S., & Truax, P. (1991). Clinical significance: A statistical approach to defining meaningful change in psychotherapy research. *Journal of Consulting and Clinical Psychology, 59*(1), 12–19.
+- Lambert, M. J. (2013). Outcome in psychotherapy: The past and important advances. *Psychotherapy, 50*(1), 42–51.
+- Norcross, J. C., & Lambert, M. J. (2018). Psychotherapy relationships that work III. *Psychotherapy, 55*(4), 303–315.
+- American Psychological Association. (2017). *Ethical Principles of Psychologists and Code of Conduct*.
+- Linehan, M. M. (1993). *Cognitive-Behavioral Treatment of Borderline Personality Disorder*. Guilford Press.
+
+## 結語 / Closing
+
+本文件的用法是循環而非一次讀完：先以概念表校準詞彙，再用五個模型組織判斷，以三個分歧檢查立場盲點，用十條問題與十條詳解驗證理解，最後把結論寫回原始記錄並在下一週期對照。知識的價值不在收藏，而在下一次決策時能否被正確調用。Used cyclically — vocabulary, models, disagreements, questions, worked solutions, then back to the record — this document turns reading into a decision tool rather than an archive.
